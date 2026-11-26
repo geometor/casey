@@ -53,6 +53,9 @@ Hence the lines $S_1 D_1, S_2 D_2, S_3 D_3$ co-intersect in a point $K$ whose pe
 .. picture:: 0216.g1.png
    :caption: Archival woodcut (1888, f. 0216, p. 190) — Supplementary Chapter, Sec. IV, Prop. 1: homologous triangle D₁D₂D₃ and the Circle of Similitude S₁S₂S₃.
 
+.. picture:: 0216.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Supp. Ch. — Circle of Similitude and Invariable Points.
+
 ----
 
 .. folio:: 0219

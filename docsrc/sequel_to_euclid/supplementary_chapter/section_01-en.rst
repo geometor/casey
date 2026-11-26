@@ -97,6 +97,9 @@ Because $ax + by + cz = 2\Delta$ is constant for every interior point, $x^2 + y^
 .. picture:: 0196.g1.png
    :caption: Archival woodcut (1888, f. 0196, p. 170) — Supplementary Chapter, Sec. I, Prop. 5: tangential triangle A'B'C', median AM, and symmedian AK through Lemoine point K.
 
+.. picture:: 0196.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Supp. Ch. — Symmedian Point K and Isogonal Conjugate.
+
 ----
 
 .. folio:: 0199

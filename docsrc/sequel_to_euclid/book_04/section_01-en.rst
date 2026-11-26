@@ -169,6 +169,9 @@ This follows from supposing the point $P$ to coincide with each angular point in
 .. picture:: 0084.g1.png
    :caption: Archival woodcut (1888, f. 0084, p. 58) — Book IV, Prop. 5: the Nine-Points Circle through D, E, F; G, H, I; K, L, M.
 
+.. picture:: 0084.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Book IV Prop. 5 — The Nine-Points Circle.
+
 .. picture:: 0083.g1.svg
    :caption: Calibrated 5-layer .euclid-graphic SVG — Book IV, Prop. 5: Euler Line (O, G, N, H) & Nine-Points Circle.
 

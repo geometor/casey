@@ -73,6 +73,9 @@ Every pair of homologous lines $AB, A'B'$ intersect at a point $I$ such that the
 .. picture:: 0203.g1.png
    :caption: Archival woodcut (1888, f. 0203, p. 177) — Supplementary Chapter, Sec. II: double points Ω and Ω' of two directly similar triangles and tangent circumcircle AΩB.
 
+.. picture:: 0203.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Supp. Ch. — Miquel Point and Brocard Circles.
+
 *Cor. 1.*—The circumcircle of the triangle $A\Omega B$ touches $BC$ in $B$; similarly, $B\Omega C$ touches $CA$ in $C$ and $C\Omega A$ touches $AB$ in $A$.
 
 .. folio:: 0204

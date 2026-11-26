@@ -55,6 +55,9 @@ THEORY OF :term:`HARMONIC POLYGONS <harmonic-polygon>`.
 .. picture:: 0236.g1.png
    :caption: Archival woodcut (1888, f. 0236, p. 210) — Supplementary Chapter, Sec. VI, Prop. 5: harmonic polygon, symmedian point K, pole α, and transversal intercepts.
 
+.. picture:: 0236.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Supp. Ch. — Harmonic Polygons Inscribed in a Circle.
+
 ----
 
 .. folio:: 0245

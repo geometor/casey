@@ -52,6 +52,9 @@ Hence the locus of $P'$ is a circle whose diameter is $OC'$, and which passes th
 .. picture:: 0121.g1.png
    :caption: Archival woodcut (1888, f. 0121, p. 95) — Book VI, Sec. IV, Prop. 1: inverse of a straight line is a circle through the centre of inversion.
 
+.. picture:: 0121.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Book VI — Circle Inversion (OD·OC = OQ·OR).
+
 .. folio:: 0122
    :page: 96
 
@@ -254,6 +257,9 @@ $$
 .. picture:: 0128.g1.png
    :caption: Archival woodcut (1888, f. 0128, p. 102) — Book VI, Sec. IV, Prop. 9: invariant common-tangent ratio t₁₂² / (r₁ r₂) under inversion.
 
+.. picture:: 0128.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Book VI — Inversion of Two Non-Intersecting Circles.
+
 .. folio:: 0129
    :page: 103
 
@@ -290,6 +296,9 @@ Dividing through by $2\sqrt{r_1' r_2' r_3' r_4'}$ and applying Proposition 9 ($A
 
 .. picture:: 0131.g1.png
    :caption: Archival woodcut (1888, f. 0131, p. 105) — Book VI, Sec. IV, Prop. 10 Cor. 2: Casey's orthogonal-inversion proof of Feuerbach's Theorem.
+
+.. picture:: 0131.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Book VI Prop. 10 Cor. 2 — Casey's Proof of Feuerbach's Theorem.
 
 .. picture:: 0130.g1.svg
    :caption: Calibrated 5-layer .euclid-graphic SVG — Book VI, Sec. IV, Prop. 10 Cor. 2: Nine-Points Circle, Incircle, and Feuerbach Point Fe.

@@ -49,6 +49,9 @@ APPLICATIONS — BROCARD'S CIRCLE, BROCARD'S FIRST TRIANGLE & FEUERBACH'S THEORE
 .. picture:: 0221.g1.png
    :caption: Archival woodcut (1888, f. 0221, p. 195) — Supplementary Chapter, Sec. V, Prop. 1: Brocard's Circle on OK and Brocard's First Triangle A'B'C'.
 
+.. picture:: 0221.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Supp. Ch. — Seven-Point Brocard Circle and First Triangle.
+
 .. picture:: 0220.g1.svg
    :caption: Calibrated 5-layer .euclid-graphic SVG — Supplementary Chapter, Sec. V: Seven-Point Brocard Circle, Ω, Ω', Brocard's First Triangle, Steiner St, and Tarry Tr.
 
@@ -68,6 +71,9 @@ APPLICATIONS — BROCARD'S CIRCLE, BROCARD'S FIRST TRIANGLE & FEUERBACH'S THEORE
 
 .. picture:: 0228.g1.png
    :caption: Archival woodcut (1888, f. 0228, p. 202) — Supplementary Chapter, Sec. V, Prop. 5°: Casey's similar-figures proof of Feuerbach's Theorem via the Nine-Points Circle as Circle of Similitude.
+
+.. picture:: 0228.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Supp. Ch. — Three Directly Similar Figures and Nine-Points Circle.
 
 .. folio:: 0229
    :page: 203

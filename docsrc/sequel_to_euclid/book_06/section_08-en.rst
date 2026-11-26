@@ -89,6 +89,9 @@ $$
 .. picture:: 0178.g1.png
    :caption: Archival woodcut (1888, f. 0178, p. 152) — Book VI, Sec. VIII, Ex. 42: Miquel's pentagram circle theorem.
 
+.. picture:: 0178.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Book VI — Miquel's Five-Circle Pentagram Theorem.
+
 ----
 
 .. folio:: 0190

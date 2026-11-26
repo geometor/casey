@@ -156,6 +156,9 @@ Let $ABCDEFA$ be the hexagon. The points $L, N, M$ are collinear.
 .. picture:: 0156.g2.png
    :caption: Archival woodcut (1888, f. 0156, p. 130) — Book VI, Sec. VI, Prop. 4 Cor. 3: Pappus's degenerate case on two lines.
 
+.. picture:: 0156.g2.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Book VI — Pascal / Brianchon / Complete Quadrilateral.
+
 .. folio:: 0157
    :page: 131
 
