@@ -55,6 +55,9 @@ following *important* theorem. The lines drawn from the point of contact of two 
 .. picture:: 0056.g1.png
    :caption: Archival woodcut (1888, f. 0056, p. 30) — Book III, Prop. 5: circle tangent to semicircle and its diameter.
 
+.. picture:: 0056.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Book III Prop. 4 — Two Touching Circles Cut by a Secant.
+
 ----
 
 .. folio:: 0057
@@ -266,6 +269,9 @@ $$
 .. picture:: 0067.g1.png
    :caption: Archival woodcut (1888, f. 0067, p. 41) — Book III, Prop. 20: Apollonian constant-ratio locus for inverse points P, P'.
 
+.. picture:: 0067.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Book III — Circle, Diameter AB Produced to Tangent/Secant Line.
+
 ----
 
 .. folio:: 0068
@@ -363,6 +369,9 @@ Poles and Polars with respect to a Circle
 
 .. picture:: 0071.g2.png
    :caption: Archival woodcut (1888, f. 0071, p. 45) — Book III, Prop. 26: extremities C, D of a diameter of an orthogonal circle are conjugate points.
+
+.. picture:: 0071.g2.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Book III — Two Intersecting Circles.
 
 ----
 

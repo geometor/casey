@@ -41,6 +41,9 @@ GENERAL THEORY OF ASSOCIATED FIGURES.
 .. picture:: 0249.g1.png
    :caption: Archival woodcut (1888, f. 0249, p. 223) — Supplementary Chapter, Sec. VII, Def. I: invariable points I_p, I_q on the circle of similitude Z, pivot X, and homologous segments I_p A_p, I_q A_q.
 
+.. picture:: 0249.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Supp. Ch. — Harmonic Polygon Construction.
+
 **Def. II.**—*The points* $I_1, I_2, \dots, I_n$ *are called the invariable points of the system.*
 
 .. folio:: 0250

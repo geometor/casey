@@ -227,6 +227,9 @@ $B, B'; C, C'$ are given points. And we have the following construction, viz.: *
 .. picture:: 0148.g1.png
    :caption: Archival woodcut (1888, f. 0148, p. 122) — Book VI, Sec. V, Prop. 10: Apollonius's problem solved via radical centre, orthogonal circle, and axes of similitude.
 
+.. picture:: 0148.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Book VI — Steiner Chain / Tangent Circles.
+
 **Cor. 1.**—*Since there are four axes of similitude of $X, Y, Z$, we shall have eight circles tangential to $X, Y, Z$.*
 
 **Cor. 2.**—*If we suppose one of the circles to reduce to a point, we have the problem: "To describe a circle touching two given circles, and passing through a given point." And if two of the circles reduce to points, we have the problem: "To describe a circle touching a given circle, and passing through two given points."*

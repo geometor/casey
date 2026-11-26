@@ -128,6 +128,9 @@ Hence the product of the ratios in this case also is negative unity; and $\there
 .. picture:: 0111.g1.png
    :caption: Archival woodcut (1888, f. 0111, p. 85) — Book VI, Sec. II, Prop. 3: Monge's four axes of similitude of three circles.
 
+.. picture:: 0111.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Book VI — Radical Centre and Coaxal Circles.
+
 **Cor. 1.**—If a variable $\odot$ touch two fixed $\odot\text{s}$, the line joining the points of contact passes through a fixed point, namely—a centre of similitude of the two $\odot\text{s}$; for the points of contact are centres of similitude.
 
 **Cor. 2.**—If a variable $\odot$ touch two fixed $\odot\text{s}$, the tangent drawn to it from the centre of similitude through which the chord of contact passes is constant.

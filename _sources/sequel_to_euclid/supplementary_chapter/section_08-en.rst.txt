@@ -42,6 +42,9 @@ Miscellaneous Exercises (Exs. 1–158, ff. ``0257–0274``, pp. 231–248).
 .. picture:: 0257.g1.png
    :caption: Archival woodcut (1888, f. 0257, p. 231) — Supplementary Chapter, Misc. Ex. 5: Neuberg's Circle locus of vertex A on fixed base BC and Brocard angle ω.
 
+.. picture:: 0257.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Supp. Ch. — Brocard Geometry Circle Tangent to Triangle.
+
 ----
 
 .. folio:: 0264

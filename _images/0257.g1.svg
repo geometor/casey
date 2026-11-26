@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="euclid-graphic" viewBox="0 0 811 775" width="811" height="775" data-graphic-id="0257.g1" data-folio="0257" data-graphic="g1" role="img" aria-label="Casey Supp. Ch. — Brocard Geometry Circle Tangent to Triangle">
+  <title>Casey Supp. Ch. — Brocard Geometry Circle Tangent to Triangle</title>
+  <style>
+:root {
+    --geom-fg: #1c1917;
+    --geom-bg: #fafaf9;
+    --geom-point-stroke: #fafaf9;
+    --geom-poly-fill: #0284c7;
+    --geom-accent: #d97706;
+    --geom-assert: #059669;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --geom-fg: #e4e4e7;
+      --geom-bg: #141417;
+      --geom-point-stroke: #141417;
+      --geom-poly-fill: #38bdf8;
+      --geom-accent: #fbbf24;
+      --geom-assert: #34d399;
+    }
+  }
+  .euclid-graphic {
+    --svg-bg: var(--geom-bg);
+    --ink: var(--geom-fg);
+    --label-halo: rgba(250, 250, 249, 0.92);
+    --carrier: #475569;
+    --circle-base: #0369a1;
+    --circle-featured: #b45309;
+    --circle-secondary: #0f766e;
+    --circle-orth: #7c3aed;
+    --circle-aux: #64748b;
+    --highlight-line: var(--geom-accent);
+    --polar-line: var(--geom-assert);
+    --symmedian-line: #db2777;
+    --tri-fill: var(--geom-poly-fill);
+    --brocard-fill: #7c3aed;
+    --pt-given: var(--geom-fg);
+    --pt-center: #0369a1;
+    --pt-highlight: var(--geom-accent);
+    --pt-brocard: #7c3aed;
+    --pt-harmonic: var(--geom-assert);
+    font-family: "Inter", "Fira Sans", "Segoe UI", system-ui, sans-serif;
+    background-color: var(--geom-bg);
+  }
+  @media (prefers-color-scheme: dark) {
+    .euclid-graphic {
+      --label-halo: rgba(20, 20, 23, 0.92);
+      --carrier: #94a3b8;
+      --circle-base: #38bdf8;
+      --circle-featured: #fbbf24;
+      --circle-secondary: #2dd4bf;
+      --circle-orth: #c084fc;
+      --circle-aux: #94a3b8;
+      --symmedian-line: #f472b6;
+      --brocard-fill: #c084fc;
+      --pt-center: #38bdf8;
+      --pt-brocard: #c084fc;
+    }
+  }
+  .euclid-graphic .svg-bg { fill: #fafaf9; fill: var(--geom-bg); }
+  .euclid-graphic .geom-circle { fill: none; stroke: #0369a1; stroke: var(--circle-base); stroke-width: 1.95; opacity: 0.9; transition: stroke 0.15s, stroke-width 0.15s; }
+  .euclid-graphic .geom-circle.featured-circle { stroke: #b45309; stroke: var(--circle-featured); stroke-width: 2.55; opacity: 0.96; }
+  .euclid-graphic .geom-circle.secondary-circle { stroke: #0f766e; stroke: var(--circle-secondary); stroke-width: 1.9; stroke-dasharray: 6 3.5; }
+  .euclid-graphic .geom-circle.orth-circle { stroke: #7c3aed; stroke: var(--circle-orth); stroke-width: 2.15; stroke-dasharray: 7 3.5; }
+  .euclid-graphic .geom-circle.aux-circle { stroke: #64748b; stroke: var(--circle-aux); stroke-width: 1.35; stroke-dasharray: 4 3; opacity: 0.72; }
+  .euclid-graphic .geom-line { fill: none; stroke: #475569; stroke: var(--carrier); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; transition: stroke 0.15s, stroke-width 0.15s; }
+  .euclid-graphic .carrier-line { stroke: #475569; stroke: var(--carrier); stroke-width: 2.0; opacity: 0.92; }
+  .euclid-graphic .cross-line { stroke: #475569; stroke: var(--carrier); stroke-width: 1.25; stroke-opacity: 0.62; stroke-dasharray: 4 3; }
+  .euclid-graphic .highlight-line { stroke: #d97706; stroke: var(--geom-accent); stroke-width: 2.5; }
+  .euclid-graphic .polar-line { stroke: #059669; stroke: var(--geom-assert); stroke-width: 2.4; }
+  .euclid-graphic .symmedian-line { stroke: #db2777; stroke: var(--symmedian-line); stroke-width: 1.85; stroke-opacity: 0.86; }
+  .euclid-graphic .brocard-ray { stroke: #7c3aed; stroke: var(--circle-orth); stroke-width: 1.45; stroke-opacity: 0.72; }
+  .euclid-graphic .geom-polygon.primary-poly { fill: #0284c7; fill: var(--geom-poly-fill); fill-opacity: 0.06; stroke: #475569; stroke: var(--carrier); stroke-width: 2.0; stroke-linejoin: round; transition: fill-opacity 0.15s, stroke 0.15s; }
+  .euclid-graphic .geom-polygon.brocard-poly { fill: #7c3aed; fill: var(--brocard-fill); fill-opacity: 0.09; stroke: #7c3aed; stroke: var(--circle-orth); stroke-width: 1.85; stroke-linejoin: round; transition: fill-opacity 0.15s, stroke 0.15s; }
+  .euclid-graphic .geom-point { fill: #1c1917; fill: var(--pt-given); stroke: #fafaf9; stroke: var(--geom-point-stroke); stroke-width: 1.5; transition: fill 0.15s, r 0.15s; }
+  .euclid-graphic .center-point { fill: #0369a1; fill: var(--pt-center); }
+  .euclid-graphic .highlight-point { fill: #d97706; fill: var(--geom-accent); stroke-width: 1.9; }
+  .euclid-graphic .brocard-point { fill: #7c3aed; fill: var(--pt-brocard); stroke-width: 1.9; }
+  .euclid-graphic .harmonic-point { fill: #059669; fill: var(--geom-assert); stroke-width: 1.8; }
+  .euclid-graphic .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none; }
+  .euclid-graphic .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease; }
+  .euclid-graphic .geom-label {
+    fill: #1c1917;
+    fill: var(--geom-fg);
+    font-size: 13px;
+    font-weight: 650;
+    paint-order: stroke fill;
+    stroke: #fafaf9;
+    stroke: var(--label-halo);
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+    user-select: none;
+  }
+  .euclid-graphic .geom-label-sub { font-size: 9.8px; font-weight: 650; }
+  .euclid-graphic [data-ref]:hover,
+  .euclid-graphic .highlight,
+  .euclid-graphic .geom-highlight-active {
+    opacity: 1 !important;
+    stroke: var(--geom-accent) !important;
+    cursor: pointer;
+  }
+  .euclid-graphic text[data-ref]:hover,
+  .euclid-graphic text.highlight,
+  .euclid-graphic text.geom-highlight-active {
+    opacity: 1 !important;
+    fill: var(--geom-accent) !important;
+    stroke: var(--label-halo) !important;
+  }
+  .euclid-graphic .geom-point:hover,
+  .euclid-graphic .geom-point.highlight,
+  .euclid-graphic circle.geom-point.geom-highlight-active {
+    opacity: 1 !important;
+    fill: var(--geom-accent) !important;
+  }
+  .euclid-graphic .geom-assert-active { opacity: 1 !important; stroke: var(--geom-assert) !important; }
+  .euclid-graphic text.geom-assert-active { opacity: 1 !important; fill: var(--geom-assert) !important; }
+  .euclid-graphic circle.geom-point.geom-assert-active { opacity: 1 !important; fill: var(--geom-assert) !important; }
+  .euclid-graphic path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1); }
+  .euclid-graphic path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2); }
+  .euclid-graphic path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3); }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+      <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+    </marker>
+  </defs>
+  <rect class="svg-bg" x="0" y="0" width="811" height="775" rx="6" />
+  <g id="elements">
+    <path class="geom-line carrier-line" d="M 579.62 398.06 L 386.82 549.40 L 194.01 700.75" data-ref="[ A B ]" fill="none"><title>[ A B ]</title></path>
+    <path class="geom-line carrier-line" d="M 195.00 702.41 L 448.50 702.57 L 702.00 702.74" data-ref="[ B C ]" fill="none"><title>[ B C ]</title></path>
+    <path class="geom-line carrier-line" d="M 712.05 697.61 L 645.43 546.62 L 578.82 395.64" data-ref="[ C A ]" fill="none"><title>[ C A ]</title></path>
+    <path class="geom-line" d="M 458.94 227.99 L 457.29 464.99 L 455.64 701.98" data-ref="/ O I /" fill="none"><title>/ O I /</title></path>
+    <path class="geom-line" d="M 458.80 228.90 L 517.81 312.87 L 576.82 396.84" data-ref="/ O A /" fill="none"><title>/ O A /</title></path>
+    <path class="geom-line" d="M 579.03 396.41 L 517.59 548.43 L 456.15 700.45" data-ref="/ A I /" fill="none"><title>/ A I /</title></path>
+    <path class="geom-line" d="M 578.64 396.00 L 578.53 548.99 L 578.41 701.99" data-ref="/ A L /" fill="none"><title>/ A L /</title></path>
+    <path class="geom-line highlight-line" d="M 225.00 525.25 L 492.50 525.23 L 760.00 525.22" data-ref="[ Q R ]" fill="none"><title>[ Q R ]</title></path>
+    <path class="geom-line highlight-line" d="M 225.00 587.03 L 492.49 587.45 L 759.99 587.87" data-ref="[ Fp E ]" fill="none"><title>[ Fp E ]</title></path>
+    <circle class="geom-circle featured-circle" cx="460.07" cy="228.31" r="208.65" data-ref="( O A )"><title>( O A )</title></circle>
+  </g>
+  <g id="graphics">
+  </g>
+  <g id="highlights" style="pointer-events: none;"></g>
+  <g id="points">
+    <circle class="geom-point center-point" cx="460.00" cy="228.00" r="3.4" data-ref="O"><title>O</title></circle>
+    <circle class="geom-point" cx="578.00" cy="396.00" r="3.4" data-ref="A"><title>A</title></circle>
+    <circle class="geom-point" cx="195.00" cy="702.00" r="3.4" data-ref="B"><title>B</title></circle>
+    <circle class="geom-point" cx="702.00" cy="702.00" r="3.4" data-ref="C"><title>C</title></circle>
+    <circle class="geom-point" cx="460.00" cy="702.00" r="3.4" data-ref="I"><title>I</title></circle>
+    <circle class="geom-point" cx="578.00" cy="702.00" r="3.4" data-ref="L"><title>L</title></circle>
+    <circle class="geom-point" cx="556.00" cy="560.00" r="3.4" data-ref="M"><title>M</title></circle>
+    <circle class="geom-point" cx="556.00" cy="496.00" r="3.4" data-ref="N"><title>N</title></circle>
+    <circle class="geom-point highlight-point" cx="494.00" cy="560.00" r="3.4" data-ref="K"><title>K</title></circle>
+  </g>
+  <g id="labels">
+    <text class="geom-label" x="452.00" y="216.00" data-ref="O">O</text>
+    <text class="geom-label" x="586.00" y="402.00" data-ref="A">A</text>
+    <text class="geom-label" x="175.00" y="712.00" data-ref="B">B</text>
+    <text class="geom-label" x="708.00" y="712.00" data-ref="C">C</text>
+    <text class="geom-label" x="454.00" y="722.00" data-ref="I">I</text>
+    <text class="geom-label" x="572.00" y="722.00" data-ref="L">L</text>
+    <text class="geom-label" x="562.00" y="554.00" data-ref="M">M</text>
+    <text class="geom-label" x="562.00" y="490.00" data-ref="N">N</text>
+    <text class="geom-label" x="488.00" y="550.00" data-ref="K">K</text>
+  </g>
+</svg>

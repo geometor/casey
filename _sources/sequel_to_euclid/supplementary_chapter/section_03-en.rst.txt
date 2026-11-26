@@ -81,6 +81,9 @@ SYSTEM OF THREE SIMILAR FIGURES — LEMOINE'S, COSINE, TUCKER'S & TAYLOR'S CIRCL
 .. picture:: 0210.g1.png
    :caption: Archival woodcut (1888, f. 0210, p. 184) — Supplementary Chapter, Sec. III, Prop. 4: Taylor's six-point circle of projections of the orthic triangle feet.
 
+.. picture:: 0210.g1.svg
+   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Supp. Ch. — Tucker Circles and Lemoine Parallels.
+
 .. folio:: 0213
    :page: 187
 
