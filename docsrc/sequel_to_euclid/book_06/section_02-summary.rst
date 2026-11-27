@@ -18,25 +18,25 @@ Book VI, Section II Summary: Centres and Axes of Similitude
 1. Centres of Similitude as Homothecy Centres
 ---------------------------------------------
 
-For two coplanar circles $C_1(O_1, r_1)$ and $C_2(O_2, r_2)$:
+For two coplanar circles :math:`C_1(O_1, r_1)` and :math:`C_2(O_2, r_2)`:
 
-* **Internal Centre of Similitude ($S_i$):**
-  Dividing $O_1 O_2$ internally in ratio $r_1 : r_2$:
+* **Internal Centre of Similitude** (:math:`S_i`):
+  Dividing :math:`O_1 O_2` internally in ratio :math:`r_1 : r_2`:
 
-  $$
-  S_i = \frac{r_2 O_1 + r_1 O_2}{r_1 + r_2}.
-  $$
+  .. math::
 
-  Negative homothecy centre with scale factor $k = -r_2 / r_1$. Common transverse tangents intersect at $S_i$.
+     S_i = \frac{r_2 O_1 + r_1 O_2}{r_1 + r_2}.
 
-* **External Centre of Similitude ($S_e$):**
-  Dividing $O_1 O_2$ externally in ratio $r_1 : r_2$:
+  Negative homothecy centre with scale factor :math:`k = -r_2 / r_1`. Common transverse tangents intersect at :math:`S_i`.
 
-  $$
-  S_e = \frac{r_2 O_1 - r_1 O_2}{r_2 - r_1} \qquad (r_1 \neq r_2).
-  $$
+* **External Centre of Similitude** (:math:`S_e`):
+  Dividing :math:`O_1 O_2` externally in ratio :math:`r_1 : r_2`:
 
-  Positive homothecy centre with scale factor $k = +r_2 / r_1$. Common direct tangents intersect at $S_e$.
+  .. math::
+
+     S_e = \frac{r_2 O_1 - r_1 O_2}{r_2 - r_1} \qquad (r_1 \neq r_2).
+
+  Positive homothecy centre with scale factor :math:`k = +r_2 / r_1`. Common direct tangents intersect at :math:`S_e`.
 
 ----
 
@@ -46,43 +46,43 @@ For two coplanar circles $C_1(O_1, r_1)$ and $C_2(O_2, r_2)$:
 Proposition 3 (Monge's Theorem — Four Axes of Similitude)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* **Given:** Three circles $C_1, C_2, C_3$ with non-collinear centres $A, B, C$ and radii $a, b, c$.
+* **Given:** Three circles :math:`C_1, C_2, C_3` with non-collinear centres :math:`A, B, C` and radii :math:`a, b, c`.
 * **Construct:**
-  - Three external centres of similitude $A' \in BC, B' \in CA, C' \in AB$.
-  - Three internal centres of similitude $A'' \in BC, B'' \in CA, C'' \in AB$.
+  - Three external centres of similitude :math:`A' \in BC, B' \in CA, C' \in AB`.
+  - Three internal centres of similitude :math:`A'' \in BC, B'' \in CA, C'' \in AB`.
 * **Demonstrate:**
-  The directed division ratios along the sides of $\triangle ABC$ are:
+  The directed division ratios along the sides of :math:`\triangle ABC` are:
 
-  $$
-  \frac{BA'}{A'C} = -\frac{b}{c}, \qquad \frac{CB'}{B'A} = -\frac{c}{a}, \qquad \frac{AC'}{C'B} = -\frac{a}{b}.
-  $$
+  .. math::
+
+     \frac{BA'}{A'C} = -\frac{b}{c}, \qquad \frac{CB'}{B'A} = -\frac{c}{a}, \qquad \frac{AC'}{C'B} = -\frac{a}{b}.
 
   Their product is:
 
-  $$
-  \left(-\frac{b}{c}\right) \left(-\frac{c}{a}\right) \left(-\frac{a}{b}\right) = -1.
-  $$
+  .. math::
 
-  By :person:`Menelaus's <menelaus>` Theorem, the three external centres $A', B', C'$ are collinear on the **External Axis of Similitude**.
+     \left(-\frac{b}{c}\right) \left(-\frac{c}{a}\right) \left(-\frac{a}{b}\right) = -1.
+
+  By :person:`Menelaus's <menelaus>` Theorem, the three external centres :math:`A', B', C'` are collinear on the **External Axis of Similitude**.
   Likewise, taking one external and two internal centres gives:
 
-  $$
-  \left(-\frac{b}{c}\right) \left(\frac{c}{a}\right) \left(\frac{a}{b}\right) = -1,
-  $$
+  .. math::
 
-  so $(A', B'', C'')$, $(A'', B', C'')$, and $(A'', B'', C')$ are each collinear, yielding the **four axes of similitude**.
+     \left(-\frac{b}{c}\right) \left(\frac{c}{a}\right) \left(\frac{a}{b}\right) = -1,
+
+  so :math:`(A', B'', C'')`, :math:`(A'', B', C'')`, and :math:`(A'', B'', C')` are each collinear, yielding the **four axes of similitude**.
 
 Proposition 5 (Circle of Similitude)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* **Given:** Two circles $C_1(O_1, r_1)$ and $C_2(O_2, r_2)$ with external centre $S_e$ and internal centre $S_i$.
-* **Construct:** The circle having segment $[S_e S_i]$ as diameter.
+* **Given:** Two circles :math:`C_1(O_1, r_1)` and :math:`C_2(O_2, r_2)` with external centre :math:`S_e` and internal centre :math:`S_i`.
+* **Construct:** The circle having segment :math:`[S_e S_i]` as diameter.
 * **Demonstrate:**
-  By Apollonius's locus theorem (Book VI, Prop. 7), the locus of all points $P$ satisfying $|P O_1| / |P O_2| = r_1 / r_2$ is the circle on diameter $[S_e S_i]$. At every such point $P$, the two circles subtend equal angles:
+  By Apollonius's locus theorem (Book VI, Prop. 7), the locus of all points :math:`P` satisfying :math:`|P O_1| / |P O_2| = r_1 / r_2` is the circle on diameter :math:`[S_e S_i]`. At every such point :math:`P`, the two circles subtend equal angles:
 
-  $$
-  \sin \angle (\text{tangent from } P \text{ to } C_1) = \frac{r_1}{|P O_1|} = \frac{r_2}{|P O_2|} = \sin \angle (\text{tangent from } P \text{ to } C_2).
-  $$
+  .. math::
+
+     \sin \angle (\text{tangent from } P \text{ to } C_1) = \frac{r_1}{|P O_1|} = \frac{r_2}{|P O_2|} = \sin \angle (\text{tangent from } P \text{ to } C_2).
 
 ----
 

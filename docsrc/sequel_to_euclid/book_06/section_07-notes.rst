@@ -27,5 +27,5 @@ Book VI, Section VII Notes: Poles, Polars & Reciprocation
 2. Cross-Canon Links (:mod:`geometor.casey.poles_polars`)
 ---------------------------------------------------------
 
-* **Projective Duality:** Casey's Section VII supplies the metric-to-projective bridge whereby inscribed Pascal configurations dualize via $(x_0 - h)(x - h) + (y_0 - k)(y - k) = r^2$ into circumscribed Brianchon hexagons.
+* **Projective Duality:** Casey's Section VII supplies the metric-to-projective bridge whereby inscribed Pascal configurations dualize via :math:`(x_0 - h)(x - h) + (y_0 - k)(y - k) = r^2` into circumscribed Brianchon hexagons.
 * **Self-Conjugate Systems:** The self-conjugate triangle with respect to a circle provides the fundamental projective frame for polar coordinates and orthogonal involution pencils.

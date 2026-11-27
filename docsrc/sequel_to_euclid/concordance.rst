@@ -28,7 +28,7 @@ Every proposition cluster in :person:`John Casey's <casey>` :cite:`*Sequel to Eu
      - ``geometor.casey`` Symbol
    * - :ref:`Unit 1 <sequel-unit-1-en>`
      - Book I, Prop. 10 Cor. · f. ``0034`` (p. 8)
-     - Concurrency of Altitudes (Orthocentre $H$)
+     - Concurrency of Altitudes (Orthocentre :math:`H`)
      - ``I.12``, ``I.31``, ``I.34``
      - §§ 93–96 (Ch. III)
      - ``X(4)``
@@ -42,7 +42,7 @@ Every proposition cluster in :person:`John Casey's <casey>` :cite:`*Sequel to Eu
      - ``barycentric_point``
    * - :ref:`Unit 1 <sequel-unit-1-en>`
      - Book I, Misc. Ex. 42–46 · f. ``0046`` (p. 20)
-     - Euler Line ($O, G, N, H$ with $HG = 2\,GO$)
+     - Euler Line (:math:`O, G, N, H` with :math:`HG = 2\,GO`)
      - ``I.29``, ``IV.5``, ``VI.4``
      - §§ 101–103 (Ch. III)
      - ``X(2)``, ``X(3)``, ``X(4)``, ``X(5)``
@@ -56,7 +56,7 @@ Every proposition cluster in :person:`John Casey's <casey>` :cite:`*Sequel to Eu
      - ``prove_casey_theorem_symbolic``
    * - :ref:`Unit 1 <sequel-unit-1-en>`
      - Book IV, Prop. 5 · f. ``0083–0084`` (pp. 57–58)
-     - Nine-Points Circle ($R_9 = R/2$, 9 concyclic points)
+     - Nine-Points Circle (:math:`R_9 = R/2`, 9 concyclic points)
      - ``III.21``, ``III.31``, ``IV.5``
      - §§ 104–113 (Ch. III)
      - ``X(5)``
@@ -119,14 +119,14 @@ Every proposition cluster in :person:`John Casey's <casey>` :cite:`*Sequel to Eu
      - ``construct_pole_and_polar``
    * - :ref:`Unit 5 <sequel-unit-5-en>`
      - Supp. Ch., Secs. I & III · f. ``0191–0198``, ``0205–0209`` (pp. 165–183)
-     - Isogonal Conjugates, Symmedians, Lemoine's Point $K$, Lemoine & Cosine Circles
+     - Isogonal Conjugates, Symmedians, Lemoine's Point :math:`K`, Lemoine & Cosine Circles
      - ``III.32``, ``VI.2``
      - §§ 557–590, 616–628, 661–673
      - ``X(6)``, ``X(182)``
      - ``construct_symmedian_and_lemoine_circles``
    * - :ref:`Unit 6 <sequel-unit-6-en>`
      - Supp. Ch., Secs. II–VII & Misc. · f. ``0201–0274`` (pp. 175–248)
-     - Brocard Points $\Omega, \Omega'$, Brocard Circle, Tucker/Taylor, Harmonic Polygons, Steiner, Tarry & Longchamps
+     - Brocard Points :math:`\Omega, \Omega'`, Brocard Circle, Tucker/Taylor, Harmonic Polygons, Steiner, Tarry & Longchamps
      - ``III.21``, ``III.32``, ``VI.4``, ``VI.18``
      - §§ 629–689 (Ch. X)
      - ``X(3)``, ``X(6)``, ``X(20)``, ``X(39)``, ``X(98)``, ``X(99)``, ``X(182)``
@@ -147,31 +147,31 @@ Inspection of ``sympy.geometry.curve.Circle`` in SymPy confirms that standard ``
      - In ``sympy.geometry``?
      - ``geometor.casey`` Implementation
      - Algebraic Invariant / Upstream Candidate Note
-   * - Power of a Point $\operatorname{pow}(P, C)$
+   * - Power of a Point :math:`\operatorname{pow}(P, C)`
      - **Missing** (``False``)
      - :func:`~geometor.casey.invariants.circle_power`
-     - Exact rational/radical $|PO|^2 - r^2$ (Casey III.20–24).
-   * - Circle Orthogonality ($C_1 \perp C_2$)
+     - Exact rational/radical :math:`|PO|^2 - r^2` (Casey III.20–24).
+   * - Circle Orthogonality (:math:`C_1 \perp C_2`)
      - **Missing** (``False``)
      - :func:`~geometor.casey.invariants.are_orthogonal_circles`
      - Exact ``zero_test(|O1 O2|^2 - r1^2 - r2^2)`` (Casey III.22).
    * - Radical Axis & Radical Centre
      - **Missing** (``False``)
      - :func:`~geometor.casey.invariants.radical_axis_line` / :func:`~geometor.casey.coaxial.construct_radical_axis_and_coaxial_pencil`
-     - Linear difference $C_1(x, y) - C_2(x, y) = 0$ + compass construction for disjoint circles (Casey III.21, 23–24).
-   * - Poncelet Limiting Points $L_1, L_2$
+     - Linear difference :math:`C_1(x, y) - C_2(x, y) = 0` + compass construction for disjoint circles (Casey III.21, 23–24).
+   * - Poncelet Limiting Points :math:`L_1, L_2`
      - **Missing** (``False``)
      - :func:`~geometor.casey.coaxial.construct_radical_axis_and_coaxial_pencil`
-     - Real zero-radius members $D \pm |DT_1|\,\hat{u}$ of non-intersecting coaxal pencil (Casey III.23, VI.V).
-   * - Circular Inversion $P \mapsto P'$
+     - Real zero-radius members :math:`D \pm |DT_1|\,\hat{u}` of non-intersecting coaxal pencil (Casey III.23, VI.V).
+   * - Circular Inversion :math:`P \mapsto P'`
      - **Missing** (``False``)
      - :func:`~geometor.casey.invariants.invert_point`
-     - Exact conformal map $O + \frac{r^2}{|OP|^2}(P - O)$ (Casey VI.IV.1–9).
+     - Exact conformal map :math:`O + \frac{r^2}{|OP|^2}(P - O)` (Casey VI.IV.1–9).
    * - Pole, Polar & La Hire Reciprocity
      - **Missing** (``False``)
      - :func:`~geometor.casey.invariants.polar_line`, :func:`~geometor.casey.invariants.pole_of_line`
-     - Bilinear polarization $(x_0 - h)(x - h) + (y_0 - k)(y - k) = r^2$ + pure-straightedge quadrangle construction (Casey III.25, VI.VII).
+     - Bilinear polarization :math:`(x_0 - h)(x - h) + (y_0 - k)(y - k) = r^2` + pure-straightedge quadrangle construction (Casey III.25, VI.VII).
    * - Direct & Transverse Bitangent Quadrance
      - **Missing** (``False``)
      - :func:`~geometor.casey.invariants.bitangent_quadrance`, :func:`~geometor.casey.invariants.bitangent_length`
-     - Exact $|O_1 O_2|^2 - (r_1 \mp r_2)^2$ powering Casey's Generalized Ptolemy Theorem (Casey VI.IV.9–10).
+     - Exact :math:`|O_1 O_2|^2 - (r_1 \mp r_2)^2` powering Casey's Generalized Ptolemy Theorem (Casey VI.IV.9–10).

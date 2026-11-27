@@ -18,7 +18,7 @@ Book IV, Section II Notes: Historical Commentary
 1. The Tritangent Configuration & Exercise 31
 ---------------------------------------------
 
-Exercise 31 highlights the rich hierarchy of circles associated with a triangle: the four points $I, I_a, I_b, I_c$ form an orthocentric system where each point is the orthocentre of the triangle formed by the other three. The circumcircle of $\triangle ABC$ is precisely the Nine-Points Circle of each of these four triangles. Consequently, by Feuerbach's theorem, the circumcircle of $\triangle ABC$ touches all sixteen inscribed and escribed circles of the four triangles!
+Exercise 31 highlights the rich hierarchy of circles associated with a triangle: the four points :math:`I, I_a, I_b, I_c` form an orthocentric system where each point is the orthocentre of the triangle formed by the other three. The circumcircle of :math:`\triangle ABC` is precisely the Nine-Points Circle of each of these four triangles. Consequently, by Feuerbach's theorem, the circumcircle of :math:`\triangle ABC` touches all sixteen inscribed and escribed circles of the four triangles!
 
 2. Exercise Numbering in the 1888 Edition
 -----------------------------------------

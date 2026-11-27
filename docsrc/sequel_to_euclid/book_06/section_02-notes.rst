@@ -24,14 +24,14 @@ Book VI, Section II Notes: Monge's Theorem & The Circle of Similitude
 * Enclose the three spheres in a common tangent cone or plane.
 * The vertices of the circumscribed tangent cones are the centres of similitude of the equatorial circles, and the apexes must lie in the plane tangent to all three spheres—intersecting the plane of circles along a straight line!
 
-Casey’s proof in Section II, Prop. 3 (pp. 84–85) is purely 2-dimensional and synthetic, deriving Monge's theorem directly from Menelaus's transversal theorem applied to the triangle of centres $\triangle ABC$.
+Casey’s proof in Section II, Prop. 3 (pp. 84–85) is purely 2-dimensional and synthetic, deriving Monge's theorem directly from Menelaus's transversal theorem applied to the triangle of centres :math:`\triangle ABC`.
 
 ----
 
 2. Circle of Similitude & Apollonius
 ------------------------------------
 
-The Circle of Similitude (Prop. 5) directly realizes :term:`Apollonius's circle locus <circle-of-similitude>` for the ratio $r_1 : r_2$. Because $S_e$ and $S_i$ divide the line of centres internally and externally in the same ratio, segment $S_e S_i$ forms a harmonic diameter with respect to the two centres $O_1, O_2$.
+The Circle of Similitude (Prop. 5) directly realizes :term:`Apollonius's circle locus <circle-of-similitude>` for the ratio :math:`r_1 : r_2`. Because :math:`S_e` and :math:`S_i` divide the line of centres internally and externally in the same ratio, segment :math:`S_e S_i` forms a harmonic diameter with respect to the two centres :math:`O_1, O_2`.
 
 3. Concordance with Altshiller-Court
 ------------------------------------

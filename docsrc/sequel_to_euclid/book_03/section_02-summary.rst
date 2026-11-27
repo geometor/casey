@@ -19,9 +19,9 @@ Overview of Geometric Themes
 ----------------------------
 
 1. **Torricelli / Fermat Point & Napoleon Triangle Configurations (Ex. 6–9):**
-   - Construction of equilateral triangles on the three sides of an arbitrary triangle leads to concurrent circumcircles at the first isogonic center $X(13)$ (Fermat-Torricelli point).
+   - Construction of equilateral triangles on the three sides of an arbitrary triangle leads to concurrent circumcircles at the first isogonic center :math:`X(13)` (Fermat-Torricelli point).
    - Lines connecting original vertices to opposite external vertices are concurrent and equal in length.
-   - The circumcentres form an equilateral triangle (Outer Napoleon Triangle); reversing orientation yields the Inner Napoleon Triangle, with sum of squares relation $\Sigma s_{\text{nap}}^2 = \Sigma s_{\text{orig}}^2$.
+   - The circumcentres form an equilateral triangle (Outer Napoleon Triangle); reversing orientation yields the Inner Napoleon Triangle, with sum of squares relation :math:`\Sigma s_{\text{nap}}^2 = \Sigma s_{\text{orig}}^2`.
 
 2. **Orthogonal Circles & Inscribed Quadrilaterals (Ex. 18–19, 46):**
    - The circle on the third diagonal of a cyclic quadrilateral intersects the circumscribed circle orthogonally.

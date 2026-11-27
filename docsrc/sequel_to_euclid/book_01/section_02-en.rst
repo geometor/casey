@@ -22,74 +22,75 @@ SECTION II.
 Exercises.
 ~~~~~~~~~~
 
-1. The line which bisects the vertical $\angle$ of an isosceles $\triangle$ bisects the base perpendicularly.
+1. The line which bisects the vertical :math:`\angle` of an isosceles :math:`\triangle` bisects the base perpendicularly.
 
 2. The diagonals of a quadrilateral whose four sides are equal bisect each other perpendicularly.
 
-3. If the line which bisects the vertical $\angle$ of a $\triangle$ also bisects the base, the $\triangle$ is isosceles.
+3. If the line which bisects the vertical :math:`\angle` of a :math:`\triangle` also bisects the base, the :math:`\triangle` is isosceles.
 
-4. From a given point in one of the sides of a $\triangle$ draw a right line bisecting the area of the $\triangle$.
+4. From a given point in one of the sides of a :math:`\triangle` draw a right line bisecting the area of the :math:`\triangle`.
 
-5. The sum of the $\perp$s from any point in the base of an isosceles $\triangle$ on the equal sides is = to the $\perp$ from one of the base angles on the opposite side.
+5. The sum of the :math:`\perp`\ s from any point in the base of an isosceles :math:`\triangle` on the equal sides is = to the :math:`\perp` from one of the base angles on the opposite side.
 
-6. If the point be taken in the base produced, prove that the difference of the $\perp$s on the equal sides is = to the $\perp$ from one of the base angles on the opposite side; and show that, having regard to the convention respecting the signs plus and minus, this theorem is a case of the last.
+6. If the point be taken in the base produced, prove that the difference of the :math:`\perp`\ s on the equal sides is = to the :math:`\perp` from one of the base angles on the opposite side; and show that, having regard to the convention respecting the signs plus and minus, this theorem is a case of the last.
 
-7. If the base $BC$ of a $\triangle$ be produced to $D$, the $\angle$ between the bisectors of the $\angle$s $ABC, ACD = \text{half } \angle BAC$.
+7. If the base :math:`BC` of a :math:`\triangle` be produced to :math:`D`, the :math:`\angle` between the bisectors of the :math:`\angle`\ s :math:`ABC, ACD = \text{half } \angle BAC`.
 
-8. The bisectors of the three internal angles of a $\triangle$ are concurrent.
+8. The bisectors of the three internal angles of a :math:`\triangle` are concurrent.
 
-9. Any two external bisectors and the third internal bisector of the angles of a $\triangle$ are concurrent.
+9. Any two external bisectors and the third internal bisector of the angles of a :math:`\triangle` are concurrent.
 
-10. The quadrilaterals formed either by the four external or the four internal bisectors of the angles of any quadrilateral have their opposite $\angle\text{s} = \text{two right } \angle\text{s}$.
+10. The quadrilaterals formed either by the four external or the four internal bisectors of the angles of any quadrilateral have their opposite :math:`\angle\text{s} = \text{two right } \angle\text{s}`.
 
 ----
 
 .. folio:: 0045
    :page: 19
 
-31. The lines joining the feet of the $\perp$s of a $\triangle$ form an inscribed $\triangle$ whose perimeter is a minimum.
+31. The lines joining the feet of the :math:`\perp`\ s of a :math:`\triangle` form an inscribed :math:`\triangle` whose perimeter is a minimum.
 
-32. If from the extremities $A, B$ of the base of a $\triangle ABC$ $\perp$s $AD, BE$ be drawn to the opposite sides, prove that
+32. If from the extremities :math:`A, B` of the base of a :math:`\triangle ABC` :math:`\perp`\ s :math:`AD, BE` be drawn to the opposite sides, prove that
 
-$$
-AB^2 = AC \cdot AE + BC \cdot BD.
-$$
+.. math::
 
-33. If $A, B, C, D$, &c., be any number ($n$) of points on a line, and $O$ their centre of mean position; then, if $P$ be any other point on the line,
+   AB^2 = AC \cdot AE + BC \cdot BD.
 
-$$
-AP + BP + CP + DP + \text{&c.} = n OP.
-$$
+33. If :math:`A, B, C, D`, &c., be any number (:math:`n`) of points on a line, and :math:`O` their centre of mean position; then, if :math:`P` be any other point on the line,
 
-34. If $O, O'$ be the centres of mean position for two systems of collinear points, $A, B, C, D$, &c., $A', B', C', D'$, &c., each system having the same number ($n$) of points; then
+.. math::
 
-$$
-n OO' = AA' + BB' + CC' + DD' + \text{&c.}
-$$
+   AP + BP + CP + DP + \text{&c.} = n OP.
 
-35. If $G$ be the point of intersection of the bisectors of the $\angle$s $A, B$ of a $\triangle$, right-angled at $C$, and $GD$ a $\perp$ on $AB$; then, the rectangle $AD \cdot DB = \text{area of the } \triangle$.
+34. If :math:`O, O'` be the centres of mean position for two systems of collinear points, :math:`A, B, C, D`, &c., :math:`A', B', C', D'`, &c., each system having the same number (:math:`n`) of points; then
 
-36. The sides $AB, AC$ of a $\triangle$ are bisected in $D, E$; $CD, BE$ intersect in $F$: prove $\triangle BFC = \text{quadrilateral } ADFE$.
+.. math::
+
+   n OO' = AA' + BB' + CC' + DD' + \text{&c.}
+
+35. If :math:`G` be the point of intersection of the bisectors of the :math:`\angle`\ s :math:`A, B` of a :math:`\triangle`, right-angled at :math:`C`, and :math:`GD` a :math:`\perp` on :math:`AB`; then, the rectangle :math:`AD \cdot DB = \text{area of the } \triangle`.
+
+36. The sides :math:`AB, AC` of a :math:`\triangle` are bisected in :math:`D, E`; :math:`CD, BE` intersect in :math:`F`: prove :math:`\triangle BFC = \text{quadrilateral } ADFE`.
 
 ----
 
 .. folio:: 0046
    :page: 20
 
-42. If $AB, CD$ be opposite sides of a $\Box$, $P$ any point in its plane; then $\triangle PBC = \text{sum or difference of the } \triangle\text{s } CDP, ACP$, according as $P$ is outside or between the lines $AC$ and $BD$.
+42. If :math:`AB, CD` be opposite sides of a :math:`\Box`, :math:`P` any point in its plane; then :math:`\triangle PBC = \text{sum or difference of the } \triangle\text{s } CDP, ACP`, according as :math:`P` is outside or between the lines :math:`AC` and :math:`BD`.
 
-43. If equilateral $\triangle$s be described on the sides of a right-angled $\triangle$ whose hypotenuse is given in magnitude and position, the locus of the middle point of the line joining their vertices is a $\odot$.
+43. If equilateral :math:`\triangle`\ s be described on the sides of a right-angled :math:`\triangle` whose hypotenuse is given in magnitude and position, the locus of the middle point of the line joining their vertices is a :math:`\odot`.
 
-44. If $CD$ be a $\perp$ on the base $AB$ of a right-angled $\triangle ABC$, and if $E, F$ be the centres of the $\odot$s inscribed in the $\triangle$s $ACD, BCD$, and if $EG, FH$ be lines through $E$ and $F \parallel$ to $CD$, meeting $AC, BC$ in $G, H$; then $CG = CH$.
+44. If :math:`CD` be a :math:`\perp` on the base :math:`AB` of a right-angled :math:`\triangle ABC`, and if :math:`E, F` be the centres of the :math:`\odot`\ s inscribed in the :math:`\triangle`\ s :math:`ACD, BCD`, and if :math:`EG, FH` be lines through :math:`E` and :math:`F \parallel` to :math:`CD`, meeting :math:`AC, BC` in :math:`G, H`; then :math:`CG = CH`.
 
-45. If $A, B, C, D$, &c., be any system of collinear points, $O$ their mean centre for the system of multiples $a, b, c, d$, &c.; then, if $P$ be any other point in the line,
+45. If :math:`A, B, C, D`, &c., be any system of collinear points, :math:`O` their mean centre for the system of multiples :math:`a, b, c, d`, &c.; then, if :math:`P` be any other point in the line,
 
-$$
-(a + b + c + d + \text{&c.}) OP = a \cdot AP + b \cdot BP + c \cdot CP + d \cdot DP + \text{&c.}
-$$
+.. math::
 
-46. If $O, O'$ be the mean centres of the two systems of points $A, B, C, D$, &c., $A', B', C', D'$, &c., on the same line $L$, for a common system of multiples $a, b, c, d$, &c.; then
+   (a + b + c + d + \text{&c.}) OP = a \cdot AP + b \cdot BP + c \cdot CP + d \cdot DP + \text{&c.}
 
-$$
-(a + b + c + d + \text{&c.}) OO' = a \cdot AA' + b \cdot BB' + c \cdot CC' + d \cdot DD' + \text{&c.}
-$$
+46. If :math:`O, O'` be the mean centres of the two systems of points :math:`A, B, C, D`, &c., :math:`A', B', C', D'`, &c., on the same line :math:`L`, for a common system of multiples :math:`a, b, c, d`, &c.; then
+
+.. math::
+
+   (a + b + c + d + \text{&c.}) OO' = a \cdot AA' + b \cdot BB' + c \cdot CC' + d \cdot DD' + \text{&c.}
+
