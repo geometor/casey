@@ -24,10 +24,10 @@ I. Additional Propositions (Props. 1–9)
 
 .. collection::
 
-   :doc: section_01-en
-   :doc: section_01-summary
-   :doc: section_01-notes
-
+   :sort: order
+   :doc: section_01/index
+   :doc: section_01/summary
+   :doc: section_01/notes
 .. _book-04-sec-2:
 
 II. Exercises (Ex. 1–34)
@@ -35,18 +35,7 @@ II. Exercises (Ex. 1–34)
 
 .. collection::
 
-   :doc: section_02-en
-   :doc: section_02-summary
-   :doc: section_02-notes
-
-.. toctree::
-   :maxdepth: 1
-   :hidden:
-   :caption: Book IV Sections
-
-   section_01-en
-   section_01-summary
-   section_01-notes
-   section_02-en
-   section_02-summary
-   section_02-notes
+   :sort: order
+   :doc: section_02/index
+   :doc: section_02/summary
+   :doc: section_02/notes
