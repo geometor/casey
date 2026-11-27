@@ -26,4 +26,4 @@ On f. ``0221`` (p. 195), Casey explicitly credits Captain H. Brocard (*Chef de B
 2. Multiple Independent Proofs of Feuerbach's Theorem in Casey's *Sequel*
 -------------------------------------------------------------------------
 
-Together with the two inversion/Casey-theorem proofs in Book VI, Section IV (ff. ``0130–0132``), Section V (ff. ``0227–0229``) supplies a completely independent proof of :person:`Feuerbach's <feuerbach>` Nine-Points Tangency Theorem from the **Circle of Similitude** of the three half-scale triangles $AB'C', A'BC', A'B'C$ (further enriched by :person:`W. J. M'Clelland <mclelland>` acknowledged in Casey's Preface, f. ``0008``).
+Together with the two inversion/Casey-theorem proofs in Book VI, Section IV (ff. ``0130–0132``), Section V (ff. ``0227–0229``) supplies a completely independent proof of :person:`Feuerbach's <feuerbach>` Nine-Points Tangency Theorem from the **Circle of Similitude** of the three half-scale triangles :math:`AB'C', A'BC', A'B'C` (further enriched by :person:`W. J. M'Clelland <mclelland>` acknowledged in Casey's Preface, f. ``0008``).

@@ -52,13 +52,13 @@ Key Features
 
       **Modern Triangle Geometry (Brocard, Lemoine & Tucker)**
 
-      Explore the Supplementary Chapter's complete treatment of isogonal conjugates, the symmedian point $X(6)$, Brocard points $\Omega, \Omega'$, and Lemoine–Tucker circles.
+      Explore the Supplementary Chapter's complete treatment of isogonal conjugates, the symmedian point :math:`X(6)`, Brocard points :math:`\Omega, \Omega'`, and Lemoine–Tucker circles.
 
    .. container:: home-feature-card
 
       **Exact Symbolic ``geometor.model`` Verifications**
 
-      Seven constructive demonstrations in :doc:`demos/index` verify Feuerbach tangency, coaxal pencils, harmonic ranges, and Brocard circles over exact Heronian coordinates $(15, 13, 14)$.
+      Seven constructive demonstrations in :doc:`demos/index` verify Feuerbach tangency, coaxal pencils, harmonic ranges, and Brocard circles over exact Heronian coordinates :math:`(15, 13, 14)`.
 
 Reference & Project
 -------------------

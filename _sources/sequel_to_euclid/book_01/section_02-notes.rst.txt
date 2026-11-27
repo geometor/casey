@@ -28,4 +28,4 @@ Exercise 31 (p. 19)—stating that the orthic triangle has minimal perimeter amo
 3. Vector Properties of the Mean Centre
 ---------------------------------------
 
-Exercises 33–34 and 45–46 (pp. 19–20) establish the fundamental projection identity of the centre of mean position: for any system of points with weights $\sum m_i \vec{P A_i} = (\sum m_i) \vec{P O}$. This formulation directly anticipates modern vector affine geometry and Möbius's barycentric calculus.
+Exercises 33–34 and 45–46 (pp. 19–20) establish the fundamental projection identity of the centre of mean position: for any system of points with weights :math:`\sum m_i \vec{P A_i} = (\sum m_i) \vec{P O}`. This formulation directly anticipates modern vector affine geometry and Möbius's barycentric calculus.

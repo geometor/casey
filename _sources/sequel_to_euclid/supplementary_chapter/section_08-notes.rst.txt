@@ -26,4 +26,4 @@ Across the 158 exercises of Section VIII, Casey draws extensively from :person:`
 2. :person:`Gaston Albert Gohierre de Longchamps <longchamps>` (Exs. 146–158)
 -----------------------------------------------------------------------------
 
-On f. ``0273`` (p. 247), Casey acknowledges M. :person:`de Longchamps <longchamps>` (*Journal de Mathématiques Spéciales*, 1886; note the printed misprint *"1866"* on line 4 of p. 247) for the orthogonal-median-circle theorem defining $L = 2O - H = X(20)$, concluding the 1888 Dublin Fifth Edition on f. ``0274`` (p. 248), followed only by the publisher's endpapers.
+On f. ``0273`` (p. 247), Casey acknowledges M. :person:`de Longchamps <longchamps>` (*Journal de Mathématiques Spéciales*, 1886; note the printed misprint *"1866"* on line 4 of p. 247) for the orthogonal-median-circle theorem defining :math:`L = 2O - H = X(20)`, concluding the 1888 Dublin Fifth Edition on f. ``0274`` (p. 248), followed only by the publisher's endpapers.

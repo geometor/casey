@@ -121,11 +121,11 @@
         <h2>1. Architectural Overview<a class="headerlink" href="#architectural-overview" title="Link to this heading">¶</a></h2>
         <p>The exercises of Book II explore quadratic identities, algebraic Law of Cosines specializations, and locus problems:</p>
         <ul class="simple">
-        <li><p><strong>Law of Cosines Specializations (Ex. 4–5):</strong> Exact Euclidean evaluations for $c^2 = a^2 + b^2 - 2ab\cos C$ when $C = 60^\circ$ ($\cos C = \frac{1}{2}$, giving $c^2 = a^2 + b^2 - ab$) and $C = 120^\circ$ ($\cos C = -\frac{1}{2}$, giving $c^2 = a^2 + b^2 + ab$).</p></li>
+        <li><p><strong>Law of Cosines Specializations (Ex. 4–5):</strong> Exact Euclidean evaluations for <span class="math notranslate nohighlight">\(c^2 = a^2 + b^2 - 2ab\cos C\)</span> when <span class="math notranslate nohighlight">\(C = 60^\circ\)</span> (<span class="math notranslate nohighlight">\(\cos C = \frac{1}{2}\)</span>, giving <span class="math notranslate nohighlight">\(c^2 = a^2 + b^2 - ab\)</span>) and <span class="math notranslate nohighlight">\(C = 120^\circ\)</span> (<span class="math notranslate nohighlight">\(\cos C = -\frac{1}{2}\)</span>, giving <span class="math notranslate nohighlight">\(c^2 = a^2 + b^2 + ab\)</span>).</p></li>
         <li><p><strong>Quadrilateral Midpoint Relations (Ex. 6):</strong> Quadratic relations connecting opposite sides and diagonals.</p></li>
-        <li><p><strong>Golden Section Identities (Ex. 10):</strong> Metric relations for the extreme and mean ratio ($AB \cdot BC = AC^2$), proving $AB^2 + BC^2 = 3 AC^2$ and $(AB + BC)^2 = 5 AC^2$.</p></li>
-        <li><p><strong>Flank Triangles of Vecten-Style Outer Squares (Ex. 13):</strong> The sum of the squares of the outer lines connecting the adjacent vertices of squares described on the three sides of a triangle equals three times the sum of the squares of the sides ($d_a^2 + d_b^2 + d_c^2 = 3(a^2 + b^2 + c^2)$).</p></li>
-        <li><p><strong>Weighted Distance Loci (Ex. 14):</strong> The locus of points whose weighted difference of squared distances $m AC^2 - n BC^2$ is constant is an Apollonian circle or straight line.</p></li>
+        <li><p><strong>Golden Section Identities (Ex. 10):</strong> Metric relations for the extreme and mean ratio (<span class="math notranslate nohighlight">\(AB \cdot BC = AC^2\)</span>), proving <span class="math notranslate nohighlight">\(AB^2 + BC^2 = 3 AC^2\)</span> and <span class="math notranslate nohighlight">\((AB + BC)^2 = 5 AC^2\)</span>.</p></li>
+        <li><p><strong>Flank Triangles of Vecten-Style Outer Squares (Ex. 13):</strong> The sum of the squares of the outer lines connecting the adjacent vertices of squares described on the three sides of a triangle equals three times the sum of the squares of the sides (<span class="math notranslate nohighlight">\(d_a^2 + d_b^2 + d_c^2 = 3(a^2 + b^2 + c^2)\)</span>).</p></li>
+        <li><p><strong>Weighted Distance Loci (Ex. 14):</strong> The locus of points whose weighted difference of squared distances <span class="math notranslate nohighlight">\(m AC^2 - n BC^2\)</span> is constant is an Apollonian circle or straight line.</p></li>
         </ul>
         </section>
         <hr class="docutils" />
@@ -133,16 +133,16 @@
         <h2>2. Structured Decompositions<a class="headerlink" href="#structured-decompositions" title="Link to this heading">¶</a></h2>
         <section class="level-3" id="outer-squares-flank-identity-ex-13">
         <h3>Outer Squares Flank Identity (Ex. 13)<a class="headerlink" href="#outer-squares-flank-identity-ex-13" title="Link to this heading">¶</a></h3>
-        <ul class="simple">
-        <li><p><strong>Given:</strong> Arbitrary triangle $\triangle ABC$ with squares erected on sides $BC, CA, AB$.</p></li>
-        <li><p><strong>Construct:</strong> Join the adjacent outer corners to form the three flank segments $d_a, d_b, d_c$.</p></li>
-        <li><p><strong>Demonstrate:</strong> In flank triangle at vertex $C$, the angle is $180^\circ - C$. By the generalized Law of Cosines (Euclid II.12), $d_c^2 = a^2 + b^2 + 2ab\cos C$. Since $c^2 = a^2 + b^2 - 2ab\cos C$ (Euclid II.13), we have $d_c^2 + c^2 = 2(a^2 + b^2)$, or $d_c^2 = 2a^2 + 2b^2 - c^2$. Summing cyclically over all three vertices:
-        $$
-          d_a^2 + d_b^2 + d_c^2 = (2b^2 + 2c^2 - a^2) + (2c^2 + 2a^2 - b^2) + (2a^2 + 2b^2 - c^2) = 3(a^2 + b^2 + c^2).
-          $$</p></li>
+        <ul>
+        <li><p><strong>Given:</strong> Arbitrary triangle <span class="math notranslate nohighlight">\(\triangle ABC\)</span> with squares erected on sides <span class="math notranslate nohighlight">\(BC, CA, AB\)</span>.</p></li>
+        <li><p><strong>Construct:</strong> Join the adjacent outer corners to form the three flank segments <span class="math notranslate nohighlight">\(d_a, d_b, d_c\)</span>.</p></li>
+        <li><p><strong>Demonstrate:</strong> In flank triangle at vertex <span class="math notranslate nohighlight">\(C\)</span>, the angle is <span class="math notranslate nohighlight">\(180^\circ - C\)</span>. By the generalized Law of Cosines (Euclid II.12), <span class="math notranslate nohighlight">\(d_c^2 = a^2 + b^2 + 2ab\cos C\)</span>. Since <span class="math notranslate nohighlight">\(c^2 = a^2 + b^2 - 2ab\cos C\)</span> (Euclid II.13), we have <span class="math notranslate nohighlight">\(d_c^2 + c^2 = 2(a^2 + b^2)\)</span>, or <span class="math notranslate nohighlight">\(d_c^2 = 2a^2 + 2b^2 - c^2\)</span>. Summing cyclically over all three vertices:</p>
+        <div class="math notranslate nohighlight">
+        \[d_a^2 + d_b^2 + d_c^2 = (2b^2 + 2c^2 - a^2) + (2c^2 + 2a^2 - b^2) + (2a^2 + 2b^2 - c^2) = 3(a^2 + b^2 + c^2).\]</div>
+        </li>
         <li><p><strong>Invariants:</strong>
-        - Ratio $(d_a^2 + d_b^2 + d_c^2) / (a^2 + b^2 + c^2) \equiv 3$ for every planar triangle.
-        - On canonical Heronian $(15, 13, 14)$: $a^2 + b^2 + c^2 = 225 + 169 + 196 = 590$, so $d_a^2 + d_b^2 + d_c^2 = 1770$.</p></li>
+        - Ratio <span class="math notranslate nohighlight">\((d_a^2 + d_b^2 + d_c^2) / (a^2 + b^2 + c^2) \equiv 3\)</span> for every planar triangle.
+        - On canonical Heronian <span class="math notranslate nohighlight">\((15, 13, 14)\)</span>: <span class="math notranslate nohighlight">\(a^2 + b^2 + c^2 = 225 + 169 + 196 = 590\)</span>, so <span class="math notranslate nohighlight">\(d_a^2 + d_b^2 + d_c^2 = 1770\)</span>.</p></li>
         </ul>
         </section>
         </section>
@@ -236,6 +236,8 @@
   <script src="../../_static/js/collection_controls.js?v=b6b5297a"></script>
   <script src="../../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../../_static/js/geometor_interactive.js?v=219c1955"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../_static/js/search_highlight.js"></script>
 
 </body>

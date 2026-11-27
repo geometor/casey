@@ -41,13 +41,13 @@ Propositions
 
 **Prop. 1.**—*The direct common tangent of two circles passes through their external centre of similitude.*
 
-**Dem.**—Let $O, O'$ be the centres of the $\odot\text{s}$; $P, P'$ the points of contact of the common tangent; and let $PP'$ and $OO'$ produced meet in $T$; then, by similar $\triangle\text{s}$,
+**Dem.**—Let :math:`O, O'` be the centres of the :math:`\odot\text{s}`; :math:`P, P'` the points of contact of the common tangent; and let :math:`PP'` and :math:`OO'` produced meet in :math:`T`; then, by similar :math:`\triangle\text{s}`,
 
-$$
-OT : O'T :: OP : O'P'.
-$$
+.. math::
 
-Hence the line $OO'$ is divided externally in $T$ in the ratio of the radii of the circles; and therefore $T$ is the external centre of similitude.
+   OT : O'T :: OP : O'P'.
+
+Hence the line :math:`OO'` is divided externally in :math:`T` in the ratio of the radii of the circles; and therefore :math:`T` is the external centre of similitude.
 
 .. picture:: 0109.g1.png
    :caption: Archival woodcut (1888, f. 0109, p. 83) — Book VI, Sec. II, Prop. 1: direct common tangent passing through external centre of similitude T.
@@ -57,73 +57,73 @@ Hence the line $OO'$ is divided externally in $T$ in the ratio of the radii of t
 
 **Cor. 1.**—It may be proved, in like manner, that the transverse common tangent passes through the internal centre of similitude.
 
-**Cor. 2.**—The line joining the extremities of parallel radii of two $\odot\text{s}$ passes through their external centre of similitude, if they are turned in the same direction; and through their internal centre, if they are turned in opposite directions.
+**Cor. 2.**—The line joining the extremities of parallel radii of two :math:`\odot\text{s}` passes through their external centre of similitude, if they are turned in the same direction; and through their internal centre, if they are turned in opposite directions.
 
-**Cor. 3.**—The two radii of one $\odot$ drawn to its points of intersection, with any line passing through either centre of similitude, are respectively $\parallel$ to the two radii of the other $\odot$ drawn to its intersections with the same line.
+**Cor. 3.**—The two radii of one :math:`\odot` drawn to its points of intersection, with any line passing through either centre of similitude, are respectively :math:`\parallel` to the two radii of the other :math:`\odot` drawn to its intersections with the same line.
 
-**Cor. 4.**—All lines passing through a centre of similitude of two $\odot\text{s}$ are cut in the same ratio by the $\odot\text{s}$.
+**Cor. 4.**—All lines passing through a centre of similitude of two :math:`\odot\text{s}` are cut in the same ratio by the :math:`\odot\text{s}`.
 
-**Prop. 2.**—*If through a centre of similitude of two circles we draw a secant cutting one of them in the points $R, R'$, and the other in the corresponding points $S, S'$; then*
+**Prop. 2.**—*If through a centre of similitude of two circles we draw a secant cutting one of them in the points* :math:`R, R'`, *and the other in the corresponding points* :math:`S, S'`; *then*
 
 .. folio:: 0110
    :page: 84
 
-*the rectangles $OR \cdot OS', OR' \cdot OS$ are constant and equal.*
+*the rectangles* :math:`OR \cdot OS', OR' \cdot OS` *are constant and equal*.
 
-**Dem.**—Let $a, b$ denote the radii of the circles; then we have (Cor. 3, Prop. 2),
+**Dem.**—Let :math:`a, b` denote the radii of the circles; then we have (Cor. 3, Prop. 2),
 
-$$
-a : b :: OS : OR;
-$$
+.. math::
+
+   a : b :: OS : OR;
 
 therefore
 
-$$
-a : b :: OS \cdot OS' : OR \cdot OS';
-$$
+.. math::
 
-but $OS \cdot OS' =$ square of the tangent from $O$ to the circle whose radius is $a$, and is therefore constant. Hence, since the three first terms of the proportion are constant, the fourth term is constant.
+   a : b :: OS \cdot OS' : OR \cdot OS';
 
-In like manner, it may be proved that $OR' \cdot OS$ is a fourth proportional to $a, b$ and $OS \cdot OS'$; $\therefore OR' \cdot OS$ is constant.
+but :math:`OS \cdot OS' =` square of the tangent from :math:`O` to the circle whose radius is :math:`a`, and is therefore constant. Hence, since the three first terms of the proportion are constant, the fourth term is constant.
+
+In like manner, it may be proved that :math:`OR' \cdot OS` is a fourth proportional to :math:`a, b` and :math:`OS \cdot OS'`; :math:`\therefore OR' \cdot OS` is constant.
 
 .. enunciation::
 
    **Prop. 3 (:person:`Monge's <monge>` Theorem).**—*The six centres of similitude of three circles lie three by three on four lines, called axes of similitude of the circles.*
 
-**Dem.**—Let the radii of the $\odot\text{s}$ be denoted by $a, b, c$, their centres by $A, B, C$; the external centres of similitude by $A', B', C'$, and their internal centres by $A'', B'', C''$. Now, by Definition,
+**Dem.**—Let the radii of the :math:`\odot\text{s}` be denoted by :math:`a, b, c`, their centres by :math:`A, B, C`; the external centres of similitude by :math:`A', B', C'`, and their internal centres by :math:`A'', B'', C''`. Now, by Definition,
 
-$$
-\frac{AC'}{C'B} = -\frac{a}{b};
-$$
+.. math::
 
-$$
-\frac{BA'}{A'C} = -\frac{b}{c};
-$$
+   \frac{AC'}{C'B} = -\frac{a}{b};
 
-$$
-\frac{CB'}{B'A} = -\frac{c}{a}.
-$$
+.. math::
 
-Hence the product of the three ratios on the right is negative unity; and therefore the points $A', B', C'$ are collinear (Cor. 1, Prop. 4).
+   \frac{BA'}{A'C} = -\frac{b}{c};
+
+.. math::
+
+   \frac{CB'}{B'A} = -\frac{c}{a}.
+
+Hence the product of the three ratios on the right is negative unity; and therefore the points :math:`A', B', C'` are collinear (Cor. 1, Prop. 4).
 
 .. folio:: 0111
    :page: 85
 
-Again, let us consider the system of points $A', B'', C''$. We have, as before,
+Again, let us consider the system of points :math:`A', B'', C''`. We have, as before,
 
-$$
-\frac{AC'}{C'B} = -\frac{a}{b};
-$$
+.. math::
 
-$$
-\frac{BA''}{A''C} = \frac{b}{c};
-$$
+   \frac{AC'}{C'B} = -\frac{a}{b};
 
-$$
-\frac{CB''}{B''A} = \frac{c}{a}.
-$$
+.. math::
 
-Hence the product of the ratios in this case also is negative unity; and $\therefore A', B'', C''$ are collinear; and the same holds for $A'', B', C''$; $A'', B'', C'$. Hence the collinearity of centres of similitude will be one external and two internal, or three external centres of similitude.
+   \frac{BA''}{A''C} = \frac{b}{c};
+
+.. math::
+
+   \frac{CB''}{B''A} = \frac{c}{a}.
+
+Hence the product of the ratios in this case also is negative unity; and :math:`\therefore A', B'', C''` are collinear; and the same holds for :math:`A'', B', C''`; :math:`A'', B'', C'`. Hence the collinearity of centres of similitude will be one external and two internal, or three external centres of similitude.
 
 .. picture:: 0111.g1.png
    :caption: Archival woodcut (1888, f. 0111, p. 85) — Book VI, Sec. II, Prop. 3: Monge's four axes of similitude of three circles.
@@ -131,33 +131,33 @@ Hence the product of the ratios in this case also is negative unity; and $\there
 .. picture:: 0111.g1.svg
    :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Book VI — Radical Centre and Coaxal Circles.
 
-**Cor. 1.**—If a variable $\odot$ touch two fixed $\odot\text{s}$, the line joining the points of contact passes through a fixed point, namely—a centre of similitude of the two $\odot\text{s}$; for the points of contact are centres of similitude.
+**Cor. 1.**—If a variable :math:`\odot` touch two fixed :math:`\odot\text{s}`, the line joining the points of contact passes through a fixed point, namely—a centre of similitude of the two :math:`\odot\text{s}`; for the points of contact are centres of similitude.
 
-**Cor. 2.**—If a variable $\odot$ touch two fixed $\odot\text{s}$, the tangent drawn to it from the centre of similitude through which the chord of contact passes is constant.
+**Cor. 2.**—If a variable :math:`\odot` touch two fixed :math:`\odot\text{s}`, the tangent drawn to it from the centre of similitude through which the chord of contact passes is constant.
 
 **Prop. 4.**—*If two circles touch two others, the radical axis of either pair passes through a centre of similitude of the other pair.*
 
-**Dem.**—Let the two $\odot\text{s}$ $X, Y$ touch the two $\odot\text{s}$ $W, V$; let $R, R'$ be their points of contact with $W$, and $S, S'$ with $V$. Now, consider the three $\odot\text{s}$ $X, W, Y$; $R, R'$ are internal centres of similitude. Hence the line $RR'$ passes through the external centre of similitude of $X$ and $Y$.
+**Dem.**—Let the two :math:`\odot\text{s}` :math:`X, Y` touch the two :math:`\odot\text{s}` :math:`W, V`; let :math:`R, R'` be their points of contact with :math:`W`, and :math:`S, S'` with :math:`V`. Now, consider the three :math:`\odot\text{s}` :math:`X, W, Y`; :math:`R, R'` are internal centres of similitude. Hence the line :math:`RR'` passes through the external centre of similitude of :math:`X` and :math:`Y`.
 
 .. folio:: 0112
    :page: 86
 
-In like manner, the line $SS'$ passes through the same centre of similitude. Hence the point $O$, where these lines meet, will be the external centre of similitude of $X$ and $Y$; and $\therefore$ the rectangle $OR \cdot OR' = OS \cdot OS'$ (Prop. 2); $\therefore$ tangent from $O$ to $W =$ tangent from $O$ to $V$, hence the radical axis of $W$ and $V$ passes through $O$.
+In like manner, the line :math:`SS'` passes through the same centre of similitude. Hence the point :math:`O`, where these lines meet, will be the external centre of similitude of :math:`X` and :math:`Y`; and :math:`\therefore` the rectangle :math:`OR \cdot OR' = OS \cdot OS'` (Prop. 2); :math:`\therefore` tangent from :math:`O` to :math:`W =` tangent from :math:`O` to :math:`V`, hence the radical axis of :math:`W` and :math:`V` passes through :math:`O`.
 
 **Def.**—*The circle on the interval, between the centres of similitude of two circles as diameter, is called their circle of similitude.*
 
 **Prop. 5 (Circle of Similitude).**—*The circle of similitude of two circles is the locus of the vertex of a triangle whose base is the interval between the centres of the circles, and the ratio of the sides that of their radii.*
 
-**Dem.**—When the base and the ratio of the sides are given, the locus of the vertex (see Prop. 7, Section I) is the $\odot$ whose diameter is the interval between the points in which the base is divided in the given ratio internally and externally; that is, in the present case, the $\odot$ of similitude.
+**Dem.**—When the base and the ratio of the sides are given, the locus of the vertex (see Prop. 7, Section I) is the :math:`\odot` whose diameter is the interval between the points in which the base is divided in the given ratio internally and externally; that is, in the present case, the :math:`\odot` of similitude.
 
-**Cor. 1.**—If from any point in the $\odot$ of similitude of two given $\odot\text{s}$ lines be drawn to their centres, these lines are proportional to the radii of the two given $\odot\text{s}$.
+**Cor. 1.**—If from any point in the :math:`\odot` of similitude of two given :math:`\odot\text{s}` lines be drawn to their centres, these lines are proportional to the radii of the two given :math:`\odot\text{s}`.
 
-**Cor. 2.**—If, from any point in the $\odot$ of similitude of two given $\odot\text{s}$, pairs of tangents be drawn to both $\odot\text{s}$, the angle between one pair is equal to the angle between the other pair.
+**Cor. 2.**—If, from any point in the :math:`\odot` of similitude of two given :math:`\odot\text{s}`, pairs of tangents be drawn to both :math:`\odot\text{s}`, the angle between one pair is equal to the angle between the other pair.
 
 This follows at once from *Cor.* 1.
 
-**Cor. 3.**—The three $\odot\text{s}$ of similitude of three given $\odot\text{s}$ taken in pairs are coaxal.
+**Cor. 3.**—The three :math:`\odot\text{s}` of similitude of three given :math:`\odot\text{s}` taken in pairs are coaxal.
 
-For, let $P, P'$ be the points of intersection of two of the $\odot\text{s}$ of similitude, then it is evident that the lines drawn from either of these points to the centres of the three given $\odot\text{s}$ are proportional to the radii of the given $\odot\text{s}$. Hence the third $\odot$ of similitude must pass through the points $P, P'$. Hence the $\odot\text{s}$ are coaxal.
+For, let :math:`P, P'` be the points of intersection of two of the :math:`\odot\text{s}` of similitude, then it is evident that the lines drawn from either of these points to the centres of the three given :math:`\odot\text{s}` are proportional to the radii of the given :math:`\odot\text{s}`. Hence the third :math:`\odot` of similitude must pass through the points :math:`P, P'`. Hence the :math:`\odot\text{s}` are coaxal.
 
-**Cor. 4.**—The centres of the three $\odot\text{s}$ of similitude of three given $\odot\text{s}$ taken in pairs are collinear.
+**Cor. 4.**—The centres of the three :math:`\odot\text{s}` of similitude of three given :math:`\odot\text{s}` taken in pairs are collinear.

@@ -121,11 +121,11 @@
         <h2>1. Architectural Overview<a class="headerlink" href="#architectural-overview" title="Link to this heading">¶</a></h2>
         <p>Section I extends Euclid’s geometric algebra (Book II) to metric quadratic relations in triangles, quadrilaterals, and general point configurations:</p>
         <ul class="simple">
-        <li><p><strong>Apollonius’s Median Theorem (Prop. 2):</strong> In any triangle, the sum of the squares of two sides equals twice the square of half the base plus twice the square of the median ($b^2 + c^2 = 2 m_a^2 + \frac{1}{2} a^2$).</p></li>
-        <li><p><strong>Euler’s Quadrilateral Midpoint Identity (Prop. 4):</strong> The sum of the squares of the four sides of any quadrilateral equals the sum of the squares of the two diagonals plus four times the square of the segment joining the midpoints of the diagonals ($\sum s_i^2 = d_1^2 + d_2^2 + 4\,EF^2$).</p></li>
-        <li><p><strong>Difference of Squares Theorem (Prop. 5):</strong> $b^2 - c^2 = 2 a \cdot d$, where $d$ is the distance between the midpoint and the altitude foot on the base.</p></li>
-        <li><p><strong>Stewart’s Theorem (Prop. 7):</strong> For any cevian $d$ dividing base $a$ into segments $m$ and $n$, $b^2 m + c^2 n = a(d^2 + mn)$.</p></li>
-        <li><p><strong>Leibniz’s Moment Theorem (Prop. 10):</strong> The quadratic moment of any point $P$ with respect to a weighted system equals the intrinsic moment with respect to the mean centre $O$ plus $(\sum m_i) PO^2$.</p></li>
+        <li><p><strong>Apollonius’s Median Theorem (Prop. 2):</strong> In any triangle, the sum of the squares of two sides equals twice the square of half the base plus twice the square of the median (<span class="math notranslate nohighlight">\(b^2 + c^2 = 2 m_a^2 + \frac{1}{2} a^2\)</span>).</p></li>
+        <li><p><strong>Euler’s Quadrilateral Midpoint Identity (Prop. 4):</strong> The sum of the squares of the four sides of any quadrilateral equals the sum of the squares of the two diagonals plus four times the square of the segment joining the midpoints of the diagonals (<span class="math notranslate nohighlight">\(\sum s_i^2 = d_1^2 + d_2^2 + 4\,EF^2\)</span>).</p></li>
+        <li><p><strong>Difference of Squares Theorem (Prop. 5):</strong> <span class="math notranslate nohighlight">\(b^2 - c^2 = 2 a \cdot d\)</span>, where <span class="math notranslate nohighlight">\(d\)</span> is the distance between the midpoint and the altitude foot on the base.</p></li>
+        <li><p><strong>Stewart’s Theorem (Prop. 7):</strong> For any cevian <span class="math notranslate nohighlight">\(d\)</span> dividing base <span class="math notranslate nohighlight">\(a\)</span> into segments <span class="math notranslate nohighlight">\(m\)</span> and <span class="math notranslate nohighlight">\(n\)</span>, <span class="math notranslate nohighlight">\(b^2 m + c^2 n = a(d^2 + mn)\)</span>.</p></li>
+        <li><p><strong>Leibniz’s Moment Theorem (Prop. 10):</strong> The quadratic moment of any point <span class="math notranslate nohighlight">\(P\)</span> with respect to a weighted system equals the intrinsic moment with respect to the mean centre <span class="math notranslate nohighlight">\(O\)</span> plus <span class="math notranslate nohighlight">\((\sum m_i) PO^2\)</span>.</p></li>
         </ul>
         </section>
         <hr class="docutils" />
@@ -134,26 +134,26 @@
         <section class="level-3" id="apollonius-median-theorem-prop-2">
         <h3>Apollonius Median Theorem (Prop. 2)<a class="headerlink" href="#apollonius-median-theorem-prop-2" title="Link to this heading">¶</a></h3>
         <ul class="simple">
-        <li><p><strong>Given:</strong> Triangle $\triangle ABC$ with median $A M_a$ ($B M_a = M_a C = \frac{1}{2} a$).</p></li>
-        <li><p><strong>Construct:</strong> Drop altitude $A D_a \perp BC$.</p></li>
-        <li><p><strong>Demonstrate:</strong> By Euclid <code class="docutils literal notranslate"><span class="pre">II.12</span></code> (obtuse triangle $\triangle A M_a B$ or $\triangle A M_a C$) and <code class="docutils literal notranslate"><span class="pre">II.13</span></code> (acute triangle),
-        $c^2 = A M_a^2 + M_a B^2 + 2 M_a B \cdot M_a D_a$ and $b^2 = A M_a^2 + M_a C^2 - 2 M_a C \cdot M_a D_a$.
-        Since $M_a B = M_a C = \frac{1}{2} a$, the rectangular projection terms cancel: $b^2 + c^2 = 2 A M_a^2 + 2\left(\frac{a}{2}\right)^2 = 2 m_a^2 + \frac{1}{2} a^2$.</p></li>
+        <li><p><strong>Given:</strong> Triangle <span class="math notranslate nohighlight">\(\triangle ABC\)</span> with median <span class="math notranslate nohighlight">\(A M_a\)</span> (<span class="math notranslate nohighlight">\(B M_a = M_a C = \frac{1}{2} a\)</span>).</p></li>
+        <li><p><strong>Construct:</strong> Drop altitude <span class="math notranslate nohighlight">\(A D_a \perp BC\)</span>.</p></li>
+        <li><p><strong>Demonstrate:</strong> By Euclid <code class="docutils literal notranslate"><span class="pre">II.12</span></code> (obtuse triangle <span class="math notranslate nohighlight">\(\triangle A M_a B\)</span> or <span class="math notranslate nohighlight">\(\triangle A M_a C\)</span>) and <code class="docutils literal notranslate"><span class="pre">II.13</span></code> (acute triangle),
+        <span class="math notranslate nohighlight">\(c^2 = A M_a^2 + M_a B^2 + 2 M_a B \cdot M_a D_a\)</span> and <span class="math notranslate nohighlight">\(b^2 = A M_a^2 + M_a C^2 - 2 M_a C \cdot M_a D_a\)</span>.
+        Since <span class="math notranslate nohighlight">\(M_a B = M_a C = \frac{1}{2} a\)</span>, the rectangular projection terms cancel: <span class="math notranslate nohighlight">\(b^2 + c^2 = 2 A M_a^2 + 2\left(\frac{a}{2}\right)^2 = 2 m_a^2 + \frac{1}{2} a^2\)</span>.</p></li>
         <li><p><strong>Invariants:</strong>
-        - Length of median $m_a = \frac{1}{2}\sqrt{2 b^2 + 2 c^2 - a^2}$.
-        - On canonical Heronian $(15, 13, 14)$ on base $c = 14$: $m_c = \sqrt{\frac{2(15^2) + 2(13^2) - 14^2}{4}} = \sqrt{148} = 2\sqrt{37}$.</p></li>
+        - Length of median <span class="math notranslate nohighlight">\(m_a = \frac{1}{2}\sqrt{2 b^2 + 2 c^2 - a^2}\)</span>.
+        - On canonical Heronian <span class="math notranslate nohighlight">\((15, 13, 14)\)</span> on base <span class="math notranslate nohighlight">\(c = 14\)</span>: <span class="math notranslate nohighlight">\(m_c = \sqrt{\frac{2(15^2) + 2(13^2) - 14^2}{4}} = \sqrt{148} = 2\sqrt{37}\)</span>.</p></li>
         </ul>
         </section>
         <section class="level-3" id="euler-s-quadrilateral-identity-prop-4">
         <h3>Euler’s Quadrilateral Identity (Prop. 4)<a class="headerlink" href="#euler-s-quadrilateral-identity-prop-4" title="Link to this heading">¶</a></h3>
         <ul class="simple">
-        <li><p><strong>Given:</strong> Arbitrary planar quadrilateral $ABCD$ with diagonals $AC, BD$ and diagonal midpoints $E, F$.</p></li>
-        <li><p><strong>Construct:</strong> Join $AF, CF, EF$.</p></li>
-        <li><p><strong>Demonstrate:</strong> In $\triangle ABD$, median $AF$ gives $AB^2 + AD^2 = 2 AF^2 + 2 FB^2$. In $\triangle BCD$, median $CF$ gives $BC^2 + CD^2 = 2 CF^2 + 2 FB^2$.
-        Summing gives $\sum s_i^2 = 2(AF^2 + CF^2) + 4 FB^2$. In $\triangle ACF$, median $EF$ gives $AF^2 + CF^2 = 2 AE^2 + 2 EF^2 = \frac{1}{2} AC^2 + 2 EF^2$.
-        Substituting yields $\sum s_i^2 = AC^2 + BD^2 + 4 EF^2$.</p></li>
+        <li><p><strong>Given:</strong> Arbitrary planar quadrilateral <span class="math notranslate nohighlight">\(ABCD\)</span> with diagonals <span class="math notranslate nohighlight">\(AC, BD\)</span> and diagonal midpoints <span class="math notranslate nohighlight">\(E, F\)</span>.</p></li>
+        <li><p><strong>Construct:</strong> Join <span class="math notranslate nohighlight">\(AF, CF, EF\)</span>.</p></li>
+        <li><p><strong>Demonstrate:</strong> In <span class="math notranslate nohighlight">\(\triangle ABD\)</span>, median <span class="math notranslate nohighlight">\(AF\)</span> gives <span class="math notranslate nohighlight">\(AB^2 + AD^2 = 2 AF^2 + 2 FB^2\)</span>. In <span class="math notranslate nohighlight">\(\triangle BCD\)</span>, median <span class="math notranslate nohighlight">\(CF\)</span> gives <span class="math notranslate nohighlight">\(BC^2 + CD^2 = 2 CF^2 + 2 FB^2\)</span>.
+        Summing gives <span class="math notranslate nohighlight">\(\sum s_i^2 = 2(AF^2 + CF^2) + 4 FB^2\)</span>. In <span class="math notranslate nohighlight">\(\triangle ACF\)</span>, median <span class="math notranslate nohighlight">\(EF\)</span> gives <span class="math notranslate nohighlight">\(AF^2 + CF^2 = 2 AE^2 + 2 EF^2 = \frac{1}{2} AC^2 + 2 EF^2\)</span>.
+        Substituting yields <span class="math notranslate nohighlight">\(\sum s_i^2 = AC^2 + BD^2 + 4 EF^2\)</span>.</p></li>
         <li><p><strong>Invariants:</strong>
-        - $EF = 0 \iff ABCD$ is a parallelogram, recovering Euclid / Casey Prop. 3 ($AC^2 + BD^2 = \sum s_i^2$).</p></li>
+        - <span class="math notranslate nohighlight">\(EF = 0 \iff ABCD\)</span> is a parallelogram, recovering Euclid / Casey Prop. 3 (<span class="math notranslate nohighlight">\(AC^2 + BD^2 = \sum s_i^2\)</span>).</p></li>
         </ul>
         </section>
         </section>
@@ -247,6 +247,8 @@
   <script src="../../_static/js/collection_controls.js?v=b6b5297a"></script>
   <script src="../../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../../_static/js/geometor_interactive.js?v=219c1955"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../_static/js/search_highlight.js"></script>
 
 </body>

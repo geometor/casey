@@ -15,10 +15,10 @@ Supplementary Chapter, Section VI Notes: Neuberg (1885) & Casey (1886)
 .. folio:: 0231
    :page: 205
 
-1. From Neuberg's Harmonic Quadrilaterals to Casey's $n$-Gons
--------------------------------------------------------------
+1. From Neuberg's Harmonic Quadrilaterals to Casey's :math:`n`-Gons
+-------------------------------------------------------------------
 
-After :person:`Joseph Neuberg <neuberg>` introduced *harmonic quadrilaterals* ($AB\cdot CD = BC\cdot DA$) in :cite:`*Mathesis* 5 (1885) <neuberg:1885>`, :person:`John Casey <casey>` immediately generalized the entire Lemoine–Brocard–Tucker apparatus to arbitrary cyclic **Harmonic $n$-gons** in his landmark memoir *On the Harmonic Section of Polygons* (*Proceedings of the Royal Irish Academy*, :cite:`1886 <casey:1886:harmonic>`).
+After :person:`Joseph Neuberg <neuberg>` introduced *harmonic quadrilaterals* (:math:`AB\cdot CD = BC\cdot DA`) in :cite:`*Mathesis* 5 (1885) <neuberg:1885>`, :person:`John Casey <casey>` immediately generalized the entire Lemoine–Brocard–Tucker apparatus to arbitrary cyclic **Harmonic** :math:`n`-**gons** in his landmark memoir *On the Harmonic Section of Polygons* (*Proceedings of the Royal Irish Academy*, :cite:`1886 <casey:1886:harmonic>`).
 
 .. folio:: 0236
    :page: 210

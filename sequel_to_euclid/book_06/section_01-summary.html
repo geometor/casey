@@ -121,10 +121,10 @@
         <h2>1. Architectural Overview<a class="headerlink" href="#architectural-overview" title="Link to this heading">¶</a></h2>
         <p>Section I marks the fundamental transition in Casey’s <em>Sequel</em> from metric Euclidean geometry to projective and transversal invariants:</p>
         <ul class="simple">
-        <li><p><strong>Ceva vs. Menelaus Duality (Props. 2 &amp; 4):</strong> Both theorems evaluate the cyclic product of ratios $\frac{BA'}{A'C} \cdot \frac{CB'}{B'A} \cdot \frac{AC'}{C'B}$ along the sides of $\triangle ABC$: $+1$ characterizes <strong>concurrency</strong> of three lines from the vertices (Ceva, 1678), while $-1$ characterizes <strong>collinearity</strong> of three points on the sides (Menelaus).</p></li>
+        <li><p><strong>Ceva vs. Menelaus Duality (Props. 2 &amp; 4):</strong> Both theorems evaluate the cyclic product of ratios <span class="math notranslate nohighlight">\(\frac{BA'}{A'C} \cdot \frac{CB'}{B'A} \cdot \frac{AC'}{C'B}\)</span> along the sides of <span class="math notranslate nohighlight">\(\triangle ABC\)</span>: <span class="math notranslate nohighlight">\(+1\)</span> characterizes <strong>concurrency</strong> of three lines from the vertices (Ceva, 1678), while <span class="math notranslate nohighlight">\(-1\)</span> characterizes <strong>collinearity</strong> of three points on the sides (Menelaus).</p></li>
         <li><p><strong>Parallels &amp; Harmonic Proportions (Prop. 3):</strong> Concurrent transversals cut parallel lines into proportional segments; perpendicular distances from points on transversals maintain constant ratios.</p></li>
-        <li><p><strong>Circumradius Area Formula (Prop. 5):</strong> The rectangle contained by two sides equals the altitude times the circumdiameter ($bc = 2pR$), yielding the invariant area identity $\Delta = \frac{abc}{4R}$.</p></li>
-        <li><p><strong>Inscribed Polygon Perpendicular Product (Prop. 6):</strong> For any inscribed $2n$-gon, the product of perpendiculars from any circumference point to the odd sides equals the product to the even sides ($\prod \perp_{\text{odd}} = \prod \perp_{\text{even}}$).</p></li>
+        <li><p><strong>Circumradius Area Formula (Prop. 5):</strong> The rectangle contained by two sides equals the altitude times the circumdiameter (<span class="math notranslate nohighlight">\(bc = 2pR\)</span>), yielding the invariant area identity <span class="math notranslate nohighlight">\(\Delta = \frac{abc}{4R}\)</span>.</p></li>
+        <li><p><strong>Inscribed Polygon Perpendicular Product (Prop. 6):</strong> For any inscribed <span class="math notranslate nohighlight">\(2n\)</span>-gon, the product of perpendiculars from any circumference point to the odd sides equals the product to the even sides (<span class="math notranslate nohighlight">\(\prod \perp_{\text{odd}} = \prod \perp_{\text{even}}\)</span>).</p></li>
         <li><p><strong>Circle of Apollonius (Prop. 7):</strong> The locus of a point whose distances from two fixed points have a constant ratio is a circle whose diameter is bounded by the internal and external harmonic division points.</p></li>
         <li><p><strong>Perspective Triangles (Prop. 14):</strong> When three triangles are pairwise in perspective with the same centre of homology, their three axes of homology are concurrent.</p></li>
         </ul>
@@ -135,32 +135,31 @@
         <section class="level-3" id="ceva-s-theorem-prop-2">
         <h3>Ceva’s Theorem (Prop. 2)<a class="headerlink" href="#ceva-s-theorem-prop-2" title="Link to this heading">¶</a></h3>
         <ul>
-        <li><p><strong>Given:</strong> Triangle $\triangle ABC$ and concurrent cevians $AA', BB', CC'$ meeting at $O$.</p></li>
-        <li><p><strong>Construct:</strong> Base lines $AO, BO, CO$ meeting opposite sides in $A', B', C'$.</p></li>
-        <li><p><strong>Demonstrate:</strong> By Prop. 1, triangles on common base $AO$ satisfy $\frac{BA'}{A'C} = \frac{\triangle AOB}{\triangle AOC}$. Cyclically permuting vertices gives $\frac{CB'}{B'A} = \frac{\triangle BOC}{\triangle BOA}$ and $\frac{AC'}{C'B} = \frac{\triangle AOC}{\triangle BOC}$. Multiplying the three ratios cancels the triangle areas identically:</p>
-        <p>$$
-          \frac{BA'}{A'C} \cdot \frac{CB'}{B'A} \cdot \frac{AC'}{C'B} = \frac{\triangle AOB}{\triangle AOC} \cdot \frac{\triangle BOC}{\triangle BOA} \cdot \frac{\triangle AOC}{\triangle BOC} \equiv +1.
-          $$</p>
+        <li><p><strong>Given:</strong> Triangle <span class="math notranslate nohighlight">\(\triangle ABC\)</span> and concurrent cevians <span class="math notranslate nohighlight">\(AA', BB', CC'\)</span> meeting at <span class="math notranslate nohighlight">\(O\)</span>.</p></li>
+        <li><p><strong>Construct:</strong> Base lines <span class="math notranslate nohighlight">\(AO, BO, CO\)</span> meeting opposite sides in <span class="math notranslate nohighlight">\(A', B', C'\)</span>.</p></li>
+        <li><p><strong>Demonstrate:</strong> By Prop. 1, triangles on common base <span class="math notranslate nohighlight">\(AO\)</span> satisfy <span class="math notranslate nohighlight">\(\frac{BA'}{A'C} = \frac{\triangle AOB}{\triangle AOC}\)</span>. Cyclically permuting vertices gives <span class="math notranslate nohighlight">\(\frac{CB'}{B'A} = \frac{\triangle BOC}{\triangle BOA}\)</span> and <span class="math notranslate nohighlight">\(\frac{AC'}{C'B} = \frac{\triangle AOC}{\triangle BOC}\)</span>. Multiplying the three ratios cancels the triangle areas identically:</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{BA'}{A'C} \cdot \frac{CB'}{B'A} \cdot \frac{AC'}{C'B} = \frac{\triangle AOB}{\triangle AOC} \cdot \frac{\triangle BOC}{\triangle BOA} \cdot \frac{\triangle AOC}{\triangle BOC} \equiv +1.\]</div>
         </li>
-        <li><p><strong>Invariants:</strong> Concurrency of medians ($1 \cdot 1 \cdot 1 = 1$), internal angle bisectors ($\frac{c}{b} \cdot \frac{a}{c} \cdot \frac{b}{a} = 1$), altitudes, symmedians, Gergonne lines, and Nagel lines all follow as direct corollaries.</p></li>
+        <li><p><strong>Invariants:</strong> Concurrency of medians (<span class="math notranslate nohighlight">\(1 \cdot 1 \cdot 1 = 1\)</span>), internal angle bisectors (<span class="math notranslate nohighlight">\(\frac{c}{b} \cdot \frac{a}{c} \cdot \frac{b}{a} = 1\)</span>), altitudes, symmedians, Gergonne lines, and Nagel lines all follow as direct corollaries.</p></li>
         </ul>
         </section>
         <section class="level-3" id="menelaus-s-theorem-prop-4">
         <h3>Menelaus’s Theorem (Prop. 4)<a class="headerlink" href="#menelaus-s-theorem-prop-4" title="Link to this heading">¶</a></h3>
         <ul class="simple">
-        <li><p><strong>Given:</strong> Triangle $\triangle ABC$ cut by transversal line $L$ in points $A', B', C'$ on sides $BC, CA, AB$.</p></li>
-        <li><p><strong>Construct:</strong> Drop perpendiculars $p', p'', p'''$ from vertices $A, B, C$ onto transversal $L$.</p></li>
-        <li><p><strong>Demonstrate:</strong> Right triangles give similar ratio identities $\frac{AB'}{B'C} = \frac{p'}{p'''}$, $\frac{BC'}{C'A} = \frac{p''}{p'}$, and $\frac{CA'}{A'B} = \frac{p'''}{p''}$. Taking directed segments introduces one or three negative signs, giving product $-1$. Conversely, if product is $-1$, the points are collinear.</p></li>
+        <li><p><strong>Given:</strong> Triangle <span class="math notranslate nohighlight">\(\triangle ABC\)</span> cut by transversal line <span class="math notranslate nohighlight">\(L\)</span> in points <span class="math notranslate nohighlight">\(A', B', C'\)</span> on sides <span class="math notranslate nohighlight">\(BC, CA, AB\)</span>.</p></li>
+        <li><p><strong>Construct:</strong> Drop perpendiculars <span class="math notranslate nohighlight">\(p', p'', p'''\)</span> from vertices <span class="math notranslate nohighlight">\(A, B, C\)</span> onto transversal <span class="math notranslate nohighlight">\(L\)</span>.</p></li>
+        <li><p><strong>Demonstrate:</strong> Right triangles give similar ratio identities <span class="math notranslate nohighlight">\(\frac{AB'}{B'C} = \frac{p'}{p'''}\)</span>, <span class="math notranslate nohighlight">\(\frac{BC'}{C'A} = \frac{p''}{p'}\)</span>, and <span class="math notranslate nohighlight">\(\frac{CA'}{A'B} = \frac{p'''}{p''}\)</span>. Taking directed segments introduces one or three negative signs, giving product <span class="math notranslate nohighlight">\(-1\)</span>. Conversely, if product is <span class="math notranslate nohighlight">\(-1\)</span>, the points are collinear.</p></li>
         <li><p><strong>Invariants:</strong> External bisector collinearity (Cor. 2); Monge’s axes of similitude (Section II); Desargues’s axis of homology (Section VI).</p></li>
         </ul>
         </section>
         </section>
         <hr class="docutils" />
         <section class="level-2" id="canonical-heronian-ledger-on-triangle-abc-15-13-14">
-        <h2>3. Canonical Heronian Ledger on $\triangle ABC$ $(15, 13, 14)$<a class="headerlink" href="#canonical-heronian-ledger-on-triangle-abc-15-13-14" title="Link to this heading">¶</a></h2>
+        <h2>3. Canonical Heronian Ledger on <span class="math notranslate nohighlight">\(\triangle ABC\)</span> <span class="math notranslate nohighlight">\((15, 13, 14)\)</span><a class="headerlink" href="#canonical-heronian-ledger-on-triangle-abc-15-13-14" title="Link to this heading">¶</a></h2>
         <p>Verified in <a class="reference internal" href="../../modules/api/geometor/casey/invariants/index.html#module-geometor.casey.invariants" title="geometor.casey.invariants"><code class="xref py py-mod docutils literal notranslate"><span class="pre">geometor.casey.invariants</span></code></a>:</p>
         <table class="docutils align-default" id="id1">
-        <caption><span class="caption-text">Exact Rational Transversal Invariants for $(15, 13, 14)$</span><a class="headerlink" href="#id1" title="Link to this table">¶</a></caption>
+        <caption><span class="caption-text">Exact Rational Transversal Invariants for <span class="math notranslate nohighlight">\((15, 13, 14)\)</span></span><a class="headerlink" href="#id1" title="Link to this table">¶</a></caption>
         <colgroup>
         <col style="width: 34.0%" />
         <col style="width: 32.0%" />
@@ -169,33 +168,33 @@
         <thead>
         <tr class="row-odd"><th class="head"><p>Theorem / Object</p></th>
         <th class="head"><p>Formulation</p></th>
-        <th class="head"><p>Exact Value on $(15, 13, 14)$</p></th>
+        <th class="head"><p>Exact Value on <span class="math notranslate nohighlight">\((15, 13, 14)\)</span></p></th>
         </tr>
         </thead>
         <tbody>
-        <tr class="row-even"><td><p>Circumradius $R$</p></td>
-        <td><p>$R = \frac{abc}{4\Delta}$</p></td>
-        <td><p>$\frac{15 \cdot 13 \cdot 14}{4 \cdot 84} = \frac{65}{8}$</p></td>
+        <tr class="row-even"><td><p>Circumradius <span class="math notranslate nohighlight">\(R\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(R = \frac{abc}{4\Delta}\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(\frac{15 \cdot 13 \cdot 14}{4 \cdot 84} = \frac{65}{8}\)</span></p></td>
         </tr>
-        <tr class="row-odd"><td><p>Inradius $r$</p></td>
-        <td><p>$r = \frac{\Delta}{s}$</p></td>
-        <td><p>$\frac{84}{21} = 4$</p></td>
+        <tr class="row-odd"><td><p>Inradius <span class="math notranslate nohighlight">\(r\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(r = \frac{\Delta}{s}\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(\frac{84}{21} = 4\)</span></p></td>
         </tr>
         <tr class="row-even"><td><p>Area Identity</p></td>
-        <td><p>$\Delta = \frac{abc}{4R} = rs$</p></td>
-        <td><p>$84$</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\Delta = \frac{abc}{4R} = rs\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(84\)</span></p></td>
         </tr>
         <tr class="row-odd"><td><p>Medians Ceva Ratio</p></td>
-        <td><p>$\frac{BA'}{A'C} \cdot \frac{CB'}{B'A} \cdot \frac{AC'}{C'B}$</p></td>
-        <td><p>$1 \cdot 1 \cdot 1 = +1$</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\frac{BA'}{A'C} \cdot \frac{CB'}{B'A} \cdot \frac{AC'}{C'B}\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(1 \cdot 1 \cdot 1 = +1\)</span></p></td>
         </tr>
         <tr class="row-even"><td><p>Bisectors Ceva Ratio</p></td>
-        <td><p>$\frac{c}{b} \cdot \frac{a}{c} \cdot \frac{b}{a}$</p></td>
-        <td><p>$\frac{14}{13} \cdot \frac{15}{14} \cdot \frac{13}{15} = +1$</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\frac{c}{b} \cdot \frac{a}{c} \cdot \frac{b}{a}\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(\frac{14}{13} \cdot \frac{15}{14} \cdot \frac{13}{15} = +1\)</span></p></td>
         </tr>
         <tr class="row-odd"><td><p>External Bisectors Menelaus</p></td>
-        <td><p>$\left(-\frac{c}{b}\right) \cdot \left(\frac{a}{c}\right) \cdot \left(\frac{b}{a}\right)$</p></td>
-        <td><p>$-1$</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\left(-\frac{c}{b}\right) \cdot \left(\frac{a}{c}\right) \cdot \left(\frac{b}{a}\right)\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(-1\)</span></p></td>
         </tr>
         </tbody>
         </table>
@@ -290,6 +289,8 @@
   <script src="../../_static/js/collection_controls.js?v=b6b5297a"></script>
   <script src="../../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../../_static/js/geometor_interactive.js?v=219c1955"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../_static/js/search_highlight.js"></script>
 
 </body>

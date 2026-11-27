@@ -28,6 +28,6 @@ The harmonic properties of collinear segments, pencils, and the complete quadril
 
 This section corresponds to :cite:`*College Geometry* <altshiller-court:1952>` Chapter VII (*Harmonic Division & Complete Quadrilaterals*, §§ 345–357):
 * § 345: Harmonic conjugate points;
-* § 348: Relation to orthogonal circles ($OC \cdot OD = R^2$);
+* § 348: Relation to orthogonal circles (:math:`OC \cdot OD = R^2`);
 * § 352: Harmonic pencils and bisected parallels;
 * § 355: Harmonic properties of the complete quadrilateral.

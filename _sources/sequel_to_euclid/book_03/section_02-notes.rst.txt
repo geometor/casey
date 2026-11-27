@@ -18,7 +18,7 @@ Book III — Section II: Notes
 Fermat-Torricelli Point & Napoleon's Theorem
 --------------------------------------------
 Exercises 6–9 anticipate major 19th-century triangle discoveries:
-- **Exercise 6 & 7:** Pierre de Fermat proposed to Torricelli the problem of finding a point $P$ minimizing the sum of distances to three vertices: $PA + PB + PC$. Torricelli solved it using equilateral triangles described on the sides, demonstrating concurrence of circles and connecting segments at $\angle APB = \angle BPC = \angle CPA = 120^\circ$.
+- **Exercise 6 & 7:** Pierre de Fermat proposed to Torricelli the problem of finding a point :math:`P` minimizing the sum of distances to three vertices: :math:`PA + PB + PC`. Torricelli solved it using equilateral triangles described on the sides, demonstrating concurrence of circles and connecting segments at :math:`\angle APB = \angle BPC = \angle CPA = 120^\circ`.
 - **Exercise 8 & 9:** The theorem attributing the equilateral triangle of circumcentres to Napoleon Bonaparte appeared in print in the early 19th century (e.g. Rutherford in 1825). Casey provides a direct synthetic framework for the theorem and its dual inwards-oriented counterpart.
 
 Cyclic Quadrilaterals and Orthogonal Circles

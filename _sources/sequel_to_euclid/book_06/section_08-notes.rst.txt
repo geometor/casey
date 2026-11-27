@@ -18,7 +18,7 @@ Book VI, Section VIII Notes: Miscellaneous Exercises
 1. Historical Context: Steiner, Weill & Graham
 ----------------------------------------------
 
-* **Jakob Steiner (1826):** Jakob Steiner published his famous porism on closed chains of tangent circles between two non-concentric boundary circles in *Crelle's Journal* (1826). The metric criterion linking radii $R, r$, distance $\delta$, and winding numbers $(m, n)$ appears in Exercise 135.
+* **Jakob Steiner (1826):** Jakob Steiner published his famous porism on closed chains of tangent circles between two non-concentric boundary circles in *Crelle's Journal* (1826). The metric criterion linking radii :math:`R, r`, distance :math:`\delta`, and winding numbers :math:`(m, n)` appears in Exercise 135.
 * **M. Weill (1878) & John Casey (1862):** In Exercise 141, Casey notes that Weill's theorem on the mean centre of contact points of bicentric polygons (*Liouville's Journal*, 1878) was anticipated by Casey himself sixteen years earlier in the *Quarterly Journal of Pure and Applied Mathematics* (1862).
 * **Robert Graham, T.C.D.:** A colleague of Casey at Trinity College Dublin, Graham contributed Exercises 139 and 140 on harmonic cuts of tangents by circumscribed trapezoids and coaxal touches of variable chords.
 
