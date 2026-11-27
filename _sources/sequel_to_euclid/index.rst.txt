@@ -67,18 +67,6 @@ Scholarly Apparatus
 .. toctree::
    :maxdepth: 1
    :hidden:
-   :caption: Books & Supplementary Chapter
-
-   book_01/index
-   book_02/index
-   book_03/index
-   book_04/index
-   book_06/index
-   supplementary_chapter/index
-
-.. toctree::
-   :maxdepth: 1
-   :hidden:
    :caption: Scholarly Apparatus
 
    concordance

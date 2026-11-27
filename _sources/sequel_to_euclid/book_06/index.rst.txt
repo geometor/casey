@@ -24,10 +24,10 @@ I. Theory of Concurrent Lines & Transversals (pp. 67–81)
 
 .. collection::
 
-   :doc: section_01-en
-   :doc: section_01-summary
-   :doc: section_01-notes
-
+   :sort: order
+   :doc: section_01/index
+   :doc: section_01/summary
+   :doc: section_01/notes
 .. _book-06-sec-2:
 
 II. Centres and Axes of Similitude (pp. 82–86)
@@ -35,10 +35,10 @@ II. Centres and Axes of Similitude (pp. 82–86)
 
 .. collection::
 
-   :doc: section_02-en
-   :doc: section_02-summary
-   :doc: section_02-notes
-
+   :sort: order
+   :doc: section_02/index
+   :doc: section_02/summary
+   :doc: section_02/notes
 .. _book-06-sec-3:
 
 III. Theory of Harmonic Section (pp. 87–94)
@@ -46,10 +46,10 @@ III. Theory of Harmonic Section (pp. 87–94)
 
 .. collection::
 
-   :doc: section_03-en
-   :doc: section_03-summary
-   :doc: section_03-notes
-
+   :sort: order
+   :doc: section_03/index
+   :doc: section_03/summary
+   :doc: section_03/notes
 .. _book-06-sec-4:
 
 IV. Theory of Inversion (pp. 95–112)
@@ -57,10 +57,10 @@ IV. Theory of Inversion (pp. 95–112)
 
 .. collection::
 
-   :doc: section_04-en
-   :doc: section_04-summary
-   :doc: section_04-notes
-
+   :sort: order
+   :doc: section_04/index
+   :doc: section_04/summary
+   :doc: section_04/notes
 .. _book-06-sec-5:
 
 V. Coaxal Circles (pp. 113–126)
@@ -68,10 +68,10 @@ V. Coaxal Circles (pp. 113–126)
 
 .. collection::
 
-   :doc: section_05-en
-   :doc: section_05-summary
-   :doc: section_05-notes
-
+   :sort: order
+   :doc: section_05/index
+   :doc: section_05/summary
+   :doc: section_05/notes
 .. _book-06-sec-6:
 
 VI. Theory of Anharmonic Section (pp. 126–140)
@@ -79,10 +79,10 @@ VI. Theory of Anharmonic Section (pp. 126–140)
 
 .. collection::
 
-   :doc: section_06-en
-   :doc: section_06-summary
-   :doc: section_06-notes
-
+   :sort: order
+   :doc: section_06/index
+   :doc: section_06/summary
+   :doc: section_06/notes
 .. _book-06-sec-7:
 
 VII. Theory of Poles and Polars, and Reciprocation (pp. 141–147)
@@ -90,10 +90,10 @@ VII. Theory of Poles and Polars, and Reciprocation (pp. 141–147)
 
 .. collection::
 
-   :doc: section_07-en
-   :doc: section_07-summary
-   :doc: section_07-notes
-
+   :sort: order
+   :doc: section_07/index
+   :doc: section_07/summary
+   :doc: section_07/notes
 .. _book-06-sec-8:
 
 VIII. Miscellaneous Exercises (pp. 148–164)
@@ -101,36 +101,7 @@ VIII. Miscellaneous Exercises (pp. 148–164)
 
 .. collection::
 
-   :doc: section_08-en
-   :doc: section_08-summary
-   :doc: section_08-notes
-
-.. toctree::
-   :maxdepth: 1
-   :hidden:
-   :caption: Book VI Sections
-
-   section_01-en
-   section_01-summary
-   section_01-notes
-   section_02-en
-   section_02-summary
-   section_02-notes
-   section_03-en
-   section_03-summary
-   section_03-notes
-   section_04-en
-   section_04-summary
-   section_04-notes
-   section_05-en
-   section_05-summary
-   section_05-notes
-   section_06-en
-   section_06-summary
-   section_06-notes
-   section_07-en
-   section_07-summary
-   section_07-notes
-   section_08-en
-   section_08-summary
-   section_08-notes
+   :sort: order
+   :doc: section_08/index
+   :doc: section_08/summary
+   :doc: section_08/notes

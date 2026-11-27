@@ -26,10 +26,10 @@ Section I — Isogonal & Isotomic Conjugates, Antiparallels & Symmedians (pp. 16
 
 .. collection::
 
-   :doc: section_01-en
-   :doc: section_01-summary
-   :doc: section_01-notes
-
+   :sort: order
+   :doc: section_01/index
+   :doc: section_01/summary
+   :doc: section_01/notes
 .. _supp-sec-2:
 
 Section II — Two Figures Directly Similar, Brocard Points & Brocard Angle (pp. 173–178)
@@ -37,10 +37,10 @@ Section II — Two Figures Directly Similar, Brocard Points & Brocard Angle (pp.
 
 .. collection::
 
-   :doc: section_02-en
-   :doc: section_02-summary
-   :doc: section_02-notes
-
+   :sort: order
+   :doc: section_02/index
+   :doc: section_02/summary
+   :doc: section_02/notes
 .. _supp-sec-3:
 
 Section III — Three Similar Figures: Lemoine, Cosine, Tucker & Taylor Circles (pp. 179–188)
@@ -48,10 +48,10 @@ Section III — Three Similar Figures: Lemoine, Cosine, Tucker & Taylor Circles 
 
 .. collection::
 
-   :doc: section_03-en
-   :doc: section_03-summary
-   :doc: section_03-notes
-
+   :sort: order
+   :doc: section_03/index
+   :doc: section_03/summary
+   :doc: section_03/notes
 .. _supp-sec-4:
 
 Section IV — General Theory of a System of Three Similar Figures (pp. 189–194)
@@ -59,10 +59,10 @@ Section IV — General Theory of a System of Three Similar Figures (pp. 189–19
 
 .. collection::
 
-   :doc: section_04-en
-   :doc: section_04-summary
-   :doc: section_04-notes
-
+   :sort: order
+   :doc: section_04/index
+   :doc: section_04/summary
+   :doc: section_04/notes
 .. _supp-sec-5:
 
 Section V — Brocard's Circle, First Triangle & Feuerbach's Theorem (pp. 194–204)
@@ -70,10 +70,10 @@ Section V — Brocard's Circle, First Triangle & Feuerbach's Theorem (pp. 194–
 
 .. collection::
 
-   :doc: section_05-en
-   :doc: section_05-summary
-   :doc: section_05-notes
-
+   :sort: order
+   :doc: section_05/index
+   :doc: section_05/summary
+   :doc: section_05/notes
 .. _supp-sec-6:
 
 Section VI — Theory of Harmonic Polygons (pp. 205–222)
@@ -81,10 +81,10 @@ Section VI — Theory of Harmonic Polygons (pp. 205–222)
 
 .. collection::
 
-   :doc: section_06-en
-   :doc: section_06-summary
-   :doc: section_06-notes
-
+   :sort: order
+   :doc: section_06/index
+   :doc: section_06/summary
+   :doc: section_06/notes
 .. _supp-sec-7:
 
 Section VII — General Theory of Associated Figures (pp. 223–230)
@@ -92,10 +92,10 @@ Section VII — General Theory of Associated Figures (pp. 223–230)
 
 .. collection::
 
-   :doc: section_07-en
-   :doc: section_07-summary
-   :doc: section_07-notes
-
+   :sort: order
+   :doc: section_07/index
+   :doc: section_07/summary
+   :doc: section_07/notes
 .. _supp-sec-8:
 
 Section VIII — Miscellaneous Exercises: Neuberg, Steiner, Tarry & de Longchamps (pp. 231–248)
@@ -103,36 +103,7 @@ Section VIII — Miscellaneous Exercises: Neuberg, Steiner, Tarry & de Longchamp
 
 .. collection::
 
-   :doc: section_08-en
-   :doc: section_08-summary
-   :doc: section_08-notes
-
-.. toctree::
-   :maxdepth: 1
-   :hidden:
-   :caption: Supplementary Chapter Sections
-
-   section_01-en
-   section_01-summary
-   section_01-notes
-   section_02-en
-   section_02-summary
-   section_02-notes
-   section_03-en
-   section_03-summary
-   section_03-notes
-   section_04-en
-   section_04-summary
-   section_04-notes
-   section_05-en
-   section_05-summary
-   section_05-notes
-   section_06-en
-   section_06-summary
-   section_06-notes
-   section_07-en
-   section_07-summary
-   section_07-notes
-   section_08-en
-   section_08-summary
-   section_08-notes
+   :sort: order
+   :doc: section_08/index
+   :doc: section_08/summary
+   :doc: section_08/notes
