@@ -5,7 +5,7 @@
 :lifespan: 1820–1891
 :site_url: https://geometor.github.io/casey/
 :github_url: https://github.com/geometor/casey
-:excerpt: * Role: Irish Geometer, Professor of Higher Mathematics at the Catholic University of Ireland, Fellow of the Royal University of Ireland, F.R.S.
+:description: Born May 12, 1820, in Kilbehenny, County Limerick; died January 3, 1891, in Dublin. Casey stands alongside George Salmon, Richard Townsend, and Robert Stawell Ball at the summit of the nineteenth-century Dublin school of pure geometry. Educated first in local Munster schools and largely self-taught in higher mathematics while serving as headmaster of the Kilkenny Central Model Schools, Casey entered Trinity College Dublin as a pensioner in 1858 at the age of thirty-eight—having already communicated original discoveries on the geometry of the triangle and circle to Richard Townsend and George Salmon. Electing Scholarship in 1861 and graduating B.A. in 1862, he subsequently served as Professor of Higher Mathematics and Mathematical Physics at the Catholic University of Ireland (from 1873) and Fellow of the Royal University of Ireland (from 1882), elected Fellow of the Royal Society in 1875.
 
 .. _person-casey:
 
