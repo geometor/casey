@@ -17,25 +17,9 @@ John Casey
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb plate-light
-
-      .. image:: sequel_to_euclid/supplementary_chapter/0205.g1.png
-         :alt: John Casey 1888 Lemoine Circle and Symmedian Point diagram (f. 0205)
-         :target: sequel_to_euclid/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Dublin University Press Series · 1888 / 1892 · 5 Books + Supplementary Chapter
-
-      **A Sequel to the First Six Books of the Elements of Euclid** — The complete fifth edition (1888) and sixth-edition apparatus (1892), transcribed across **276 archival folios** with **39 cropped original plates**, **21 calibrated interactive vector diagrams**, and full commentary tracks.
-
-      .. container:: home-actions
-
-         * :doc:`Open the Sequel to Euclid → <sequel_to_euclid/index>`
-         * :doc:`Supplementary Chapter (Triangle Geometry) → <sequel_to_euclid/supplementary_chapter/index>`
-         * :doc:`Constructive Demos → <demos/index>`
+.. card:: sequel_to_euclid/index
+   :layout: hero
+   :highlights: Supplementary Chapter (Triangle Geometry) <sequel_to_euclid/supplementary_chapter/index>, Constructive Demos <demos/index>
 
 Key Features
 ------------
