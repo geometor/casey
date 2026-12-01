@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Supplementary Chapter, Section VIII Summary — Neuberg's & de Longchamps' Circles
 :layout: book
 :canonical_id: Supplementary Chapter, Section VIII Summary
 :order: 8
-:folio: 0257–0274 (p. 231–248)
+:folio: 0257
+:folios: 0257, 0258, 0259, 0260, 0261, 0262, 0263, 0264, 0265, 0266, 0267, 0268, 0269, 0270, 0271, 0272, 0273, 0274
 
 .. _casey-supp-sec-08-summary:
 
@@ -11,9 +13,6 @@ Supplementary Chapter, Section VIII Summary: Neuberg's & de Longchamps' Circles
 ===============================================================================
 
 .. rubric:: Mathematical Synthesis of Casey's Concluding Miscellaneous Exercises (Exs. 1–158, pp. 231–248)
-
-.. folio:: 0257
-   :page: 231
 
 1. Synthesis of Exercises 1–158
 -------------------------------
@@ -24,9 +23,6 @@ Section VIII crowns the *Sequel to Euclid* with 158 research exercises spanning 
 * **Steiner** :math:`X(99)` **& Tarry** :math:`X(98)` **Antipodal Pair**: Verified in :func:`geometor.casey.brocard.construct_brocard_and_lemoine_circles` on the Heronian :math:`(15, 13, 14)` triangle as :math:`S_t = \left(\frac{17253}{2353}, -\frac{9396}{2353}\right)` and :math:`T_r = \left(\frac{15689}{2353}, \frac{115233}{9412}\right)` with :math:`\frac{1}{2}(S_t + T_r) = O`.
 
 ----
-
-.. folio:: 0273
-   :page: 247
 
 2. de Longchamps Point :math:`X(20)` & Euler-Line Ledger (:mod:`geometor.casey.brocard`)
 ----------------------------------------------------------------------------------------

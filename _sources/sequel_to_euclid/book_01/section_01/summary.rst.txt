@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Book I, Section I Summary — Additional Propositions
 :layout: book
 :canonical_id: Book I, Section I Summary
 :order: 1
-:folio: 0027–0042 (p. 1–16)
+:folio: 0027
+:folios: 0027, 0028, 0029, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043
 
 .. _casey-book-01-sec-01-summary:
 .. _sequel-unit-1-summary:
@@ -12,9 +14,6 @@ Book I, Section I Summary: Additional Propositions
 ==================================================
 
 .. rubric:: Structured Decomposition & Invariant Ledger for Casey's Book I Section I (pp. 1–16)
-
-.. folio:: 0027
-   :page: 1
 
 1. Architectural Overview
 -------------------------

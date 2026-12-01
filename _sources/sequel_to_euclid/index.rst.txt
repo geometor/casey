@@ -11,11 +11,11 @@
 :publisher: Hodges, Figgis, & Co., Dublin · Longmans, Green, & Co., London
 :location: Dublin / London
 :year: 1888
+:tracks: Overview: index | Summary: summary
 :excerpt: John Casey's foundational 1888/1892 treatise extending Euclid's Elements into modern synthetic circle, projective, and triangle geometry.
 :kicker: Dublin University Press Series · 1888 / 1892 · 5 Books + Supplementary Chapter
 :description: The complete fifth edition (1888) and sixth-edition apparatus (1892), transcribed across 276 archival folios.
-:card_image: sequel_to_euclid/supplementary_chapter/0205.g1.png
-:media_style: inverted-plate
+:card_image: sequel_to_euclid/supplementary_chapter/0205.g1.svg
 
 .. _casey-index:
 .. _sequel-to-euclid-index:
@@ -73,6 +73,7 @@ Scholarly Apparatus
    :hidden:
    :caption: Scholarly Apparatus
 
+   summary
    concordance
    people/index
    glossary

@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Book VI, Section VIII Summary — Miscellaneous Exercises
 :layout: book
 :canonical_id: Book VI, Section VIII Summary
 :order: 8
-:folio: 0174–0190 (p. 148–164)
+:folio: 0174
+:folios: 0174, 0175, 0176, 0177, 0178, 0179, 0180, 0181, 0182, 0183, 0184, 0185, 0186, 0187, 0188, 0189, 0190
 
 .. _casey-book-06-sec-08-summary:
 
@@ -11,9 +13,6 @@ Book VI, Section VIII Summary: Miscellaneous Exercises
 ======================================================
 
 .. rubric:: Mathematical Synthesis of Casey's Book VI, Section VIII (pp. 148–164)
-
-.. folio:: 0174
-   :page: 148
 
 1. Mathematical Scope of the Miscellaneous Exercises
 ----------------------------------------------------

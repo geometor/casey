@@ -1,4 +1,5 @@
 :title: Book VI: Additional Propositions & Exercises
+:tracks: Overview: index | Summary: summary
 :layout: book
 :order: 6
 
@@ -105,3 +106,9 @@ VIII. Miscellaneous Exercises (pp. 148–164)
    :doc: section_08/index
    :doc: section_08/summary
    :doc: section_08/notes
+
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+
+   summary

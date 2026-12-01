@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Book I, Section II Summary — Exercises
 :layout: book
 :canonical_id: Book I, Section II Summary
 :order: 2
-:folio: 0043–0046 (p. 17–20)
+:folio: 0043
+:folios: 0043, 0044, 0045, 0046
 
 .. _casey-book-01-sec-02-summary:
 
@@ -11,9 +13,6 @@ Book I, Section II Summary: Exercises
 =====================================
 
 .. rubric:: Structured Decomposition & Invariant Ledger for Casey's Book I Section II Exercises (pp. 17–20)
-
-.. folio:: 0043
-   :page: 17
 
 1. Architectural Overview
 -------------------------

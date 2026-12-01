@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Supplementary Chapter, Section VII Summary — Associated Figures & Tarry's Polygons
 :layout: book
 :canonical_id: Supplementary Chapter, Section VII Summary
 :order: 7
-:folio: 0249–0256 (p. 223–230)
+:folio: 0249
+:folios: 0249, 0250, 0251, 0252, 0253, 0254, 0255, 0256
 
 .. _casey-supp-sec-07-summary:
 
@@ -11,9 +13,6 @@ Supplementary Chapter, Section VII Summary: Associated Figures & Tarry's Polygon
 =================================================================================
 
 .. rubric:: Mathematical Synthesis of Casey's Supplementary Chapter, Section VII (pp. 223–230)
-
-.. folio:: 0249
-   :page: 223
 
 1. Generalized :math:`n`-Figure Similitude Synthesis
 ----------------------------------------------------
@@ -24,9 +23,6 @@ Section VII abstracts Section IV (three similar figures) and Section VI (:term:`
 * **Tarry's Line & Polygon (Def. V, Props. 6–8):** When homologous segments chain end-to-end as :math:`A_1 A_2 \dots A_{n+1}`, equangularity (:math:`\omega = \omega'`) forces closure into a cyclic **harmonic polygon**.
 
 ----
-
-.. folio:: 0255
-   :page: 229
 
 2. Exercises 1–30 Concordance
 -----------------------------

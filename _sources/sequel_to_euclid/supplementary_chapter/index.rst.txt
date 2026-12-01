@@ -1,4 +1,5 @@
 :title: Supplementary Chapter: Recent Elementary Geometry of the Triangle
+:tracks: Overview: index | Summary: summary
 :layout: book
 :order: 7
 
@@ -107,3 +108,9 @@ Section VIII — Miscellaneous Exercises: Neuberg, Steiner, Tarry & de Longchamp
    :doc: section_08/index
    :doc: section_08/summary
    :doc: section_08/notes
+
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+
+   summary

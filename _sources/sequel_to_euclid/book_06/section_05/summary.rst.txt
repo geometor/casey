@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Book VI, Section V Summary — Coaxal Circles
 :layout: book
 :canonical_id: Book VI, Section V Summary
 :order: 5
-:folio: 0139–0152 (p. 113–126)
+:folio: 0139
+:folios: 0139, 0140, 0141, 0142, 0143, 0144, 0145, 0146, 0147, 0148, 0149, 0150, 0151, 0152
 
 .. _casey-book-06-sec-05-summary:
 
@@ -11,9 +13,6 @@ Book VI, Section V Summary: Coaxal Circles
 ==========================================
 
 .. rubric:: Mathematical Synthesis of Casey's Book VI, Section V (pp. 113–126)
-
-.. folio:: 0139
-   :page: 113
 
 1. Synthetic & Projective Foundations of Coaxal Systems
 -------------------------------------------------------

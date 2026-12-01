@@ -1,0 +1,86 @@
+geometor.casey.assemble
+=======================
+
+.. py:module:: geometor.casey.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic folio-to-codex assembler for John Casey's *A Sequel to Euclid* (5th ed., 1888).
+
+   Compiles the 270 visually verified folio transcriptions under
+   ``resources/sequel_to_euclid/folios/`` into the 24 Book Codex sections under
+   ``docsrc/sequel_to_euclid/``:
+
+   - Audits ``resources/sequel_to_euclid/structure_map.json`` against all 276 scans.
+   - Compiles each section's ``index.rst`` directly from its per-folio ``<NNNN>.rst``
+     witnesses via ``assemble_unit_folios(..., emit_inline_folios=False)``—healing cross-page
+     hyphenations and split paragraphs while recording ordered source folios in ``:folios:``
+     frontmatter for the bottom navigation bar (``nav.book-footer-folios``).
+   - Syncs all 42 calibrated 5-layer ``.euclid-graphic`` SVGs from ``folios/`` into book
+     directories and prunes superseded routine geometric diagram PNGs from ``docsrc/`` while
+     preserving 100% of archival crops untouched in ``resources/sequel_to_euclid/folios/``.
+   - Migrates companion ``summary.rst`` and ``notes.rst`` tracks to footer-only ``:folios:``
+     and injects GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables into every
+     section's ``notes.rst``.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.casey.assemble.EDITION_SLUG
+   geometor.casey.assemble.GH_ORG
+   geometor.casey.assemble.GH_REPO
+   geometor.casey.assemble.GH_BRANCH
+   geometor.casey.assemble.SECTION_SPECS
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.casey.assemble.assemble_edition
+   geometor.casey.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'sequel_to_euclid'
+
+
+.. py:data:: GH_ORG
+   :value: 'geometor'
+
+
+.. py:data:: GH_REPO
+   :value: 'casey'
+
+
+.. py:data:: GH_BRANCH
+   :value: 'main'
+
+
+.. py:data:: SECTION_SPECS
+   :type:  list[dict[str, Any]]
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, check: bool = False, notes_only: bool = False) -> dict[str, Any]
+
+   Assemble and verify John Casey's *Sequel to Euclid* Book Codex deterministically.
+
+   :param repo_root: Repository root directory (defaults to package ancestor).
+   :param check: If ``True``, report drift without writing any files.
+   :param notes_only: If ``True``, update/verify only ``notes.rst`` provenance tables.
+
+   :returns: Structured summary dictionary consumed by ``publish assemble``.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entry point for ``python -m geometor.casey.assemble``.
+
+

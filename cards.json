@@ -651,6 +651,21 @@
         ]
       }
     },
+    "log/26.335-auditable-folio-pipeline/index": {
+      "id": "log/26.335-auditable-folio-pipeline/index",
+      "docname": "log/26.335-auditable-folio-pipeline/index",
+      "type": "log",
+      "title": "Complete 276-Folio Auditable Pipeline, Deterministic Assembly & Footer-Only Folios (v0.2.0)",
+      "url": "https://geometor.github.io/casey/log/26.335-auditable-folio-pipeline/",
+      "kicker": "GEOMETOR • casey",
+      "description": "Canonical 276-Folio Archival Layer (resources/sequel_to_euclid/): Mapped all 276 scans in structure_map.json (270 content folios + 6 blank/Google-boilerplate leaves), retired 48 duplicate root scans and 827 legacy watermark/OCR fragments…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Complete 276-Folio Auditable Pipeline, Deterministic Assembly & Footer-Only Folios (v0.2.0)",
+      "facets": {
+        "date": "2026-12-01"
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -674,6 +689,18 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
       "image_alt": "geometor.casey.__main__"
+    },
+    "modules/api/geometor/casey/assemble/index": {
+      "id": "modules/api/geometor/casey/assemble/index",
+      "docname": "modules/api/geometor/casey/assemble/index",
+      "type": "article",
+      "title": "geometor.casey.assemble",
+      "url": "https://geometor.github.io/casey/modules/api/geometor/casey/assemble/",
+      "kicker": "GEOMETOR • casey",
+      "description": "Deterministic folio-to-codex assembler for John Casey’s A Sequel to Euclid (5th ed., 1888).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "geometor.casey.assemble"
     },
     "modules/api/geometor/casey/brocard/index": {
       "id": "modules/api/geometor/casey/brocard/index",
@@ -793,8 +820,8 @@
       "description": "Book I of John Casey’s Sequel to Euclid (5th ed., 1888) provides fundamental additions to Euclidean triangle and quadrilateral geometry, introducing modern synthetic treatments of concurrency, medians, the orthocentre, and centres of mean…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_01/0028.g1_300w_086ab450.webp",
-      "image_alt": "Book I: Additional Propositions & Exercises",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_01/0028.g1.svg",
+      "image_alt": "Casey Book I Prop. 1 — Diagonals of a Parallelogram Bisect Each Other",
       "labels": [
         "casey-book-01",
         "casey-book-01-index",
@@ -812,8 +839,8 @@
       "description": "In the following pages the Propositions of the text of Euclid will be referred to by Roman numerals enclosed in brackets, and those of the work itself by the Arabic. The number of the book will be given only when different from that under…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_01/0028.g1_300w_086ab450.webp",
-      "image_alt": "Book I, Section I: Additional Propositions (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_01/0028.g1.svg",
+      "image_alt": "Casey Book I Prop. 1 — Diagonals of a Parallelogram Bisect Each Other",
       "facets": {
         "languages": [
           "English"
@@ -837,8 +864,8 @@
       "description": "Unlike Euclid’s Elements—which postpones the circumcentre and incentre until Book IV (IV.4, IV.5) and never names the orthocentre or centroid—John Casey proves the concurrency of all four classical cevians directly in Book I (Props.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_01/0028.g1_300w_086ab450.webp",
-      "image_alt": "Book I, Section I Notes — Historical & Cross-Canon Commentary",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_01/0028.g1.svg",
+      "image_alt": "Casey Book I Prop. 1 — Diagonals of a Parallelogram Bisect Each Other",
       "facets": {
         "languages": [
           "English"
@@ -859,8 +886,8 @@
       "description": "Section I extends Euclid’s Book I by deriving the classical triangle concurrencies and barycentric theory using strictly elementary methods (congruence and parallelograms, without appealing to Book III circle theorems or Book VI ratios):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_01/0028.g1_300w_086ab450.webp",
-      "image_alt": "Book I, Section I Summary — Additional Propositions",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_01/0028.g1.svg",
+      "image_alt": "Casey Book I Prop. 1 — Diagonals of a Parallelogram Bisect Each Other",
       "facets": {
         "languages": [
           "English"
@@ -932,6 +959,21 @@
         "casey-book-01-sec-02-summary"
       ]
     },
+    "sequel_to_euclid/book_01/summary": {
+      "id": "sequel_to_euclid/book_01/summary",
+      "docname": "sequel_to_euclid/book_01/summary",
+      "type": "summary",
+      "title": "Book I: Triangles, Concurrency & Centres of Mean Position — Summary",
+      "url": "https://geometor.github.io/casey/sequel_to_euclid/book_01/summary.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Book I extends Euclid’s first book using purely elementary congruence and parallelogram theorems. Casey proves the midpoint-segment properties of triangles and quadrilaterals, area-sum loci, the concurrency of the three altitudes (the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Book I: Triangles, Concurrency & Centres of Mean Position — Summary",
+      "labels": [
+        "casey-book-01-summary"
+      ]
+    },
     "sequel_to_euclid/book_02/index": {
       "id": "sequel_to_euclid/book_02/index",
       "docname": "sequel_to_euclid/book_02/index",
@@ -942,8 +984,8 @@
       "description": "Book II of John Casey’s Sequel to Euclid (5th ed., 1888) extends geometric algebra to quadratic segment identities, median theorems (Apollonius, Stewart), quadrilateral midpoint theorems (Euler), and the general quadratic moment theorem…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_02/0050.g1_300w_604f5725.webp",
-      "image_alt": "Book II: Additional Propositions & Exercises",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_02/0050.g1.svg",
+      "image_alt": "Triangle ABC with base AB divided at D and altitude CE perpendicular to AB (Prop. 9, Stewart's Theorem)",
       "labels": [
         "casey-book-02",
         "casey-book-02-index",
@@ -961,8 +1003,8 @@
       "description": "Prop. 1.—If ABC be an isosceles triangle, whose equal sides are AC, BC; and if CD be a line drawn from C to any point D in the base AB; then AD \\cdot DB = BC^2 - CD^2.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_02/0050.g1_300w_604f5725.webp",
-      "image_alt": "Book II, Section I: Additional Propositions (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_02/0050.g1.svg",
+      "image_alt": "Triangle ABC with base AB divided at D and altitude CE perpendicular to AB (Prop. 9, Stewart's Theorem)",
       "facets": {
         "languages": [
           "English"
@@ -984,8 +1026,8 @@
       "description": "Although commonly attributed to Apollonius of Perga (c. 262–190 BCE), the median theorem is preserved in Book VII, Lemma 122 of Pappus of Alexandria’s Collection (Synagoge), where it serves as a foundation for loci problems. In…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_02/0050.g1_300w_604f5725.webp",
-      "image_alt": "Book II, Section I Notes — Historical & Cross-Canon Commentary",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_02/0050.g1.svg",
+      "image_alt": "Triangle ABC with base AB divided at D and altitude CE perpendicular to AB (Prop. 9, Stewart's Theorem)",
       "facets": {
         "languages": [
           "English"
@@ -1005,8 +1047,8 @@
       "description": "Section I extends Euclid’s geometric algebra (Book II) to metric quadratic relations in triangles, quadrilaterals, and general point configurations:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_02/0050.g1_300w_604f5725.webp",
-      "image_alt": "Book II, Section I Summary — Additional Propositions",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_02/0050.g1.svg",
+      "image_alt": "Triangle ABC with base AB divided at D and altitude CE perpendicular to AB (Prop. 9, Stewart's Theorem)",
       "facets": {
         "languages": [
           "English"
@@ -1077,6 +1119,21 @@
         "casey-book-02-sec-02-summary"
       ]
     },
+    "sequel_to_euclid/book_02/summary": {
+      "id": "sequel_to_euclid/book_02/summary",
+      "docname": "sequel_to_euclid/book_02/summary",
+      "type": "summary",
+      "title": "Book II: Quadratic Identities & Mean-Centre Moments — Summary",
+      "url": "https://geometor.github.io/casey/sequel_to_euclid/book_02/summary.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Book II develops the geometric algebra of squares and rectangles beyond Euclid II.1–14. Casey derives the isosceles base-segment identity, Apollonius’s median theorem, Euler’s quadrilateral diagonal-midpoint theorem, the collinear…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Book II: Quadratic Identities & Mean-Centre Moments — Summary",
+      "labels": [
+        "casey-book-02-summary"
+      ]
+    },
     "sequel_to_euclid/book_03/index": {
       "id": "sequel_to_euclid/book_03/index",
       "docname": "sequel_to_euclid/book_03/index",
@@ -1087,8 +1144,8 @@
       "description": "Book III of John Casey’s Sequel to Euclid (5th ed., 1888) establishes the modern theory of the circle: inverse points, circle power, orthogonal circles, the radical axis, the radical centre, Poncelet’s limiting points, and the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_03/0056.g1_300w_d072f15e.webp",
-      "image_alt": "Book III: Additional Propositions & Exercises",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_03/0056.g1.svg",
+      "image_alt": "Two circles touching internally at P with common tangent PE and a secant cutting them in A, B, C, D (Prop. 4)",
       "labels": [
         "casey-book-03",
         "casey-book-03-index",
@@ -1106,8 +1163,8 @@
       "description": "Prop. 1.—The two tangents drawn to a circle from any external point are equal.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_03/0056.g1_300w_d072f15e.webp",
-      "image_alt": "Book III, Section I: Additional Propositions (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_03/0056.g1.svg",
+      "image_alt": "Two circles touching internally at P with common tangent PE and a secant cutting them in A, B, C, D (Prop. 4)",
       "facets": {
         "languages": [
           "English"
@@ -1132,8 +1189,8 @@
       "description": "The concept of the Radical Axis (axe radical) and Radical Centre (centre radical) was introduced by Louis Gaultier of Tours in his 1813 memoir Les contacts des cercles (Journal de l’École Polytechnique 9, cahier 16, pp. 124–214). Gaultier…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_03/0056.g1_300w_d072f15e.webp",
-      "image_alt": "Book III, Section I Notes — Historical & Cross-Canon Commentary",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_03/0056.g1.svg",
+      "image_alt": "Two circles touching internally at P with common tangent PE and a secant cutting them in A, B, C, D (Prop. 4)",
       "facets": {
         "languages": [
           "English"
@@ -1154,8 +1211,8 @@
       "description": "Section I develops the foundational theory of the circle beyond Euclid (pp. 29–48, Folios 0055–0074):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_03/0056.g1_300w_d072f15e.webp",
-      "image_alt": "Book III, Section I Summary — Additional Propositions",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_03/0056.g1.svg",
+      "image_alt": "Two circles touching internally at P with common tangent PE and a secant cutting them in A, B, C, D (Prop. 4)",
       "facets": {
         "languages": [
           "English"
@@ -1170,13 +1227,13 @@
       "id": "sequel_to_euclid/book_03/section_02/index",
       "docname": "sequel_to_euclid/book_03/section_02/index",
       "type": "section",
-      "title": "Book III — Section II: Exercises",
+      "title": "Book III, Section II: Exercises (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/book_03/section_02/",
       "kicker": "GEOMETOR • casey",
-      "description": "The line joining the centres of two \\odots bisects their common chord perpendicularly.",
+      "description": "The line joining the centres of two \\odot\\text{s} bisects their common chord perpendicularly.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image_alt": "Book III — Section II: Exercises",
+      "image_alt": "Book III, Section II: Exercises (1888 English)",
       "facets": {
         "languages": [
           "English"
@@ -1227,6 +1284,21 @@
         "casey-book-03-sec-02-summary"
       ]
     },
+    "sequel_to_euclid/book_03/summary": {
+      "id": "sequel_to_euclid/book_03/summary",
+      "docname": "sequel_to_euclid/book_03/summary",
+      "type": "summary",
+      "title": "Book III: Circles, Radical Axis, Coaxal Systems & Polars — Summary",
+      "url": "https://geometor.github.io/casey/sequel_to_euclid/book_03/summary.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Book III introduces modern synthetic circle geometry directly atop Euclid’s third book. Casey treats touching circles, common tangents, the Simson (pedal) line, Philo’s minimum chord, centres of instantaneous rotation, inverse points and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Book III: Circles, Radical Axis, Coaxal Systems & Polars — Summary",
+      "labels": [
+        "casey-book-03-summary"
+      ]
+    },
     "sequel_to_euclid/book_04/index": {
       "id": "sequel_to_euclid/book_04/index",
       "docname": "sequel_to_euclid/book_04/index",
@@ -1237,8 +1309,8 @@
       "description": "Book IV of John Casey’s Sequel to Euclid (5th ed., 1888) treats inscribed, circumscribed, and escribed circles of triangles and regular polygons. It establishes fundamental relations between inradii and exradii, Heron’s formula for…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_04/0079.g1_300w_755b30ae.webp",
-      "image_alt": "Book IV: Additional Propositions & Exercises",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_04/0079.g1.svg",
+      "image_alt": "Triangle ABC with inscribed circle centred at O touching sides BC, CA, AB at D, E, F (Prop. 1)",
       "labels": [
         "casey-book-04",
         "casey-book-04-index",
@@ -1250,14 +1322,14 @@
       "id": "sequel_to_euclid/book_04/section_01/index",
       "docname": "sequel_to_euclid/book_04/section_01/index",
       "type": "section",
-      "title": "Book IV, Section I: Additional Propositions (Props. 1–9)",
+      "title": "Book IV, Section I: Additional Propositions (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/book_04/section_01/",
       "kicker": "GEOMETOR • casey",
-      "description": "Prop. 1.—If a circle be inscribed in a triangle, the distances from the angular points of the triangle to the points of contact on the sides are respectively equal to the remainders that are left, when the lengths of the sides are taken…",
+      "description": "If a circle be inscribed in a triangle, the distances from the angular points of the triangle to the points of contact on the sides are respectively equal to the remainders that are left, when the lengths of the sides are taken separately…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_04/0079.g1_300w_755b30ae.webp",
-      "image_alt": "Book IV, Section I: Additional Propositions (Props. 1–9)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_04/0079.g1.svg",
+      "image_alt": "Triangle ABC with inscribed circle centred at O touching sides BC, CA, AB at D, E, F (Prop. 1)",
       "facets": {
         "languages": [
           "English"
@@ -1279,8 +1351,8 @@
       "description": "Although Leonhard Euler (1765) showed that the circumcentre, centroid, and orthocentre are collinear and that the circle through the altitude feet passes through the side midpoints, the explicit concyclicity of the full nine points was…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_04/0079.g1_300w_755b30ae.webp",
-      "image_alt": "Book IV, Section I Notes — Historical & Mathematical Commentary",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_04/0079.g1.svg",
+      "image_alt": "Triangle ABC with inscribed circle centred at O touching sides BC, CA, AB at D, E, F (Prop. 1)",
       "facets": {
         "languages": [
           "English"
@@ -1300,8 +1372,8 @@
       "description": "Section I extends Euclid’s Book IV into the modern geometry of triangles and regular polygons:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_04/0079.g1_300w_755b30ae.webp",
-      "image_alt": "Book IV, Section I Summary — Additional Propositions",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_04/0079.g1.svg",
+      "image_alt": "Triangle ABC with inscribed circle centred at O touching sides BC, CA, AB at D, E, F (Prop. 1)",
       "facets": {
         "languages": [
           "English"
@@ -1315,13 +1387,13 @@
       "id": "sequel_to_euclid/book_04/section_02/index",
       "docname": "sequel_to_euclid/book_04/section_02/index",
       "type": "section",
-      "title": "Book IV, Section II: Exercises (Ex. 1–34)",
+      "title": "Book IV, Section II: Exercises (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/book_04/section_02/",
       "kicker": "GEOMETOR • casey",
       "description": "The square of the side of an equilateral \\triangle inscribed in a \\odot equal three times the square of the radius.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image_alt": "Book IV, Section II: Exercises (Ex. 1–34)",
+      "image_alt": "Book IV, Section II: Exercises (1888 English)",
       "facets": {
         "languages": [
           "English"
@@ -1372,6 +1444,21 @@
         "casey-book-04-sec-02-summary"
       ]
     },
+    "sequel_to_euclid/book_04/summary": {
+      "id": "sequel_to_euclid/book_04/summary",
+      "docname": "sequel_to_euclid/book_04/summary",
+      "type": "summary",
+      "title": "Book IV: Inscribed Figures & the Nine-Points Circle — Summary",
+      "url": "https://geometor.github.io/casey/sequel_to_euclid/book_04/summary.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Book IV connects Euclid’s inscribed and circumscribed circle constructions to modern triangle metrics. Casey establishes the contact-segment lengths of the incircle and excircles in terms of the semiperimeter, Heron’s area formula…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Book IV: Inscribed Figures & the Nine-Points Circle — Summary",
+      "labels": [
+        "casey-book-04-summary"
+      ]
+    },
     "sequel_to_euclid/book_06/index": {
       "id": "sequel_to_euclid/book_06/index",
       "docname": "sequel_to_euclid/book_06/index",
@@ -1382,8 +1469,8 @@
       "description": "Book VI of John Casey’s Sequel to Euclid (5th ed., 1888) is the foundational modern extension of Euclidean proportion and projective geometry in the nineteenth century. Across eight monumental sections, Casey introduces Ceva’s and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0093.g1_300w_06ff460b.webp",
-      "image_alt": "Book VI: Additional Propositions & Exercises",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0093.g1.svg",
+      "image_alt": "Triangle ABC with interior point O and concurrent cevians AO, BO, CO meeting the opposite sides BC, CA, AB in A', B', C' respectively.",
       "labels": [
         "casey-book-06",
         "casey-book-06-index",
@@ -1401,14 +1488,14 @@
       "id": "sequel_to_euclid/book_06/section_01/index",
       "docname": "sequel_to_euclid/book_06/section_01/index",
       "type": "section",
-      "title": "Book VI, Section I: Theory of Concurrent Lines & Transversals (1888 English)",
+      "title": "Book VI, Section I: Additional Propositions (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/book_06/section_01/",
       "kicker": "GEOMETOR • casey",
-      "description": "Prop. 1.—If two triangles have a common base, but different vertices, they are to one another as the segments into which the line joining the vertices is divided by the common base or base produced.",
+      "description": "Additional Propositions.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0093.g1_300w_06ff460b.webp",
-      "image_alt": "Book VI, Section I: Theory of Concurrent Lines & Transversals (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0093.g1.svg",
+      "image_alt": "Triangle ABC with interior point O and concurrent cevians AO, BO, CO meeting the opposite sides BC, CA, AB in A', B', C' respectively.",
       "facets": {
         "languages": [
           "English"
@@ -1431,8 +1518,8 @@
       "description": "The duality between concurrency and collinearity in Section I bridges ancient Alexandrian spherical geometry to modern European synthetic geometry:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0093.g1_300w_06ff460b.webp",
-      "image_alt": "Book VI, Section I Notes — Historical & Cross-Canon Commentary",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0093.g1.svg",
+      "image_alt": "Triangle ABC with interior point O and concurrent cevians AO, BO, CO meeting the opposite sides BC, CA, AB in A', B', C' respectively.",
       "facets": {
         "languages": [
           "English"
@@ -1453,8 +1540,8 @@
       "description": "Section I marks the fundamental transition in Casey’s Sequel from metric Euclidean geometry to projective and transversal invariants:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0093.g1_300w_06ff460b.webp",
-      "image_alt": "Book VI, Section I Summary — Theory of Concurrent Lines & Transversals",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0093.g1.svg",
+      "image_alt": "Triangle ABC with interior point O and concurrent cevians AO, BO, CO meeting the opposite sides BC, CA, AB in A', B', C' respectively.",
       "facets": {
         "languages": [
           "English"
@@ -1469,14 +1556,14 @@
       "id": "sequel_to_euclid/book_06/section_02/index",
       "docname": "sequel_to_euclid/book_06/section_02/index",
       "type": "section",
-      "title": "Book VI, Section II — Centres and Axes of Similitude",
+      "title": "Book VI, Section II: Centres of Similitude (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/book_06/section_02/",
       "kicker": "GEOMETOR • casey",
-      "description": "Def.—If the line joining the centres of two circles be divided internally and externally in the ratio of the radii of the circles, the points of division are called, respectively, the internal and the external centre of similitude of the…",
+      "description": "If the line joining the centres of two circles be divided internally and externally in the ratio of the radii of the circles, the points of division are called, respectively, the internal and the external centre of similitude of the two…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0109.g1_300w_964acfa1.webp",
-      "image_alt": "Book VI, Section II — Centres and Axes of Similitude",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0109.g1.svg",
+      "image_alt": "Two circles with centres O and O', parallel radii OP and O'P' to points of contact of their direct common tangent meeting line of centres OO' produced at the external centre of similitude T.",
       "facets": {
         "languages": [
           "English"
@@ -1498,8 +1585,8 @@
       "description": "Gaspard Monge discovered the theorem of the three collinear centres of similitude in 1798 using a brilliant 3D projection argument:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0109.g1_300w_964acfa1.webp",
-      "image_alt": "Book VI, Section II Notes — Monge, Homothecy & Axes of Similitude",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0109.g1.svg",
+      "image_alt": "Two circles with centres O and O', parallel radii OP and O'P' to points of contact of their direct common tangent meeting line of centres OO' produced at the external centre of similitude T.",
       "facets": {
         "languages": [
           "English"
@@ -1519,8 +1606,8 @@
       "description": "For two coplanar circles C_1(O_1, r_1) and C_2(O_2, r_2):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0109.g1_300w_964acfa1.webp",
-      "image_alt": "Book VI, Section II Summary — Centres and Axes of Similitude",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0109.g1.svg",
+      "image_alt": "Two circles with centres O and O', parallel radii OP and O'P' to points of contact of their direct common tangent meeting line of centres OO' produced at the external centre of similitude T.",
       "facets": {
         "languages": [
           "English"
@@ -1534,14 +1621,14 @@
       "id": "sequel_to_euclid/book_06/section_03/index",
       "docname": "sequel_to_euclid/book_06/section_03/index",
       "type": "section",
-      "title": "Book VI, Section III — Theory of Harmonic Section",
+      "title": "Book VI, Section III: Theory of Harmonic Section (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/book_06/section_03/",
       "kicker": "GEOMETOR • casey",
-      "description": "Def.—If a line AB be divided internally in the point C, and externally in the point D, so that the ratio AC : CB = -\\text{ratio } AD : DB; the points C and D are called harmonic conjugates to the points A, B.",
+      "description": "If a line AB be divided internally in the point C, and externally in the point D, so that the ratio AC : CB = - ratio AD : DB; the points C and D are called harmonic conjugates to the points A, B.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0117.g1_300w_b40e9402.webp",
-      "image_alt": "Book VI, Section III — Theory of Harmonic Section",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0117.g1.svg",
+      "image_alt": "Complete quadrilateral ABCD with opposite sides AD and BC meeting at F, sides AB and DC meeting at E, diagonals AC and BD meeting at O, and line OH parallel to AD meeting BC at G and third diagonal FE at H.",
       "facets": {
         "languages": [
           "English"
@@ -1563,8 +1650,8 @@
       "description": "The harmonic properties of collinear segments, pencils, and the complete quadrilateral descend directly from Pappus of Alexandria’s Synagoge Book VII (c. 340 CE, modeled symbolically in geometor/pappus):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0117.g1_300w_b40e9402.webp",
-      "image_alt": "Book VI, Section III Notes — Pappus, Chasles & Harmonic Section",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0117.g1.svg",
+      "image_alt": "Complete quadrilateral ABCD with opposite sides AD and BC meeting at F, sides AB and DC meeting at E, diagonals AC and BD meeting at O, and line OH parallel to AD meeting BC at G and third diagonal FE at H.",
       "facets": {
         "languages": [
           "English"
@@ -1584,8 +1671,8 @@
       "description": "Harmonic Conjugates: Four collinear points A, B, C, D satisfy (A, B; C, D) = -1 when:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0117.g1_300w_b40e9402.webp",
-      "image_alt": "Book VI, Section III Summary — Harmonic Section & Complete Quadrilateral",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0117.g1.svg",
+      "image_alt": "Complete quadrilateral ABCD with opposite sides AD and BC meeting at F, sides AB and DC meeting at E, diagonals AC and BD meeting at O, and line OH parallel to AD meeting BC at G and third diagonal FE at H.",
       "facets": {
         "languages": [
           "English"
@@ -1602,11 +1689,11 @@
       "title": "Book VI, Section IV: Theory of Inversion (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/book_06/section_04/",
       "kicker": "GEOMETOR • casey",
-      "description": "DEF. I.—If on any radius vector, through the origin O, two points P, P' be taken, such that the rectangle OP \\cdot OP' is equal to a constant quantity k^2, the points P, P' are called inverse points with respect to the circle whose centre…",
+      "description": "If X be a circle, O its centre, P and Q two points on any radius, such that the rectangle OP \\cdot OQ = square of the radius, then P and Q are called inverse points with respect to the circle.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0121.g1_300w_e0cc73ed.webp",
-      "image_alt": "Book VI, Section IV: Theory of Inversion (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0121.g1.svg",
+      "image_alt": "Circle Y with centre C and external centre of inversion O; secant OQPR meeting circle Y at P and R, and segment QD parallel to RC meeting OC at D.",
       "facets": {
         "languages": [
           "English"
@@ -1630,8 +1717,8 @@
       "description": "Section IV preserves John Casey’s own most celebrated contributions to pure mathematics, integrated directly into his text:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0121.g1_300w_e0cc73ed.webp",
-      "image_alt": "Book VI, Section IV Notes — Casey (1861, 1866) & Hart (1861)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0121.g1.svg",
+      "image_alt": "Circle Y with centre C and external centre of inversion O; secant OQPR meeting circle Y at P and R, and segment QD parallel to RC meeting OC at D.",
       "facets": {
         "languages": [
           "English"
@@ -1652,8 +1739,8 @@
       "description": "Section IV contains the mathematical climax of Casey’s treatise:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0121.g1_300w_e0cc73ed.webp",
-      "image_alt": "Book VI, Section IV Summary — Theory of Inversion",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0121.g1.svg",
+      "image_alt": "Circle Y with centre C and external centre of inversion O; secant OQPR meeting circle Y at P and R, and segment QD parallel to RC meeting OC at D.",
       "facets": {
         "languages": [
           "English"
@@ -1671,11 +1758,11 @@
       "title": "Book VI, Section V: Coaxal Circles (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/book_06/section_05/",
       "kicker": "GEOMETOR • casey",
-      "description": "In Book III., Section I., Prop. 24, we have proved the following theorem:—",
+      "description": "In Book III., Section I., Prop. 24, we have proved the following theorem:— “If from any point P tangents be drawn to two circles, the difference of their squares is equal twice the rectangle contained by the perpendicular let fall from P…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0140.g1_300w_3e3a4653.webp",
-      "image_alt": "Book VI, Section V: Coaxal Circles (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0140.g1.svg",
+      "image_alt": "Construction of a coaxal circle Z from two non-intersecting circles X and Y using their radical axis AB, orthogonal circle CDE centred at O, and tangent ER meeting PQ at R",
       "facets": {
         "languages": [
           "English"
@@ -1697,8 +1784,8 @@
       "description": "Section V brings together several remarkable chapters in nineteenth-century geometry:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0140.g1_300w_3e3a4653.webp",
-      "image_alt": "Book VI, Section V Notes — Poncelet, Hart & Apollonius",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0140.g1.svg",
+      "image_alt": "Construction of a coaxal circle Z from two non-intersecting circles X and Y using their radical axis AB, orthogonal circle CDE centred at O, and tangent ER meeting PQ at R",
       "facets": {
         "languages": [
           "English"
@@ -1718,8 +1805,8 @@
       "description": "Section V investigates systems of circles having a common radical axis and their profound connections to inversion, projectivity, and closure theorems:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0140.g1_300w_3e3a4653.webp",
-      "image_alt": "Book VI, Section V Summary — Coaxal Circles",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0140.g1.svg",
+      "image_alt": "Construction of a coaxal circle Z from two non-intersecting circles X and Y using their radical axis AB, orthogonal circle CDE centred at O, and tangent ER meeting PQ at R",
       "facets": {
         "languages": [
           "English"
@@ -1733,14 +1820,14 @@
       "id": "sequel_to_euclid/book_06/section_06/index",
       "docname": "sequel_to_euclid/book_06/section_06/index",
       "type": "section",
-      "title": "Book VI, Section VI — Theory of Anharmonic Section",
+      "title": "Book VI, Section VI: Theory of Anharmonic Section (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/book_06/section_06/",
       "kicker": "GEOMETOR • casey",
-      "description": "Def.—A system of four collinear points A, B, C, D make, as is known, six segments; these may be arranged in three pairs, each containing the four letters—thus,",
+      "description": "A system of four collinear points A, B, C, D make, as is known, six segments; these may be arranged in three pairs, each containing the four letters—thus,",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0156.g1_300w_a194b2aa.webp",
-      "image_alt": "Book VI, Section VI — Theory of Anharmonic Section",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0156.g1.svg",
+      "image_alt": "Inscribed hexagon ABCDEFA in a circle with opposite-side intersections L, N, M collinear along secant PQ and auxiliary segment EN",
       "facets": {
         "languages": [
           "English"
@@ -1762,8 +1849,8 @@
       "description": "Section VI encapsulates the grand seventeenth-century dawn and nineteenth-century resurgence of projective geometry:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0156.g1_300w_a194b2aa.webp",
-      "image_alt": "Book VI, Section VI Notes — Desargues, Pascal & Chasles",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0156.g1.svg",
+      "image_alt": "Inscribed hexagon ABCDEFA in a circle with opposite-side intersections L, N, M collinear along secant PQ and auxiliary segment EN",
       "facets": {
         "languages": [
           "English"
@@ -1783,8 +1870,8 @@
       "description": "Section VI develops the projective foundations of modern synthetic geometry:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0156.g1_300w_a194b2aa.webp",
-      "image_alt": "Book VI, Section VI Summary — Anharmonic Section & Projective Geometry",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0156.g1.svg",
+      "image_alt": "Inscribed hexagon ABCDEFA in a circle with opposite-side intersections L, N, M collinear along secant PQ and auxiliary segment EN",
       "facets": {
         "languages": [
           "English"
@@ -1801,11 +1888,11 @@
       "title": "Book VI, Section VII: Theory of Poles and Polars, and Reciprocation (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/book_06/section_07/",
       "kicker": "GEOMETOR • casey",
-      "description": "Prop. 1.—If four points be collinear, their anharmonic ratio is equal to the anharmonic ratio of their four polars.",
+      "description": "If four points be collinear, their anharmonic ratio is equal to the anharmonic ratio of their four polars.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0167.g1_300w_0954e8a1.webp",
-      "image_alt": "Book VI, Section VII: Theory of Poles and Polars, and Reciprocation (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0167.g1.svg",
+      "image_alt": "Two self-conjugate triangles ABC and A'B'C' with respect to a circle, with A'C' and B'C' meeting AB produced at D and E",
       "facets": {
         "languages": [
           "English"
@@ -1827,8 +1914,8 @@
       "description": "Philippe de La Hire (1685): First systematic treatment of harmonic poles and polars for conic sections in Sectiones Conicae.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0167.g1_300w_0954e8a1.webp",
-      "image_alt": "Book VI, Section VII Notes — Poles, Polars & Reciprocation",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0167.g1.svg",
+      "image_alt": "Two self-conjugate triangles ABC and A'B'C' with respect to a circle, with A'C' and B'C' meeting AB produced at D and E",
       "facets": {
         "languages": [
           "English"
@@ -1849,8 +1936,8 @@
       "description": "Section VII establishes the projective duality of poles and polars with respect to a circle:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0167.g1_300w_0954e8a1.webp",
-      "image_alt": "Book VI, Section VII Summary — Poles, Polars & Reciprocation",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0167.g1.svg",
+      "image_alt": "Two self-conjugate triangles ABC and A'B'C' with respect to a circle, with A'C' and B'C' meeting AB produced at D and E",
       "facets": {
         "languages": [
           "English"
@@ -1868,11 +1955,11 @@
       "title": "Book VI, Section VIII: Miscellaneous Exercises (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/book_06/section_08/",
       "kicker": "GEOMETOR • casey",
-      "description": "The lines from the angles of a \\triangle to the points of contact of any \\odot touching the three sides are concurrent.",
+      "description": "1. The lines from the angles of a \\triangle to the points of contact of any \\odot touching the three sides are concurrent.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0178.g1_300w_565b35b4.webp",
-      "image_alt": "Book VI, Section VIII: Miscellaneous Exercises (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0178.g1.svg",
+      "image_alt": "Miquel's Pentagram Theorem (Ex. 42): pentagon ABCDE with sides produced forming five external triangles with outer vertices A', B', C', D', E', whose five circumcircles intersect pairwise in five concyclic points A'', B'', C'', D'', E'', with auxiliary intersection G of D''D and E'B'' produced",
       "facets": {
         "languages": [
           "English"
@@ -1893,8 +1980,8 @@
       "description": "Jakob Steiner (1826): Jakob Steiner published his famous porism on closed chains of tangent circles between two non-concentric boundary circles in Crelle’s Journal (1826). The metric criterion linking radii R, r, distance \\delta, and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0178.g1_300w_565b35b4.webp",
-      "image_alt": "Book VI, Section VIII Notes — Miscellaneous Exercises",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0178.g1.svg",
+      "image_alt": "Miquel's Pentagram Theorem (Ex. 42): pentagon ABCDE with sides produced forming five external triangles with outer vertices A', B', C', D', E', whose five circumcircles intersect pairwise in five concyclic points A'', B'', C'', D'', E'', with auxiliary intersection G of D''D and E'B'' produced",
       "facets": {
         "languages": [
           "English"
@@ -1914,8 +2001,8 @@
       "description": "Section VIII brings together 142 advanced problems and theorems serving as a master capstone to Book VI, integrating Euclidean geometry with modern nineteenth-century developments:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0178.g1_300w_565b35b4.webp",
-      "image_alt": "Book VI, Section VIII Summary — Miscellaneous Exercises",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/book_06/0178.g1.svg",
+      "image_alt": "Miquel's Pentagram Theorem (Ex. 42): pentagon ABCDE with sides produced forming five external triangles with outer vertices A', B', C', D', E', whose five circumcircles intersect pairwise in five concyclic points A'', B'', C'', D'', E'', with auxiliary intersection G of D''D and E'B'' produced",
       "facets": {
         "languages": [
           "English"
@@ -1923,6 +2010,21 @@
       },
       "labels": [
         "casey-book-06-sec-08-summary"
+      ]
+    },
+    "sequel_to_euclid/book_06/summary": {
+      "id": "sequel_to_euclid/book_06/summary",
+      "docname": "sequel_to_euclid/book_06/summary",
+      "type": "summary",
+      "title": "Book VI: Proportion, Inversion, Projective Geometry & Polars — Summary",
+      "url": "https://geometor.github.io/casey/sequel_to_euclid/book_06/summary.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Book VI forms the mathematical core of Casey’s Sequel, transforming Euclidean similarity into modern projective and inversive geometry across eight sections: transversals and perspectivity (Ceva, Menelaus, Desargues, Euler’s OI^2 = R^2…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Book VI: Proportion, Inversion, Projective Geometry & Polars — Summary",
+      "labels": [
+        "casey-book-06-summary"
       ]
     },
     "sequel_to_euclid/concordance": {
@@ -1997,9 +2099,8 @@
       "description": "The complete fifth edition (1888) and sixth-edition apparatus (1892), transcribed across 276 archival folios.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0205.g1.png",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0205.g1.svg",
       "image_alt": "A Sequel to the First Six Books of the Elements of Euclid",
-      "media_style": "inverted-plate",
       "facets": {
         "author": "John Casey, LL.D., F.R.S.",
         "year": "1888",
@@ -2749,6 +2850,21 @@
         "person-tucker"
       ]
     },
+    "sequel_to_euclid/summary": {
+      "id": "sequel_to_euclid/summary",
+      "docname": "sequel_to_euclid/summary",
+      "type": "summary",
+      "title": "A Sequel to the First Six Books of the Elements of Euclid — Summary",
+      "url": "https://geometor.github.io/casey/sequel_to_euclid/summary.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "John Casey’s A Sequel to the First Six Books of the Elements of Euclid (Dublin University Press Series; 5th ed. 1888, 6th ed. ed. Patrick A. E. Dowling 1892) bridges classical Euclidean plane geometry with nineteenth-century projective…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "A Sequel to the First Six Books of the Elements of Euclid — Summary",
+      "labels": [
+        "sequel-to-euclid-summary"
+      ]
+    },
     "sequel_to_euclid/supplementary_chapter/index": {
       "id": "sequel_to_euclid/supplementary_chapter/index",
       "docname": "sequel_to_euclid/supplementary_chapter/index",
@@ -2759,8 +2875,8 @@
       "description": "The Supplementary Chapter on the Recent Elementary Geometry of the Triangle was added by John Casey in the fourth edition (1886) of his Sequel and substantially expanded in the fifth (1888) and sixth (1892) editions. It marks the first…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0191.g1_300w_a8ea6a58.webp",
-      "image_alt": "Supplementary Chapter: Recent Elementary Geometry of the Triangle",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0191.g1.svg",
+      "image_alt": "Angle BAC with isogonal conjugate lines AX, AY, perpendiculars XM, YN to AB and XP, YQ to AC, and segments MP, NQ.",
       "labels": [
         "casey-supplementary-chapter",
         "casey-supplementary-chapter-index",
@@ -2778,14 +2894,14 @@
       "id": "sequel_to_euclid/supplementary_chapter/section_01/index",
       "docname": "sequel_to_euclid/supplementary_chapter/section_01/index",
       "type": "section",
-      "title": "Supplementary Chapter, Section I: Isogonal & Isotomic Conjugates, Antiparallels & Symmedians (1888 English)",
+      "title": "Supplementary Chapter, Section I: Isogonal & Isotomic Points, Antiparallels & Symmedians (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/section_01/",
       "kicker": "GEOMETOR • casey",
-      "description": "THEORY OF ISOGONAL AND ISOTOMIC POINTS, AND OF ANTIPARALLEL AND SYMMEDIAN LINES.",
+      "description": "RECENT ELEMENTARY GEOMETRY.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0191.g1_300w_a8ea6a58.webp",
-      "image_alt": "Supplementary Chapter, Section I: Isogonal & Isotomic Conjugates, Antiparallels & Symmedians (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0191.g1.svg",
+      "image_alt": "Angle BAC with isogonal conjugate lines AX, AY, perpendiculars XM, YN to AB and XP, YQ to AC, and segments MP, NQ.",
       "facets": {
         "languages": [
           "English"
@@ -2809,8 +2925,8 @@
       "description": "Section I opens Casey’s systematic codification of triangle conjugation. While Steiner and Catalan noted special cases of pedal concurrency earlier in the nineteenth century, the general synthetic theory of isogonal conjugates and their…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0191.g1_300w_a8ea6a58.webp",
-      "image_alt": "Supplementary Chapter, Section I Notes — Grebe, Lemoine & d’Ocagne",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0191.g1.svg",
+      "image_alt": "Angle BAC with isogonal conjugate lines AX, AY, perpendiculars XM, YN to AB and XP, YQ to AC, and segments MP, NQ.",
       "facets": {
         "languages": [
           "English"
@@ -2831,8 +2947,8 @@
       "description": "Section I opens Casey’s Supplementary Chapter on the Recent Elementary Geometry of the Triangle with the projective-metric foundations of conjugates, antiparallels, and symmedians:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0191.g1_300w_a8ea6a58.webp",
-      "image_alt": "Supplementary Chapter, Section I Summary — Isogonal Conjugates & Symmedians",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0191.g1.svg",
+      "image_alt": "Angle BAC with isogonal conjugate lines AX, AY, perpendiculars XM, YN to AB and XP, YQ to AC, and segments MP, NQ.",
       "facets": {
         "languages": [
           "English"
@@ -2847,14 +2963,14 @@
       "id": "sequel_to_euclid/supplementary_chapter/section_02/index",
       "docname": "sequel_to_euclid/supplementary_chapter/section_02/index",
       "type": "section",
-      "title": "Supplementary Chapter, Section II: Two Figures Directly Similar & Brocard Points (1888 English)",
+      "title": "Supplementary Chapter, Section II: Two Figures Directly Similar (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/section_02/",
       "kicker": "GEOMETOR • casey",
-      "description": "THEORY OF TWO FIGURES DIRECTLY SIMILAR.",
+      "description": "Two Figures Directly Similar.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0203.g1_300w_fbd22656.webp",
-      "image_alt": "Supplementary Chapter, Section II: Two Figures Directly Similar & Brocard Points (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0203.g1.svg",
+      "image_alt": "Triangle ABC with inscribed equiangular triangles DFE and D'E'F' and three circles BDF, AFE, CED concurrent at the Brocard point Omega.",
       "facets": {
         "languages": [
           "English"
@@ -2878,8 +2994,8 @@
       "description": "Although August Leopold Crelle (1816) and Carl Gustav Jacob Jacobi (1825) briefly encountered the equi-angle points \\Omega, \\Omega', the systematic revival began with Henri Brocard in the Nouvelle Correspondance Mathématique (1876–1879)…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0203.g1_300w_fbd22656.webp",
-      "image_alt": "Supplementary Chapter, Section II Notes — Crelle, Jacobi, Brocard & ETC",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0203.g1.svg",
+      "image_alt": "Triangle ABC with inscribed equiangular triangles DFE and D'E'F' and three circles BDF, AFE, CED concurrent at the Brocard point Omega.",
       "facets": {
         "languages": [
           "English"
@@ -2900,8 +3016,8 @@
       "description": "Section II establishes the synthetic theory of two directly similar plane figures and derives the Brocard Points (\\Omega, \\Omega') as canonical double points:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0203.g1_300w_fbd22656.webp",
-      "image_alt": "Supplementary Chapter, Section II Summary — Spiral Similarity & Brocard Points",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0203.g1.svg",
+      "image_alt": "Triangle ABC with inscribed equiangular triangles DFE and D'E'F' and three circles BDF, AFE, CED concurrent at the Brocard point Omega.",
       "facets": {
         "languages": [
           "English"
@@ -2916,14 +3032,14 @@
       "id": "sequel_to_euclid/supplementary_chapter/section_03/index",
       "docname": "sequel_to_euclid/supplementary_chapter/section_03/index",
       "type": "section",
-      "title": "Supplementary Chapter, Section III: Lemoine, Cosine, Tucker & Taylor Circles (1888 English)",
+      "title": "Supplementary Chapter, Section III: Lemoine’s, Tucker’s, and Taylor’s Circles (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/section_03/",
       "kicker": "GEOMETOR • casey",
-      "description": "SYSTEM OF THREE SIMILAR FIGURES — LEMOINE’S, COSINE, TUCKER’S & TAYLOR’S CIRCLES.",
+      "description": "Lemoine’s, Tucker’s, and Taylor’s Circles.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0205.g1_300w_ef09f957.webp",
-      "image_alt": "Supplementary Chapter, Section III: Lemoine, Cosine, Tucker & Taylor Circles (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0205.g1.svg",
+      "image_alt": "Triangle ABC inscribed in its circumcircle (centre O) with symmedian point K, parallels DE', EF', FD' through K, and the First Lemoine circle passing through D, D', E, E', F, F'.",
       "facets": {
         "languages": [
           "English"
@@ -2947,8 +3063,8 @@
       "description": "Émile Lemoine discovered both the First Lemoine Circle and the Cosine Circle in his 1873 Lyon Congress address (Note sur un point remarquable). Ten years later, Robert Tucker independently rediscovered the First Circle in QJM 19 (1883)…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0205.g1_300w_ef09f957.webp",
-      "image_alt": "Supplementary Chapter, Section III Notes — Lemoine, Tucker & Taylor",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0205.g1.svg",
+      "image_alt": "Triangle ABC inscribed in its circumcircle (centre O) with symmedian point K, parallels DE', EF', FD' through K, and the First Lemoine circle passing through D, D', E, E', F, F'.",
       "facets": {
         "languages": [
           "English"
@@ -2968,8 +3084,8 @@
       "description": "Section III unifies the classical six-point triangle circles as specializations of Tucker’s family, generated by intersecting \\triangle ABC with a homothetic triangle \\triangle A'B'C' centered at the Symmedian Point K = X(6):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0205.g1_300w_ef09f957.webp",
-      "image_alt": "Supplementary Chapter, Section III Summary — Lemoine, Cosine, Tucker & Taylor Circles",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0205.g1.svg",
+      "image_alt": "Triangle ABC inscribed in its circumcircle (centre O) with symmedian point K, parallels DE', EF', FD' through K, and the First Lemoine circle passing through D, D', E, E', F, F'.",
       "facets": {
         "languages": [
           "English"
@@ -2986,11 +3102,11 @@
       "title": "Supplementary Chapter, Section IV: General Theory of a System of Three Similar Figures (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/section_04/",
       "kicker": "GEOMETOR • casey",
-      "description": "GENERAL THEORY OF A SYSTEM OF THREE SIMILAR FIGURES.",
+      "description": "General Theory of a System of Three Similar Figures.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0216.g1_300w_7ccc858a.webp",
-      "image_alt": "Supplementary Chapter, Section IV: General Theory of a System of Three Similar Figures (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0216.g1.svg",
+      "image_alt": "Circle of similitude through S1, S2, S3, K, P1, P2, P3, N with homologous lines d1, d2, d3 forming triangle D1D2D3 and associated points B1, B2, B3, C1, C2, C3, S1', S2', S3', E.",
       "facets": {
         "languages": [
           "English"
@@ -3011,8 +3127,8 @@
       "description": "In the 1880s, Joseph Neuberg (Liège, Mémoire sur le tétraèdre and Mathesis) and William S. M’Cay (Trinity College Dublin, Transactions of the Royal Irish Academy) elevated Brocard geometry from ad-hoc triangle identities into a general…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0216.g1_300w_7ccc858a.webp",
-      "image_alt": "Supplementary Chapter, Section IV Notes — Neuberg, Casey & Three Similar Figures",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0216.g1.svg",
+      "image_alt": "Circle of similitude through S1, S2, S3, K, P1, P2, P3, N with homologous lines d1, d2, d3 forming triangle D1D2D3 and associated points B1, B2, B3, C1, C2, C3, S1', S2', S3', E.",
       "facets": {
         "languages": [
           "English"
@@ -3032,8 +3148,8 @@
       "description": "Section IV develops Casey and Neuberg’s abstract theory of three directly similar plane figures F_1, F_2, F_3:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0216.g1_300w_7ccc858a.webp",
-      "image_alt": "Supplementary Chapter, Section IV Summary — General Theory of Three Similar Figures",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0216.g1.svg",
+      "image_alt": "Circle of similitude through S1, S2, S3, K, P1, P2, P3, N with homologous lines d1, d2, d3 forming triangle D1D2D3 and associated points B1, B2, B3, C1, C2, C3, S1', S2', S3', E.",
       "facets": {
         "languages": [
           "English"
@@ -3047,14 +3163,14 @@
       "id": "sequel_to_euclid/supplementary_chapter/section_05/index",
       "docname": "sequel_to_euclid/supplementary_chapter/section_05/index",
       "type": "section",
-      "title": "Supplementary Chapter, Section V: Brocard’s Circle, First Triangle & Feuerbach’s Theorem (1888 English)",
+      "title": "Supplementary Chapter, Section V: Special Applications (Brocard & Nine-Points Circles) (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/section_05/",
       "kicker": "GEOMETOR • casey",
-      "description": "APPLICATIONS — BROCARD’S CIRCLE, BROCARD’S FIRST TRIANGLE & FEUERBACH’S THEOREM.",
+      "description": "Special Application of the Theory of Figures directly Similar.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0221.g1_300w_07f37391.webp",
-      "image_alt": "Supplementary Chapter, Section V: Brocard’s Circle, First Triangle & Feuerbach’s Theorem (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0220.g1.svg",
+      "image_alt": "Brocard circle on diameter OK with Brocard points Omega and Omega', Brocard's First Triangle A'B'C', Steiner point X(99), and Tarry point X(98).",
       "facets": {
         "languages": [
           "English"
@@ -3077,8 +3193,8 @@
       "description": "On f. 0221 (p. 195), Casey explicitly credits Captain H. Brocard (Chef de Bataillon), noting his papers in Nouvelle Correspondance Mathématique, tomes III–VI (1876–1879), and his addresses before the Association Française pour…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0221.g1_300w_07f37391.webp",
-      "image_alt": "Supplementary Chapter, Section V Notes — Brocard, Neuberg, M’Cay & Feuerbach",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0220.g1.svg",
+      "image_alt": "Brocard circle on diameter OK with Brocard points Omega and Omega', Brocard's First Triangle A'B'C', Steiner point X(99), and Tarry point X(98).",
       "facets": {
         "languages": [
           "English"
@@ -3098,8 +3214,8 @@
       "description": "Section V applies the abstract machinery of Section IV to prove the two crowning circle-concurrency theorems of modern triangle geometry:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0221.g1_300w_07f37391.webp",
-      "image_alt": "Supplementary Chapter, Section V Summary — Brocard’s Circle & Feuerbach’s Theorem",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0220.g1.svg",
+      "image_alt": "Brocard circle on diameter OK with Brocard points Omega and Omega', Brocard's First Triangle A'B'C', Steiner point X(99), and Tarry point X(98).",
       "facets": {
         "languages": [
           "English"
@@ -3116,11 +3232,11 @@
       "title": "Supplementary Chapter, Section VI: Theory of Harmonic Polygons (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/section_06/",
       "kicker": "GEOMETOR • casey",
-      "description": "THEORY OF HARMONIC POLYGONS.",
+      "description": "Theory of Harmonic Polygons.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0236.g1_300w_3e3d9982.webp",
-      "image_alt": "Supplementary Chapter, Section VI: Theory of Harmonic Polygons (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0236.g1.svg",
+      "image_alt": "Harmonic polygon inscribed in a circle with symmedian chord A_0 A_0', pole alpha, symmedian point K, and transversal R_n K alpha cutting the sides at R_1, R_2, ..., R_{n-1}, R_n",
       "facets": {
         "languages": [
           "English"
@@ -3141,8 +3257,8 @@
       "description": "After Joseph Neuberg introduced harmonic quadrilaterals (AB\\cdot CD = BC\\cdot DA) in Mathesis 5 (1885), John Casey immediately generalized the entire Lemoine–Brocard–Tucker apparatus to arbitrary cyclic Harmonic n-gons in his landmark…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0236.g1_300w_3e3d9982.webp",
-      "image_alt": "Supplementary Chapter, Section VI Notes — Neuberg (1885) & Casey (1886)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0236.g1.svg",
+      "image_alt": "Harmonic polygon inscribed in a circle with symmedian chord A_0 A_0', pole alpha, symmedian point K, and transversal R_n K alpha cutting the sides at R_1, R_2, ..., R_{n-1}, R_n",
       "facets": {
         "languages": [
           "English"
@@ -3162,8 +3278,8 @@
       "description": "Section VI records John Casey’s original 1886 generalization of Lemoine–Brocard geometry from n = 3 triangles to arbitrary cyclic n-gons:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0236.g1_300w_3e3d9982.webp",
-      "image_alt": "Supplementary Chapter, Section VI Summary — Theory of Harmonic Polygons",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0236.g1.svg",
+      "image_alt": "Harmonic polygon inscribed in a circle with symmedian chord A_0 A_0', pole alpha, symmedian point K, and transversal R_n K alpha cutting the sides at R_1, R_2, ..., R_{n-1}, R_n",
       "facets": {
         "languages": [
           "English"
@@ -3180,11 +3296,11 @@
       "title": "Supplementary Chapter, Section VII: General Theory of Associated Figures (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/section_07/",
       "kicker": "GEOMETOR • casey",
-      "description": "Note on Historical Priority (f. 0249, p. 223).",
+      "description": "If any point X in the circumference of a circle Z be joined to n fixed points I_1, I_2, \\ldots I_n, on the same circumference, and portions I_1A_1, I_2A_2 \\ldots I_nA_n be taken on the joining lines in given ratios d_1, d_2 \\ldots d_n…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0249.g1_300w_c3f854bb.webp",
-      "image_alt": "Supplementary Chapter, Section VII: General Theory of Associated Figures (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0249.g1.svg",
+      "image_alt": "Circle Z with point X on the circumference joined to fixed points I_p and I_q on the circle, extended to A_p and A_q with segment A_p A_q forming the basis of an associated system.",
       "facets": {
         "languages": [
           "English"
@@ -3205,8 +3321,8 @@
       "description": "On f. 0249 (p. 223), Casey prints a 1886 remark by Prof. W. S. M’Cay (Trinity College Dublin, appended to Tucker’s paper) anticipating harmonic-polygon extensions, and credits MM. Joseph Neuberg and Gaston Tarry (AFAS Nancy, 1886) for…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0249.g1_300w_c3f854bb.webp",
-      "image_alt": "Supplementary Chapter, Section VII Notes — Neuberg, Tarry, Simmons & M’Cay",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0249.g1.svg",
+      "image_alt": "Circle Z with point X on the circumference joined to fixed points I_p and I_q on the circle, extended to A_p and A_q with segment A_p A_q forming the basis of an associated system.",
       "facets": {
         "languages": [
           "English"
@@ -3226,8 +3342,8 @@
       "description": "Section VII abstracts Section IV (three similar figures) and Section VI (harmonic polygons) to an arbitrary n-tuple of directly similar plane figures pivoted on n invariable points I_1, \\dots, I_n concyclic on the common Circle of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0249.g1_300w_c3f854bb.webp",
-      "image_alt": "Supplementary Chapter, Section VII Summary — Associated Figures & Tarry’s Polygons",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0249.g1.svg",
+      "image_alt": "Circle Z with point X on the circumference joined to fixed points I_p and I_q on the circle, extended to A_p and A_q with segment A_p A_q forming the basis of an associated system.",
       "facets": {
         "languages": [
           "English"
@@ -3241,14 +3357,14 @@
       "id": "sequel_to_euclid/supplementary_chapter/section_08/index",
       "docname": "sequel_to_euclid/supplementary_chapter/section_08/index",
       "type": "section",
-      "title": "Supplementary Chapter, Section VIII: Miscellaneous Exercises (1888 English)",
+      "title": "Supplementary Chapter, Section VIII: Miscellaneous Exercises & Longchamps Circle (1888 English)",
       "url": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/section_08/",
       "kicker": "GEOMETOR • casey",
-      "description": "Miscellaneous Exercises (Exs. 1–158, ff. 0257–0274, pp. 231–248).",
+      "description": "1. If from the symmedian point of any triangle perpendiculars be drawn to its sides, the lines joining their feet are at right angles to the medians.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0257.g1_300w_f885b601.webp",
-      "image_alt": "Supplementary Chapter, Section VIII: Miscellaneous Exercises (1888 English)",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0257.g1.svg",
+      "image_alt": "Triangle ABC with base BC, midpoint I, altitude AL, symmedian point K on line FE parallel to BC cutting AL at M, parallel QR through N on AL, and Neuberg circle centred at O on the perpendicular bisector OI passing through A (Ex. 5)",
       "facets": {
         "languages": [
           "English"
@@ -3271,8 +3387,8 @@
       "description": "Across the 158 exercises of Section VIII, Casey draws extensively from Joseph Neuberg (on Neuberg circles and co-symmedian triangles), Prof. W. S. M’Cay (co-symmedian perspective lines, Ex. 13), Émile Lemoine, and Gaston Tarry, bridging…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0257.g1_300w_f885b601.webp",
-      "image_alt": "Supplementary Chapter, Section VIII Notes — Neuberg, M’Cay & de Longchamps",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0257.g1.svg",
+      "image_alt": "Triangle ABC with base BC, midpoint I, altitude AL, symmedian point K on line FE parallel to BC cutting AL at M, parallel QR through N on AL, and Neuberg circle centred at O on the perpendicular bisector OI passing through A (Ex. 5)",
       "facets": {
         "languages": [
           "English"
@@ -3292,8 +3408,8 @@
       "description": "Section VIII crowns the Sequel to Euclid with 158 research exercises spanning modern triangle geometry:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0257.g1_300w_f885b601.webp",
-      "image_alt": "Supplementary Chapter, Section VIII Summary — Neuberg’s & de Longchamps’ Circles",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0257.g1.svg",
+      "image_alt": "Triangle ABC with base BC, midpoint I, altitude AL, symmedian point K on line FE parallel to BC cutting AL at M, parallel QR through N on AL, and Neuberg circle centred at O on the perpendicular bisector OI passing through A (Ex. 5)",
       "facets": {
         "languages": [
           "English"
@@ -3301,6 +3417,21 @@
       },
       "labels": [
         "casey-supp-sec-08-summary"
+      ]
+    },
+    "sequel_to_euclid/supplementary_chapter/summary": {
+      "id": "sequel_to_euclid/supplementary_chapter/summary",
+      "docname": "sequel_to_euclid/supplementary_chapter/summary",
+      "type": "summary",
+      "title": "Supplementary Chapter: Recent Geometry of the Triangle — Summary",
+      "url": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/summary.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Added in the fourth edition (1886) and greatly expanded in the fifth (1888), Casey’s Supplementary Chapter systematically codifies the late nineteenth-century revival of triangle geometry pioneered by Lemoine, Brocard, Neuberg, Tucker…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Supplementary Chapter: Recent Geometry of the Triangle — Summary",
+      "labels": [
+        "casey-supplementary-chapter-summary"
       ]
     },
     "sources/casey-1888-5ed": {
@@ -3412,6 +3543,7 @@
     "casey-book-01-sec-02-en": "sequel_to_euclid/book_01/section_02/index",
     "casey-book-01-sec-02-notes": "sequel_to_euclid/book_01/section_02/notes",
     "casey-book-01-sec-02-summary": "sequel_to_euclid/book_01/section_02/summary",
+    "casey-book-01-summary": "sequel_to_euclid/book_01/summary",
     "casey-book-02": "sequel_to_euclid/book_02/index",
     "casey-book-02-index": "sequel_to_euclid/book_02/index",
     "book-02-sec-1": "sequel_to_euclid/book_02/index",
@@ -3425,6 +3557,7 @@
     "casey-book-02-sec-02-en": "sequel_to_euclid/book_02/section_02/index",
     "casey-book-02-sec-02-notes": "sequel_to_euclid/book_02/section_02/notes",
     "casey-book-02-sec-02-summary": "sequel_to_euclid/book_02/section_02/summary",
+    "casey-book-02-summary": "sequel_to_euclid/book_02/summary",
     "casey-book-03": "sequel_to_euclid/book_03/index",
     "casey-book-03-index": "sequel_to_euclid/book_03/index",
     "book-03-sec-1": "sequel_to_euclid/book_03/index",
@@ -3443,6 +3576,7 @@
     "casey-book-03-sec-02-en": "sequel_to_euclid/book_03/section_02/index",
     "casey-book-03-sec-02-notes": "sequel_to_euclid/book_03/section_02/notes",
     "casey-book-03-sec-02-summary": "sequel_to_euclid/book_03/section_02/summary",
+    "casey-book-03-summary": "sequel_to_euclid/book_03/summary",
     "casey-book-04": "sequel_to_euclid/book_04/index",
     "casey-book-04-index": "sequel_to_euclid/book_04/index",
     "book-04-sec-1": "sequel_to_euclid/book_04/index",
@@ -3456,6 +3590,7 @@
     "casey-book-04-sec-02-en": "sequel_to_euclid/book_04/section_02/index",
     "casey-book-04-sec-02-notes": "sequel_to_euclid/book_04/section_02/notes",
     "casey-book-04-sec-02-summary": "sequel_to_euclid/book_04/section_02/summary",
+    "casey-book-04-summary": "sequel_to_euclid/book_04/summary",
     "casey-book-06": "sequel_to_euclid/book_06/index",
     "casey-book-06-index": "sequel_to_euclid/book_06/index",
     "book-06-sec-1": "sequel_to_euclid/book_06/index",
@@ -3514,6 +3649,7 @@
     "casey-book-06-sec-08-en": "sequel_to_euclid/book_06/section_08/index",
     "casey-book-06-sec-08-notes": "sequel_to_euclid/book_06/section_08/notes",
     "casey-book-06-sec-08-summary": "sequel_to_euclid/book_06/section_08/summary",
+    "casey-book-06-summary": "sequel_to_euclid/book_06/summary",
     "concordance": "sequel_to_euclid/concordance",
     "glossary": "sequel_to_euclid/glossary",
     "term-anharmonic-ratio": "sequel_to_euclid/glossary",
@@ -3582,6 +3718,7 @@
     "person-taylor": "sequel_to_euclid/people/taylor",
     "person-townsend": "sequel_to_euclid/people/townsend",
     "person-tucker": "sequel_to_euclid/people/tucker",
+    "sequel-to-euclid-summary": "sequel_to_euclid/summary",
     "casey-supplementary-chapter": "sequel_to_euclid/supplementary_chapter/index",
     "casey-supplementary-chapter-index": "sequel_to_euclid/supplementary_chapter/index",
     "supp-sec-1": "sequel_to_euclid/supplementary_chapter/index",
@@ -3641,6 +3778,7 @@
     "supp-sec-02-harmonic-steiner-tarry-neuberg": "sequel_to_euclid/supplementary_chapter/section_08/index",
     "casey-supp-sec-08-notes": "sequel_to_euclid/supplementary_chapter/section_08/notes",
     "casey-supp-sec-08-summary": "sequel_to_euclid/supplementary_chapter/section_08/summary",
+    "casey-supplementary-chapter-summary": "sequel_to_euclid/supplementary_chapter/summary",
     "source-casey-1888-5ed": "sources/casey-1888-5ed",
     "sources": "sources/index",
     "usage": "usage/index"

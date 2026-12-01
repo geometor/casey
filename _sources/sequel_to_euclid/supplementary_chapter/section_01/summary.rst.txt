@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Supplementary Chapter, Section I Summary — Isogonal Conjugates & Symmedians
 :layout: book
 :canonical_id: Supplementary Chapter, Section I Summary
 :order: 1
-:folio: 0191–0199 (p. 165–173)
+:folio: 0191
+:folios: 0191, 0192, 0193, 0194, 0195, 0196, 0197, 0198, 0199
 
 .. _casey-supp-sec-01-summary:
 .. _sequel-unit-5-summary:
@@ -12,9 +14,6 @@ Supplementary Chapter, Section I Summary: Isogonal Conjugates & Symmedians
 ==========================================================================
 
 .. rubric:: Mathematical Synthesis of Casey's Supplementary Chapter, Section I (pp. 165–173)
-
-.. folio:: 0191
-   :page: 165
 
 1. Core Algebraic & Geometric Structure
 ---------------------------------------
@@ -27,9 +26,6 @@ Section I opens Casey's *Supplementary Chapter on the Recent Elementary Geometry
 * **Lemoine's Symmedian Point** :math:`K = X(6)`: Mapping the Centroid :math:`G = (1 : 1 : 1)` under isogonal conjugation yields :math:`K = (a^2 : b^2 : c^2)`, whose trilinear distances :math:`(x, y, z) = \frac{2\Delta}{a^2+b^2+c^2}(a, b, c)` minimize :math:`x^2 + y^2 + z^2`.
 
 ----
-
-.. folio:: 0196
-   :page: 170
 
 2. Verified Exact Ledger on :math:`\triangle ABC` :math:`(15, 13, 14)` (:mod:`geometor.casey.brocard`)
 ------------------------------------------------------------------------------------------------------

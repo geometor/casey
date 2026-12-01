@@ -1,8 +1,10 @@
 :title: Book II, Section I: Additional Propositions (1888 English)
+:tracks: English: index | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Book II, Section I
 :order: 1
-:folio: 0047–0052 (p. 21–26)
+:folio: 0047
+:folios: 0047, 0048, 0049, 0050, 0051, 0052, 0053
 
 .. _casey-book-02-sec-01:
 .. _casey-book-02-sec-01-en:
@@ -11,120 +13,259 @@
 Book II, Section I: Additional Propositions
 ===========================================
 
-.. rubric:: *A Sequel to the First Six Books of the Elements of Euclid* (5th ed., 1888, pp. 21–26)
+.. rubric:: *A Sequel to the First Six Books of the Elements of Euclid* (5th ed., 1888, pp. 21–27)
 
-.. folio:: 0047
-   :page: 21
+**Prop. 1.**—*If ABC be an isosceles triangle, whose equal sides are AC, BC; and if CD be a line drawn from C to any point D in the base AB; then* :math:`AD \cdot DB = BC^2 - CD^2`.
 
-SECTION I.
------------
-
-ADDITIONAL PROPOSITIONS.
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-**Prop. 1.—If** :math:`ABC` **be an isosceles triangle, whose equal sides are** :math:`AC, BC`; **and if** :math:`CD` **be a line drawn from** :math:`C` **to any point** :math:`D` **in the base** :math:`AB`; **then** :math:`AD \cdot DB = BC^2 - CD^2`.
-
-**Dem.**—Let fall the :math:`\perp` :math:`CE`; then :math:`AB` is bisected in :math:`E` and divided unequally in :math:`D`;
+**Dem.**—Let fall the :math:`\perp` CE; then AB is bisected in E and divided unequally in D;
 
 .. math::
 
-   \begin{align}
+   \begin{aligned}
    \text{therefore} \qquad & AD \cdot DB + ED^2 = EB^2; \\
    \text{adding to each side} \qquad & EC^2; \\
-   \text{therefore} \qquad & AD \cdot DB + CD^2 = BC^2; \quad (\text{I. xlvii.}) \\
+   \text{therefore} \qquad & AD \cdot DB + CD^2 = BC^2; \qquad \text{(I. xlvii.)} \\
    \text{therefore} \qquad & AD \cdot DB = BC^2 - CD^2.
-   \end{align}
+   \end{aligned}
 
-*Cor.*—If the point be in the base produced, we shall have :math:`AD \cdot BD = CD^2 - CB^2`. If we consider that :math:`DB` changes its sign when :math:`D` passes through :math:`B`, we see that this case is included in the last.
+*Cor.*—If the point be in the base produced, we shall have :math:`AD \cdot BD = CD^2 - CB^2`. If we consider that DB changes its sign when D passes through B, we see that this case is included in the last.
 
-**Prop. 2.—If** :math:`ABC` **be any triangle**, :math:`D` **the middle point of** :math:`AB`, **then** :math:`AC^2 + BC^2 = 2 AD^2 + 2 DC^2`.
+**Prop. 2.**—*If ABC be any triangle, D the middle point of AB, then* :math:`AC^2 + BC^2 = 2AD^2 + 2DC^2`.
 
-.. folio:: 0048
-   :page: 22
-
-**Dem.**—Let fall the :math:`\perp` :math:`EC`.
+**Dem.**—Let fall the :math:`\perp` EC.
 
 .. math::
 
-   \begin{align}
-   AC^2 &= AD^2 + DC^2 + 2 AD \cdot DE; \quad (\text{xii.}) \\
-   BC^2 &= BD^2 + DC^2 - 2 DB \cdot DE. \quad (\text{xiii.})
-   \end{align}
+   \begin{aligned}
+   AC^2 &= AD^2 + DC^2 + 2AD \cdot DE; & \text{(xii.)} \\
+   BC^2 &= BD^2 + DC^2 - 2DB \cdot DE. & \text{(xiii.)}
+   \end{aligned}
 
 Hence, by addition, since :math:`AD = DB`,
 
 .. math::
 
-   AC^2 + BC^2 = 2 AD^2 + 2 DC^2.
+   AC^2 + BC^2 = 2AD^2 + 2DC^2.
 
-This is a simple case of a very general Prop., which we shall prove, on the properties of the centre of mean position for any system of points and any system of multiples. The Props. ix. and x. of the Second Book are particular cases of this Prop., viz., when the point :math:`C` is in the line :math:`AB` or the line :math:`AB` produced.
+This is a simple case of a very general Prop., which we shall prove, on the properties of the centre of mean position for any system of points and any system of multiples. The Props. ix. and x. of the Second Book are particular cases of this Prop., viz., when the point C is in the line AB or the line AB produced.
 
 *Cor.*—If the base of a :math:`\triangle` be given, both in magnitude and position, and the sum of the squares of the sides in magnitude, the locus of the vertex is a :math:`\odot`.
 
-**Prop. 3.—The sum of the squares of the diagonals of a parallelogram is equal to the sum of the squares of its four sides.**
+**Prop. 3.**—*The sum of the squares of the diagonals of a parallelogram is equal to the sum of the squares of its four sides.*
 
-**Dem.**—Let :math:`ABCD` be the :math:`\Box`. Draw :math:`CE \parallel` to :math:`BD`; produce :math:`AD` to meet :math:`CE`. Now, :math:`AD = BC` (xxxiv.), and :math:`DE = BC`; :math:`\therefore AD = DE`; hence :math:`AC^2 + CE^2 = 2 AD^2 + 2 DC^2`; but :math:`CE^2 = BD^2`; :math:`\therefore AC^2 + BD^2 = 2 AD^2 + 2 DC^2 = \text{sum of squares of the four sides of the parallelogram}`.
+**Dem.**—Let ABCD be the :math:`\Box`. Draw :math:`CE \parallel` to BD; produce AD to meet CE.
 
-**Prop. 4.—The sum of the squares of the four sides of a quadrilateral is equal to the sum of the squares of its diagonals plus four times the square of the line joining the middle points of the diagonals.**
+Now, :math:`AD = BC` (xxxiv.), and :math:`DE = BC`; :math:`\therefore AD = DE`; hence (2) :math:`AC^2 + CE^2 = 2AD^2 + 2DC^2`; but :math:`CE^2 = BD^2`; :math:`\therefore AC^2 + BD^2 = 2AD^2 + 2DC^2 =` sum of squares of the four sides of the parallelogram.
 
-**Dem.**—Let :math:`ABCD` be the quadrilateral, :math:`E, F` the middle points of the diagonals. Now, in the :math:`\triangle ABD`, :math:`AB^2 + AD^2 = 2 AF^2 + 2 FB^2`, (2); and in the :math:`\triangle BCD`, :math:`BC^2 + CD^2 = 2 CF^2 + 2 FB^2`; (2) therefore
+**Prop. 4.**—*The sum of the squares of the four sides of a quadrilateral is equal to the sum of the squares of its diagonals plus four times the square of the line joining the middle points of the diagonals.*
 
-.. math::
-
-   AB^2 + BC^2 + CD^2 + DA^2 = 2(AF^2 + CF^2) + 4 FB^2 = 4 AE^2 + 4 EF^2 + 4 FB^2 = AC^2 + BD^2 + 4 EF^2.
-
-----
-
-.. folio:: 0049
-   :page: 23
-
-**Prop. 5.—The difference of the squares of the sides of a triangle is equal to twice the rectangle contained by the base and the intercept between the middle point of the base and the foot of the perpendicular from the vertex on the base.**
-
-Let fall the :math:`\perp` :math:`CE`. Then
+**Dem.**—Let ABCD be the quadrilateral, E, F the middle points of the diagonals.
 
 .. math::
 
-   AC^2 - BC^2 = 2 AB \cdot DE.
+   \begin{aligned}
+   \text{Now, in the } \triangle ABD,\quad & AB^2 + AD^2 = 2AF^2 + 2FB^2, & \text{(2)} \\
+   \text{and in the } \triangle BCD,\quad & BC^2 + CD^2 = 2CF^2 + 2FB^2; & \text{(2)} \\
+   \text{therefore}\quad & AB^2 + BC^2 + CD^2 + DA^2 = 2(AF^2 + CF^2) + 4FB^2 \\
+   & \phantom{AB^2 + BC^2 + CD^2 + DA^2} = 4AE^2 + 4EF^2 + 4FB^2 = AC^2 + BD^2 + 4EF^2.
+   \end{aligned}
 
-----
+**Prop. 5.**—*Three times the sum of the squares of the sides of a triangle is equal to four times the sum of the squares of the lines bisecting the sides of the triangle.*
 
-.. folio:: 0050
-   :page: 24
-
-**Prop. 8.—If perpendiculars be drawn from the angular points of a square to any line, the sum of the squares of the perpendiculars from one pair of opposite angles exceeds twice the rectangle of the perpendiculars from the other pair of opposite angles by the area of the square.**
-
-**Dem.**—Let :math:`ABCD` be the square, :math:`L` the line; let fall the :math:`\perp\text{s } AM, BN, CP, DQ` on :math:`L`; through :math:`A` draw :math:`EF \parallel` to :math:`L`. Then :math:`BN^2 + DQ^2 - 2 AM \cdot CP = (a + b)^2 + (a + c)^2 - 2a(a + b + c) = b^2 + c^2 = BE^2 + DF^2 = BE^2 + EA^2 = BA^2 = \text{area of square}`.
-
-**Prop. 9 (:person:`Stewart's <stewart>` Theorem).—If the base** :math:`AB` **of a triangle be divided in** :math:`D`, **so that** :math:`m\,AD = n\,DB`; **then**
+**Dem.**—Let D, E, F be the middle points of the sides.
 
 .. math::
 
-   m\,AC^2 + n\,BC^2 = m\,AD^2 + n\,BD^2 + (m + n)\,CD^2.
+   \begin{aligned}
+   \text{Then}\qquad & AB^2 + AC^2 = 2BD^2 + 2DA^2; & \text{(2)} \\
+   \text{therefore}\qquad & 2AB^2 + 2AC^2 = 4BD^2 + 4DA^2; \\
+   \text{that is}\qquad & 2AB^2 + 2AC^2 = BC^2 + 4DA^2. \\
+   \text{Similarly}\qquad & 2BC^2 + 2BA^2 = CA^2 + 4EB^2; \\
+   \text{and}\qquad & 2CA^2 + 2CB^2 = AB^2 + 4FC^2. \\
+   \text{Hence}\qquad & 3(AB^2 + BC^2 + CA^2) = 4(AD^2 + BE^2 + CF^2).
+   \end{aligned}
 
-.. picture:: ../0050.g1.png
-   :caption: Archival woodcut (1888, f. 0050, p. 24) — Book II, Prop. 9: Stewart's Theorem on divided triangle base.
+*Cor.* If G be the point of intersection of the bisectors of the sides, :math:`3AG = 2AD`; hence :math:`9AG^2 = 4AD^2`;
+
+.. math::
+
+   \begin{aligned}
+   \therefore\quad & 3(AB^2 + BC^2 + CA^2) = 9(AG^2 + BG^2 + CG^2); \\
+   \therefore\quad & (AB^2 + BC^2 + CA^2) = 3(AG^2 + BG^2 + CG^2).
+   \end{aligned}
+
+**Prop. 6.**—*The rectangle contained by the sum and difference of two sides of a triangle is equal to twice the rectangle contained by the base, and the intercept between the middle point of the base and the foot of the perpendicular from the vertical angle on the base* (see Fig., Prop. 2).
+
+Let CE be the :math:`\perp` and D the middle point of the base AB.
+
+.. math::
+
+   \begin{aligned}
+   \text{Then}\qquad & AC^2 = AE^2 + EC^2, \\
+   \text{and}\qquad & BC^2 = BE^2 + EC^2; \\
+   \text{therefore,}\qquad & AC^2 - BC^2 = AE^2 - EB^2; \\
+   \text{or}\qquad & (AC + BC)(AC - BC) = (AE + EB)(AE - EB). \\
+   \text{Now,}\qquad & AE + EB = AB,\text{ and } AE - EB = 2ED; \\
+   \text{therefore}\qquad & (AC + BC)(AC - BC) = 2AB \cdot ED.
+   \end{aligned}
+
+**Prop. 7.**—*If A, B, C, D be four points taken in order on a right line, then* :math:`AB \cdot CD + BC \cdot AD = AC \cdot BD`.
+
+**Dem.**—Let :math:`AB = a`, :math:`BC = b`, :math:`CD = c`; then :math:`AB \cdot CD + BC \cdot AD = ac + b(a + b + c) = (a + b)(b + c) = AC \cdot BD`.
+
+This theorem, which is due to Euler, is one of the most important in Elementary Geometry. It may be written in a more symmetrical form by making use of the convention regarding plus and minus: thus, since :math:`+ AC = - CA`, we get
+
+.. math::
+
+   AB \cdot CD + BC \cdot AD = - CA \cdot BD,
+
+or
+
+.. math::
+
+   AB \cdot CD + BC \cdot AD + CA \cdot BD = 0.
+
+**Prop. 8.**—*If perpendiculars be drawn from the angular points of a square to any line, the sum of the squares of the perpendiculars from one pair of opposite angles exceeds twice the rectangle of the perpendiculars from the other pair of opposite angles by the area of the square.*
+
+**Dem.**—Let ABCD be the square, L the line; let fall the :math:`\perp\text{s}` AM, BN, CP, DQ, on L: through A draw :math:`EF \parallel` to L. Now, since the :math:`\angle BAD` is right, the sum of the :math:`\angle\text{s}` BAE, DAF = one right :math:`\angle`, and :math:`\therefore =` to the sum of the :math:`\angle\text{s}` BAE, ABE; :math:`\therefore \angle ABE = DAF`, and :math:`\angle E = F`, and :math:`AB = AD`; :math:`\therefore AE = DF`.
+
+Again, put :math:`AM = a`, :math:`BE = b`, :math:`DF = c`. The four :math:`\perp\text{s}` can be expressed in terms of :math:`a`, :math:`b`, :math:`c`. For :math:`BN = a + b`, :math:`DQ = a + c`; and since O is the middle point both of AC and BD, we have :math:`BN + DQ = AM + CP`, each being :math:`=` twice the :math:`\perp` from O. Hence :math:`(a + b) + (a + c) = a + CP`;
+
+.. math::
+
+   \text{therefore}\qquad CP = (a + b + c).
+
+.. math::
+
+   \begin{aligned}
+   \text{Now,}\qquad BN^2 + DQ^2 - 2AM \cdot CP &= (a + b)^2 + (a + c)^2 \\
+   &\quad - 2a(a + b + c) = b^2 + c^2 = BE^2 + DF^2 \\
+   &= BE^2 + EA^2 = BA^2 = \text{area of square.}
+   \end{aligned}
+
+**Prop. 9.**—*If the base AB of a triangle be divided in D, so that* :math:`m AD = n DB`; *then* :math:`m AC^2 + n BC^2 = m AD^2 + n BD^2 + (m + n) CD^2`.
 
 .. picture:: ../0050.g1.svg
-   :caption: Calibrated 5-layer .euclid-graphic SVG — Book II, Prop. 9: Stewart's Theorem m·AC² + n·BC² = m·AD² + n·BD² + (m+n)·CD².
+   :alt: Triangle ABC with base AB divided at D and altitude CE perpendicular to AB (Prop. 9, Stewart's Theorem)
 
-**Dem.**—Let fall the :math:`\perp CE`; then :math:`m\,AC^2 = m(AD^2 + DC^2 + 2 AD \cdot DE)` and :math:`n\,BC^2 = n(BD^2 + DC^2 - 2 DB \cdot DE)` by Euclid ``II.12`` and ``II.13``.
-
-----
-
-.. folio:: 0051
-   :page: 25
-
-Adding these two relations eliminates the signed projection term :math:`2(m\,AD - n\,DB)\,DE = 0`, giving :math:`m\,AC^2 + n\,BC^2 = m\,AD^2 + n\,BD^2 + (m + n)\,CD^2`. Q.E.D.
-
-----
-
-.. folio:: 0052
-   :page: 26
-
-**Prop. 10 (:person:`Leibniz's <leibniz>` Theorem on Mean Centres).—If** :math:`O` **be the centre of mean position of a system of points** :math:`A, B, C, \dots` **for a system of multiples** :math:`a, b, c, \dots`, **then for any point** :math:`P` **in their plane**,
+**Dem.**—Let fall the :math:`\perp` CE; then
 
 .. math::
 
-   a \cdot PA^2 + b \cdot PB^2 + c \cdot PC^2 + \dots = a \cdot OA^2 + b \cdot OB^2 + c \cdot OC^2 + \dots + (a + b + c + \dots) PO^2.
+   \begin{aligned}
+   m AC^2 &= m(AD^2 + DC^2 + 2AD \cdot DE); & \text{(xii.)} \\
+   n BC^2 &= n(BD^2 + DC^2 - 2DB \cdot DE). & \text{(xiii.)}
+   \end{aligned}
 
-**Dem.**—By Proposition 17 of Book I, :math:`(a + b + c + \dots) \vec{PO} = a\,\vec{PA} + b\,\vec{PB} + c\,\vec{PC} + \dots`. Taking the scalar squares or resolving into rectangular components and applying the linear identity :math:`\sum a\,\vec{OA} = 0`, the cross-product terms vanish identically, leaving the sum of the multiples of the squares from :math:`O` plus :math:`(\sum a) PO^2`. Q.E.D.
+Now, since :math:`m AD = n DB`, we have
+
+.. math::
+
+   m(2AD \cdot DE) = n(2DB \cdot DE).
+
+Hence, by addition, the rectangles disappear, and we get
+
+.. math::
+
+   m AC^2 + n BC^2 = m AD^2 + n BD^2 + (m + n) CD^2.
+
+*Cor.*—If the point D be in the line AB produced, and if :math:`m AD = n BD`, we shall have
+
+.. math::
+
+   m AC^2 - n BC^2 = m AD^2 - n DB^2 + (m - n) CD^2.
+
+This case is included in the last, if we consider that DB changes sign when the point D passes through B.
+
+**Prop. 10.**—*If A, B, C, D, &c., be any system of* :math:`n` *points, O their centre of mean position, P any other point, the sum of the squares of the distances of the points A, B, C, D, &c., from P exceeds the sum of the squares of their distances from O by* :math:`n OP^2`.
+
+**Dem.**—For the sake of simplicity, let us take four points, A, B, C, D. The method of proof is perfectly general, and can be extended to any number of points. Let M be the middle point of AB; join MC, and divide it in NC, so that :math:`MN = \frac{1}{2} NC`; join ND, and divide in O, so that :math:`NO = \frac{1}{3} OD`; then O is the centre of mean position of the four points A, B, C, D.
+
+Now, applying the theorem of the last article to the several :math:`\triangle\text{s}` APB, MPC, NPD, we have
+
+.. math::
+
+   \begin{aligned}
+   AP^2 + BP^2 &= AM^2 + MB^2 + 2MP^2; \\
+   2MP^2 + CP^2 &= 2MN^2 + NC^2 + 3NP^2; \\
+   3NP^2 + DP^2 &= 3NO^2 + OD^2 + 4OP^2.
+   \end{aligned}
+
+Hence, by addition, and omitting terms that cancel on both sides, we get
+
+.. math::
+
+   \begin{aligned}
+   AP^2 + BP^2 + CP^2 + DP^2 &= AM^2 + MB^2 \\
+   &\quad + 2MN^2 + NC^2 + 3NO^2 + OD^2 + 4OP^2.
+   \end{aligned}
+
+Now, if the point P coincide with O, OP vanishes, and we have
+
+.. math::
+
+   \begin{aligned}
+   & AO^2 + BO^2 + CO^2 + DO^2 = AM^2 + MB^2 \\
+   & \qquad + 2MN^2 + NC^2 + 3NO^2 + OD^2; \\
+   \text{therefore,}\quad & AP^2 + BP^2 + CP^2 + DP^2 \\
+   \text{exceeds}\quad & AO^2 + BO^2 + CO^2 + DO^2 \text{ by } 4OP^2.
+   \end{aligned}
+
+*Cor.*—If O be the point of intersection of bisectors of the sides of a :math:`\triangle`, and P any other point; then
+
+.. math::
+
+   AP^2 + BP^2 + CP^2 = AO^2 + BO^2 + CO^2 + 3OP^2:
+
+for the point of intersection of the bisectors of the sides is the centre of mean position.
+
+**Prop. 11.**—*The last Proposition may be generalized thus: if A, B, C, D, &c., be any system of points, O their centre of mean position for any system of multiples* :math:`a, b, c, d,` *&c., then*
+
+.. math::
+
+   \begin{aligned}
+   & a \cdot AP^2 + b \cdot BP^2 + c \cdot CP^2 + d \cdot DP^2,\ \text{\&c.}, \\
+   \text{exceeds}\quad & a \cdot AO^2 + b \cdot BO^2 + c \cdot CO^2 + d \cdot DO^2,\ \text{\&c.}, \\
+   \text{by}\quad & (a + b + c + d,\ \text{\&c.})\, OP^2.
+   \end{aligned}
+
+The foregoing proof may evidently be applied to this Proposition. The following is another proof from Townsend's *Modern Geometry*:—
+
+From the points A, B, C, D, &c., let fall :math:`\perp\text{s}` :math:`AA'`, :math:`BB'`, :math:`CC'`, :math:`DD'`, &c., on the line OP; then it is easy to see that O is the centre of mean position for the points :math:`A'`, :math:`B'`, :math:`C'`, :math:`D'`, and the system of multiples :math:`a, b, c, d,` &c.
+
+Now we have by Props. xii., xiii., Book II.,
+
+.. math::
+
+   \begin{aligned}
+   AP^2 &= AO^2 + OP^2 + 2A'O \cdot OP; \\
+   BP^2 &= BO^2 + OP^2 + 2B'O \cdot OP; \\
+   CP^2 &= CO^2 + OP^2 + 2C'O \cdot OP; \\
+   DP^2 &= DO^2 + OP^2 + 2D'O \cdot OP,\ \text{\&c.};
+   \end{aligned}
+
+therefore, multiplying by :math:`a, b, c, d,` and adding, and remembering that
+
+.. math::
+
+   a \cdot A'O + b \cdot B'O + c \cdot C'O + d \cdot D'O + \text{\&c.} = 0\ \text{(see I., 18)},
+
+we get
+
+.. math::
+
+   \begin{aligned}
+   & a \cdot AP^2 + b \cdot BP^2 + c \cdot CP^2 + d \cdot DP^2,\ \text{\&c.}, \\
+   &\qquad = a \cdot AO^2 + b \cdot BO^2 + c \cdot CO^2 + d \cdot DO^2 + \text{\&c.}, \\
+   &\qquad + (a + b + c + d,\ \text{\&c.})\, OP^2.
+   \end{aligned}
+
+This Proposition evidently includes the last.
+
+*Cor. 1.*—The locus of a point, the sum of the squares of whose distances from any number of given points, multiplied respectively by any system of constants :math:`a, b, c, d`, is a circle, whose centre is the centre of mean position of the given points for the system of multiples :math:`a, b, c, d`.
+
+*Cor. 2.*—The sum of the squares for any system of multiples will be a minimum when the lines are drawn to the centre of mean position.
+
+**Prop. 12.**—*From the Propositions* vi. *and* ix. *it follows that, if a line is divided into any two parts, the rectangle of the parts is a maximum, and the sum of their squares is a minimum, when the parts are equal.*
+
+*Cor.*—If a line be divided into any number of parts, the continued product of all the parts is a maximum, and the sum of their squares is a minimum when they are all equal. For if we make any two of the parts unequal, we diminish the continued product, and we increase the sum of the squares.
