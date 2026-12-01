@@ -28,6 +28,572 @@
         "about-casey"
       ]
     },
+    "bibliography/brocard-1881": {
+      "id": "bibliography/brocard-1881",
+      "docname": "bibliography/brocard-1881",
+      "type": "reference",
+      "title": "Étude d’un nouveau cercle du plan du triangle",
+      "url": "https://geometor.github.io/casey/bibliography/brocard-1881.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Henri Brocard Publication / Locus: Association Française pour l’Avancement des Sciences, Congrès d’Alger (1881), 138–159",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Étude d’un nouveau cercle du plan du triangle",
+      "facets": {
+        "author": "Henri Brocard",
+        "year": "1881",
+        "year_sort": 1881,
+        "year_display": "1881"
+      },
+      "bib": {
+        "citation_key": "brocard_1881"
+      },
+      "labels": [
+        "cite-brocard-1881"
+      ]
+    },
+    "bibliography/casey-1861-feuerbach": {
+      "id": "bibliography/casey-1861-feuerbach",
+      "docname": "bibliography/casey-1861-feuerbach",
+      "type": "reference",
+      "title": "Proof of Feuerbach’s Theorem by Inversion, Quarterly Journal of Pure and Applied Mathematics 4 (1861), 237–238",
+      "url": "https://geometor.github.io/casey/bibliography/casey-1861-feuerbach.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: John Casey Publication / Locus: QJM 4 (1861), 237–238",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Proof of Feuerbach’s Theorem by Inversion, Quarterly Journal of Pure and Applied Mathematics 4 (1861), 237–238",
+      "facets": {
+        "author": "John Casey",
+        "year": "1861",
+        "year_sort": 1861,
+        "year_display": "1861"
+      },
+      "bib": {
+        "citation_key": "casey_1861_feuerbach"
+      },
+      "labels": [
+        "cite-casey-1861-feuerbach"
+      ]
+    },
+    "bibliography/casey-1866-circles": {
+      "id": "bibliography/casey-1866-circles",
+      "docname": "bibliography/casey-1866-circles",
+      "type": "reference",
+      "title": "On the Equations and Properties: (1) of the System of Circles Touching Three Circles in a Plane; (2) of the System of Spheres",
+      "url": "https://geometor.github.io/casey/bibliography/casey-1866-circles.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: John Casey Publication / Locus: Proc. Royal Irish Academy 9 (1866), 396–423",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "On the Equations and Properties: (1) of the System of Circles Touching Three Circles in a Plane; (2) of the System of Spheres",
+      "facets": {
+        "author": "John Casey",
+        "year": "1866",
+        "year_sort": 1866,
+        "year_display": "1866"
+      },
+      "bib": {
+        "citation_key": "casey_1866_circles"
+      },
+      "labels": [
+        "cite-casey-1866-circles"
+      ]
+    },
+    "bibliography/casey-1886-harmonic": {
+      "id": "bibliography/casey-1886-harmonic",
+      "docname": "bibliography/casey-1886-harmonic",
+      "type": "reference",
+      "title": "On the Harmonic Hexagon of a Triangle",
+      "url": "https://geometor.github.io/casey/bibliography/casey-1886-harmonic.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: John Casey Publication / Locus: Proc. Royal Irish Academy (2) 4 (1886), 545–556",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "On the Harmonic Hexagon of a Triangle",
+      "facets": {
+        "author": "John Casey",
+        "year": "1886",
+        "year_sort": 1886,
+        "year_display": "1886"
+      },
+      "bib": {
+        "citation_key": "casey_1886_harmonic"
+      },
+      "labels": [
+        "cite-casey-1886-harmonic"
+      ]
+    },
+    "bibliography/casey-sequel-1888": {
+      "id": "bibliography/casey-sequel-1888",
+      "docname": "bibliography/casey-sequel-1888",
+      "type": "reference",
+      "title": "A Sequel to the First Six Books of the Elements of Euclid, Containing an Easy Introduction to Modern Geometry, with Numerous",
+      "url": "https://geometor.github.io/casey/bibliography/casey-sequel-1888.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: John Casey Publication / Locus: Dublin: Hodges, Figgis, & Co. / London: Longmans, Green, & Co., 1888",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "A Sequel to the First Six Books of the Elements of Euclid, Containing an Easy Introduction to Modern Geometry, with Numerous",
+      "facets": {
+        "author": "John Casey",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1888"
+      },
+      "bib": {
+        "citation_key": "casey_sequel_1888"
+      },
+      "labels": [
+        "cite-casey-sequel-1888"
+      ]
+    },
+    "bibliography/casey-sequel-1892": {
+      "id": "bibliography/casey-sequel-1892",
+      "docname": "bibliography/casey-sequel-1892",
+      "type": "reference",
+      "title": "A Sequel to the First Six Books of the Elements of Euclid (6th ed., rev. and enlarged)",
+      "url": "https://geometor.github.io/casey/bibliography/casey-sequel-1892.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: John Casey (ed. Patrick A. E. Dowling) Publication / Locus: Dublin: Hodges, Figgis, & Co. / London: Longmans, Green, & Co., 1892",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "A Sequel to the First Six Books of the Elements of Euclid (6th ed., rev. and enlarged)",
+      "facets": {
+        "author": "John Casey (ed. Patrick A. E. Dowling)",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1892"
+      },
+      "bib": {
+        "citation_key": "casey_sequel_1892"
+      },
+      "labels": [
+        "cite-casey-sequel-1892"
+      ]
+    },
+    "bibliography/ceva-1678": {
+      "id": "bibliography/ceva-1678",
+      "docname": "bibliography/ceva-1678",
+      "type": "reference",
+      "title": "De lineis rectis se invicem secantibus statica constructio",
+      "url": "https://geometor.github.io/casey/bibliography/ceva-1678.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Giovanni Ceva Publication / Locus: Milan: Ludovico Montia, 1678",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "De lineis rectis se invicem secantibus statica constructio",
+      "facets": {
+        "author": "Giovanni Ceva",
+        "year": "1678",
+        "year_sort": 1678,
+        "year_display": "1678"
+      },
+      "bib": {
+        "citation_key": "ceva_1678"
+      },
+      "labels": [
+        "cite-ceva-1678"
+      ]
+    },
+    "bibliography/chasles-1852": {
+      "id": "bibliography/chasles-1852",
+      "docname": "bibliography/chasles-1852",
+      "type": "reference",
+      "title": "Traité de géométrie supérieure",
+      "url": "https://geometor.github.io/casey/bibliography/chasles-1852.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Michel Chasles Publication / Locus: Paris: Bachelier, 1852",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Traité de géométrie supérieure",
+      "facets": {
+        "author": "Michel Chasles",
+        "year": "1852",
+        "year_sort": 1852,
+        "year_display": "1852"
+      },
+      "bib": {
+        "citation_key": "chasles_1852"
+      },
+      "labels": [
+        "cite-chasles-1852"
+      ]
+    },
+    "bibliography/euclid-heath-1908": {
+      "id": "bibliography/euclid-heath-1908",
+      "docname": "bibliography/euclid-heath-1908",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements (3 vols.)",
+      "url": "https://geometor.github.io/casey/bibliography/euclid-heath-1908.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Euclid (trans. T. L. Heath) Publication / Locus: Cambridge University Press, 1908 (2nd ed. 1926)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "The Thirteen Books of Euclid’s Elements (3 vols.)",
+      "facets": {
+        "author": "Euclid (trans. T. L. Heath)",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926"
+      },
+      "bib": {
+        "citation_key": "euclid_heath_1908"
+      },
+      "labels": [
+        "cite-euclid-heath-1908"
+      ]
+    },
+    "bibliography/feuerbach-1822": {
+      "id": "bibliography/feuerbach-1822",
+      "docname": "bibliography/feuerbach-1822",
+      "type": "reference",
+      "title": "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren",
+      "url": "https://geometor.github.io/casey/bibliography/feuerbach-1822.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Karl Wilhelm Feuerbach Publication / Locus: Nürnberg: Riegel und Wiessner, 1822",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren",
+      "facets": {
+        "author": "Karl Wilhelm Feuerbach",
+        "year": "1822",
+        "year_sort": 1822,
+        "year_display": "1822"
+      },
+      "bib": {
+        "citation_key": "feuerbach_1822"
+      },
+      "labels": [
+        "cite-feuerbach-1822"
+      ]
+    },
+    "bibliography/gaultier-1813": {
+      "id": "bibliography/gaultier-1813",
+      "docname": "bibliography/gaultier-1813",
+      "type": "reference",
+      "title": "Mémoire sur les moyens généraux de construire graphiquement un cercle déterminé par trois conditions, et une sphère déterminée",
+      "url": "https://geometor.github.io/casey/bibliography/gaultier-1813.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Louis Gaultier Publication / Locus: Journal de l’École Polytechnique 16 (1813), 124–214",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Mémoire sur les moyens généraux de construire graphiquement un cercle déterminé par trois conditions, et une sphère déterminée",
+      "facets": {
+        "author": "Louis Gaultier",
+        "year": "1813",
+        "year_sort": 1813,
+        "year_display": "1813"
+      },
+      "bib": {
+        "citation_key": "gaultier_1813"
+      },
+      "labels": [
+        "cite-gaultier-1813"
+      ]
+    },
+    "bibliography/hart-1861": {
+      "id": "bibliography/hart-1861",
+      "docname": "bibliography/hart-1861",
+      "type": "reference",
+      "title": "Extension of Terquem’s [Feuerbach’s] Theorem Respecting the Circle Which Bisects Three Sides of a Triangle",
+      "url": "https://geometor.github.io/casey/bibliography/hart-1861.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Andrew Searle Hart Publication / Locus: Quarterly Journal of Pure and Applied Mathematics 4 (1861), 260–261",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Extension of Terquem’s [Feuerbach’s] Theorem Respecting the Circle Which Bisects Three Sides of a Triangle",
+      "facets": {
+        "author": "Andrew Searle Hart",
+        "year": "1861",
+        "year_sort": 1861,
+        "year_display": "1861"
+      },
+      "bib": {
+        "citation_key": "hart_1861"
+      },
+      "labels": [
+        "cite-hart-1861"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/casey/bibliography/",
+      "kicker": "GEOMETOR • casey",
+      "description": "Works cited and referenced inside the original treatises (through 1891).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography"
+      ]
+    },
+    "bibliography/kimberling-etc": {
+      "id": "bibliography/kimberling-etc",
+      "docname": "bibliography/kimberling-etc",
+      "type": "reference",
+      "title": "Encyclopedia of Triangle Centers (ETC)",
+      "url": "https://geometor.github.io/casey/bibliography/kimberling-etc.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Clark Kimberling Publication / Locus: University of Evansville / geometor-etc (X(1)–X(53144))",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Encyclopedia of Triangle Centers (ETC)",
+      "facets": {
+        "author": "Clark Kimberling"
+      },
+      "bib": {
+        "citation_key": "kimberling_etc"
+      },
+      "labels": [
+        "cite-kimberling-etc"
+      ]
+    },
+    "bibliography/lahire-1685": {
+      "id": "bibliography/lahire-1685",
+      "docname": "bibliography/lahire-1685",
+      "type": "reference",
+      "title": "Sectiones Conicae in novem libros distributae",
+      "url": "https://geometor.github.io/casey/bibliography/lahire-1685.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Philippe de La Hire Publication / Locus: Paris: Estienne Michallet, 1685",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Sectiones Conicae in novem libros distributae",
+      "facets": {
+        "author": "Philippe de La Hire",
+        "year": "1685",
+        "year_sort": 1685,
+        "year_display": "1685"
+      },
+      "bib": {
+        "citation_key": "lahire_1685"
+      },
+      "labels": [
+        "cite-lahire-1685"
+      ]
+    },
+    "bibliography/lemoine-1873": {
+      "id": "bibliography/lemoine-1873",
+      "docname": "bibliography/lemoine-1873",
+      "type": "reference",
+      "title": "Note sur un point remarquable du plan d’un triangle",
+      "url": "https://geometor.github.io/casey/bibliography/lemoine-1873.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Émile Lemoine Publication / Locus: Association Française pour l’Avancement des Sciences, Congrès de Lyon (1873), 90–95",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Note sur un point remarquable du plan d’un triangle",
+      "facets": {
+        "author": "Émile Lemoine",
+        "year": "1873",
+        "year_sort": 1873,
+        "year_display": "1873"
+      },
+      "bib": {
+        "citation_key": "lemoine_1873"
+      },
+      "labels": [
+        "cite-lemoine-1873"
+      ]
+    },
+    "bibliography/neuberg-1885": {
+      "id": "bibliography/neuberg-1885",
+      "docname": "bibliography/neuberg-1885",
+      "type": "reference",
+      "title": "Sur le quadrilatère harmonique",
+      "url": "https://geometor.github.io/casey/bibliography/neuberg-1885.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Joseph Neuberg Publication / Locus: Mathesis 5 (1885), 202–209, 217–221, 241–248, 265–269",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Sur le quadrilatère harmonique",
+      "facets": {
+        "author": "Joseph Neuberg",
+        "year": "1885",
+        "year_sort": 1885,
+        "year_display": "1885"
+      },
+      "bib": {
+        "citation_key": "neuberg_1885"
+      },
+      "labels": [
+        "cite-neuberg-1885"
+      ]
+    },
+    "bibliography/pappus-synagoge": {
+      "id": "bibliography/pappus-synagoge",
+      "docname": "bibliography/pappus-synagoge",
+      "type": "reference",
+      "title": "Synagoge (Mathematical Collection), Book VII",
+      "url": "https://geometor.github.io/casey/bibliography/pappus-synagoge.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Pappus of Alexandria Publication / Locus: c. 340 CE / geometor-pappus",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Synagoge (Mathematical Collection), Book VII",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE"
+      },
+      "bib": {
+        "citation_key": "pappus_synagoge"
+      },
+      "labels": [
+        "cite-pappus-synagoge"
+      ]
+    },
+    "bibliography/poncelet-1822": {
+      "id": "bibliography/poncelet-1822",
+      "docname": "bibliography/poncelet-1822",
+      "type": "reference",
+      "title": "Traité des propriétés projectives des figures",
+      "url": "https://geometor.github.io/casey/bibliography/poncelet-1822.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Jean-Victor Poncelet Publication / Locus: Paris: Bachelier, 1822",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Traité des propriétés projectives des figures",
+      "facets": {
+        "author": "Jean-Victor Poncelet",
+        "year": "1822",
+        "year_sort": 1822,
+        "year_display": "1822"
+      },
+      "bib": {
+        "citation_key": "poncelet_1822"
+      },
+      "labels": [
+        "cite-poncelet-1822"
+      ]
+    },
+    "bibliography/steiner-1826": {
+      "id": "bibliography/steiner-1826",
+      "docname": "bibliography/steiner-1826",
+      "type": "reference",
+      "title": "Einige geometrische Betrachtungen",
+      "url": "https://geometor.github.io/casey/bibliography/steiner-1826.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Jakob Steiner Publication / Locus: Journal für die reine und angewandte Mathematik (Crelle) 1 (1826), 161–184",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Einige geometrische Betrachtungen",
+      "facets": {
+        "author": "Jakob Steiner",
+        "year": "1826",
+        "year_sort": 1826,
+        "year_display": "1826"
+      },
+      "bib": {
+        "citation_key": "steiner_1826"
+      },
+      "labels": [
+        "cite-steiner-1826"
+      ]
+    },
+    "bibliography/taylor-1882": {
+      "id": "bibliography/taylor-1882",
+      "docname": "bibliography/taylor-1882",
+      "type": "reference",
+      "title": "The Relations of the Intersections of a Circle with a Triangle",
+      "url": "https://geometor.github.io/casey/bibliography/taylor-1882.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Henry Martyn Taylor Publication / Locus: Proceedings of the London Mathematical Society 15 (1883–1884), 122–139",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "The Relations of the Intersections of a Circle with a Triangle",
+      "facets": {
+        "author": "Henry Martyn Taylor",
+        "year": "1882",
+        "year_sort": 1882,
+        "year_display": "1882",
+        "edition_year": "1884"
+      },
+      "bib": {
+        "citation_key": "taylor_1882"
+      },
+      "labels": [
+        "cite-taylor-1882"
+      ]
+    },
+    "bibliography/tucker-1883": {
+      "id": "bibliography/tucker-1883",
+      "docname": "bibliography/tucker-1883",
+      "type": "reference",
+      "title": "The ‘Triplicate-Ratio’ Circle",
+      "url": "https://geometor.github.io/casey/bibliography/tucker-1883.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Author / Editor: Robert Tucker Publication / Locus: Quarterly Journal of Pure and Applied Mathematics 19 (1883), 342–348",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "The ‘Triplicate-Ratio’ Circle",
+      "facets": {
+        "author": "Robert Tucker",
+        "year": "1883",
+        "year_sort": 1883,
+        "year_display": "1883"
+      },
+      "bib": {
+        "citation_key": "tucker_1883"
+      },
+      "labels": [
+        "cite-tucker-1883"
+      ]
+    },
+    "concordance/altshiller-court-1952": {
+      "id": "concordance/altshiller-court-1952",
+      "docname": "concordance/altshiller-court-1952",
+      "type": "reference",
+      "title": "Altshiller Court 1952",
+      "url": "https://geometor.github.io/casey/concordance/altshiller-court-1952.html",
+      "kicker": "GEOMETOR • casey",
+      "description": "Nathan Altshiller-Court (1952) — College Geometry: An Introduction to the Modern Geometry of the Triangle and the Circle (2nd ed.) Author / Editor: Nathan Altshiller-Court Publication / Locus: New York: Barnes…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Altshiller Court 1952",
+      "facets": {
+        "year": "1952",
+        "year_sort": 1952,
+        "year_display": "1952",
+        "edition_year": "2007",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "altshiller_court_1952"
+      },
+      "labels": [
+        "cite-altshiller-court-1952"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/casey/concordance/",
+      "kicker": "GEOMETOR • casey",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following casey.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "casey-concordance"
+      ]
+    },
     "demos/index": {
       "id": "demos/index",
       "docname": "demos/index",
@@ -216,43 +782,6 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
       "image_alt": "Modules"
-    },
-    "sequel_to_euclid/bibliography": {
-      "id": "sequel_to_euclid/bibliography",
-      "docname": "sequel_to_euclid/bibliography",
-      "type": "article",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/casey/sequel_to_euclid/bibliography.html",
-      "kicker": "GEOMETOR • casey",
-      "description": "Every :cite: reference across the 3-Track Book Codex resolves to its canonical anchor below.",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image_alt": "Bibliography",
-      "labels": [
-        "bibliography",
-        "cite-altshiller-court-1952",
-        "cite-brocard-1881",
-        "cite-casey-1861-feuerbach",
-        "cite-casey-1866-circles",
-        "cite-casey-1886-harmonic",
-        "cite-casey-sequel-1888",
-        "cite-casey-sequel-1892",
-        "cite-ceva-1678",
-        "cite-chasles-1852",
-        "cite-euclid-heath-1908",
-        "cite-feuerbach-1822",
-        "cite-gaultier-1813",
-        "cite-hart-1861",
-        "cite-kimberling-etc",
-        "cite-lahire-1685",
-        "cite-lemoine-1873",
-        "cite-neuberg-1885",
-        "cite-pappus-synagoge",
-        "cite-poncelet-1822",
-        "cite-steiner-1826",
-        "cite-taylor-1882",
-        "cite-tucker-1883"
-      ]
     },
     "sequel_to_euclid/book_01/index": {
       "id": "sequel_to_euclid/book_01/index",
@@ -2796,6 +3325,9 @@
           "English"
         ]
       },
+      "bib": {
+        "citation_key": "casey_1888_5ed"
+      },
       "labels": [
         "source-casey-1888-5ed"
       ]
@@ -2834,34 +3366,35 @@
     "about": "about/index",
     "about-index": "about/index",
     "about-casey": "about/index",
+    "cite-brocard-1881": "bibliography/brocard-1881",
+    "cite-casey-1861-feuerbach": "bibliography/casey-1861-feuerbach",
+    "cite-casey-1866-circles": "bibliography/casey-1866-circles",
+    "cite-casey-1886-harmonic": "bibliography/casey-1886-harmonic",
+    "cite-casey-sequel-1888": "bibliography/casey-sequel-1888",
+    "cite-casey-sequel-1892": "bibliography/casey-sequel-1892",
+    "cite-ceva-1678": "bibliography/ceva-1678",
+    "cite-chasles-1852": "bibliography/chasles-1852",
+    "cite-euclid-heath-1908": "bibliography/euclid-heath-1908",
+    "cite-feuerbach-1822": "bibliography/feuerbach-1822",
+    "cite-gaultier-1813": "bibliography/gaultier-1813",
+    "cite-hart-1861": "bibliography/hart-1861",
+    "bibliography": "bibliography/index",
+    "cite-kimberling-etc": "bibliography/kimberling-etc",
+    "cite-lahire-1685": "bibliography/lahire-1685",
+    "cite-lemoine-1873": "bibliography/lemoine-1873",
+    "cite-neuberg-1885": "bibliography/neuberg-1885",
+    "cite-pappus-synagoge": "bibliography/pappus-synagoge",
+    "cite-poncelet-1822": "bibliography/poncelet-1822",
+    "cite-steiner-1826": "bibliography/steiner-1826",
+    "cite-taylor-1882": "bibliography/taylor-1882",
+    "cite-tucker-1883": "bibliography/tucker-1883",
+    "cite-altshiller-court-1952": "concordance/altshiller-court-1952",
+    "casey-concordance": "concordance/index",
     "casey-demos": "demos/index",
     "demo-casey-feuerbach": "demos/index",
     "demo-coaxial-pencil": "demos/index",
     "demo-poles-polars": "demos/index",
     "demo-brocard-lemoine": "demos/index",
-    "bibliography": "sequel_to_euclid/bibliography",
-    "cite-altshiller-court-1952": "sequel_to_euclid/bibliography",
-    "cite-brocard-1881": "sequel_to_euclid/bibliography",
-    "cite-casey-1861-feuerbach": "sequel_to_euclid/bibliography",
-    "cite-casey-1866-circles": "sequel_to_euclid/bibliography",
-    "cite-casey-1886-harmonic": "sequel_to_euclid/bibliography",
-    "cite-casey-sequel-1888": "sequel_to_euclid/bibliography",
-    "cite-casey-sequel-1892": "sequel_to_euclid/bibliography",
-    "cite-ceva-1678": "sequel_to_euclid/bibliography",
-    "cite-chasles-1852": "sequel_to_euclid/bibliography",
-    "cite-euclid-heath-1908": "sequel_to_euclid/bibliography",
-    "cite-feuerbach-1822": "sequel_to_euclid/bibliography",
-    "cite-gaultier-1813": "sequel_to_euclid/bibliography",
-    "cite-hart-1861": "sequel_to_euclid/bibliography",
-    "cite-kimberling-etc": "sequel_to_euclid/bibliography",
-    "cite-lahire-1685": "sequel_to_euclid/bibliography",
-    "cite-lemoine-1873": "sequel_to_euclid/bibliography",
-    "cite-neuberg-1885": "sequel_to_euclid/bibliography",
-    "cite-pappus-synagoge": "sequel_to_euclid/bibliography",
-    "cite-poncelet-1822": "sequel_to_euclid/bibliography",
-    "cite-steiner-1826": "sequel_to_euclid/bibliography",
-    "cite-taylor-1882": "sequel_to_euclid/bibliography",
-    "cite-tucker-1883": "sequel_to_euclid/bibliography",
     "casey-book-01": "sequel_to_euclid/book_01/index",
     "casey-book-01-index": "sequel_to_euclid/book_01/index",
     "book-01-sec-1": "sequel_to_euclid/book_01/index",
