@@ -1,0 +1,10 @@
+:folio: 0267
+:page: 241
+:unit: supplementary_chapter/section_08
+
+Folio 0267 Notes
+================
+
+- Visually verified completion of Exercises 67–72 (items 5°–6°) and Exercises 73–84, covering **M'Cay's circles** (Ex. 73, 84), **Neuberg's circles** (Ex. 75), Tucker and E. Van Aubel collinearities (Ex. 76–77), **Tarry's point** and its Simson line (Ex. 78–79, 83), and Neuberg's points :math:`R, R', R''` including the Steiner point :math:`R` (Ex. 80–82).
+- Preserved verbatim several 1888 print anomalies: ``multiplies a_2, b_2, c_2`` in Ex. 74 (for *multipliers* :math:`a^2, b^2, c^2`), singular ``The perpendicular`` in Ex. 78, omitted line-end commas in Ex. 80 (``B'C' C'A'``) and Ex. 83 (``\alpha \alpha_1``), and the printed subscript triples :math:`(\alpha, \beta_1, \gamma)` and :math:`(\alpha_1, \beta_2, \gamma)` in Ex. 83.
+- Page ends cleanly after Ex. 84; no diagrams on this folio.

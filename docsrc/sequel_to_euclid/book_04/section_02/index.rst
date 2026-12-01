@@ -1,25 +1,18 @@
-:title: Book IV, Section II: Exercises (Ex. 1–34)
+:title: Book IV, Section II: Exercises (1888 English)
+:tracks: English: index | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Book IV, Section II
 :order: 2
-:folio: 0090–0092 (p. 64–66)
+:folio: 0090
+:folios: 0090, 0091, 0092
 
 .. _casey-book-04-sec-02:
 .. _casey-book-04-sec-02-en:
 
-BOOK FOURTH.
-============
+Book IV, Section II: Exercises
+==============================
 
-SECTION II.
------------
-
-Exercises.
-~~~~~~~~~~
-
-.. rubric:: Exercises 1–34 (pp. 64–66, Folios 0090–0092)
-
-.. folio:: 0090
-   :page: 64
+.. rubric:: *A Sequel to the First Six Books of the Elements of Euclid* (5th ed., 1888, pp. 64–66)
 
 1. The square of the side of an equilateral :math:`\triangle` inscribed in a :math:`\odot` equal three times the square of the radius.
 
@@ -27,7 +20,7 @@ Exercises.
 
 3. The inscribed hexagon equal twice the inscribed equilateral triangle.
 
-4. In the construction of IV., x., if :math:`F` be the second point in which the :math:`\odot\ ACD` intersects the :math:`\odot\ BDE`, and if we join :math:`AF, DF`, the :math:`\triangle ADF` has each of its base :math:`\angle\text{s}` double the vertical :math:`\angle`. The same property holds for the :math:`\triangle\text{s } ACF, BCD`.
+4. In the construction of IV., x., if :math:`F` be the second point in which the :math:`\odot ACD` intersects the :math:`\odot BDE`, and if we join :math:`AF`, :math:`DF`, the :math:`\triangle ADF` has each of its base :math:`\angle\text{s}` double the vertical :math:`\angle`. The same property holds for the :math:`\triangle\text{s}` :math:`ACF`, :math:`BCD`.
 
 5. The square of the side of a hexagon inscribed in a :math:`\odot`, together with the square of the side of a decagon, is equal to the square of the side of a pentagon.
 
@@ -51,30 +44,27 @@ Exercises.
 
 15. A regular polygon of any number of sides has one :math:`\odot` inscribed in it, and another circumscribed about it, and the two :math:`\odot\text{s}` are concentric.
 
-.. folio:: 0091
-   :page: 65
+16. If :math:`O`, :math:`O'`, :math:`O''`, :math:`O'''`, be the centres of the inscribed and escribed :math:`\odot\text{s}` of a plane :math:`\triangle`, then :math:`O` is the mean centre of the points :math:`O'`, :math:`O''`, :math:`O'''`, for the system of multiples :math:`(s - a)`, :math:`(s - b)`, :math:`(s - c)`.
 
-16. If :math:`O, O', O'', O'''`, be the centres of the inscribed and escribed :math:`\odot\text{s}` of a plane :math:`\triangle`, then :math:`O` is the mean centre of the points :math:`O', O'', O'''`, for the system of multiples :math:`(s - a), (s - b), (s - c)`.
+17. In the same case, :math:`O'` is the mean centre of the points :math:`O`, :math:`O''`, :math:`O'''`, for the system of multiples :math:`s`, :math:`s - b`, :math:`s - c`, and corresponding properties hold for the points :math:`O''`, :math:`O'''`.
 
-17. In the same case, :math:`O'` is the mean centre of the points :math:`O, O'', O'''`, for the system of multiples :math:`s, s - b, s - c`, and corresponding properties hold for the points :math:`O'', O'''`.
+18. If :math:`r` be the radius of the :math:`\odot` inscribed in a :math:`\triangle`, and :math:`\rho_1`, :math:`\rho_2` the radii of two :math:`\odot\text{s}` touching the circumscribed :math:`\odot`, and also touching each other at the centre of the inscribed :math:`\odot`; then
 
-18. If :math:`r` be the radius of the :math:`\odot` inscribed in a :math:`\triangle`, and :math:`\rho_1, \rho_2` the radii of two :math:`\odot\text{s}` touching the circumscribed :math:`\odot`, and also touching each other at the centre of the inscribed :math:`\odot`; then
+    .. math::
 
-.. math::
+       \frac{2}{r} = \frac{1}{\rho_1} + \frac{1}{\rho_2}.
 
-   \frac{2}{r} = \frac{1}{\rho_1} + \frac{1}{\rho_2}.
+19. If :math:`r`, :math:`r_1`, :math:`r_2`, :math:`r_3` be the radii of the inscribed and escribed :math:`\odot\text{s}` of a plane :math:`\triangle`, and :math:`R` the radius of the circumscribed :math:`\odot`; then
 
-19. If :math:`r, r_1, r_2, r_3` be the radii of the inscribed and escribed :math:`\odot\text{s}` of a plane :math:`\triangle`, and :math:`R` the radius of the circumscribed :math:`\odot`; then
+    .. math::
 
-.. math::
-
-   r_1 + r_2 + r_3 - r = 4R.
+       r_1 + r_2 + r_3 - r = 4R.
 
 20. In the same case,
 
-.. math::
+    .. math::
 
-   \frac{1}{r} = \frac{1}{r_1} + \frac{1}{r_2} + \frac{1}{r_3}.
+       \frac{1}{r} = \frac{1}{r_1} + \frac{1}{r_2} + \frac{1}{r_3}.
 
 21. In a given :math:`\odot` inscribe a :math:`\triangle`, so that two of its sides may pass through given points, and that the third side may be a maximum.
 
@@ -88,12 +78,9 @@ Exercises.
 
 26. Given the base and vertical :math:`\angle` of a :math:`\triangle`, find the locus of the centre of the :math:`\odot` which passes through the centres of the three escribed circles.
 
-27. If a :math:`\odot` touch the arcs :math:`AC, BC`, and the line :math:`AB` in the construction of Euclid (I. i.), prove its radius equal to :math:`\frac{3}{8}` of :math:`AB`.
+27. If a :math:`\odot` touch the arcs :math:`AC`, :math:`BC`, and the line :math:`AB` in the construction of Euclid (I. i.), prove its radius equal to :math:`\frac{3}{8}` of :math:`AB`.
 
 28. Given the base and the vertical :math:`\angle` of a :math:`\triangle`, find the locus of the centre of its "Nine-point Circle."
-
-.. folio:: 0092
-   :page: 66
 
 29. If from any point in the circumference of a :math:`\odot` :math:`\perp\text{s}` be let fall on the sides of a circumscribed regular polygon, the sum of their squares is equal to :math:`\frac{3}{2} n` times the square of the radius.
 
@@ -101,10 +88,10 @@ Exercises.
 
 31. The :math:`\odot` described about a :math:`\triangle` touches the sixteen circles inscribed and escribed to the four :math:`\triangle\text{s}` formed by joining the centres of the inscribed and escribed circles of the original triangle.
 
-32. If :math:`O, O'` have the same meaning as in question 16, then
+32. If :math:`O`, :math:`O'` have the same meaning as in question 16, then
 
-.. math::
+    .. math::
 
-   AO . AO' = AB . AC.
+       AO \cdot AO' = AB \cdot AC.
 
 34. Given the base and the vertical :math:`\angle` of a :math:`\triangle`, find the locus of the centre of a :math:`\odot` passing through the centre of the inscribed circle, and the centres of any two escribed circles.

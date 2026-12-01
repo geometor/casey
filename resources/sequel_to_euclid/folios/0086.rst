@@ -1,0 +1,26 @@
+:folio: 0086
+:page: 60
+:unit: book_04/section_01
+:kind: body
+:language: en
+
+Folio 0086 (p. 60)
+==================
+
+*Cor. 2.*—Let :math:`DG` cut :math:`AB` in :math:`M`, and :math:`HI` in :math:`K`, and from :math:`A` let fall the :math:`\perp AL`, then the quadrilateral :math:`LMKI` is inscribed in a circle.
+
+For, since the :math:`\angle\text{s}` :math:`ALB`, :math:`AGB` are right, :math:`ALBG` is a quadrilateral in a :math:`\odot`, and :math:`M` is the centre of the :math:`\odot`; :math:`\therefore ML = MB`, and :math:`\angle MLB = MBL`. Again, :math:`\angle MKI = AHI = ABI`; :math:`\therefore MKI + MLI = ABI + MBL =` two right :math:`\angle\text{s}`. Hence :math:`MKIL` is a quadrilateral inscribed in a circle.
+
+.. rubric:: Prop. 7.
+
+.. enunciation::
+
+   The "Nine-points Circle" is the inverse of the fourth common tangent to the two escribed circles which touch the base produced, with respect to the circle whose centre is at the middle point of the base, and which cuts these circles orthogonally.
+
+**Dem.**—The :math:`\angle DML` (see fig., last Prop.) :math:`=` twice :math:`DGL` (III. xx.); and the :math:`\angle HIL =` twice :math:`AIL`; but :math:`DML = HIL`, since :math:`MKIL` is a quadrilateral in a :math:`\odot`; :math:`\therefore` the :math:`\angle DGL = GIL`. Hence, if a :math:`\odot` be described about the :math:`\triangle GIL` it will touch the line :math:`GD` (III. xxxii.); :math:`\therefore DL \cdot DI = DG^2`; :math:`\therefore` the point :math:`L` is the inverse of the point :math:`I`, with respect to the :math:`\odot` whose centre is :math:`D` and radius :math:`DG`. Again, since :math:`MKIL` is a quadrilateral in a :math:`\odot`, :math:`DM \cdot DK = DL \cdot DI`, and, :math:`\therefore = DG^2`. Hence the point :math:`M` is the inverse of :math:`K`, and :math:`\therefore` the :math:`\odot` described through the points :math:`DLM` is the inverse of the line :math:`HI` (III. 20); that is, the "Nine-points Circle" is the inverse of the fourth common tangent, with respect to the :math:`\odot` whose centre is the middle point of the base, and whose radius is equal to half the sum of the two remaining sides.
+
+*Cor. 1.*—In like manner, it may be proved that the "Nine-points Circle" is the inverse of the fourth common tangent to the inscribed :math:`\odot` and the escribed :math:`\odot`, which touches the base externally, with respect to the :math:`\odot` whose centre is the middle point of the base, and whose radius is :math:`=` to half the difference of the remaining sides.
+
+*Cor. 2.*—The "Nine-points Circle" touches the inscribed and the escribed circles of the triangle.
+
+For, since it is the inverse of the fourth common

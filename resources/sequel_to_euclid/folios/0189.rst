@@ -1,0 +1,52 @@
+:folio: 0189
+:page: 163
+:unit: book_06/section_08
+:kind: body
+:language: en
+
+Folio 0189 (p. 163)
+===================
+
+.. rubric:: Exercise 125
+
+If :math:`r` be the radius of the inscribed circle of a triangle :math:`ABC`, and :math:`\rho` the radius of a circle touching the circumscribed circle internally and the sides :math:`AB`, :math:`AC`; then :math:`\rho \cos^2 \tfrac{1}{2}A = r`.
+
+.. rubric:: Exercise 126
+
+Prove the corresponding relation :math:`\rho' \cos^2 \tfrac{1}{2}A = r'` for the case of external contact.
+
+.. rubric:: Exercise 127
+
+Prove by inversion the equality of the two circles in Prop. 8, Cor. 4, p. 32.
+
+.. rubric:: Exercise 128
+
+If :math:`AB`, :math:`CD` be the diameters of two circles, and be also segments of the same line, prove that the two circles are equal which touch respectively the circles on :math:`AB`, :math:`CD`; their radical axis on opposite sides, and any circle whose centre is the middle point of :math:`AD`.—(STEINER.)
+
+.. rubric:: Exercise 129
+
+Given three points, :math:`A`, :math:`B`, :math:`C`, and three multiples, :math:`l`, :math:`m`, :math:`n`, find a point :math:`O` such that :math:`lAO + mBO + nCO` may be a minimum.
+
+.. rubric:: Exercise 130
+
+If :math:`A`, :math:`B`, :math:`C`, :math:`D` be any four points connected by four circles, each passing through three of the points, then not only is the angle at :math:`A` between the arcs :math:`ABC`, :math:`ADC` equal to the angle at :math:`C` between :math:`CDA`, :math:`CBA`, but it is also equal to the angle at :math:`D` between the arcs :math:`DAB`, :math:`DCB`; and to the angle at :math:`B` between :math:`BCD`, :math:`BAD`.—(HAMILTON.)
+
+.. rubric:: Exercise 131
+
+If :math:`A`, :math:`B`, :math:`C` be the escribed circles of a triangle, and if :math:`A'`, :math:`B'`, :math:`C'` be three other circles touching :math:`ABC` as follows, viz. each of them touching two of the former exteriorly, and one interiorly; then :math:`A'`, :math:`B'`, :math:`C'` intersect in a common point :math:`P`, and the lines of connexion at :math:`P` with the centres of the circles are perpendicular to the sides of the triangle.
+
+.. rubric:: Exercise 132
+
+The line of collinearity of the middle points of the diagonals of a complete quadrilateral is perpendicular to the line of collinearity of the orthocentres of the four triangles.
+
+.. rubric:: Exercise 133
+
+The sines of the angles which the line of collinearity of the middle points of the diagonals of a complete quadrilateral makes with the sides are proportional to the diameters of the circles described about its four triangles.
+
+.. rubric:: Exercise 134
+
+If :math:`r`, :math:`\rho` be the radii of two concentric circles, and :math:`R` the radius of a third circle (not necessarily concentric), so related to them that a triangle described about the circle :math:`r` may be inscribed in :math:`R`, and a quadrilateral about :math:`\rho` may be inscribed in :math:`R`: then
+
+.. math::
+
+   r/\rho + \rho/R = \rho/r.

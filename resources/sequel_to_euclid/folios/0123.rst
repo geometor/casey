@@ -1,0 +1,18 @@
+:folio: 0123
+:page: 97
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0123 (p. 97)
+==================
+
+:math:`RPQU` is inscribed in a :math:`\odot`; :math:`\therefore` the :math:`\angle ORU = OQP`; and when :math:`Q` is infinitely near :math:`P`, the :math:`\angle OQP = QPX`; :math:`\therefore` the :math:`\angle ORU` is ultimately :math:`= QPX`. In like manner, the :math:`\angle ORV` is ultimately equal to the :math:`\angle SPX`; :math:`\therefore` the :math:`\angle URV` is ultimately equal to the :math:`\angle QPS`. Now :math:`QP, SP` are ultimately tangents to their respective circles, and :math:`\therefore` the :math:`\angle QPS` is their angle of intersection, and :math:`URV` is the angle of intersection of the inverses of the circles. Hence the Proposition is proved.
+
+.. rubric:: Prop. 4.
+
+.. enunciation::
+
+   *Any two circles can be inverted into themselves.*
+
+**Dem.**—Take any point :math:`O` in the radical axis of the two :math:`\odot\text{s}`; and from :math:`O` draw two lines :math:`OPP', OQQ'`, cutting the :math:`\odot\text{s}` in the points :math:`P, P', Q, Q'`; then the rectangle :math:`OP \cdot OP' =` the rectangle :math:`OQ \cdot OQ' =` square of tangent from :math:`O` to either of the circles, and :math:`\therefore` equal to the square of the radius of the circle whose centre is :math:`O`, and which cuts both circles orthogonally. Hence the points :math:`P', Q'` are the inverses of the points :math:`P` and :math:`Q` with respect to the orthogonal circle; and therefore while the points :math:`P, Q` move along their respective circles, their inverses, the points :math:`P', Q'`, move along other parts of the same circles.

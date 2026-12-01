@@ -1,0 +1,43 @@
+:folio: 0238
+:page: 212
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0238 (p. 212)
+===================
+
+.. rubric:: Prop. 7.
+
+.. enunciation::
+
+   If the perpendiculars from the vertices of a
+   harmonic polygon on its Lemoine line be denoted by :math:`p_1, p_2 \ldots p_n`,
+   and the perpendiculars on it from the Lemoine
+   point by :math:`\pi`, then :math:`\Sigma(1/p) = n/\pi`.
+
+**Dem.**—Let :math:`LL'` (fig., Prop. 2) be the Lemoine line.
+Then, since the points :math:`O, S', K, S` form a harmonic
+system :math:`R^2/OS', R^2/OK', R^2/OS` are in AP [Book VI.,
+Sect. III., *Cor.*]; that is, :math:`OS, OQ, OS` are in AP.
+Therefore :math:`S'S` is bisected in :math:`Q`. Hence :math:`VS` is bisected
+in :math:`V`; and since the points :math:`A', A` are harmonic conjugates
+to :math:`V, S`, the lines :math:`UA, UV, UA'` are in GP [Book VI.,
+Sect. III., Prop. 1]. Therefore :math:`AL, VR, A'L'` are in
+GP. Hence :math:`AL \cdot A'L' = VR^2 = S'Q^2 = OQ \cdot KQ`; that
+is, :math:`p_1 \cdot A'L' = \pi \cdot OQ`. Therefore :math:`A'L'/\pi = OQ/p_1`. Hence
+:math:`\Sigma(A'L/\pi) = OQ\,\Sigma(1/p)`. But since :math:`A'` is the vertex of a
+regular polygon whose centre is :math:`O`, :math:`\Sigma(A'L') = nOQ`.
+Hence :math:`n/\pi = \Sigma(1/p)`.
+
+.. rubric:: Prop. 8.
+
+.. enunciation::
+
+   If a transversal through the symmedian point
+   (:math:`K`) meet the sides of a harmonic polygon of :math:`n` sides in the
+   points :math:`R_1, R_2, \ldots R_n`, and meet the circumcircle in :math:`P`;
+   then :math:`1/R_1P + 1/R_2P \ldots 1/R_nP = n/KP`.
+
+**Dem.**—Let :math:`a, b, c,` &c., be the lengths of the sides;
+:math:`\alpha, \beta, \gamma,` &c., the perpendiculars on them from the point

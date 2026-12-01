@@ -1,0 +1,10 @@
+:folio: 0092
+:page: 66
+:unit: book_04/section_02
+
+Folio 0092 Notes
+================
+
+- Visually verified concluding Exercises Nos. 29–32 and 34 of Book IV, Section II (including medial-triangle angle bisectors as radical axes of tritangent circles in Ex. 30, 16-circle Feuerbach tangency of the circumcircle to the excentral system in Ex. 31, and AO·AO' = AB·AC in Ex. 32).
+- No diagrams appear on this folio.
+- Typographic note: the 1888 print jumps directly from Exercise ``32.`` to ``34.`` (omitting number ``33``); preserved verbatim.

@@ -1,0 +1,31 @@
+:folio: 0067
+:page: 41
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0067 (p. 41)
+==================
+
+.. rubric:: Prop. 20.
+
+.. enunciation::
+
+   If :math:`ABC` be a circle, :math:`AB` a diameter, :math:`PD` a fixed line perpendicular to :math:`AB`; then if :math:`ACP` be any line cutting the circle in :math:`C` and the line :math:`PD` in :math:`P`, the rectangle under :math:`AP` and :math:`AC` is constant.
+
+.. picture:: 0067.g1.svg
+   :alt: Circle ABC with diameter AB produced to D on perpendicular line PD and secant ACP (Prop. 20, circle-to-line inversion)
+
+**Dem.**—Since :math:`AB` is the diameter of the :math:`\odot`, the :math:`\angle ACB` is right (xxxi.); :math:`\therefore BCP` is right, and :math:`BDP` is right; :math:`\therefore` the figure :math:`BDPC` is a quadrilateral inscribed in a :math:`\odot`, and, consequently, the rectangle :math:`AP \cdot AC =` rectangle :math:`AB \cdot AD =` constant.
+
+*Cor. 1.*—This Prop. holds true when the line :math:`PD` cuts the :math:`\odot`, as in the diagram: the value of the constant will, in this case, be :math:`= AE^2`. Hence we have the following:—
+
+*Cor. 2.*—If :math:`A` be the middle point of the arc :math:`EF`, :math:`AC` any chord cutting the line :math:`EF` in :math:`P`; then :math:`AP \cdot AC = AE^2`.
+
+On account of its importance, we shall give an independent proof of this Prop. Thus: join :math:`EC`, and suppose a :math:`\odot` described about the :math:`\triangle EPC`; then the :math:`\angle FEA = ECA`, because they stand on equal arcs :math:`AF`, :math:`AE`. Hence :math:`AE` touches the :math:`\odot EPC` (xxxii.); :math:`\therefore` the rectangle :math:`AP \cdot AC = AE^2`.
+
+*Cor. 3.*—If :math:`A` be a fixed point (see two last figs.), :math:`PD` a fixed line, and if any variable point :math:`P` in :math:`PD` be joined to :math:`A`, and a point :math:`C` taken on :math:`AP`, so that the rectangle :math:`AP \cdot AC =` constant—say :math:`R^2`—then, by the converse of this Prop., the locus of the point :math:`C` is a :math:`\odot`.
+
+**Def.**—*The point* :math:`C` *is called the inverse of the point* :math:`P`, *the* :math:`\odot ABC` *the inverse of the line* :math:`PD`, *the fixed point* :math:`A` *the centre, and the constant* :math:`R` *the radius of inversion.*
+
+We shall give more on the subject of inversion in our addition to Book VI.

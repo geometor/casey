@@ -1,0 +1,74 @@
+:folio: 0275
+:page: 249
+:unit: index
+:kind: back_matter
+:language: en
+
+Folio 0275 (p. 249)
+===================
+
+.. rubric:: Index
+
+.. rubric:: A
+
+- Adjoint points, 193.
+- Anharmonic Section, 126.
+- — ratio, 127.
+- — pencil, 128.
+- Antiparallel, 169.
+- Artzt, 191.
+- Associated figures, 221.
+- Aubel E. Van, theorem by, 215.
+- Axis of perspective, 77.
+- — radical of two circles, 43.
+- — of similitude of three circles, 84.
+- — of three figures directly similar, 185.
+- — of similitude of associated figures, 222.
+
+.. rubric:: B
+
+- Brianchon, theorem by, 147.
+- Brocard, theorems by, 191, 195.
+- Brocard's circle of a triangle, 190.
+- — circle of a harmonic polygon, 199.
+- — angle of a triangle, 172.
+- — angle of a harmonic polygon, 203.
+- — angle of Tarry's polygon, 222.
+- — points of a triangle, 177.
+- — points of a harmonic polygon, 205.
+- — points of Tarry's polygon, 222.
+- — first triangle, 191
+- — second triangle, 192.
+- — first quadrilateral, 209.
+- — second quadrilateral, 209.
+
+.. rubric:: C
+
+- Carnot, theorem by, 160.
+- Centre of perspective, 77.
+- — of inversion, 41.
+- — of inversion of harmonic polygon, 219.
+- — of involution, 133.
+- — of mean position, 12.
+- — of reciprocation, 144.
+- — radical, of three circles, 43.
+- — of similitude of two circles, 82.
+- — of two figures directly similar, 175.
+- Chasles, preface, 133.
+- Circle of inversion, 41, 96.
+- — of similitude of two circles, 86.
+- — of similitude of three figures directly similar, 189.
+- — of similitude of associated figures, 224.
+- — cutting another circle orthogonally, 42.
+- — nine-points, 58, 104, 105, 199.
+- — touching three given circles, 121, 123, 139.
+- — Brocard's, 194, 205.
+- — the cosine, 183, 216.
+- — Lemoine's, 179, 216.
+- — Longchamps' 247.
+- — Tucker's system of, 179.
+- — Taylor's, 184.
+- — Neuberg's, 231.
+- — M'Cay's, 237.
+- — four mutually orthogonal, 110.
+- — coaxal, 43, 113.

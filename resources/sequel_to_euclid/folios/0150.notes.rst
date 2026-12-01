@@ -1,0 +1,10 @@
+:folio: 0150
+:page: 124
+:unit: book_06/section_05
+
+Folio 0150 Notes
+================
+
+- Visually verified the Observation comparing the radical-axis method of Prop. 10 to Newton's 16th Lemma in the *Principia*, followed by Prop. 11 (enunciation, full demonstration, and opening of the Poncelet's Theorem remark continuing on p. 125).
+- Mathematical invariant verified: for chords :math:`AB, A'B'` of circle :math:`X(O)` tangent to circle :math:`Y(O')` at :math:`D, D'` and meeting at :math:`C`, equal tangents :math:`CD = CD'` give :math:`AC + A'C = AD + A'D'`, yielding :math:`AA' : BB' :: \sqrt{p} + \sqrt{\pi} : \sqrt{p'} + \sqrt{\pi'}`.
+- Diagram note: scan includes a right-hand figure showing circles :math:`X(O)` and :math:`Y(O')`, tangent chords :math:`AB` and :math:`A'B'` meeting at :math:`C` with points :math:`D, D', E, E'`; no calibrated ``0150.g1.svg`` exists yet in ``folios/``, so no ``.. picture::`` directive was inserted.

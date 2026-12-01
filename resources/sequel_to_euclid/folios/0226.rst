@@ -1,0 +1,44 @@
+:folio: 0226
+:page: 200
+:unit: supplementary_chapter/section_05
+:kind: body
+:language: en
+
+Folio 0226 (p. 200)
+===================
+
+:math:`F_1, F_2, F_3`, we have three triads of homologous points,
+
+.. list-table::
+   :header-rows: 1
+
+   * -
+     - :math:`F_1`,
+     - :math:`F_2`,
+     - :math:`F_3`.
+   * - First triad,
+     - :math:`A`,
+     - :math:`A'`,
+     - :math:`A'`;
+   * - Second „
+     - :math:`B'`,
+     - :math:`B`,
+     - :math:`B'`;
+   * - Third „
+     - :math:`C'`,
+     - :math:`C'`,
+     - :math:`C`.
+
+The double points :math:`A', B', C'` are the feet of the perpendiculars. The
+three homologous lines, :math:`AB', A'B, A'B'`, equal to :math:`AB \cos A`,
+:math:`AB \cos B`, :math:`AB \cos C`. Hence the three homologous lines are
+proportional to :math:`\cos A, \cos B, \cos C`.
+
+The three angles :math:`\alpha_1, \alpha_2, \alpha_3` are :math:`\pi - A`,
+:math:`\pi - B`, :math:`\pi - C`.
+
+First triad of corresponding lines; perpendiculars at the middle points of the
+corresponding lines :math:`AB', A'B, A'B'`.
+
+Second triad of corresponding lines; perpendiculars at the middle points of the
+corresponding lines :math:`B'C', BC', B'C`.

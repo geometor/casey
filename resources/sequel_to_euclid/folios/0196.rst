@@ -1,0 +1,27 @@
+:folio: 0196
+:page: 170
+:unit: supplementary_chapter/section_01
+:kind: body
+:language: en
+
+Folio 0196 (p. 170)
+===================
+
+For if :math:`LMN` be the triangle formed by the tangents, the angle :math:`MAC` is [*Euc.* III. XXXII.] equal to :math:`ABC`; therefore :math:`MAC = AC'B'`, and hence :math:`AM` is parallel to :math:`C'B'`.
+
+**Cor. 1**—*The points* :math:`B', C'`; :math:`B, C` *are concyclic.*
+
+**Cor. 2.**—*The lines joining the feet of the perpendiculars of a triangle are antiparallel to its sides.*
+
+**Def.**—*The isogonal conjugate of a median* :math:`AM` *of a triangle is called a symmedian.*
+
+It follows from Prop. 2 that the three symmedians of a triangle are concurrent. The point of concurrence (:math:`K`) is called *the symmedian point of the triangle*.
+
+**Prop. 5.**—*The perpendiculars from* :math:`K` *on the sides of the triangle are proportional to the sides.*
+
+**Dem.**—Let the perpendiculars from :math:`M` on the sides :math:`AB, AC` be :math:`MD, ME`, and from :math:`K` on the three sides :math:`x, y, z`.
+
+.. picture:: 0196.g1.svg
+   :alt: Triangle ABC inscribed in its circumcircle with tangential triangle A'B'C', median AM, perpendiculars MD and ME, symmedian AS through K, and lines BF, CG.
+
+Then [Prop. 1, 1°] :math:`MD \cdot z = ME \cdot y`; but :math:`MD \cdot AB = ME \cdot AC`. Hence :math:`y : z :: AC : AB`, which proves the proposition.

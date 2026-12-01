@@ -1,0 +1,10 @@
+:folio: 0079
+:page: 53
+:unit: book_04/section_01
+
+Folio 0079 Notes
+================
+
+- Visually verified opening of Book Fourth, Section I (*Additional Propositions*), containing Prop. 1 (incircle contact segments s - a, s - b, s - c) and Cor. 1 (area = rs; concludes on p. 54).
+- One printed geometric diagram appears at Prop. 1 showing triangle ABC, incircle O, contact points D, E, F, and joins OA, OB, OC, OD, OE, OF, wired via ``0079.g1.svg`` matching ``0079.json``.
+- Typographic note: page number 53 is unprinted on the book-opening page.

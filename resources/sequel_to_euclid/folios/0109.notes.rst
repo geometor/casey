@@ -1,0 +1,10 @@
+:folio: 0109
+:page: 83
+:unit: book_06/section_02
+
+Folio 0109 Notes
+================
+
+- Visually verified the completion of the line-circle similitude remark, Section II Prop. 1 (:math:`OT : O'T :: OP : O'P'`) with Corollaries 1–4, and the opening of the enunciation of Prop. 2.
+- Diagram ``0109.g1.svg`` (circles centred at ``O`` and ``O'``, direct common tangent ``PP'T`` meeting ``OO'`` produced at external centre of similitude ``T``) verified against the scan and embedded via ``.. picture:: 0109.g1.svg``.
+- Printer's gathering signature ``G 2`` at the foot of the page omitted from body text; the enunciation of Prop. 2 breaks after ``then`` to continue on folio 0110 (p. 84).

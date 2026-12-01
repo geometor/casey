@@ -1,0 +1,10 @@
+:folio: 0220
+:page: 194
+:unit: supplementary_chapter/section_04
+
+Folio 0220 Notes
+================
+
+- Shared boundary folio between ``supplementary_chapter/section_04`` (Cor. 2 of Prop. 6, *Mathesis* / Tarry / Neuberg attribution, and Exercises 1–6) and ``supplementary_chapter/section_05`` (*Special Application of the Theory of Figures directly Similar*): subsection 1° *The Brocard circle*, Def. 1 (Brocard circle on diameter :math:`OK`), and Def. 2 (Brocard's First Triangle :math:`A'B'C'`).
+- Included companion interactive SVG diagram ``0220.g1.svg`` (Brocard points :math:`\Omega, \Omega'`, Brocard circle, Steiner and Tarry points) right after Def. 1–2 (no raster figure printed on scan ``0220.png`` itself).
+- Omitted running header (``194 A SEQUEL TO EUCLID.``) and Google watermark.

@@ -1,0 +1,61 @@
+:folio: 0254
+:page: 228
+:unit: supplementary_chapter/section_07
+:kind: body
+:language: en
+
+Folio 0254 (p. 228)
+===================
+
+:math:`I_1A_1A_2` is isosceles. Hence :math:`A_1A_2` is bisected in :math:`C_1`, and
+:math:`OA_1 = OA_2`. Similarly :math:`OA_2 = OA_3,` &c. Hence the
+points :math:`A_1, A_2 \ldots` are concyclic; and since the polygon
+formed by them has a symmedian point :math:`K`, it is a harmonic
+polygon.
+
+.. rubric:: Prop. 9.
+
+.. enunciation::
+
+   If the Brocard angles :math:`\omega, \omega'` of a Tarry's
+   line be unequal, it cannot be a closed polygon.
+
+**Dem.**—If :math:`\omega'` be :math:`> \omega`, :math:`A_1C_1` is :math:`> C_1A_2`. Hence :math:`OA_1`
+:math:`> OA_2`. Similarly :math:`OA_2 > OA_3`. Hence the points :math:`A_1, A_2`
+:math:`\ldots` are continually approaching :math:`O`. Hence the proposition
+is evident.
+
+.. rubric:: Cor.
+
+.. enunciation::
+
+   When Tarry's line has equal Brocard angles,
+   its symmedian point is diametrically opposite to :math:`O` on
+   the circle of similitude.
+
+For the parallels to :math:`A_1A_2, A_2A_3,` &c., through the invariable
+points, meet in :math:`K`. Now, since :math:`I_1K, I_1O` are
+respectively parallel and perpendicular to :math:`A_1A_2`, the
+angle :math:`OI_1K` is right. Hence :math:`OK` is the diameter of :math:`Z`.
+
+.. rubric:: Exercises.
+
+1. If an associated system of figures have a common centre of
+similitude, the figures formed by inverting them from that point
+form an associated system.
+
+2. In the same case, the figures formed by reciprocating them
+from the centre of similitude form an associated system.
+
+3. If a series of directly similar triangles be inscribed in a
+given triangle, they have a common centre of similitude.
+
+4. If a series of directly similar triangles be circumscribed to
+a given triangle, they have a common centre of similitude.
+
+5. In an associated system of four directly similar figures
+there exists one system of four homologous points which are
+collinear.
+
+6. In the same case the four director points of the four triads
+which are obtained from them are collinear.

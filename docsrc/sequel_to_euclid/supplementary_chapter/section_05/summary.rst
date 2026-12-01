@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Supplementary Chapter, Section V Summary — Brocard's Circle & Feuerbach's Theorem
 :layout: book
 :canonical_id: Supplementary Chapter, Section V Summary
 :order: 5
-:folio: 0220–0230 (p. 194–204)
+:folio: 0220
+:folios: 0220, 0221, 0222, 0223, 0224, 0225, 0226, 0227, 0228, 0229, 0230
 
 .. _casey-supp-sec-05-summary:
 
@@ -11,9 +13,6 @@ Supplementary Chapter, Section V Summary: Brocard's Circle & Feuerbach's Theorem
 ================================================================================
 
 .. rubric:: Mathematical Synthesis of Casey's Supplementary Chapter, Section V (pp. 194–204)
-
-.. folio:: 0220
-   :page: 194
 
 1. Seven-Point Brocard Circle & Similar-Figures Feuerbach Synthesis
 -------------------------------------------------------------------
@@ -24,9 +23,6 @@ Section V applies the abstract machinery of Section IV to prove the two crowning
 * **Circle of Similitude = Nine-Points Circle (ff. ``0227–0229``):** Applied to the three half-scale corner triangles :math:`AB'C', A'BC', A'B'C`, Section IV yields nine concyclic points directly and gives a homothetic-similitude proof of **Feuerbach's Theorem** independent of circular inversion!
 
 ----
-
-.. folio:: 0228
-   :page: 202
 
 2. Verified Exact Ledger on :math:`\triangle ABC` :math:`(15, 13, 14)` (:mod:`geometor.casey.brocard`)
 ------------------------------------------------------------------------------------------------------

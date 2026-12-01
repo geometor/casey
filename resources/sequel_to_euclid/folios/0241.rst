@@ -1,0 +1,65 @@
+:folio: 0241
+:page: 215
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0241 (p. 215)
+===================
+
+**Dem.**—Let :math:`KA` be divided in :math:`A''` in the ratio :math:`l : m`.
+Join :math:`AO, OK`, and draw :math:`A''O'` parallel to :math:`AO`, and let
+:math:`A''U` be parallel to the tangent :math:`AT`. Then we have
+:math:`O'U^2 = O'A''^2 + A''U^2`; but :math:`O'A'' = \frac{lR}{l + m}`, and :math:`A''U =`
+:math:`KU \frac{m}{l + m} = R \tan \omega \frac{m}{l + m}`. Hence :math:`(l + m)^2 O'U^2 = R^2`
+:math:`(l^2 + m^2 \tan^2 \omega)`. Hence :math:`O'U` is constant.
+
+Again, if :math:`B''V` be parallel to the tangent at :math:`B`, the
+triangle :math:`O'B''V` is in every respect equal to :math:`O'A''U`.
+Hence the angle :math:`UO'V` is equal to :math:`AOB`. Therefore
+the points :math:`U, V \ldots` are the angular points of a polygon
+similar to that formed by the points :math:`A, B \ldots` Hence
+they form a harmonic polygon. It is evident, by proceeding
+in the opposite direction from :math:`A`, that we get
+another harmonic polygon. Hence the proposition is
+proved.
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   The intercept which the circle :math:`O'` makes on the
+   side :math:`AB` is :math:`2R(l \sin A - m \cos A \tan \omega)/(l + m)`, where :math:`A`
+   denotes the angle of intersection of the side :math:`AB` with the
+   circumcircle.
+
+For the perpendiculars from :math:`O` and :math:`K` on :math:`AB` are, respectively,
+
+.. math::
+
+   R \cos A, \qquad R \sin A \tan \omega,
+
+and :math:`OK` is divided in :math:`O'` in the ratio :math:`m : l`. Hence the
+perpendicular from :math:`O'` on :math:`AB` is
+
+.. math::
+
+   R(l \cos A + m \sin A \tan \omega)/(l + m);
+
+and subtracting the square of this from the square of
+the radius of :math:`O'` we get
+
+.. math::
+
+   R^2(l \sin a - m \cos A \tan \omega)^2/(l + m)^2.
+
+Hence :math:`\text{intercept} = 2R(l \sin A - m \cos A \tan \omega)/(l + m)`.
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   By giving special values to the ratio :math:`l : m`,
+   we get some interesting results. Thus—
+
+:math:`1^\circ.` If :math:`l = 0` we get intercepts proportional to :math:`\cos A`,

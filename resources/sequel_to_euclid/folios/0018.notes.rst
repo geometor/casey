@@ -1,0 +1,10 @@
+:folio: 0018
+:page: xiv
+:unit: front_matter
+
+Folio 0018 Notes
+================
+
+- Continuation of the Table of Contents (p. xiv), completing Book VI, Section IV (pp. 103–111) and covering Section V (*Coaxal Circles*, pp. 113–126).
+- Preserves the double page listing ``104, 105`` for *Feuerbach's Theorem* and escapes all five omission asterisks (``\*``).
+- Running header ``xiv  CONTENTS.`` omitted per protocol.

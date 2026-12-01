@@ -1,0 +1,11 @@
+:folio: 0122
+:page: 96
+:unit: book_06/section_04
+
+Folio 0122 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 96): completion of Prop. 1 (proving the inverse of circle :math:`Y` is a circle centred at :math:`D` with radius :math:`DQ`), Cor. 1–2 (centre of inversion is centre of similitude; :math:`Y`, its inverse, and circle of inversion are coaxal), Prop. 2 (tangency preserved under inversion), and Prop. 3 (conformality—angle preservation under inversion, breaking at "the quadrilateral" onto folio 0123).
+- Verified key invariants: :math:`OR : OQ :: CR : QD` from :math:`OP \cdot OR = \text{const}` (Euclid III. 36) and :math:`OP \cdot OQ = \text{const}`; :math:`OP \cdot OR = OQ \cdot OU` setting up concyclicity of :math:`P, Q, U, R` in Prop. 3.
+- Scan contains an unextracted marginal diagram for Prop. 3 showing rays :math:`OUQ, ORPX, OVS` from inversion centre :math:`O`, intersecting circle arcs :math:`PQ, PS` at :math:`P`, and inverse arcs :math:`RU, RV` at :math:`R` (no ``0122.g1.svg`` present in ``folios/``).
+- Omitted running header ("96 A SEQUEL TO EUCLID.").

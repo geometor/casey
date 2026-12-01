@@ -1,0 +1,10 @@
+:folio: 0245
+:page: 219
+:unit: supplementary_chapter/section_06
+
+Folio 0245 Notes
+================
+
+- Visually verified conclusion of Prop. 12 Cor. 1, Prop. 13 enunciation (attributed to Tarry), and the opening of Prop. 13 Demonstration (continuing onto folio ``0246``).
+- Printed geometric diagram splits Prop. 13 Demonstration, depicting circumcircle :math:`Z` centred at :math:`O`, inner Brocard circle on diameter :math:`OK`, external point :math:`S`, harmonic conjugate :math:`S'`, polar :math:`PQ` through :math:`S'` and :math:`Q`, secants :math:`SAA'` and :math:`SMN`, and collinear points :math:`A', O, Q, N`; no ``0245.g1.svg`` exists in ``folios/``, so no ``.. picture::`` directive was emitted.
+- Omitted running header (``THEORY OF HARMONIC POLYGONS. 219``) and Google watermark; no Errata entries apply to p. 219.

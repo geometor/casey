@@ -1,0 +1,24 @@
+:folio: 0024
+:page: [errata 1]
+:unit: front_matter
+:kind: front_matter
+:language: en
+
+Folio 0024 (p. [errata 1])
+==========================
+
+ERRATA.
+-------
+
+.. list-table::
+   :widths: 18 18 64
+
+   * - Page 158,
+     - line 22,
+     - *for* equal *read* parallel.
+   * - „ 183,
+     - „ 8,
+     - *for* circles *read* circle.
+   * - „ 226,
+     - „ 12,
+     - *for* passing *read* passing through.

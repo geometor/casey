@@ -1,0 +1,30 @@
+:folio: 0188
+:page: 162
+:unit: book_06/section_08
+:kind: body
+:language: en
+
+Folio 0188 (p. 162)
+===================
+
+Then :math:`AL^2 : AB \cdot AH :: OL : OO'` [VI. Sect. V. Prop. I. (3)].
+
+But :math:`AL^2 = AB \cdot AE`.
+
+Hence :math:`AE : AH :: OL : OO'`;
+
+therefore :math:`AE : HE :: OL : O'L`.
+
+In like manner :math:`GE : BE :: OL : O'L`.
+
+Hence :math:`AG : BH :: OL : O'L`, that is, in a given ratio. Therefore the tangents :math:`AK`, :math:`BK` are in a given ratio [EUCLID, VI. IV. Ex. 2]; and the locus of :math:`K` is a circle coaxal with :math:`O`, :math:`O'`.
+
+This theorem is the reciprocal of a remarkable one in Confocal Conics (see *Conics*, page 184). The demonstration of it here given, as well as that of the Proposition Ex. 116, have been communicated to me by W. S. M'CAY, F.T.C.D.
+
+.. rubric:: Exercise 123
+
+In the same case the locus of the point :math:`E` is a circle coaxal with :math:`O`, :math:`O'`.
+
+.. rubric:: Exercise 124
+
+If :math:`O''` be the centre of the locus of :math:`E`, then :math:`LO''` is half the harmonic mean between :math:`LO` and :math:`LO'`.

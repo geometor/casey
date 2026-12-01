@@ -1,0 +1,10 @@
+:folio: 0253
+:page: 227
+:unit: supplementary_chapter/section_07
+
+Folio 0253 Notes
+================
+
+- Visually verified conclusion of Prop. 7 Solution, its Corollary, and Prop. 8 (printed ``Prop 8.`` without period after ``Prop``) with opening of its Demonstration (continuing onto folio ``0254``).
+- Printed geometric diagram splits Prop. 7 Solution (and also serves Prop. 8), depicting the circle of similitude :math:`Z` bearing points :math:`I_1, I_2, I_3, \Omega, \Omega', O`, Tarry's line :math:`A_1 A_2 A_3 A_4`, Brocard pencils through :math:`\Omega` and :math:`\Omega'`, and perpendiculars :math:`O I_1 C_1` and :math:`O I_2 C_2` onto :math:`A_1A_2` and :math:`A_2A_3`; no ``0253.g1.svg`` exists in ``folios/``, so no ``.. picture::`` directive was emitted.
+- Omitted running header (``GENERAL THEORY OF ASSOCIATED FIGURES. 227``) and Google watermark; no Errata entries apply to p. 227.

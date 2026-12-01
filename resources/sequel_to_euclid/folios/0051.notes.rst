@@ -1,0 +1,10 @@
+:folio: 0051
+:page: 25
+:unit: book_02/section_01
+
+Folio 0051 Notes
+================
+
+- Visually verified conclusion and corollary of Prop. 9 (Stewart's Theorem), followed by Prop. 10 (Lagrange's identity for the centre of mean position of n points; proof concludes on p. 26).
+- One printed geometric diagram appears at Prop. 10 showing points A, B, C, D, midpoint M of AB, N on MC, centre of mean position O on ND, and external point P joined to all seven points; no ``.g*.svg`` exists in ``folios/`` yet.
+- Typographic note: the 1888 scan literally prints ``divide it in NC, so that MN = ½ NC`` (compositor's slip for ``in N``); preserved verbatim in transcription.

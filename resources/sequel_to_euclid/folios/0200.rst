@@ -1,0 +1,18 @@
+:folio: 0200
+:page: 174
+:unit: supplementary_chapter/section_02
+:kind: body
+:language: en
+
+Folio 0200 (p. 174)
+===================
+
+**Prop. 3.**—*Being given two homothetic systems, viz.,* :math:`ABC, \ldots A'B'C' \ldots` *If one of them,* :math:`A'B'C', \ldots` *be turned round the homothetic centre* :math:`O`, *through a constant angle* :math:`\alpha`, *into a new position* :math:`A''B''C''; \ldots` *then—*1°. *Any two homologous lines* (:math:`AB, A''B''`) *are inclined at an angle* :math:`\alpha` *to each other.* 2°. *The triangles* :math:`OAA'', OBB''`, *&c., are similar to each other.*
+
+**Dem.**—By hypothesis, the angle :math:`OAB = OA'B' = OA''B''`, and the angle :math:`OZA'' = OZQ` [*Euc.* I. XV.]. Hence [*Euc.* I. XXXII.] the angle :math:`A''OZ = ZQA`. Hence :math:`ZQA = \alpha`.
+
+Again, the triangles :math:`OAB, OA'B'` are equiangular. Therefore :math:`OAB` and :math:`OA''B''` are equiangular. Hence :math:`OA : OB :: OA'' : OB''`; :math:`\therefore OA : OA'' :: OB : OB''`, and the angle :math:`AOA'' = BOB''`. Therefore [*Euc.* VI. VI.] the triangles :math:`AOA'', BOB''` are similar.
+
+**Cor. 1.**—*Reciprocally.—If upon the lines drawn from a fixed point* :math:`O` *to all the angles of a polygon* :math:`ABCD`, *&c., similar triangles* :math:`OAA'', OBB'', OCC''` *be described, the polygon formed by the vertices* :math:`A'', B'', C''`, *&c., is similar to the original polygon* :math:`ABCD`.
+
+**Cor. 2.**—*If* :math:`O` *be considered as a point belonging to the*

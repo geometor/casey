@@ -1,0 +1,56 @@
+:folio: 0130
+:page: 104
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0130 (p. 104)
+===================
+
+points :math:`A, B, C, D`, and let their diameters be :math:`\delta, \delta', \delta'', \delta'''`; then we have
+
+.. math::
+
+   \frac{AB \cdot CD}{\sqrt{\delta\delta'} \cdot \sqrt{\delta''\delta'''}} + \frac{BC \cdot AD}{\sqrt{\delta'\delta''} \cdot \sqrt{\delta\delta'''}} = \frac{AC \cdot BD}{\sqrt{\delta\delta''} \cdot \sqrt{\delta'\delta'''}};
+
+and by the last Proposition each of the fractions of this equation remains unaltered by inversion. Hence, if the diameters of the inverse circles be denoted by :math:`d, d', d'', d'''`, and their common tangents by :math:`\overline{12}`, &c., we get
+
+.. math::
+
+   \frac{\overline{12} \cdot \overline{34}}{\sqrt{dd'} \cdot \sqrt{d''d'''}} + \frac{\overline{23} \cdot \overline{41}}{\sqrt{d'd''} \cdot \sqrt{d'''d}} = \frac{\overline{13} \cdot \overline{24}}{\sqrt{dd''} \cdot \sqrt{d'd'''}}.
+
+Hence :math:`\overline{12} \cdot \overline{34} + \overline{23} \cdot \overline{14} = \overline{13} \cdot \overline{24}`. [#f0130]_
+
+.. rubric:: Cor. 1.
+
+If four arbitrary circles touch a given circle at a harmonic system of points; then
+
+.. math::
+
+   \overline{12} \cdot \overline{34} = \overline{23} \cdot \overline{14}.
+
+.. rubric:: Cor. 2.
+
+The theorem of this Proposition may be written in the form
+
+.. math::
+
+   \overline{12} \cdot \overline{34} + \overline{23} \cdot \overline{14} + \overline{31} \cdot \overline{24} = 0;
+
+and in this form it proves at once the property of the “Nine-points Circle.” For, taking the :math:`\odot\text{s}` :math:`1, 2, 3, 4` to be the inscribed and escribed :math:`\odot\text{s}` of the :math:`\triangle`, and remembering that when :math:`\odot\text{s}` touch a line on different sides, we are, in the application of the foregoing theorem, to use transverse common tangents. Hence, making use of the results of Prop. 1, Section I., Book IV., we get
+
+.. math::
+
+   \begin{aligned}
+   &\overline{12} \cdot \overline{34} + \overline{23} \cdot \overline{14} + \overline{31} \cdot \overline{24} \\
+   &= b^2 - c^2 + c^2 - a^2 + a^2 - b^2 = 0.
+   \end{aligned}
+
+Hence the :math:`\odot\text{s}` :math:`1, 2, 3, 4`, are all touched by a fifth :math:`\odot`.
+
+.. picture:: 0130.g1.svg
+   :alt: Triangle with its inscribed and three escribed circles touched by the nine-points circle (Feuerbach tangency, illustrating Prop. 10, Cor. 2).
+
+This theorem is due to Feuerbach. The following simple proof of this now celebrated theorem was pub-
+
+.. [#f0130] This extension of Ptolemy’s Theorem first appeared in a Paper of mine in the *Proceedings* of the Royal Irish Academy, 1866.

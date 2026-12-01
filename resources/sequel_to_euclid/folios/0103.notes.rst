@@ -1,0 +1,10 @@
+:folio: 0103
+:page: 77
+:unit: book_06/section_01
+
+Folio 0103 Notes
+================
+
+- Visually verified the historical terminology Observation on Prop. 12 (Salmon & Poncelet's *homologous* / *centre & axis of homology* vs. Townsend & Clebsch's *perspective* / *centre & axis of perspective*), together with Prop. 13 and its dual-triad Corollary.
+- One printed diagram appears in Prop. 13 showing three triangles ``abc``, ``a'b'c'``, ``a''b''c''`` whose corresponding sides concur at the collinear axis points ``B, A, C``; no calibrated ``.g*.svg`` exists in ``folios/``.
+- Typographic note: proper names ``SALMON``, ``PONCELET``, ``TOWNSEND``, ``CLEBSCH`` are printed in small capitals in the 1888 scan and normalized to title case in the RST transcription.

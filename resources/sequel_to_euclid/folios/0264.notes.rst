@@ -1,0 +1,10 @@
+:folio: 0264
+:page: 238
+:unit: supplementary_chapter/section_08
+
+Folio 0264 Notes
+================
+
+- Visually verified completion of Ex. 43, Exercises 44–45 (Brocard's first triangle triply in perspective with :math:`ABC` and common centroid), and the opening of Exercises 46–51 (harmonic quadrilateral :math:`ABCD`, items 1°–3°, ending mid-word ``per-`` continuing onto folio ``0265``).
+- Scan ``0264.png`` contains a large centered geometric diagram for Ex. 46–51 showing harmonic quadrilateral :math:`ABCD` inscribed in its circumcircle, Brocard circle on diameter :math:`OE` with points :math:`I, Q, \Omega, F, P, H, M, \Omega', G, N`, side-midpoint labels :math:`M', N', P', Q'`, and external intersection rays :math:`E', E''`; no calibrated ``0264.g1.svg`` currently exists in ``folios/``, so no ``.. picture::`` directive is emitted yet.
+- Preserved the cross-page hyphenated ending ``The four centres of per-`` faithfully.

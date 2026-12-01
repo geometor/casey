@@ -1,0 +1,10 @@
+:folio: 0168
+:page: 142
+:unit: book_06/section_07
+
+Folio 0168 Notes
+================
+
+- Visually verified completion of Prop. 1 application (1) (self-conjugate triangles) and full statement and proof of application (2) (Chasles's theorem that two polar reciprocal triangles are in perspective).
+- Mathematical invariant verified: equating the cross-ratio of poles :math:`(B'C'DX)` to the polar pencil :math:`(A\,.\,YZC'A') = (Z\,.\,YAC'A')` and independently projecting from :math:`Z` as :math:`(Z\,.\,A'C'AX) = (Z\,.\,XAC'A')` forces :math:`XZ` and :math:`ZY` into one line (collinearity of :math:`X, Y, Z`).
+- Typographic & diagram notes: line 3 prints ``with the pencil (C . ABA'B')`` verbatim (omitted prime for :math:`(C'\,.\,ABA'B')`), and the penultimate sentence prints singular ``intersection`` with plural ``are collinear`` verbatim. Diagram depicts triangles :math:`ABC`, :math:`A'B'C'`, point :math:`D = AB \cap B'C'`, and perspective axis :math:`YZX`; no calibrated ``0168.g1.svg`` exists yet in ``folios/``.

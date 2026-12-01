@@ -1,0 +1,34 @@
+:folio: 0235
+:page: 209
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0235 (p. 209)
+===================
+
+**Prop. 3.**—*If* :math:`\delta` *be the distance of the symmedian point* :math:`K` *from the circumcentre, and* :math:`R` *the circumradius of the polygon,* :math:`\tan \omega = \sqrt{(1 - \delta^2/R^2)} \cot \pi/n`.
+
+**Dem.**—We have Def. VI. :math:`(K, AB)/AB = 2 \tan \omega`; and since the polygon whose side is :math:`A'B'` is regular, and has :math:`n` sides :math:`(O, A'B')/A'B' = 2 \cot \pi/n`. Hence :math:`\tan \omega : \cot \pi/n :: SK : SO`. Again, since the points :math:`O`, :math:`K` are harmonic conjugates to :math:`S`, :math:`S'`, and :math:`S`, :math:`S'` are inverse points with respect to :math:`Z`, it is easy to see that
+
+.. math::
+
+   SK/SO = \sqrt{(1 - \delta^2/R^2)}.
+
+Hence,
+
+.. math::
+
+   \tan \omega = \sqrt{(1 - \delta^2/R^2)} \cot \pi/n.
+
+**Cor. 1.**—:math:`\delta^2 = R^2 (1 - \tan^2 \omega \tan^2 \pi/n)`.
+
+**Cor. 2.**—*If two harmonic polygons of* :math:`m` *and* :math:`n` *sides respectively have a common circumcircle and symmedian point, the tangents of their Brocard angles are* :math:`:: \cot \pi/m : \cot \pi/n`.
+
+**Cor. 3.**—Since the side :math:`A'B'` of a regular polygon of :math:`n` sides may have any arbitrary position as a chord in the circle, *it follows that an indefinite number of harmonic polygons of* :math:`n` *sides, and having a common symmedian point, can be inscribed in the circle.*
+
+**Cor. 4.**—*The anharmonic ratio of any four consecutive vertices of a harmonic polygon is constant.*
+
+**Prop. 4.**—If :math:`A_0`, :math:`A_1 \ldots A_{n-1}` be the vertices of a harmonic polygon of :math:`n` sides, the chords :math:`A_1 A_{n-1}`, :math:`A_2 A_{n-2}`, are concurrent.
+
+**Dem.**—Let :math:`K` be the symmedian point. Join :math:`A_0 K`, and produce to meet the circumcircle again in :math:`A_0'`. Then the points :math:`A_0`, :math:`A_0'` are harmonic conjugates with respect to the points :math:`A_1`, :math:`A_{n-1}` (Demonstration of Prop. 1).

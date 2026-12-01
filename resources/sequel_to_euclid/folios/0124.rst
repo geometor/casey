@@ -1,0 +1,55 @@
+:folio: 0124
+:page: 98
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0124 (p. 98)
+==================
+
+.. rubric:: Cor. 1.
+
+The circle of self-inversion of a given circle cuts it orthogonally.
+
+.. rubric:: Cor. 2.
+
+Any three circles can be inverted into themselves, their circle of self-inversion being the circle which cuts the three circles orthogonally.
+
+.. rubric:: Cor. 3.
+
+If two circles be inverted into themselves, the line joining their centres, namely :math:`ABCD`, will be inverted into a circle cutting both orthogonally; for the line :math:`ABCD` cuts the two circles orthogonally.
+
+.. rubric:: Cor. 4.
+
+Any circle cutting two circles orthogonally may be regarded as the inverse of the line passing through their centres.
+
+.. rubric:: Cor. 5.
+
+If :math:`ABCD` be the line passing through the centres of two circles, and :math:`A'B'C'D'` any circle cutting them orthogonally; then the points :math:`A', B', C', D'` being respectively the inverses of the points :math:`A, B, C, D`, the four lines :math:`AA', BB', CC', DD'` will be concurrent.
+
+.. rubric:: Cor. 6.
+
+Any three circles can be inverted into three circles whose centres are collinear.
+
+.. rubric:: Prop. 5.
+
+.. enunciation::
+
+   *Any two circles can be inverted into two equal circles.*
+
+**Dem.**—Let :math:`X, Y` be the original :math:`\odot\text{s}`, :math:`r` and :math:`r'` their radii; let :math:`V, W` be the inverse :math:`\odot\text{s}`, :math:`\rho` and :math:`\rho'` their radii; and let :math:`O` be the centre of inversion, and :math:`T, T'` the tangents from :math:`O` to :math:`X` and :math:`Y`, and :math:`R` the radius of the circle of inversion. Then, from the Demonstration of Prop. 1, we have
+
+.. math::
+
+   \begin{aligned}
+   r : \rho &:: T^2 : R^2; \\
+   r' : \rho' &:: T'^2 : R^2.
+   \end{aligned}
+
+Hence, since :math:`\rho = \rho'`, we have
+
+.. math::
+
+   r : r' :: T^2 : T'^2;
+
+:math:`\therefore` the ratio of :math:`T^2 : T'^2` is given; and, consequently, the ratio of :math:`T : T'` is given. Hence if a point be found,

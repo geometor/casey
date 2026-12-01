@@ -1,0 +1,10 @@
+:folio: 0038
+:page: 12
+:unit: book_01/section_01
+
+Folio 0038 Notes
+================
+
+- Covers Prop. 16 (weighted perpendiculars on a line from a divided segment), the inductive definition of the *centre of mean position*, and Prop. 17 (sum of perpendiculars equals *n* times the perpendicular from the centre of mean position).
+- Embeds the calibrated vector diagram ``0038.g1.svg`` for Prop. 16 (points ``A, B, C, D, E, F, G, H, L``); no other diagrams appear on this folio.
+- Preserves verbatim source quirks: omitted ``to`` in Prop. 17 enunciation (``is equal n times``) and trailing comma in ``Hence the Proposition is proved,``. Running header ``12  A SEQUEL TO EUCLID.`` omitted.

@@ -1,0 +1,64 @@
+:folio: 0227
+:page: 201
+:unit: supplementary_chapter/section_05
+:kind: body
+:language: en
+
+Folio 0227 (p. 201)
+===================
+
+Third triad of corresponding lines; perpendiculars at the middle points of the
+corresponding lines :math:`C'A, C'A', CA'`.
+
+The point of concurrence of these triads are the middle points
+:math:`A''', B''', C'''` of the sides of :math:`ABC`.
+
+The point of concurrence of the lines of :math:`F_1` of these triads is the
+middle :math:`A''` of :math:`AH`; the point of concurrence of the lines of
+:math:`F_2` is the middle :math:`B''` of :math:`BH`; and of the lines of
+:math:`F_3` the middle :math:`C''` of :math:`CH`.
+
+The points :math:`A'', B'', C''` are the invariable points. Hence the nine
+points, viz., :math:`A', B', C'` (centres of similitude); :math:`A'', B'', C''`
+(invariable points); :math:`A''', B''', C'''` (points of concurrence of triads
+of corresponding lines), are on the circle of similitude. Hence the circle of
+similitude is the nine-points circle of the triangle.
+
+Hence we have the following theorems:—
+
+.. enunciation::
+
+   1°. Three homologous lines of the triangles :math:`AB'C', A'BC', A'B'C` form
+   a triangle :math:`\alpha\beta\gamma` in perspective with :math:`A'B'C'`; the
+   centre of perspective, :math:`N`, is on the nine-points circle of
+   :math:`ABC`, and it is the circumcentre of :math:`\alpha\beta\gamma`.
+
+For its distances to the sides of :math:`\alpha\beta\gamma` are
+:math:`:: \cos A : \cos B : \cos C`. For example, the Brocard lines of the
+three triangles possess this property.
+
+.. enunciation::
+
+   2°. Lines joining the points :math:`A'', B'', C''` to three homologous
+   points :math:`F_1, F_2, F_3` are concurrent, and meet on the nine-points
+   circle of :math:`ABC`.
+
+.. enunciation::
+
+   3°. If :math:`P, P_1, P_2, P_3` be corresponding points of the triangles
+   :math:`ABC, AB'C', A'BC', A'B'C`, the lines :math:`A''P_1, B''P_2, C''P_3`
+   meet the nine-points circle of :math:`ABC` in the point which is the
+   isogonal conjugate with respect to the triangle :math:`A''B''C''` of the
+   point of infinity on the line joining :math:`P` to the circumcentre of
+   :math:`ABC`.
+
+.. enunciation::
+
+   4°. Every line passing through the orthocentre :math:`H` meets the
+   circumcircles of the triangles :math:`AB'C', A'BC', A'B'C` in corresponding
+   points.
+
+.. enunciation::
+
+   5°. The lines joining the points :math:`A'', B'', C''` to the centres of the
+   inscribed circles of the triangles :math:`AB'C'`,

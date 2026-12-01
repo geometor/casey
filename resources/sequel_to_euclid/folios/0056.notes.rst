@@ -1,0 +1,10 @@
+:folio: 0056
+:page: 30
+:unit: book_03/section_01
+
+Folio 0056 Notes
+================
+
+- Visually verified conclusion of Prop. 2 Cor., complete Prop. 3 (parallel tangents at intersections of a line through the contact point), complete Prop. 4 (equal subtended angles APB = CPD), and enunciation plus opening of Dem. for Prop. 5 (circle touching semicircle and diameter; continues on p. 31).
+- Two printed diagrams appear on this folio: Prop. 4 (wired via ``0056.g1.svg`` matching ``0056.json``) and Prop. 5 (completed circle C with diameter AB, inner tangent circle F at D and P, chord EPG, and line DFCH; no SVG calibrated yet).
+- Typographic note: Prop. 3 Dem. prints plural ``tangents at P`` in the 1888 scan (for the single common tangent line at P); preserved verbatim.

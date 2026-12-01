@@ -1,0 +1,10 @@
+:folio: 0102
+:page: 76
+:unit: book_06/section_01
+
+Folio 0102 Notes
+================
+
+- Visually verified the complete metric-perpendicular demonstration of Prop. 12 (Desargues' Theorem via Prop. 3 Cor. and Menelaus' converse Prop. 4 Cor. 1) together with its dual converse corollary.
+- Verified exact product-of-ratios cancellation: :math:`\frac{AP}{AP'}\cdot\frac{BQ}{BQ'}\cdot\frac{CR}{CR'} = \frac{p'''}{p''}\cdot\frac{p'}{p'''}\cdot\frac{p''}{p'} = 1`, yielding :math:`\frac{AZ}{ZB}\cdot\frac{BX}{XC}\cdot\frac{CY}{YA} = 1` (independent of sign, with ``AY`` in the first ratio identity and ``YA`` in the product as printed).
+- No diagram appears on this folio (the Desargues figure is printed on the facing folio 0101, p. 75).

@@ -1,0 +1,11 @@
+:folio: 0123
+:page: 97
+:unit: book_06/section_04
+
+Folio 0123 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 97): completion of Prop. 3 (proof that inversion preserves angles of intersection: :math:`\angle URV = \angle QPS` in the limit) and complete Prop. 4 (any two circles can be inverted into themselves from any point :math:`O` on their radical axis).
+- Verified key invariants: concyclic :math:`RPQU` yields :math:`\angle ORU = \angle OQP \to \angle QPX`; on the radical axis, :math:`OP \cdot OP' = OQ \cdot OQ' = t^2` (square of radius of orthogonal circle centred at :math:`O`).
+- Scan contains an unextracted central diagram showing two circles with secants from :math:`O` through :math:`A, A', P, P', B, B'` and :math:`C, C', Q, Q', D, D'` together with the inverse circle through :math:`O, A', B', C', D'` (shared with Prop. 5 on folio 0124; no ``0123.g1.svg`` present in ``folios/``).
+- Omitted running header ("BOOK VI. 97") and bottom sheet signature mark ("H").

@@ -1,0 +1,10 @@
+:folio: 0097
+:page: 71
+:unit: book_06/section_01
+
+Folio 0097 Notes
+================
+
+- Visually verified the completion of Prop. 6 (:math:`\alpha\gamma\epsilon = \beta\delta\phi`), its four corollaries (arbitrary cyclic ordering, quadrilateral specialization, limiting tangent case for odd polygons, and triangle side/tangent perpendicular products), and the opening of Prop. 7 (Circle of Apollonius locus).
+- One printed diagram appears at Prop. 7 showing triangle ``ABC``, side ``BA`` produced to ``F``, internal and external angle bisectors ``AD`` and ``AE``, and the Apollonius circle on diameter ``DE`` with centre ``O``; no calibrated ``.g*.svg`` exists in ``folios/``.
+- Typographic notes: Cor. 1 prints ``continuous product`` verbatim; Prop. 7 prints uppercase ``(III.)`` for Euclid VI.3; the page breaks mid-clause after ``therefore the`` to continue on folio 0098 (p. 72).

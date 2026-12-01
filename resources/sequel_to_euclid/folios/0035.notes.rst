@@ -1,0 +1,10 @@
+:folio: 0035
+:page: 9
+:unit: book_01/section_01
+
+Folio 0035 Notes
+================
+
+- Completes Prop. 11 (Cor. 6–7) and proves Prop. 12 (circumcentre concurrence) together with Cor. 1–2 (Euler line collinearity and ``GH = 1/2 HI`` ratio of circumcentre ``G``, centroid ``H``, and orthocentre ``I``).
+- Embeds the calibrated vector diagram ``0035.g1.svg`` at Cor. 1 (points ``A, B, C, D, E, F, G, H, I, K``); the upper woodcut diagram for Prop. 12 proper (``A, B, C, D, E, F, G``) is not yet extracted into ``0035.json``.
+- Lowercase ``prop.`` in Prop. 12 Dem. and Euclidean citations ``(iv.)``, ``(viii.)`` preserved verbatim; running header ``BOOK I.  9`` omitted.

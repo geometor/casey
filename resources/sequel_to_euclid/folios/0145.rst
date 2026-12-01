@@ -1,0 +1,46 @@
+:folio: 0145
+:page: 119
+:unit: book_06/section_05
+:kind: body
+:language: en
+
+Folio 0145 (p. 119)
+===================
+
+of similitude of the :math:`\odot\text{s}` :math:`O'', O'''`; but this centre is a point on the radical axis of the circles :math:`O, O'` (see Prop. 4, Section II.). Hence the point :math:`E` is on the radical axis, and, by similar triangles,
+
+.. math::
+
+   O''A : O'''B :: O''E : O'''E :: \text{radius of } O'' : \text{radius of } O''',
+
+.. math::
+
+   \therefore \text{radius of } O'' : O''A :: \text{radius of } O''' : O'''B;
+
+but the two last terms of this proportion are constant,
+
+.. math::
+
+   \therefore \text{radius of } O'' : O''A \text{ in a constant ratio.}
+
+**Prop. 8.**—*If a chord of one circle be a tangent to another, the angle which the chord subtends at either limiting point is bisected by the line drawn from that limiting point to the point of contact.*
+
+Let :math:`CF` be the chord, :math:`K` the point of contact, :math:`E` one of the limiting points : the angle :math:`CEF` is bisected by :math:`EK`. For since the limiting point :math:`E` is coaxal with the circles :math:`O, O'` we have, by Prop. I. (3),
+
+.. math::
+
+   CE : CK :: FE : FK;
+
+.. math::
+
+   \therefore EC : EF :: KC : KF.
+
+Hence the angle :math:`CEF` is bisected (VI. iii).
+
+In like manner, if :math:`G` be the other limiting point, the angle :math:`CGF` is bisected by :math:`GK`.
+
+*Cor.* 1.—If the circles were external to each other, and the figure constructed, it would be found that the angles bisected would be the supplements of the angles :math:`CEF, CGF`.
+
+*Cor.* 2.—If a common tangent be drawn to two circles, lines drawn from the points of contact to either limiting point are perpendicular to each other; for they are the internal and external bisectors of an angle.
+
+*Cor.* 3.—If three circles be coaxal, a common tangent to two of them will intersect the third in points which are harmonic conjugates to the points of contact ; for the pencil from either limiting point will be a harmonic pencil.

@@ -1,0 +1,54 @@
+:folio: 0094
+:page: 68
+:unit: book_06/section_01
+:kind: body
+:language: en
+
+Folio 0094 (p. 68)
+==================
+
+**Dem.**—From the last Proposition, we have
+
+.. math::
+
+   \frac{BA'}{A'C} = \frac{AOB}{AOC};
+
+.. math::
+
+   \frac{CB'}{B'A} = \frac{BOC}{BOA};
+
+.. math::
+
+   \frac{AC'}{C'B} = \frac{AOC}{BOC}.
+
+Hence, multiplying out, we get the product equal to unity.
+
+*Cor.* This may be written
+
+.. math::
+
+   AB' \cdot BC' \cdot CA' = A'B \cdot B'C \cdot C'A.
+
+The symmetry of this expression is apparent. Expressed in words, it gives the product of three alternate segments of the sides equal to the product of the three remaining segments.
+
+**Prop. 3.**—*If two parallel lines be intersected by three concurrent transversals, the segments intercepted by the transversals on the parallels are proportional.*
+
+Let the :math:`\parallel\text{s}` be AB, :math:`A'B'`, and the transversals CA, CD, CB; then
+
+.. math::
+
+   AD : DB :: A'D' : D'B'.
+
+**Dem.**—The triangles ADC, :math:`A'D'C` are equiangular;
+
+therefore :math:`AD : DC :: A'D' : D'C.`
+
+In like manner, :math:`DC : DB :: D'C : D'B';`
+
+therefore *ex æquali* :math:`AD : DB :: A'D' : D'B'.`
+
+*Cor.*—If from the points D, :math:`D'` we draw two :math:`\perp\text{s}` DE, :math:`D'E'` to AC, and two :math:`\perp\text{s}` DF, :math:`D'F'` to BC; then
+
+.. math::
+
+   DE : DF :: D'E' : D'F'.

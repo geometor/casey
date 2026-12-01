@@ -1,0 +1,10 @@
+:folio: 0084
+:page: 58
+:unit: book_04/section_01
+
+Folio 0084 Notes
+================
+
+- Visually verified demonstration and Definition of Prop. 5 (*The Nine-points Circle of the Triangle*), plus enunciation, construction (``Con.``), and opening of Dem. for Prop. 6 (fourth common tangent to two escribed circles; concludes on p. 59).
+- One printed geometric diagram appears centered within Prop. 5 Dem. showing triangle ABC, altitudes AD, BE, CF, orthocentre O, and Nine-Points Circle through D, E, F, G, H, I, K, L, M, wired via ``0084.g1.svg`` matching ``0084.json``.
+- Typographic note: the figure interrupts the sentence ``∴ the / circle through...`` in the print; kept continuous in prose with ``0084.g1.svg`` placed immediately after the Dem. paragraph; initial ``c`` of ``circle`` has a minor ink fleck on the scan.

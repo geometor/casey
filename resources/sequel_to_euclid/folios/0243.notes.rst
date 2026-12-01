@@ -1,0 +1,10 @@
+:folio: 0243
+:page: 217
+:unit: supplementary_chapter/section_06
+
+Folio 0243 Notes
+================
+
+- Visually verified Prop. 11 (printed simply as ``11.`` without ``Prop.``) with its proof, and Cor. 1 enunciation with the opening two lines of its proof (continuing onto folio ``0244``).
+- Printed geometric diagram appears between Cor. 1 enunciation and proof, showing harmonic quadrilateral :math:`ABCD` inscribed in a circle centred at :math:`O`, homothetic quadrilateral :math:`A'B'C'D'` with centre :math:`O'`, diagonal intersection :math:`E`, and the eight octagon intersections :math:`\alpha, \alpha', \beta, \beta', \gamma, \gamma', \delta, \delta'`; no ``0243.g1.svg`` exists in ``folios/``, so no ``.. picture::`` directive was emitted.
+- Preserved minor 1888 typographic details verbatim: dropped primes in item 11 (:math:`\alpha\alpha', \beta\beta, \gamma\gamma` on line 5 and :math:`\alpha\alpha, \beta\beta', \gamma\gamma'` on line 6) and reference to ``Cor. 2,`` inside Cor. 1. Running header (``THEORY OF HARMONIC POLYGONS. 217``) and Google watermark omitted; no Errata entries apply to p. 217.

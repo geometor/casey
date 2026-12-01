@@ -1,0 +1,26 @@
+:folio: 0012
+:page: viii
+:unit: front_matter
+:kind: front_matter
+:language: en
+
+Folio 0012 (p. viii)
+====================
+
+The following selected Course is recommended to Junior Students:—
+
+.. list-table::
+   :widths: 20 80
+
+   * - Book I.—
+     - Additional Propositions, 1–22, inclusive.
+   * - Book II.—
+     - „ „ 1–12, inclusive.
+   * - Book III.—
+     - „ „ 1–28, inclusive.
+   * - Book IV.—
+     - „ „ 1–9, omitting 6, 7.
+   * - Book VI.—
+     - „ „ 1–12, omitting 6, 7.
+   * - Book VI.—
+     - Sections II., III., IV., V., VI., VII., omitting Proof of Feuerbach’s Theorem, page 105; Prop. XIV., page 109; Second Proof of Prop. XVI., page 112; Second Solution of Prop. X., p. 123.

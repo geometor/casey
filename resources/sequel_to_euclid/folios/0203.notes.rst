@@ -1,0 +1,10 @@
+:folio: 0203
+:page: 177
+:unit: supplementary_chapter/section_02
+
+Folio 0203 Notes
+================
+
+- Visually verified completion of Prop. 5 demonstration (introducing :math:`\Omega` and :math:`\Omega'`), Definition of the Brocard points of triangle :math:`ABC`, and Cor. 1 with its demonstration.
+- Verified geometric diagram ``0203.g1.svg`` matching the printed figure of triangle :math:`ABC`, inscribed triangles :math:`DFE` and :math:`D'E'F'`, and the three circles concurrent at :math:`\Omega`.
+- Noted minor 1888 typographic quirk in the Definition where the prime precedes the second symbol (:math:`{}'\Omega` for :math:`\Omega'`); transcribed verbatim. Omitted running header (``TWO FIGURES DIRECTLY SIMILAR. 177``) and Google watermark.

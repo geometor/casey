@@ -1,0 +1,10 @@
+:folio: 0140
+:page: 114
+:unit: book_06/section_05
+
+Folio 0140 Notes
+================
+
+- Visually verified special case (6) of Prop. 1 and the construction and beginning of the proof of Prop. 2 (describing a coaxal system for non-intersecting circles :math:`X, Y`).
+- Verified diagram ``0140.g1.svg`` against scan: shows circles :math:`X, Y, Z`, radical axis :math:`AB`, line of centres :math:`P L O L' R Q`, and orthogonal circle :math:`CDE` centred at :math:`O`.
+- Page ends mid-sentence ("the tangents from :math:`O` to the :math:`\odot\text{s}` :math:`Y` and :math:`Z` are"), continuing onto folio 0141 (p. 115).

@@ -1,0 +1,11 @@
+:folio: 0209
+:page: 183
+:unit: supplementary_chapter/section_03
+
+Folio 0209 Notes
+================
+
+- Visually verified historical references (Neuberg in *Mathesis* 1881, M'Cay in *Educational Times* 1883, Tucker in *Q. J. Pure Appl. Math.* 1885), Prop. 3 Cor. 3 (reduction of Tucker's circle to Lemoine's circle), and Cor. 4 (the Cosine Circle).
+- **Errata (folio 0024, p. 183, line 8)**: Printed text reads *"is Lemoine's Circles."*; the 1888 Errata directs: *"for circles read circle."* Transcribed verbatim from the scan. Also noted an unlisted print typo in Cor. 4 line 1 (``af`` for ``of``).
+- Scan contains an unvectorized geometric diagram of Tucker's circle construction (circumcircle of :math:`ABC`, centre :math:`O`, symmedian point :math:`K`, homothetic triangles :math:`\alpha\beta\gamma` and :math:`\alpha'\beta'\gamma'`, centre :math:`O'`, and six side-intersections :math:`D, D', E, E', F, F'`); no ``0209.g1.svg`` exists yet in ``folios/``.
+- Omitted running header (``LEMOINE'S TUCKER'S AND TAYLOR'S CIRCLES. 183``), gathering signature ``O 2``, and Google watermark.

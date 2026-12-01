@@ -1,0 +1,44 @@
+:folio: 0075
+:page: 49
+:unit: book_03/section_02
+:kind: body
+:language: en
+
+Folio 0075 (p. 49)
+==================
+
+SECTION II.
+-----------
+
+Exercises.
+~~~~~~~~~~
+
+1. The line joining the centres of two :math:`\odot\text{s}` bisects their common chord perpendicularly.
+
+2. If :math:`AB`, :math:`CD` be two :math:`\parallel` chords in a :math:`\odot`, the arc :math:`AC = BD`.
+
+3. If two :math:`\odot\text{s}` be concentric, all tangents to the inner :math:`\odot` which are terminated by the outer :math:`\odot` are equal to one another.
+
+4. If two :math:`\perp\text{s}` :math:`AD`, :math:`BE` of a :math:`\triangle` intersect in :math:`O`, :math:`AO \cdot OD = BO \cdot OE`.
+
+5. If :math:`O` be the intersection of the :math:`\perp\text{s}` of a :math:`\triangle`, the :math:`\odot\text{s}` described about the three :math:`\triangle\text{s}` :math:`AOB`, :math:`BOC`, :math:`COA` are equal to one another.
+
+6. If equilateral :math:`\triangle\text{s}` be described on the three sides of any :math:`\triangle`, the :math:`\odot\text{s}` described about these equilateral :math:`\triangle\text{s}` pass through a common point.
+
+7. The lines joining the vertices of the original :math:`\triangle` to the opposite vertices of the equilateral :math:`\triangle\text{s}` are concurrent.
+
+8. The centres of the three :math:`\odot\text{s}` in question 6 are the angular points of another equilateral :math:`\triangle`. This theorem will hold true if the equilateral :math:`\triangle\text{s}` on the sides of the original :math:`\triangle` be turned inwards.
+
+9. The sum of the squares of the sides of the two new equilateral :math:`\triangle\text{s}` in the last question is equal to the sum of the squares of the sides of the original triangle.
+
+10. Find the locus of the points of bisection of a system of chords which pass through a fixed point.
+
+11. If two chords of a :math:`\odot` intersect at right angles, the sum of the squares of their four segments equal the square of the diameter.
+
+12. If from any fixed point :math:`C` a line :math:`CD` be drawn to any point :math:`D` in the circumference of a given :math:`\odot`, and a line :math:`DE` be drawn :math:`\perp` to :math:`CD`, meeting the :math:`\odot` again in :math:`E`, the line :math:`EF` drawn through :math:`E \parallel` to :math:`CD` will pass through a fixed point.
+
+13. Given the base of a :math:`\triangle` and the vertical :math:`\angle`, prove that the sum of the squares of the sides is a maximum or a minimum when the :math:`\triangle` is isosceles, according as the vertical :math:`\angle` is acute or obtuse.
+
+14. Describe the maximum rectangle in a given segment of a circle.
+
+15. Through a given point inside a :math:`\odot` draw a chord which shall be divided as in Euclid, Prop. XI., Book II.

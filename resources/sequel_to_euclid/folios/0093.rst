@@ -1,0 +1,51 @@
+:folio: 0093
+:page: 67
+:unit: book_06/section_01
+:kind: body
+:language: en
+
+Folio 0093 (p. 67)
+==================
+
+BOOK SIXTH.
+-----------
+
+SECTION I.
+~~~~~~~~~~
+
+*Additional Propositions.*
+
+**Prop. 1.**—*If two triangles have a common base, but different vertices, they are to one another as the segments into which the line joining the vertices is divided by the common base or base produced.*
+
+.. picture:: 0093.g1.svg
+   :alt: Triangle ABC with interior point O and concurrent cevians AO, BO, CO meeting the opposite sides BC, CA, AB in A', B', C' respectively.
+
+Let the two :math:`\triangle\text{s}` be AOB, AOC, having the base AO common; let AO cut the line BC, joining the vertices in :math:`A'`; then
+
+.. math::
+
+   AOB : AOC :: BA' : A'C.
+
+**Dem.**—The :math:`\triangle\ ABA' : ACA' :: BA' : A'C;`
+
+and :math:`OBA' : OCA' :: BA' : A'C;`
+
+therefore
+
+.. math::
+
+   ABA' - OBA' : ACA' - OCA' :: BA' : A'C;
+
+or
+
+.. math::
+
+   AOB : AOC :: BA' : A'C.
+
+**Prop. 2.**—*If three concurrent lines* AO, BO, CO, *drawn from the angular points of a triangle, meet the opposite sides in the points* :math:`A'`, :math:`B'`, :math:`C'`, *the product of the three ratios*
+
+.. math::
+
+   \frac{BA'}{A'C}, \quad \frac{CB'}{B'A}, \quad \frac{AC'}{C'B}
+
+*is unity.*

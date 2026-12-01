@@ -1,0 +1,10 @@
+:folio: 0254
+:page: 228
+:unit: supplementary_chapter/section_07
+
+Folio 0254 Notes
+================
+
+- Visually verified conclusion of Prop. 8 Demonstration, Prop. 9 with Demonstration, Corollary with proof (showing :math:`OK` is the diameter of :math:`Z`), and Section VII Exercises 1–6 (Exercises continue onto folio ``0255``).
+- No geometric diagrams appear on this folio; omitted running header (``228 A SEQUEL TO EUCLID.``) and Google watermark.
+- No Errata entries apply to p. 228.

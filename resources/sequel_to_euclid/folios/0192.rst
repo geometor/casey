@@ -1,0 +1,22 @@
+:folio: 0192
+:page: 166
+:unit: supplementary_chapter/section_01
+:kind: body
+:language: en
+
+Folio 0192 (p. 166)
+===================
+
+:math:`: YN`. Hence [*Euc.* V. XXII.] :math:`XM : XP :: YQ : YN`; therefore :math:`XM \cdot YN = XP \cdot YQ`.
+
+2°. In the same manner :math:`AM : AX :: AQ : AY`, and :math:`AX : AP :: AY : AN`. Hence :math:`AM : AP :: AQ : AN`; therefore :math:`AM \cdot AN = AP \cdot AQ`. Hence the points :math:`M, N, P, Q` are concyclic.
+
+3°. Since the angles :math:`AMX, APX` are right, :math:`AMXP` is a cyclic quadrilateral; therefore the angle :math:`MAX = MPX`; but :math:`MAX = YAQ`. Hence :math:`MPX = YAQ`, and :math:`PX` is perpendicular to :math:`AQ`. Hence :math:`PM` is perpendicular to :math:`AY`. Similarly, :math:`QN` is perpendicular to :math:`AX`.
+
+**Cor. 1.**—*If the rectangle contained by the perpendiculars from two given points on one of the sides of a given angle be equal to the rectangle contained by the perpendiculars from the same points on the other side, the lines joining the vertex of the angle to the points are isogonal conjugates with respect to the angle.*
+
+**Prop. 2.**—*The isogonal conjugates of three concurrent lines* :math:`AX, BX, CX`, *with respect to the three angles of a triangle* :math:`ABC`, *are concurrent.*
+
+**Dem.**—Let the isogonal conjugates of :math:`AX, BX` be :math:`AY, BY`, respectively. Join :math:`CY`. It is required to prove that :math:`CY` is the isogonal conjugate of :math:`CX`.
+
+From 1°, Prop. 1, the rectangles of the perpendiculars from :math:`X, Y` on the lines :math:`AC, BC` are each equal to the rectangle contained by the perpendiculars from :math:`X, Y` on :math:`AB`. Hence they are equal to one another, and therefore, by Prop. 1, *Cor.* 1, the lines :math:`CX, CY` are isogonal conjugates with respect to the angle :math:`C`.

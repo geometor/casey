@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Book VI, Section III Summary — Harmonic Section & Complete Quadrilateral
 :layout: book
 :canonical_id: Book VI, Section III Summary
 :order: 3
-:folio: 0113–0120 (p. 87–94)
+:folio: 0113
+:folios: 0113, 0114, 0115, 0116, 0117, 0118, 0119, 0120
 
 .. _casey-book-06-sec-03-summary:
 
@@ -11,9 +13,6 @@ Book VI, Section III Summary: Harmonic Section & The Complete Quadrilateral
 ===========================================================================
 
 .. rubric:: Modern Geometric & Invariant Analysis of Casey's Book VI, Section III (pp. 87–94)
-
-.. folio:: 0113
-   :page: 87
 
 1. Definitions & Metric Criteria
 --------------------------------

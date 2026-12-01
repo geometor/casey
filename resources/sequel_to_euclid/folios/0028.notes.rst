@@ -1,0 +1,10 @@
+:folio: 0028
+:page: 2
+:unit: book_01/section_01
+
+Folio 0028 Notes
+================
+
+- Covers Book I, Section I, Propositions 1 (with Cor. 1–2), 2 (with Cor.), and 3 (through the opening of Cor. 1, continuing onto folio 0029, p. 3).
+- Embeds the calibrated vector diagram ``0028.g1.svg`` for Prop. 1 (parallelogram ``ABCD`` with intersecting diagonals ``AC``, ``BD`` at ``O``); the scan also contains two additional woodcut diagrams (Prop. 2 figure ``A-B-C-D-E-F`` and Prop. 3 Cor. figure ``A-B-C-D-E-F-M-N``) not yet extracted into ``0028.json``.
+- Lowercase Roman Euclidean references ``(xxix.)``, ``(xxxiv.)``, ``(xxvi.)``, ``(xxxviii.)``, ``(xxxix.)`` preserved faithfully; faint handwritten mark below ``AC`` in Prop. 1 Dem. ignored.

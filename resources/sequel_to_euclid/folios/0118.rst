@@ -1,0 +1,32 @@
+:folio: 0118
+:page: 92
+:unit: book_06/section_03
+:kind: body
+:language: en
+
+Folio 0118 (p. 92)
+==================
+
+:math:`O` be the centre of :math:`X`. Join :math:`OA, OB, OC, OD`, and let fall the :math:`\perp\text{s}` :math:`PA', PB', PC', PD'` on these lines; then, by Prop. 25, Section I., Book III., :math:`PA', PB', PC', PD'` are the polars of the points :math:`A, B, C, D`; and since the angles at :math:`A', C', B', D'` are right, the :math:`\odot` described on :math:`OP` as diameter will pass through these points; and since the system :math:`A, B, C, D` is harmonic, the pencil :math:`(O\,.\,ABCD)` is harmonic; but the angles between the rays :math:`OA, OB, OC, OD` are respectively equal to the angles between the rays :math:`PA', PB', PC', PD'` (III., xxi.). Hence the pencil :math:`(P\,.\,A'B'C'D')` is harmonic.
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   *Four points in a circle which connect with any fifth point in the circumference by four lines, forming a harmonic pencil, are called a harmonic system of points on the circle.*
+
+.. rubric:: Prop. 9.
+
+.. enunciation::
+
+   *If from any point two tangents be drawn to a circle, the points of contact and the points of intersection of any secant from the same point form a harmonic system of points.*
+
+**Dem.**—Let :math:`Q` be the point, :math:`QA, QB` tangents, :math:`QCD` the secant; take any point :math:`P` in the circumference of the :math:`\odot`, and join :math:`PA, PC, PB, PD`; then, since :math:`AB` is the polar of :math:`Q`, the points :math:`E, Q` are harmonic conjugates to :math:`C` and :math:`D`; :math:`\therefore` the pencil :math:`(A\,.\,QCED)` is harmonic; but the pencil :math:`(P\,.\,ACBD)` is equal to the pencil :math:`(A\,.\,QCED)`, for the angles between the rays of one equal the angles between the rays of the other; therefore the pencil :math:`(P\,.\,ACBD)` is harmonic. Hence :math:`A, C, B, D` form a harmonic system of points.
+
+.. rubric:: Cor. 1.
+
+If four points on a :math:`\odot` form a harmonic system, the line joining either pair of conjugates passes through the pole of the line joining the other pair.
+
+.. rubric:: Cor. 2.
+
+If the angular points of a quadrilateral inscribed in a :math:`\odot` form a harmonic system, the rectangle

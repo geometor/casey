@@ -1,0 +1,41 @@
+:folio: 0197
+:page: 171
+:unit: supplementary_chapter/section_01
+:kind: body
+:language: en
+
+Folio 0197 (p. 171)
+===================
+
+**Cor. 1.**—
+
+.. math::
+
+   \frac{x}{a} = \frac{y}{b} = \frac{z}{c} = \frac{2\Delta}{a^2 + b^2 + c^2}.
+
+**Cor. 2.**—*The symmedians of a triangle are the medians of its antiparallels.*
+
+**Cor. 3.**—*The symmedian* :math:`AS` *divides* :math:`BC` *in the ratio* :math:`AB^2 : AC^2`.
+
+**Cor. 4.**—*The multiples for which* :math:`K` *is the mean centre of the points* :math:`A, B, C` *are* :math:`a^2, b^2, c^2`.
+
+**Cor. 5.**—*The point* :math:`K` *is the isogonal conjugate of the centroid of the triangle.*
+
+**Prop. 6.**—*The symmedians pass through the poles of the sides of the triangle* :math:`ABC` *with respect to its circumcircle.*
+
+**Dem.**—Let :math:`A'` be the pole of :math:`BC`. Let fall perpendiculars :math:`A'F, A'G`; then :math:`A'F : A'G :: \sin A'\hat{B}F : \sin A'CG`, or :math:`:: \sin ACB : \sin ABC`; :math:`\therefore A'F : A'G :: AB : AC ::` perpendicular from :math:`K` on :math:`AB` : perpendicular from :math:`K` on :math:`AC`. Hence the points :math:`A, K, A'` are collinear.
+
+**Cor. 1.**—*The polar of* :math:`K` *is the axis of perspective of the triangle* :math:`ABC`, *and its reciprocal, with respect to the circumcircle.*
+
+**Cor. 2.**—*The tangent at* :math:`A` *to the circumcircle, and the symmedian* :math:`AS`, *are harmonic conjugates with respect to the sides* :math:`BA, AC` *of the triangle.*
+
+**Prop. 7.**—*The sum of the squares of the distances of* :math:`K` *from the sides of* :math:`ABC` *is a minimum.*
+
+**Dem.**—Let :math:`x, y, z` be the distances of any point whatever from the sides of :math:`ABC`, and let :math:`\Delta` denote its area. We have the identity
+
+.. math::
+
+   (x^2 + y^2 + z^2)(a^2 + b^2 + c^2) - (ax + by + cz)^2
+   = (ay - bx)^2 + (bz - cy)^2 + (cx - az)^2;
+
+but :math:`ax + by + cz = 2\Delta`. Consequently :math:`x^2 + y^2 + z^2` has its

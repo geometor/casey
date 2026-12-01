@@ -1,0 +1,10 @@
+:folio: 0151
+:page: 125
+:unit: book_06/section_05
+
+Folio 0151 Notes
+================
+
+- Visually verified completion of the remark on Prop. 11 (vertical-circle motion and Jacobi's representation of Elliptic Integrals of the First kind, with footnote citing Crelle's *Journal* Band. III and *Educational Times* Vol. III., Reprint, p. 42) and Prop. 12 (*Poncelet's Theorem* for a coaxal system) with historical attribution to Casey's 1858 letter to Rev. R. Townsend and Dr. Hart's 1857 proof.
+- Mathematical invariant verified: compounding the Prop. 11 ratios :math:`AA':BB'` and :math:`BB':CC'` eliminates :math:`\sqrt{p'}+\sqrt{\pi'}`, yielding :math:`AA':CC' :: \sqrt{p}+\sqrt{\pi} : \sqrt{p''}+\sqrt{\pi''}` and hence tangency of the closing side to a third coaxal circle.
+- Typographic note: the print reads ``Hence AC, A'C are tangents`` (omitted prime on the final ``C``, intended as :math:`A'C'`); preserved verbatim as printed. No diagram appears on this folio.

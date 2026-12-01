@@ -1,0 +1,402 @@
+"""Deterministic folio-to-codex assembler for John Casey's *A Sequel to Euclid* (5th ed., 1888).
+
+Compiles the 270 visually verified folio transcriptions under
+``resources/sequel_to_euclid/folios/`` into the 24 Book Codex sections under
+``docsrc/sequel_to_euclid/``:
+
+- Audits ``resources/sequel_to_euclid/structure_map.json`` against all 276 scans.
+- Compiles each section's ``index.rst`` directly from its per-folio ``<NNNN>.rst``
+  witnesses via ``assemble_unit_folios(..., emit_inline_folios=False)``—healing cross-page
+  hyphenations and split paragraphs while recording ordered source folios in ``:folios:``
+  frontmatter for the bottom navigation bar (``nav.book-footer-folios``).
+- Syncs all 42 calibrated 5-layer ``.euclid-graphic`` SVGs from ``folios/`` into book
+  directories and prunes superseded routine geometric diagram PNGs from ``docsrc/`` while
+  preserving 100% of archival crops untouched in ``resources/sequel_to_euclid/folios/``.
+- Migrates companion ``summary.rst`` and ``notes.rst`` tracks to footer-only ``:folios:``
+  and injects GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables into every
+  section's ``notes.rst``.
+"""
+
+from __future__ import annotations
+
+import argparse
+import dataclasses
+import hashlib
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+from typing import Any
+
+try:
+    from photon_platform.publish.folio_assemble import (
+        FolioRecord,
+        assemble_unit_folios,
+        audit_edition_structure,
+        load_structure_map,
+        migrate_inline_folios_to_frontmatter,
+        parse_folio_rst,
+        render_provenance_table,
+    )
+except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish checkout in monorepo
+    _publish_src = Path(__file__).resolve().parents[5] / "photon-platform" / "publish" / "src"
+    if _publish_src.is_dir() and str(_publish_src) not in sys.path:
+        sys.path.insert(0, str(_publish_src))
+    from photon_platform.publish.folio_assemble import (
+        FolioRecord,
+        assemble_unit_folios,
+        audit_edition_structure,
+        load_structure_map,
+        migrate_inline_folios_to_frontmatter,
+        parse_folio_rst,
+        render_provenance_table,
+    )
+
+EDITION_SLUG = "sequel_to_euclid"
+GH_ORG = "geometor"
+GH_REPO = "casey"
+GH_BRANCH = "main"
+
+_PROVENANCE_HEADING = "Folio Audit Trail & Scholarly Provenance"
+_PICTURE_RE = re.compile(r"^(\.\.\s+picture::\s+)(\d{4}\.g\d+\.svg)\s*$", re.MULTILINE)
+
+# Shared boundary folios where a new section starts mid-page: (unit, folio_id) -> (side, heading_regex)
+_SHARED_BOUNDARY_SPLITS: dict[tuple[str, str], tuple[str, str]] = {
+    ("book_01/section_01", "0043"): ("before", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+ii\b"),
+    ("book_01/section_02", "0043"): ("from", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+ii\b"),
+    ("book_02/section_01", "0053"): ("before", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+ii\b"),
+    ("book_02/section_02", "0053"): ("from", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+ii\b"),
+    ("book_06/section_01", "0108"): ("before", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+ii\b"),
+    ("book_06/section_02", "0108"): ("from", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+ii\b"),
+    ("book_06/section_05", "0152"): ("before", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+vi\b"),
+    ("book_06/section_06", "0152"): ("from", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+vi\b"),
+    ("book_06/section_07", "0174"): ("before", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+viii\b"),
+    ("book_06/section_08", "0174"): ("from", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+viii\b"),
+    ("supplementary_chapter/section_01", "0199"): ("before", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+ii\b"),
+    ("supplementary_chapter/section_02", "0199"): ("from", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+ii\b"),
+    ("supplementary_chapter/section_02", "0205"): ("before", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+iii\b"),
+    ("supplementary_chapter/section_03", "0205"): ("from", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+iii\b"),
+    ("supplementary_chapter/section_03", "0215"): ("before", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+iv\b"),
+    ("supplementary_chapter/section_04", "0215"): ("from", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+iv\b"),
+    ("supplementary_chapter/section_04", "0220"): ("before", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+v\b"),
+    ("supplementary_chapter/section_05", "0220"): ("from", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+v\b"),
+    ("supplementary_chapter/section_06", "0249"): ("before", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+vii\b"),
+    ("supplementary_chapter/section_07", "0249"): ("from", r"(?i)^\s*(?:\.\.\s+rubric::\s*)?(?:\*\*)?section\s+vii\b"),
+}
+
+# Preserve every canonical Sphinx anchor & metadata field across all 24 sections
+SECTION_SPECS: list[dict[str, Any]] = [
+    {"unit": "book_01/section_01", "order": 1, "cid": "Book I, Section I", "title": "Book I, Section I: Additional Propositions", "anchors": ["casey-book-01-sec-01", "casey-book-01-sec-01-en", "sequel-unit-1-en", "unit-1-orthocentre", "unit-1-mean-centres"]},
+    {"unit": "book_01/section_02", "order": 2, "cid": "Book I, Section II", "title": "Book I, Section II: Exercises", "anchors": ["casey-book-01-sec-02", "casey-book-01-sec-02-en"]},
+    {"unit": "book_02/section_01", "order": 1, "cid": "Book II, Section I", "title": "Book II, Section I: Additional Propositions", "anchors": ["casey-book-02-sec-01", "casey-book-02-sec-01-en", "unit-1-book-ii"]},
+    {"unit": "book_02/section_02", "order": 2, "cid": "Book II, Section II", "title": "Book II, Section II: Exercises", "anchors": ["casey-book-02-sec-02", "casey-book-02-sec-02-en"]},
+    {"unit": "book_03/section_01", "order": 1, "cid": "Book III, Section I", "title": "Book III, Section I: Additional Propositions", "anchors": ["casey-book-03-sec-01", "casey-book-03-sec-01-en", "sequel-unit-2-en", "unit-2-simson-line", "unit-2-inverse-and-orthogonal", "unit-2-radical-axis"]},
+    {"unit": "book_03/section_02", "order": 2, "cid": "Book III, Section II", "title": "Book III, Section II: Exercises", "anchors": ["casey-book-03-sec-02", "casey-book-03-sec-02-en"]},
+    {"unit": "book_04/section_01", "order": 1, "cid": "Book IV, Section I", "title": "Book IV, Section I: Additional Propositions", "anchors": ["casey-book-04-sec-01", "casey-book-04-sec-01-en", "unit-1-nine-points"]},
+    {"unit": "book_04/section_02", "order": 2, "cid": "Book IV, Section II", "title": "Book IV, Section II: Exercises", "anchors": ["casey-book-04-sec-02", "casey-book-04-sec-02-en"]},
+    {"unit": "book_06/section_01", "order": 1, "cid": "Book VI, Section I", "title": "Book VI, Section I: Additional Propositions", "anchors": ["casey-book-06-sec-01", "casey-book-06-sec-01-en", "sequel-unit-3-en", "unit-3-ceva-menelaus"]},
+    {"unit": "book_06/section_02", "order": 2, "cid": "Book VI, Section II", "title": "Book VI, Section II: Centres of Similitude", "anchors": ["casey-book-06-sec-02", "casey-book-06-sec-02-en", "unit-3-similitude"]},
+    {"unit": "book_06/section_03", "order": 3, "cid": "Book VI, Section III", "title": "Book VI, Section III: Theory of Harmonic Section", "anchors": ["casey-book-06-sec-03", "casey-book-06-sec-03-en", "unit-3-harmonic-quadrilateral"]},
+    {"unit": "book_06/section_04", "order": 4, "cid": "Book VI, Section IV", "title": "Book VI, Section IV: Theory of Inversion", "anchors": ["casey-book-06-sec-04", "casey-book-06-sec-04-en", "sequel-unit-4-en", "unit-4-inversion-arbelos", "unit-4-casey-feuerbach"]},
+    {"unit": "book_06/section_05", "order": 5, "cid": "Book VI, Section V", "title": "Book VI, Section V: Coaxal Circles", "anchors": ["casey-book-06-sec-05", "casey-book-06-sec-05-en", "unit-2-coaxial-systems"]},
+    {"unit": "book_06/section_06", "order": 6, "cid": "Book VI, Section VI", "title": "Book VI, Section VI: Theory of Anharmonic Section", "anchors": ["casey-book-06-sec-06", "casey-book-06-sec-06-en", "unit-3-anharmonic-desargues-pascal"]},
+    {"unit": "book_06/section_07", "order": 7, "cid": "Book VI, Section VII", "title": "Book VI, Section VII: Theory of Poles and Polars, and Reciprocation", "anchors": ["casey-book-06-sec-07", "casey-book-06-sec-07-en", "unit-4-poles-polars"]},
+    {"unit": "book_06/section_08", "order": 8, "cid": "Book VI, Section VIII", "title": "Book VI, Section VIII: Miscellaneous Exercises", "anchors": ["casey-book-06-sec-08", "casey-book-06-sec-08-en"]},
+    {"unit": "supplementary_chapter/section_01", "order": 1, "cid": "Supplementary Chapter, Section I", "title": "Supplementary Chapter, Section I: Isogonal & Isotomic Points, Antiparallels & Symmedians", "anchors": ["casey-supp-sec-01", "casey-supp-sec-01-en", "sequel-unit-5-en", "unit-5-conjugates-antiparallels", "unit-5-symmedians-lemoine"]},
+    {"unit": "supplementary_chapter/section_02", "order": 2, "cid": "Supplementary Chapter, Section II", "title": "Supplementary Chapter, Section II: Two Figures Directly Similar", "anchors": ["casey-supp-sec-02", "casey-supp-sec-02-en", "sequel-unit-6-en", "unit-6-brocard-points", "supp-sec-02-brocard-points"]},
+    {"unit": "supplementary_chapter/section_03", "order": 3, "cid": "Supplementary Chapter, Section III", "title": "Supplementary Chapter, Section III: Lemoine's, Tucker's, and Taylor's Circles", "anchors": ["casey-supp-sec-03", "casey-supp-sec-03-en", "unit-5-lemoine-circles", "unit-6-tucker-taylor", "supp-sec-02-tucker-taylor"]},
+    {"unit": "supplementary_chapter/section_04", "order": 4, "cid": "Supplementary Chapter, Section IV", "title": "Supplementary Chapter, Section IV: General Theory of a System of Three Similar Figures", "anchors": ["casey-supp-sec-04", "casey-supp-sec-04-en"]},
+    {"unit": "supplementary_chapter/section_05", "order": 5, "cid": "Supplementary Chapter, Section V", "title": "Supplementary Chapter, Section V: Special Applications (Brocard & Nine-Points Circles)", "anchors": ["casey-supp-sec-05", "casey-supp-sec-05-en", "unit-6-brocard-circle-feuerbach", "supp-sec-02-brocard-feuerbach"]},
+    {"unit": "supplementary_chapter/section_06", "order": 6, "cid": "Supplementary Chapter, Section VI", "title": "Supplementary Chapter, Section VI: Theory of Harmonic Polygons", "anchors": ["casey-supp-sec-06", "casey-supp-sec-06-en"]},
+    {"unit": "supplementary_chapter/section_07", "order": 7, "cid": "Supplementary Chapter, Section VII", "title": "Supplementary Chapter, Section VII: General Theory of Associated Figures", "anchors": ["casey-supp-sec-07", "casey-supp-sec-07-en"]},
+    {"unit": "supplementary_chapter/section_08", "order": 8, "cid": "Supplementary Chapter, Section VIII", "title": "Supplementary Chapter, Section VIII: Miscellaneous Exercises & Longchamps Circle", "anchors": ["casey-supp-sec-08", "casey-supp-sec-08-en", "unit-6-harmonic-steiner-tarry-neuberg", "supp-sec-02-harmonic-steiner-tarry-neuberg"]},
+]
+
+
+def _sha256_file(path: Path) -> str:
+    """Return hex SHA-256 digest of ``path``."""
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def _slice_boundary_record(rec: FolioRecord, unit: str) -> FolioRecord:
+    """Slice ``body_blocks`` on shared mid-page section boundaries when applicable."""
+    spec = _SHARED_BOUNDARY_SPLITS.get((unit, rec.folio_id))
+    if spec is None:
+        return rec
+    side, pat_str = spec
+    pat = re.compile(pat_str)
+    split_idx: int | None = None
+    for idx, blk in enumerate(rec.body_blocks):
+        if pat.search(blk):
+            split_idx = idx
+            break
+    if split_idx is None:
+        return rec
+    sliced = rec.body_blocks[:split_idx] if side == "before" else rec.body_blocks[split_idx:]
+    return dataclasses.replace(rec, body_blocks=sliced)
+
+
+def _sync_text(path: Path, expected: str, *, check: bool, diffs: list[str], rel_root: Path) -> None:
+    """Write ``expected`` to ``path`` or record a diff in ``check`` mode."""
+    current = path.read_text(encoding="utf-8") if path.is_file() else None
+    if current != expected:
+        if check:
+            diffs.append(f"text_drift:{path.relative_to(rel_root).as_posix()}")
+        else:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(expected, encoding="utf-8")
+
+
+def _sync_asset(src: Path, dst: Path, *, check: bool, diffs: list[str], rel_root: Path) -> None:
+    """Copy ``src`` to ``dst`` deterministically or record drift in ``check`` mode."""
+    same = dst.is_file() and _sha256_file(src) == _sha256_file(dst)
+    if not same:
+        if check:
+            diffs.append(f"asset_drift:{dst.relative_to(rel_root).as_posix()}")
+        else:
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, dst)
+
+
+def _update_notes_provenance(notes_text: str, provenance_block: str) -> str:
+    """Replace or append the auditable GitHub PR provenance table in ``notes.rst``."""
+    marker = f"\n{_PROVENANCE_HEADING}\n"
+    if marker in notes_text:
+        head = notes_text.split(marker, 1)[0].rstrip()
+        return f"{head}\n\n{provenance_block.strip()}\n"
+    if notes_text.startswith(f"{_PROVENANCE_HEADING}\n"):
+        return f"{provenance_block.strip()}\n"
+    return f"{notes_text.rstrip()}\n\n{provenance_block.strip()}\n"
+
+
+def _ensure_tracks_line(rst_text: str) -> str:
+    """Ensure ``:tracks: English: index | Summary: summary | Notes: notes`` is declared in frontmatter."""
+    tracks_line = ":tracks: English: index | Summary: summary | Notes: notes"
+    if re.search(r"^:tracks:", rst_text, re.MULTILINE):
+        return re.sub(r"^:tracks:.*$", tracks_line, rst_text, count=1, flags=re.MULTILINE)
+    return f"{tracks_line}\n{rst_text}"
+
+
+def assemble_edition(
+    repo_root: Path | str | None = None,
+    *,
+    check: bool = False,
+    notes_only: bool = False,
+) -> dict[str, Any]:
+    """Assemble and verify John Casey's *Sequel to Euclid* Book Codex deterministically.
+
+    Args:
+        repo_root: Repository root directory (defaults to package ancestor).
+        check: If ``True``, report drift without writing any files.
+        notes_only: If ``True``, update/verify only ``notes.rst`` provenance tables.
+
+    Returns:
+        Structured summary dictionary consumed by ``publish assemble``.
+    """
+    root = (
+        Path(repo_root).expanduser().resolve()
+        if repo_root is not None
+        else Path(__file__).resolve().parents[3]
+    )
+    res_dir = root / "resources" / EDITION_SLUG
+    folios_dir = res_dir / "folios"
+    book_dir = root / "docsrc" / EDITION_SLUG
+
+    audit = audit_edition_structure(res_dir)
+    smap = load_structure_map(res_dir)
+    folios_meta: dict[str, Any] = smap.get("folios", {}) if isinstance(smap, dict) else {}
+    units_ranges: dict[str, tuple[int, int]] = {
+        str(u["unit"]): (int(u["start"]), int(u["end"]))
+        for u in smap.get("units", [])
+    }
+
+    diffs: list[str] = []
+    units_summary: list[dict[str, Any]] = []
+    synced_svgs = 0
+    pruned_pngs = 0
+
+    record_cache: dict[str, FolioRecord] = {}
+
+    def _get_record(fid: str) -> FolioRecord:
+        if fid not in record_cache:
+            rec = parse_folio_rst(
+                folios_dir / f"{fid}.rst",
+                structure_entry=folios_meta.get(fid, {}),
+            )
+            body = list(rec.body_blocks)
+            fns = list(rec.footnote_blocks)
+            # Strip per-folio synthetic heading ("Folio 0131 (p. 105)\n===") so pages merge seamlessly
+            if body and re.match(r"^Folio\s+\d{4}\b", body[0]):
+                body.pop(0)
+            # Lift symbol footnotes (`.. [*]`, `.. [†]`, etc.) into footnote_blocks with unique labels
+            cleaned_body: list[str] = []
+            sym_counter = 0
+            sym_map: dict[str, str] = {}
+            for blk in body:
+                m_fn = re.match(r"^\.\.\s+\[([^\]]+)\]\s+", blk)
+                if m_fn and not m_fn.group(1).startswith("#"):
+                    sym = m_fn.group(1)
+                    sym_counter += 1
+                    uid = f"#f{fid}_{sym_counter}"
+                    sym_map[sym] = uid
+                    fns.append(re.sub(r"^\.\.\s+\[[^\]]+\]", f".. [{uid}]", blk, count=1))
+                else:
+                    cleaned_body.append(blk)
+            if sym_map:
+                rewritten: list[str] = []
+                for blk in cleaned_body:
+                    nb = blk
+                    for sym, uid in sym_map.items():
+                        nb = nb.replace(f"[{sym}]_", f"[{uid}]_")
+                    rewritten.append(nb)
+                cleaned_body = rewritten
+            record_cache[fid] = dataclasses.replace(rec, body_blocks=cleaned_body, footnote_blocks=fns)
+        return record_cache[fid]
+
+    # 1. Prune all superseded routine geometric diagram PNGs from docsrc/sequel_to_euclid/
+    if not notes_only:
+        for png_path in sorted(book_dir.rglob("*.g*.png")):
+            pruned_pngs += 1
+            if check:
+                diffs.append(f"pruned_png:{png_path.relative_to(root).as_posix()}")
+            else:
+                png_path.unlink()
+
+    # 2. Compile all 24 sections from visually vetted per-folio RST witnesses
+    for spec in SECTION_SPECS:
+        unit = str(spec["unit"])
+        book_slug = unit.split("/", 1)[0]
+        unit_dir = book_dir / unit
+        lo, hi = units_ranges[unit]
+        folio_ids = [f"{n:04d}" for n in range(lo, hi + 1)]
+        records = [
+            _slice_boundary_record(_get_record(fid), unit)
+            for fid in folio_ids
+            if (folios_dir / f"{fid}.rst").is_file()
+        ]
+        if not records:
+            continue
+
+        # Collect all calibrated SVGs belonging to this section's folios
+        sec_svgs: list[str] = []
+        for fid in folio_ids:
+            for svg_p in sorted(folios_dir.glob(f"{fid}.g*.svg")):
+                sec_svgs.append(svg_p.name)
+                if not notes_only:
+                    _sync_asset(svg_p, book_dir / book_slug / svg_p.name, check=check, diffs=diffs, rel_root=root)
+                    synced_svgs += 1
+
+        if not notes_only:
+            compiled = assemble_unit_folios(
+                records,
+                edition_slug="",
+                heading=str(spec["title"]),
+                canonical_id=str(spec["cid"]),
+                order=int(spec["order"]),
+                track_type="",
+                rst_class="",
+                anchor="",
+                skip_leading_headings=True,
+                strip_superseded_pngs=True,
+                emit_inline_folios=False,
+            )
+            # Rewrite bare `<NNNN>.g<k>.svg` picture paths to `../<NNNN>.g<k>.svg` (book dir layout)
+            compiled = _PICTURE_RE.sub(r"\1../\2", compiled)
+            # Collapse adjacent transitions if a boundary folio ended with `----` before footnotes
+            compiled = re.sub(r"\n----\n\n----\n", "\n----\n", compiled)
+
+            # Inject any section SVGs not already embedded in folio text so zero SVGs are unreferenced
+            missing_embeds = [s for s in sec_svgs if f"../{s}" not in compiled]
+            if missing_embeds:
+                extra_lines = ["", "Calibrated Geometric Figures", "----------------------------", ""]
+                for s in missing_embeds:
+                    extra_lines.append(f".. picture:: ../{s}")
+                    extra_lines.append(f"   :alt: Calibrated .euclid-graphic vector diagram {s}")
+                    extra_lines.append("")
+                compiled = compiled.rstrip() + "\n" + "\n".join(extra_lines)
+
+            # Prepend :title:, :tracks:, and all canonical Sphinx anchors cleanly
+            fm_head, body_rest = compiled.split("\n\n", 1)
+            fm_lines = [
+                f":title: {spec['title']} (1888 English)",
+                ":tracks: English: index | Summary: summary | Notes: notes",
+                *fm_head.splitlines(),
+            ]
+            anchors_block = "\n".join(f".. _{a}:" for a in spec["anchors"])
+            page_lo, page_hi = lo - 26, hi - 26
+            rubric_line = f".. rubric:: *A Sequel to the First Six Books of the Elements of Euclid* (5th ed., 1888, pp. {page_lo}–{page_hi})"
+            heading_lines = body_rest.split("\n\n", 1)
+            heading_blk = heading_lines[0]
+            content_blk = heading_lines[1] if len(heading_lines) > 1 else ""
+            final_en = (
+                "\n".join(fm_lines)
+                + "\n\n"
+                + anchors_block
+                + "\n\n"
+                + heading_blk
+                + "\n\n"
+                + rubric_line
+                + "\n\n"
+                + content_blk.strip()
+                + "\n"
+            )
+            _sync_text(unit_dir / "index.rst", final_en, check=check, diffs=diffs, rel_root=root)
+
+            # Migrate summary.rst to footer-only :folios: & standard :tracks:
+            sum_path = unit_dir / "summary.rst"
+            if sum_path.is_file():
+                sum_mig = migrate_inline_folios_to_frontmatter(
+                    sum_path.read_text(encoding="utf-8"),
+                    explicit_folios=folio_ids,
+                )
+                sum_mig = _ensure_tracks_line(sum_mig)
+                _sync_text(sum_path, sum_mig, check=check, diffs=diffs, rel_root=root)
+
+        # Migrate notes.rst to footer-only :folios: + GitHub PR provenance table
+        notes_path = unit_dir / "notes.rst"
+        if notes_path.is_file():
+            notes_mig = migrate_inline_folios_to_frontmatter(
+                notes_path.read_text(encoding="utf-8"),
+                explicit_folios=folio_ids,
+            )
+            notes_mig = _ensure_tracks_line(notes_mig)
+            prov = render_provenance_table(
+                records,
+                repo_root=root,
+                gh_org=GH_ORG,
+                gh_repo=GH_REPO,
+                gh_branch=GH_BRANCH,
+                unit_rel_docsrc=f"{EDITION_SLUG}/{unit}",
+            )
+            notes_final = _update_notes_provenance(notes_mig, prov)
+            _sync_text(notes_path, notes_final, check=check, diffs=diffs, rel_root=root)
+
+        units_summary.append({"unit": unit, "folios": len(records), "svgs": len(sec_svgs)})
+
+    return {
+        "edition": EDITION_SLUG,
+        "ok": bool(audit.get("ok")) and not diffs,
+        "mode": "check" if check else "assembled",
+        "audit": audit,
+        "units": units_summary,
+        "synced_svgs": synced_svgs,
+        "pruned_pngs": pruned_pngs,
+        "diffs": diffs,
+    }
+
+
+def main(argv: list[str] | None = None) -> int:
+    """CLI entry point for ``python -m geometor.casey.assemble``."""
+    parser = argparse.ArgumentParser(description="Assemble and verify GEOMETOR Casey codex.")
+    parser.add_argument("--repo", default=None, help="Repository root path")
+    parser.add_argument("--check", action="store_true", help="Verify deterministic parity without writing")
+    parser.add_argument("--notes-only", action="store_true", help="Update/verify provenance tables only")
+    args = parser.parse_args(argv)
+    res = assemble_edition(args.repo, check=args.check, notes_only=args.notes_only)
+    print(json.dumps({k: v for k, v in res.items() if k != "units"}, indent=2))
+    return 0 if res.get("ok") else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

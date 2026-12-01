@@ -1,0 +1,52 @@
+:folio: 0220
+:page: 194
+:unit: supplementary_chapter/section_04
+:kind: body
+:language: en
+
+Folio 0220 (p. 194)
+===================
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   The lines :math:`C_1 P_1, C_2 P_2, C_3 P_3` are concurrent, and the locus of their point of concurrence is the circle of similitude.
+
+The substance of this Section is taken from *Mathesis*, vol. ii., page 73. Propositions 1–5 are due to M. G. Tarry, and Proposition 6 to Neuberg.
+
+.. rubric:: Exercises.
+
+1. If in the invariable triangle be inscribed triangles equiangular to the triangle of similitude, so that the vertex corresponding to :math:`S_1` will be on the side :math:`P_2 P_3`, &c., the centre of similitude of the inscribed triangles is the director point.
+
+2. If :math:`V_1, V_2, V_3` be the centres of the circles which are the loci of the points :math:`C_1, C_2, C_3`; then the sum of the angles :math:`P_1, S_1, V_1` is equal to the sum of :math:`P_2, S_2, V_2`, equal to the sum of :math:`P_3, S_3, V_3`, equal to two right angles.
+
+3. The system of multiples for which the director point is the mean centre of the invariable points is :math:`a_1 \operatorname{cosec} \alpha_1, a_2 \operatorname{cosec} \alpha_2, a_3 \operatorname{cosec} \alpha_3`.
+
+4. The director point, and either the triangle of similitude or the invariable triangle suffice to determine the figures :math:`F_1, F_2, F_3`.
+
+5. Prove that the triangles :math:`S_1 S_2 S_3', S_2 S_3 S_1', S_3 S_1 S_2'` are similar.
+
+6. If :math:`S_1' S_2, S_2' S_1` meet in :math:`S_3''`, prove that the triangle :math:`S_1 S_2 S_3''`, and the two other analogous triangles :math:`S_2 S_3 S_1'', S_3 S_1 S_2''`, are similar.
+
+SECTION V.
+----------
+
+*Special Application of the Theory of Figures directly Similar.*
+
+1°. The Brocard circle.
+
+.. rubric:: Def. 1.
+
+.. enunciation::
+
+   If :math:`O` be the circumcentre, and :math:`K` the symmedian point of the triangle :math:`ABC`, the circle on :math:`OK` as diameter is called the Brocard circle of the triangle.
+
+.. rubric:: Def. 2.
+
+.. enunciation::
+
+   If from :math:`O` perpendiculars be drawn to the sides of the triangle :math:`ABC`, these meet the Brocard circle in three other points :math:`A', B', C'`, forming a triangle, which we shall call Brocard's First Triangle.
+
+.. picture:: 0220.g1.svg
+   :alt: Brocard circle on diameter OK with Brocard points Omega and Omega', Brocard's First Triangle A'B'C', Steiner point X(99), and Tarry point X(98).

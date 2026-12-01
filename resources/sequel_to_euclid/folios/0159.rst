@@ -1,0 +1,65 @@
+:folio: 0159
+:page: 133
+:unit: book_06/section_06
+:kind: body
+:language: en
+
+Folio 0159 (p. 133)
+===================
+
+:math:`(Y\,.\,A'B'C'C)`; and hence the anharmonic ratio of
+:math:`(Y\,.\,ABCC')` equal the anharmonic ratio of the pencil
+:math:`(Y\,.\,A'B'C'C)`.
+
+.. rubric:: Cor. 1.
+
+If the point :math:`A` moves towards :math:`O`, the point :math:`A'` will
+move towards infinity.
+
+.. rubric:: Cor. 2.
+
+The foregoing Demonstration will hold if some of the pairs of conjugate
+points be on the production of :math:`OX` in the negative direction; that
+is, to the left of :math:`OY`, while others are to the right, or in the
+positive direction.
+
+.. rubric:: Cor. 3.
+
+If the points :math:`A, B, C`, &c., be on one side of :math:`O`, say to
+the right, their corresponding points :math:`A', B', C'`, &c., may lie on
+the other side; that is, to the left.
+In this case the :math:`\triangle\text{s}` :math:`AYA', BYB', CYC'`,
+&c., are all right-angled at :math:`Y`; and the general Proposition holds
+for this case also, namely, *The anharmonic ratio of any four points is
+equal to the anharmonic ratio of their four conjugates.*
+
+.. rubric:: Cor. 4.
+
+The anharmonic ratio of any four collinear points is equal to the
+anharmonic ratio of the four points which are inverse to them, with
+respect to any circle whose centre is in the line of collinearity.
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   *When two systems of three points each, such as*
+   :math:`A, B, C; A', B', C'`, *are collinear, and are so related that
+   the anharmonic ratio of any four, which are not two couples of
+   conjugate points, is equal to the anharmonic ratio of their four
+   conjugates, the six points are said to be in* involution.
+   *The point* :math:`O` *conjugate to the point at infinity is called
+   the* centre *of the involution.
+   Again, if we take two points* :math:`D, D'`, *one at each side of*
+   :math:`O`, *such that* :math:`OD^2 = OD'^2 = k^2`, *it is evident that
+   each of these points is its own conjugate.
+   Hence they have been called, by* Townsend *and* Chasles, *the double
+   points of the involution.*
+
+From these Definitions the following Propositions are evident:—
+
+(1). *Any pair of homologous points, such as* :math:`A, A'`, *are harmonic
+conjugates to the double points* :math:`D, D'`.
+
+(2). *Three pairs of points which have a common pair of harmonic
+conjugates form a system in involution.*

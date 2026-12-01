@@ -1,0 +1,10 @@
+:folio: 0159
+:page: 133
+:unit: book_06/section_06
+
+Folio 0159 Notes
+================
+
+- Visually verified completion of Prop. 6 Dem., Corollaries 1–4 (point at infinity conjugate to centre :math:`O`, hyperbolic/elliptic signs on :math:`OX`, right-angled case :math:`\angle AYA' = 90^\circ`, and invariance under 1D circle inversion), and the Definition of *involution*, *centre*, and *double points* (citing Townsend and Chasles) with immediate consequences (1)–(2).
+- Mathematical invariants verified: :math:`OD^2 = OD'^2 = k^2` defines the self-conjugate double points :math:`D, D'`, which are harmonic conjugates to every homologous pair :math:`A, A'`.
+- Typographic notes: line 2 prints ``equal`` (singular subject ``anharmonic ratio``) verbatim; in Cor. 3 the upper stroke of ``C`` in ``A, B, C, &c.`` is lightly inked but unmistakable from context. No diagram appears on this folio.

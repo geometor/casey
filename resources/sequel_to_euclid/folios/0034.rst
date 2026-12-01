@@ -1,0 +1,42 @@
+:folio: 0034
+:page: 8
+:unit: book_01/section_01
+:kind: body
+:language: en
+
+Folio 0034 (p. 8)
+=================
+
+must be always on the line :math:`CP`, the locus of :math:`C` is a right line :math:`\perp` to the base.
+
+*Cor.*—The three :math:`\perp`\ s of a :math:`\triangle` are concurrent. Let the :math:`\perp`\ s from :math:`A` and :math:`B` on the opposite sides be :math:`AD` and :math:`BE`, and let :math:`O` be the point of intersection of these :math:`\perp`\ s.
+
+.. math::
+
+   \begin{aligned}
+   \text{Now,} \qquad AC^2 - AB^2 &= OC^2 - OB^2; \qquad (10) \\
+   \text{and} \qquad AB^2 - BC^2 &= OA^2 - OC^2; \\
+   \text{therefore} \qquad AC^2 - BC^2 &= OA^2 - OB^2.
+   \end{aligned}
+
+Hence the line :math:`CO` produced will be :math:`\perp` to :math:`AB`.
+
+.. rubric:: Prop. 11.
+
+.. enunciation::
+
+   If perpendiculars :math:`AE`, :math:`BF` be drawn from the extremities :math:`A`, :math:`B` of the base of a triangle on the internal bisector of the vertical angle, the line joining the middle point :math:`G` of the base to the foot of either perpendicular is equal to half the difference of the sides :math:`AC`, :math:`BC`.
+
+**Dem.**—Produce :math:`BF` to :math:`D`; then in the :math:`\triangle`\ s :math:`BCF`, :math:`DCF` there are evidently two :math:`\angle`\ s and a side of one :math:`=` respectively to two :math:`\angle`\ s and a side of the other; :math:`\therefore CD = CB` and :math:`FD = FB`; hence :math:`AD` is the difference of the sides :math:`AC`, :math:`BC`; and, since :math:`F` and :math:`G` are the middle points of the sides :math:`BD`, :math:`BA`; :math:`\therefore FG = \frac{1}{2} AD = \frac{1}{2} (AC - BC)`. In like manner :math:`EG = \frac{1}{2} (AC - BC)`.
+
+*Cor.* 1.—By a similar method it may be proved that lines drawn from the middle point of the base to the feet of :math:`\perp`\ s from the extremities of the base on the bisector of the external vertical angle are each :math:`=` half sum of :math:`AC` and :math:`BC`.
+
+*Cor.* 2.—The :math:`\angle ABD` is :math:`= \frac{1}{2}` difference of the base angles.
+
+*Cor.* 3.—:math:`CBD` is :math:`=` half sum of the base angles.
+
+*Cor.* 4.—The angle between :math:`CF` and the :math:`\perp` from :math:`C` on :math:`AB = \frac{1}{2}` difference of the base angles.
+
+*Cor.* 5.—:math:`AID =` difference of the base angles.
+
+*Cor.* 6.—Given the base and the difference of the sides of a :math:`\triangle`, the locus of the feet of the :math:`\perp`\ s from the

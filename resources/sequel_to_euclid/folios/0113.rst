@@ -1,0 +1,52 @@
+:folio: 0113
+:page: 87
+:unit: book_06/section_03
+:kind: body
+:language: en
+
+Folio 0113 (p. 87)
+==================
+
+SECTION III.
+------------
+
+Theory of Harmonic Section.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   *If a line* :math:`AB` *be divided internally in the point* :math:`C`, *and externally in the point* :math:`D`, *so that the ratio* :math:`AC : CB = -` ratio :math:`AD : DB`; the points :math:`C` and :math:`D` are called harmonic conjugates to the points :math:`A, B`.
+
+Since the segments :math:`AC, CB` are measured in the same direction, the ratio :math:`AC : CB` is positive; and :math:`AD, DB` being measured in opposite directions, their ratio is negative. This explains why we say :math:`AC : CB = -AD : DB`. We shall, however, usually omit the sign minus, unless when there is special reason for retaining it.
+
+.. rubric:: Cor.
+
+The centres of similitude of two given circles are harmonic conjugates, with respect to their centres.
+
+.. rubric:: Prop. 1.
+
+.. enunciation::
+
+   *If* :math:`C` *and* :math:`D` *be harmonic conjugates to* :math:`A` *and* :math:`B`, *and if* :math:`AB` *be bisected in* :math:`O`, *then* :math:`OB` *is a geometric mean between* :math:`OC` *and* :math:`OD`.
+
+**Dem.**—
+
+.. math::
+
+   \begin{aligned}
+   & AC : CB :: AD : DB; \\
+   \therefore \quad & \frac{AC - CB}{2} : \frac{AC + CB}{2} :: \frac{AD - DB}{2} : \frac{AD + DB}{2}; \\
+   \text{or} \quad & OC : OB :: OB : OD.
+   \end{aligned}
+
+Hence :math:`OB` is a geometric mean between :math:`OC` and :math:`OD`.
+
+.. rubric:: Prop. 2.
+
+.. enunciation::
+
+   *If* :math:`C` *and* :math:`D` *be harmonic conjugates to* :math:`A` *and* :math:`B`, *the circles described on* :math:`AB` *and* :math:`CD` *as diameters intersect each other orthogonally.*
+
+**Dem.**—Let the :math:`\odot\text{s}` intersect in :math:`P`, bisect :math:`AB` in :math:`O`; join :math:`OP`; then, by Prop. 2, we have :math:`OC \cdot OD = OB^2 = OP^2`. Hence :math:`OP` is a tangent to the circle :math:`CPD`, and therefore the :math:`\odot\text{s}` cut orthogonally.

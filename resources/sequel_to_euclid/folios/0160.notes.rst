@@ -1,0 +1,10 @@
+:folio: 0160
+:page: 134
+:unit: book_06/section_06
+
+Folio 0160 Notes
+================
+
+- Visually verified involution corollaries (3)–(4), Definition of a *pencil in involution* and its *double rays*, Prop. 7 (three involutions determined by four collinear points via the three pairings of coaxal diameter circles), and Prop. 8 example (1) (Desargues's Involution Theorem for a complete quadrilateral).
+- Mathematical invariant verified: for quadrilateral :math:`ABCD` with diagonal intersection :math:`O` and transversal :math:`LL'` meeting opposite side-pairs and diagonals in :math:`(L, L'), (M, M'), (N, N')`, equating pencils from :math:`A` and :math:`C` yields :math:`(LMNN') = (L'M'N'N)`.
+- Typographic & diagram notes: the last line prints ``(C . M'L'ON)`` verbatim (slip for :math:`(C\,.\,M'L'NN')`, where ray :math:`CO` passes through :math:`N`). Diagram shows quadrilateral :math:`ABCD`, diagonal intersection :math:`O`, and transversal :math:`L'M'N'NML`; no calibrated ``0160.g1.svg`` exists yet in ``folios/``.

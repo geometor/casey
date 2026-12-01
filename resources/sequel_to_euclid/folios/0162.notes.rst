@@ -1,0 +1,10 @@
+:folio: 0162
+:page: 136
+:unit: book_06/section_06
+
+Folio 0162 Notes
+================
+
+- Visually verified completion of the Definition of *homographic* ranges and their centres :math:`O, O'`, Cor. 1 (vanishing points corresponding to infinity), Definition of *double points* of superimposed homographic ranges, and Prop. 10 (construction of the double points via coaxal diameter circles on :math:`AB'` and :math:`A'B`).
+- Mathematical invariant verified: equating :math:`(OABC) = (OA'B'C')` rearranges to :math:`\frac{OA \cdot OB'}{OA' \cdot OB} = \frac{B'C' \cdot AC}{BC \cdot A'C'} = k^2`, equating the ratio of powers of :math:`O` with respect to the circles on diameters :math:`AB'` and :math:`A'B`.
+- Diagram note: scan contains a compact horizontal axis sketch marking points :math:`O, A, B, C, A', B', C', X`; no calibrated ``0162.g1.svg`` exists yet in ``folios/``.

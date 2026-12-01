@@ -1,0 +1,40 @@
+:folio: 0082
+:page: 56
+:unit: book_04/section_01
+:kind: body
+:language: en
+
+Folio 0082 (p. 56)
+==================
+
+but the pentagon :math:`= 5\triangle AOB`; therefore
+
+.. math::
+
+   \begin{aligned}
+   & \text{twice pentagon} = 5Rs; \\
+   \text{therefore}\qquad & s(p_1 + p_2 + p_3 + p_4 + p_5) = 5Rs. \\
+   \text{Hence}\qquad & p_1 + p_2 + p_3 + p_4 + p_5 = 5R.
+   \end{aligned}
+
+.. rubric:: Prop. 3.
+
+.. enunciation::
+
+   If a regular polygon of :math:`n` sides be described about a circle, the sum of the perpendiculars from the points of contact on any tangent to the circle equal :math:`nR`.
+
+**Dem.**—Let :math:`A`, :math:`B`, :math:`C`, :math:`D`, :math:`E`, &c., be the points of contact of the sides of the polygon with the :math:`\odot`, :math:`L` any tangent to the :math:`\odot`, and :math:`P` its point of contact. Now, the :math:`\perp\text{s}` from the points :math:`A`, :math:`B`, :math:`C`, &c., on :math:`L`, are respectively equal to the :math:`\perp\text{s}` from :math:`P` on the tangents at the same points; but the sum of the :math:`\perp\text{s}` from :math:`P` on the tangents at the points :math:`A`, :math:`B`, :math:`C`, &c., :math:`= nR` (2). Hence the sum of the :math:`\perp\text{s}` from the points :math:`A`, :math:`B`, :math:`C`, &c., on :math:`L = nR`.
+
+*Cor. 1.*—The sum of the :math:`\perp\text{s}` from the angular points of an inscribed polygon of :math:`n` sides upon any line equal :math:`n` times the :math:`\perp` from the centre on the same line.
+
+*Cor. 2.*—The centre of mean position of the angular points of a regular polygon is the centre of its circumscribed circle.
+
+For, since there are :math:`n` points, the sum of the :math:`\perp\text{s}` from these points on any line equal :math:`n` times the :math:`\perp` from their centre of mean position on the line (I., 17); therefore the :math:`\perp` from the centre of the circumscribed :math:`\odot` on any line is equal to the :math:`\perp` from the centre of mean position on the same line; and, consequently, these centres must coincide.
+
+*Cor. 3.*—The sum of the :math:`\perp\text{s}` from the angular points of an inscribed polygon on any diameter is zero; or, in other words, the sum of the :math:`\perp\text{s}` on one side of the diameter is equal to the sum of the :math:`\perp\text{s}` on the other side.
+
+.. rubric:: Prop. 4.
+
+.. enunciation::
+
+   If a regular polygon of :math:`n` sides be inscribed in a circle, whose radius is :math:`R`, and if :math:`P` be any point whose distance from the centre of the circle is :math:`R'`, then the sum of the squares of all the lines from :math:`P` to the angular points of the polygon is equal to :math:`n(R^2 + R'^2)`.

@@ -1,0 +1,10 @@
+:folio: 0239
+:page: 213
+:unit: supplementary_chapter/section_06
+
+Folio 0239 Notes
+================
+
+- Visually verified conclusion of Prop. 8 Demonstration and full statement and Demonstration of Prop. 9 (proving :math:`KU = R \tan \omega`).
+- Printed geometric diagram appears mid-sentence inside Prop. 9 Demonstration showing circumcircle centred at :math:`O`, chord :math:`AB`, symmedian chord :math:`AKA'`, tangent :math:`AT`, parallel :math:`KU` meeting :math:`AB` produced in :math:`U`, and perpendicular from :math:`K` on :math:`AB` (labelled :math:`V` in the figure, whereas the text calls the foot :math:`X`); no ``0239.g1.svg`` exists in ``folios/``, so no ``.. picture::`` directive was emitted.
+- Omitted running header (``THEORY OF HARMONIC POLYGONS. 213``), bottom gathering signature ``Q``, and Google watermark; no Errata entries apply to p. 213.

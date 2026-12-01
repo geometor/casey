@@ -1,0 +1,10 @@
+:folio: 0030
+:page: 4
+:unit: book_01/section_01
+
+Folio 0030 Notes
+================
+
+- Completes Prop. 5 (Dem. 1, Dem. 2, and Casey's *Observation* on signed geometric magnitudes), proves Prop. 6 (with Cor.), and begins the enunciation of Prop. 7 (continuing onto folio 0031, p. 5).
+- Scan includes one unextracted woodcut diagram for Prop. 6 (points ``A, B, C, D, E, M, N``); no ``0030.json`` / SVG exists yet.
+- Verbatim vertex-order switch preserved from print: ``EFHG`` in Dem. 1 and ``EFGH`` in Dem. 2. Running header ``4  A SEQUEL TO EUCLID.`` omitted.

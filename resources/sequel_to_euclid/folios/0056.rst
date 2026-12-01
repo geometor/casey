@@ -1,0 +1,38 @@
+:folio: 0056
+:page: 30
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0056 (p. 30)
+==================
+
+following *important* theorem. The lines drawn from the point of contact of two touching circles to the extremities of any diameter of one of them, will meet the other in points which will be the extremities of a parallel diameter.
+
+**Prop. 3.**—*If two circles touch at P, and any line PAB cut both circles in A and B, the tangents at A and B are parallel.*
+
+**Dem.**—Let the tangents at A and B meet the tangents at P in the points E and F.
+
+Now, since :math:`AE = EP` (1), the :math:`\angle APE = PAE`. In like manner, the :math:`\angle BPF = PBF`; :math:`\therefore \angle PAE = PBF`, and AE is :math:`\parallel` to BF.
+
+This Prop. may be inferred from (2), by supposing the lines PAB, PCD to approach each other indefinitely; then AC and BD will be tangents.
+
+**Prop. 4.**—*If two circles touch each other at any point P, and any line cut the circles in the points A, B, C, D; then the angle* :math:`APB = CPD`.
+
+.. picture:: 0056.g1.svg
+   :alt: Two circles touching internally at P with common tangent PE and a secant cutting them in A, B, C, D (Prop. 4)
+
+**Dem.**—Draw a tangent PE at P; then
+
+.. math::
+
+   \begin{aligned}
+   \angle EPB &= PCB; \qquad \text{(xxxii.)} \\
+   \angle EPA &= PDA.
+   \end{aligned}
+
+Hence, by subtraction, :math:`\angle APB = CPD`.
+
+**Prop. 5.**—*If a circle touch a semicircle in D and its diameter in P, and PE be perpendicular to the diameter at P, the square on PE is equal to twice the rectangle contained by the radii of the circles.*
+
+**Dem.**—Complete the circle, and produce EP to meet it again in G. Let C and F be the centres; then the line CF will pass through D. Let it meet the outside circle again in H.

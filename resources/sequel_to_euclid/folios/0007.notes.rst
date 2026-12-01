@@ -1,0 +1,10 @@
+:folio: 0007
+:page: iii
+:unit: front_matter
+
+Folio 0007 Notes
+================
+
+- Full title page for the Fifth Edition, Revised and Enlarged (1888), Dublin University Press Series.
+- Features the circular engraved seal of Trinity College, Dublin (``COLL. SANCTÆ ET INDIVID. TRINITATIS REG. ELIZAB. IUXTA DUBLIN.``) centered between the author's credentials and the edition line; no extracted SVG/JSON graphic exists for this seal.
+- ``With Numerous Examples,`` is set in blackletter; ``Liege`` is printed without an accent; a faint library pencil mark appears beneath the ``C`` of ``CASEY``.

@@ -1,0 +1,1385 @@
+{
+  "edition": "sequel_to_euclid",
+  "folios": {
+    "sequel_to_euclid/folios/0001": {
+      "status": "reviewed",
+      "kind": "archive_boilerplate",
+      "unit": "archive"
+    },
+    "sequel_to_euclid/folios/0002": {
+      "status": "reviewed",
+      "kind": "archive_boilerplate",
+      "unit": "archive"
+    },
+    "sequel_to_euclid/folios/0003": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "blank"
+    },
+    "sequel_to_euclid/folios/0004": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "blank"
+    },
+    "sequel_to_euclid/folios/0005": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0006": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0007": {
+      "status": "reviewed",
+      "kind": "title_page",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0008": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0009": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0010": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0011": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0012": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0013": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0014": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0015": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0016": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0017": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0018": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0019": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0020": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0021": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0022": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0023": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0024": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0025": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "sequel_to_euclid/folios/0026": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "blank"
+    },
+    "sequel_to_euclid/folios/0027": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0028": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0029": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0030": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0031": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0032": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0033": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0034": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0035": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0036": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0037": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0038": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0039": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0040": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0041": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0042": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0043": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_01"
+    },
+    "sequel_to_euclid/folios/0044": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_02"
+    },
+    "sequel_to_euclid/folios/0045": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_02"
+    },
+    "sequel_to_euclid/folios/0046": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_01/section_02"
+    },
+    "sequel_to_euclid/folios/0047": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_02/section_01"
+    },
+    "sequel_to_euclid/folios/0048": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_02/section_01"
+    },
+    "sequel_to_euclid/folios/0049": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_02/section_01"
+    },
+    "sequel_to_euclid/folios/0050": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_02/section_01"
+    },
+    "sequel_to_euclid/folios/0051": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_02/section_01"
+    },
+    "sequel_to_euclid/folios/0052": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_02/section_01"
+    },
+    "sequel_to_euclid/folios/0053": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_02/section_01"
+    },
+    "sequel_to_euclid/folios/0054": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_02/section_02"
+    },
+    "sequel_to_euclid/folios/0055": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0056": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0057": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0058": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0059": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0060": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0061": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0062": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0063": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0064": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0065": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0066": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0067": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0068": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0069": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0070": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0071": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0072": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0073": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0074": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_01"
+    },
+    "sequel_to_euclid/folios/0075": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_02"
+    },
+    "sequel_to_euclid/folios/0076": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_02"
+    },
+    "sequel_to_euclid/folios/0077": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_02"
+    },
+    "sequel_to_euclid/folios/0078": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_03/section_02"
+    },
+    "sequel_to_euclid/folios/0079": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_04/section_01"
+    },
+    "sequel_to_euclid/folios/0080": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_04/section_01"
+    },
+    "sequel_to_euclid/folios/0081": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_04/section_01"
+    },
+    "sequel_to_euclid/folios/0082": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_04/section_01"
+    },
+    "sequel_to_euclid/folios/0083": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_04/section_01"
+    },
+    "sequel_to_euclid/folios/0084": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_04/section_01"
+    },
+    "sequel_to_euclid/folios/0085": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_04/section_01"
+    },
+    "sequel_to_euclid/folios/0086": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_04/section_01"
+    },
+    "sequel_to_euclid/folios/0087": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_04/section_01"
+    },
+    "sequel_to_euclid/folios/0088": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_04/section_01"
+    },
+    "sequel_to_euclid/folios/0089": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_04/section_01"
+    },
+    "sequel_to_euclid/folios/0090": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_04/section_02"
+    },
+    "sequel_to_euclid/folios/0091": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_04/section_02"
+    },
+    "sequel_to_euclid/folios/0092": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_04/section_02"
+    },
+    "sequel_to_euclid/folios/0093": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0094": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0095": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0096": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0097": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0098": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0099": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0100": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0101": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0102": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0103": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0104": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0105": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0106": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0107": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0108": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_01"
+    },
+    "sequel_to_euclid/folios/0109": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_02"
+    },
+    "sequel_to_euclid/folios/0110": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_02"
+    },
+    "sequel_to_euclid/folios/0111": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_02"
+    },
+    "sequel_to_euclid/folios/0112": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_02"
+    },
+    "sequel_to_euclid/folios/0113": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_03"
+    },
+    "sequel_to_euclid/folios/0114": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_03"
+    },
+    "sequel_to_euclid/folios/0115": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_03"
+    },
+    "sequel_to_euclid/folios/0116": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_03"
+    },
+    "sequel_to_euclid/folios/0117": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_03"
+    },
+    "sequel_to_euclid/folios/0118": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_03"
+    },
+    "sequel_to_euclid/folios/0119": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_03"
+    },
+    "sequel_to_euclid/folios/0120": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_03"
+    },
+    "sequel_to_euclid/folios/0121": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0122": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0123": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0124": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0125": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0126": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0127": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0128": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0129": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0130": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0131": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0132": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0133": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0134": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0135": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0136": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0137": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0138": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_04"
+    },
+    "sequel_to_euclid/folios/0139": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_05"
+    },
+    "sequel_to_euclid/folios/0140": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_05"
+    },
+    "sequel_to_euclid/folios/0141": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_05"
+    },
+    "sequel_to_euclid/folios/0142": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_05"
+    },
+    "sequel_to_euclid/folios/0143": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_05"
+    },
+    "sequel_to_euclid/folios/0144": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_05"
+    },
+    "sequel_to_euclid/folios/0145": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_05"
+    },
+    "sequel_to_euclid/folios/0146": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_05"
+    },
+    "sequel_to_euclid/folios/0147": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_05"
+    },
+    "sequel_to_euclid/folios/0148": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_05"
+    },
+    "sequel_to_euclid/folios/0149": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_05"
+    },
+    "sequel_to_euclid/folios/0150": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_05"
+    },
+    "sequel_to_euclid/folios/0151": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_05"
+    },
+    "sequel_to_euclid/folios/0152": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_05"
+    },
+    "sequel_to_euclid/folios/0153": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_06"
+    },
+    "sequel_to_euclid/folios/0154": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_06"
+    },
+    "sequel_to_euclid/folios/0155": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_06"
+    },
+    "sequel_to_euclid/folios/0156": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_06"
+    },
+    "sequel_to_euclid/folios/0157": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_06"
+    },
+    "sequel_to_euclid/folios/0158": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_06"
+    },
+    "sequel_to_euclid/folios/0159": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_06"
+    },
+    "sequel_to_euclid/folios/0160": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_06"
+    },
+    "sequel_to_euclid/folios/0161": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_06"
+    },
+    "sequel_to_euclid/folios/0162": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_06"
+    },
+    "sequel_to_euclid/folios/0163": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_06"
+    },
+    "sequel_to_euclid/folios/0164": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_06"
+    },
+    "sequel_to_euclid/folios/0165": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_06"
+    },
+    "sequel_to_euclid/folios/0166": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_06"
+    },
+    "sequel_to_euclid/folios/0167": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_07"
+    },
+    "sequel_to_euclid/folios/0168": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_07"
+    },
+    "sequel_to_euclid/folios/0169": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_07"
+    },
+    "sequel_to_euclid/folios/0170": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_07"
+    },
+    "sequel_to_euclid/folios/0171": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_07"
+    },
+    "sequel_to_euclid/folios/0172": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_07"
+    },
+    "sequel_to_euclid/folios/0173": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_07"
+    },
+    "sequel_to_euclid/folios/0174": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_07"
+    },
+    "sequel_to_euclid/folios/0175": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0176": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0177": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0178": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0179": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0180": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0181": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0182": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0183": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0184": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0185": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0186": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0187": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0188": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0189": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0190": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "book_06/section_08"
+    },
+    "sequel_to_euclid/folios/0191": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_01"
+    },
+    "sequel_to_euclid/folios/0192": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_01"
+    },
+    "sequel_to_euclid/folios/0193": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_01"
+    },
+    "sequel_to_euclid/folios/0194": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_01"
+    },
+    "sequel_to_euclid/folios/0195": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_01"
+    },
+    "sequel_to_euclid/folios/0196": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_01"
+    },
+    "sequel_to_euclid/folios/0197": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_01"
+    },
+    "sequel_to_euclid/folios/0198": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_01"
+    },
+    "sequel_to_euclid/folios/0199": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_01"
+    },
+    "sequel_to_euclid/folios/0200": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_02"
+    },
+    "sequel_to_euclid/folios/0201": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_02"
+    },
+    "sequel_to_euclid/folios/0202": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_02"
+    },
+    "sequel_to_euclid/folios/0203": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_02"
+    },
+    "sequel_to_euclid/folios/0204": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_02"
+    },
+    "sequel_to_euclid/folios/0205": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_02"
+    },
+    "sequel_to_euclid/folios/0206": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_03"
+    },
+    "sequel_to_euclid/folios/0207": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_03"
+    },
+    "sequel_to_euclid/folios/0208": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_03"
+    },
+    "sequel_to_euclid/folios/0209": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_03"
+    },
+    "sequel_to_euclid/folios/0210": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_03"
+    },
+    "sequel_to_euclid/folios/0211": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_03"
+    },
+    "sequel_to_euclid/folios/0212": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_03"
+    },
+    "sequel_to_euclid/folios/0213": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_03"
+    },
+    "sequel_to_euclid/folios/0214": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_03"
+    },
+    "sequel_to_euclid/folios/0215": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_03"
+    },
+    "sequel_to_euclid/folios/0216": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_04"
+    },
+    "sequel_to_euclid/folios/0217": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_04"
+    },
+    "sequel_to_euclid/folios/0218": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_04"
+    },
+    "sequel_to_euclid/folios/0219": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_04"
+    },
+    "sequel_to_euclid/folios/0220": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_04"
+    },
+    "sequel_to_euclid/folios/0221": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_05"
+    },
+    "sequel_to_euclid/folios/0222": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_05"
+    },
+    "sequel_to_euclid/folios/0223": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_05"
+    },
+    "sequel_to_euclid/folios/0224": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_05"
+    },
+    "sequel_to_euclid/folios/0225": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_05"
+    },
+    "sequel_to_euclid/folios/0226": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_05"
+    },
+    "sequel_to_euclid/folios/0227": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_05"
+    },
+    "sequel_to_euclid/folios/0228": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_05"
+    },
+    "sequel_to_euclid/folios/0229": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_05"
+    },
+    "sequel_to_euclid/folios/0230": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_05"
+    },
+    "sequel_to_euclid/folios/0231": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0232": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0233": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0234": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0235": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0236": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0237": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0238": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0239": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0240": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0241": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0242": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0243": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0244": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0245": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0246": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0247": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0248": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0249": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_06"
+    },
+    "sequel_to_euclid/folios/0250": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_07"
+    },
+    "sequel_to_euclid/folios/0251": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_07"
+    },
+    "sequel_to_euclid/folios/0252": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_07"
+    },
+    "sequel_to_euclid/folios/0253": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_07"
+    },
+    "sequel_to_euclid/folios/0254": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_07"
+    },
+    "sequel_to_euclid/folios/0255": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_07"
+    },
+    "sequel_to_euclid/folios/0256": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_07"
+    },
+    "sequel_to_euclid/folios/0257": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0258": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0259": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0260": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0261": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0262": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0263": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0264": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0265": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0266": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0267": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0268": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0269": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0270": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0271": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0272": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0273": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0274": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "supplementary_chapter/section_08"
+    },
+    "sequel_to_euclid/folios/0275": {
+      "status": "reviewed",
+      "kind": "back_matter",
+      "unit": "index"
+    },
+    "sequel_to_euclid/folios/0276": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "blank"
+    }
+  }
+}

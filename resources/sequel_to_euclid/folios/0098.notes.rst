@@ -1,0 +1,10 @@
+:folio: 0098
+:page: 72
+:unit: book_06/section_01
+
+Folio 0098 Notes
+================
+
+- Visually verified the completion of Prop. 7 with Corollaries 1–3 (orthogonality of the Apollonius circle to the circumcircle and pencil through ``B, C``, and the two common isodynamic points of the three Apollonius circles), Prop. 8 with demonstration and mean-proportional corollary, and the enunciation of Prop. 9.
+- One printed diagram appears at Prop. 8 showing complete quadrilateral ``ABCD`` (vertices ``E = AD \cap BC``, ``F = AB \cap DC``, diagonal intersection ``O = AC \cap BD``) and parallel ``IOJGH \parallel AB`` meeting the third diagonal ``EF`` at ``H``; no calibrated ``.g*.svg`` exists in ``folios/``.
+- Typographic note: verbatim phrasing ``evidently equal half`` (omitting ``to``) in Prop. 7 is preserved faithfully.

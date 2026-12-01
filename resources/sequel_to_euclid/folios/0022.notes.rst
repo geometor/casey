@@ -1,0 +1,10 @@
+:folio: 0022
+:page: xviii
+:unit: front_matter
+
+Folio 0022 Notes
+================
+
+- Continuation of the Table of Contents (p. xviii), covering Supplementary Chapter Section V (*Special Applications of the Theory of Figures directly similar*, pp. 194–203) and opening Section VI (*Theory of Harmonic Polygons*, pp. 205–209).
+- Preserves ordinal markers ``1°.`` and ``2°.`` as well as printed ditto marks (``„``).
+- Running header ``xviii  CONTENTS.`` omitted per protocol.

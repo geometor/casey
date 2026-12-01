@@ -1,0 +1,28 @@
+:folio: 0105
+:page: 79
+:unit: book_06/section_01
+:kind: body
+:language: en
+
+Folio 0105 (p. 79)
+==================
+
+.. rubric:: (1).
+
+.. enunciation::
+
+   *To describe a rectangle of given area, whose four sides shall pass through four given points.*
+
+**Analysis.**—Let :math:`ABCD` be the required rectangle; :math:`E, F, G, H` the four given points. Through :math:`E` draw :math:`EI \parallel` to :math:`AD`; and through :math:`H` draw :math:`HJ \parallel` to :math:`AB`, and :math:`HO \perp` to :math:`EG`; and draw :math:`JK \perp` to :math:`HO` produced.
+
+Now it is evident that the :math:`\triangle\text{s}` :math:`EIG, JHK`, are equiangular; :math:`\therefore` the rectangle :math:`EI \cdot JH = EG \cdot HK`; but :math:`EI \cdot JH =` area of rectangle, and is given; :math:`\therefore` the rectangle :math:`EG \cdot HK` is given, and :math:`EG` is given; :math:`\therefore HK` is given. Hence the line :math:`KJ` is given in position; and since the angle :math:`FJH` is right, the semicircle described on :math:`HF` will pass through :math:`J`, and is given in position. Hence the point :math:`J`, being the intersection of a given line and a given :math:`\odot`, is given in position; therefore the line :math:`FJ` is given in position.
+
+.. rubric:: (2).
+
+.. enunciation::
+
+   *Given the base of a triangle, the perpendicular, and the sum of the sides, to construct it.*
+
+**Analysis.**—Let :math:`ABC` be the :math:`\triangle`, :math:`CP` the :math:`\perp`; and let :math:`DE` be the diameter of the circumscribed :math:`\odot`, which is :math:`\perp` to :math:`AB`; draw :math:`CH \parallel` to :math:`AB`.
+
+Now the rectangle :math:`DH \cdot EG` is equal to the square of half sum of the sides (IV., 8); :math:`\therefore DH \cdot EG` is given; and :math:`DG \cdot GE =` square of :math:`GB`, and is given. Hence the ratio of :math:`DH \cdot GE : DG \cdot GE` is given; :math:`\therefore` the ratio of :math:`DH : DG` is given. Hence the ratio of :math:`GH : DG` is given; but :math:`GH` is :math:`=` to the :math:`\perp`, and is given; hence :math:`DG` is given; then, if :math:`AB` be given in position, the point :math:`D` is given; :math:`\therefore` the :math:`\odot ADB` is given in position, and :math:`CH` at a given distance from :math:`AB` is given in position. Hence the point :math:`C` is given in position.

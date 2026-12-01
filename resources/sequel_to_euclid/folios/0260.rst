@@ -1,0 +1,26 @@
+:folio: 0260
+:page: 234
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0260 (p. 234)
+===================
+
+**21.** Brocard's second quadrilateral is a harmonic quadrilateral.
+
+**22.** If :math:`\omega` be the Brocard angle of a harmonic quadrilateral :math:`ABCD`, :math:`\operatorname{cosec}^2 \omega = \operatorname{cosec}^2 A + \operatorname{cosec}^2 B = \operatorname{cosec}^2 C + \operatorname{cosec}^2 D`.
+
+**23.** If the middle point :math:`F` of the diagonal :math:`AC` of a harmonic quadrilateral be joined to the intersection :math:`K'` of the opposite sides :math:`AB`, :math:`CD`, the angle :math:`AFK'` is equal to the Brocard angle. (NEUBERG.)
+
+**24.** The line joining the middle point of any side of a harmonic quadrilateral to the middle point of the perpendicular on that side, from the point of intersection of its adjacent sides, passes through its symmedian point.
+
+**25.** If :math:`F_1`, :math:`F_2`, :math:`F_3 \ldots` be figures directly similar described on the sides of a harmonic polygon :math:`ABC \ldots` of any number of sides, and if :math:`\alpha\beta\gamma \ldots` be corresponding lines of these figures; then if any three of the lines :math:`\alpha\beta\gamma \ldots` be concurrent, they are all concurrent.
+
+**26.** In the same case, if the figure :math:`ABC \ldots` be of an even number of sides, the middle points of the symmedian chords of the harmonic polygon :math:`\alpha\beta\gamma \ldots` coincide with the middle points of the symedian chords of :math:`ABC`.
+
+**27.** If :math:`F_1`, :math:`F_2`, :math:`F_3` be three figures directly similar, and :math:`B_1`, :math:`B_2`, :math:`B_3` three corresponding points of these figures; then if the ratio of two of the sides :math:`B_1 B_2 : B_2 B_3` of the triangle formed by these points be given, the locus of each is a circle; and if the ratio be varied, the circles form two coaxal systems.
+
+**Dem.**—Let :math:`S_1`, :math:`S_2`, :math:`S_3` be the double points: then the triangles :math:`S_3 B_1 B_2`, :math:`S_1 B_2 B_3` are given in species. Hence the ratios :math:`B_1 B_2 : S_3 B_2`, and :math:`B_2 B_3 : S_1 B_2` are given; and the ratio :math:`B_1 B_2 : B_2 B_3` is given by hypothesis. Hence the ratio :math:`S_3 B_2 : S_1 B_2` is given, and therefore the locus of :math:`B_2` is a circle.
+
+**28.** If through the symmedian point :math:`K` of a harmonic polygon of :math:`n` sides be drawn a parallel to any side of the polygon, intersecting the adjacent sides in the points :math:`X`, :math:`X'`, and the circumcircle in :math:`Y`, :math:`Y'`, then :math:`4XK \cdot KX' \sin^2 \frac{\pi}{n} = YK \cdot KY'`.

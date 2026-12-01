@@ -1,0 +1,10 @@
+:folio: 0271
+:page: 245
+:unit: supplementary_chapter/section_08
+
+Folio 0271 Notes
+================
+
+- Visually verified the continuation of Exercise 118 and Miscellaneous Exercises 119–129 (p. 245, printer's signature ``S`` at foot), covering symmedian triangles, harmonic polygons, limiting points of the circumcircle and Brocard circle, and reciprocation with respect to symmedian and Brocard points.
+- Silently corrected the 1888 spelling transposition ``poylgon`` to ``polygon`` in Exercise 121; preserved the printed ``angle ABC`` in Exercise 120 (mathematically :math:`\angle BAC` since :math:`DE` bisects :math:`BC`).
+- Rendered Exercise 123's centered relation as a ``.. math::`` block and formatted all points, angles, and Brocard symbols with ``:math:``; no diagrams on this folio.

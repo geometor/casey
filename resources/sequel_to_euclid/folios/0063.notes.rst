@@ -1,0 +1,10 @@
+:folio: 0063
+:page: 37
+:unit: book_03/section_01
+
+Folio 0063 Notes
+================
+
+- Visually verified complete Prop. 15 (maximum chord through intersection of two circles) with Cor. 1, Definition of triangle given in species, and opening of Prop. 16 (maximum triangle of given species through three points; continues on p. 38).
+- One printed diagram appears at Prop. 15 showing two circles centred at O, O' intersecting at P and R, secant APB with perpendicular feet C, D, and parallel O'E; no ``.g*.svg`` exists in ``folios/`` yet.
+- Typographic note: Cor. 1 prints ``equal half the given line`` (omitting ``to``); preserved verbatim.

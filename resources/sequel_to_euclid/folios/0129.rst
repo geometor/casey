@@ -1,0 +1,40 @@
+:folio: 0129
+:page: 103
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0129 (p. 103)
+===================
+
+to the squares of the common tangents of the pairs of circles :math:`X, Y`; :math:`X', Y'` (see Prop. 8, Section I., Book III.). Hence the Proposition is proved.
+
+.. rubric:: Cor. 1.
+
+If :math:`C_1, C_2, C_3`, &c., be a series of circles, touching two parallel lines, and also touching each other; then it is evident, by making the diagram, that the square of the direct common tangent of any two of these circles, such as :math:`C_m, C_{m+n}`, which are separated by :math:`(n - 1)` circles, is :math:`= n^2` times the rectangle contained by their diameters. Hence, by inversion and by the theorem of this Article, we have the following theorem:—
+
+.. enunciation::
+
+   *If* :math:`A` *and* :math:`B` *be any two semicircles in contact with each other, and also in contact with another semicircle, on whose diameter they are described; and if circles* :math:`C_1, C_2, C_3` *be described, touching them as in the diagram, the* :math:`\perp` *from the centre of* :math:`C_n` *on the line* :math:`AB = n` *times the diameter of* :math:`C_n`, *where* :math:`n` *denotes any of the natural numbers* :math:`1, 2, 3`, *&c.*
+
+This theorem will immediately follow by completing the semicircles, and describing another system of circles on the other side equal to the system :math:`C_1, C_2, C_3`, &c., and similarly placed.\ [*]_
+
+.. rubric:: Prop. 10.
+
+.. enunciation::
+
+   *If four circles be all touched by the same circle; then, denoting by* :math:`\overline{12}`, *the common tangent of the 1st and 2nd, &c.,*
+
+   .. math::
+
+      \overline{12} \cdot \overline{34} + \overline{14} \cdot \overline{23} = \overline{13} \cdot \overline{24}.
+
+**Dem.**—Let :math:`A, B, C, D` be four points taken in order on a right line; then, by Prop. 7, Section I., Book II., we have
+
+.. math::
+
+   AB \cdot CD + BC \cdot AD = AC \cdot BD.
+
+Now, let four arbitrary circles touch the line at the
+
+.. [*] The theorem of this Cor. is due to Pappus. See Steiner’s *Gesammelte Werke*, Band I., Seite 47.

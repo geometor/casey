@@ -1,0 +1,10 @@
+:folio: 0014
+:page: x
+:unit: front_matter
+
+Folio 0014 Notes
+================
+
+- Continuation of the Table of Contents (p. x), completing Book II (pp. 23–27) and opening Book III, Section I (pp. 29–37).
+- Omission asterisks on the Book II variable-point theorem and Book III maxima/minima entry are escaped (``\*``).
+- Running header ``x  CONTENTS.`` omitted per protocol.

@@ -1,0 +1,22 @@
+:folio: 0107
+:page: 81
+:unit: book_06/section_01
+:kind: body
+:language: en
+
+Folio 0107 (p. 81)
+==================
+
+and is given; and :math:`DCE` is a right :math:`\angle`; :math:`\therefore \triangle DCE` is given in species, and :math:`CGD` is equiangular to :math:`DCE`; :math:`\therefore CGD` is given in species; :math:`\therefore` the ratios of :math:`GD : DC` and of :math:`DC : DE` are given. Hence the ratio of :math:`FD : DE` is given; therefore the ratio of :math:`DF : FE` is given, and their rectangle is given. Hence :math:`DF` and :math:`FE` are each given. Hence the Proposition is solved.
+
+.. rubric:: Cor.
+
+In a like manner we may solve the Problem: Given the base, the difference of the base angles, and the sum of the sides to construct the triangle.
+
+.. rubric:: (5).
+
+.. enunciation::
+
+   *To construct a quadrilateral of given species whose four sides shall pass through four given points.*
+
+**Analysis.**—Let :math:`ABCD` be the required quadrilateral, :math:`P, Q, R, S` the four given points. Let :math:`E, F` be the extremities of the third diagonal. Now, let us consider the :math:`\triangle ADF`; it is evidently given in species, and :math:`PQR`

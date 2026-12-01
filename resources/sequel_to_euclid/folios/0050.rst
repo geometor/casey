@@ -1,0 +1,52 @@
+:folio: 0050
+:page: 24
+:unit: book_02/section_01
+:kind: body
+:language: en
+
+Folio 0050 (p. 24)
+==================
+
+of the convention regarding plus and minus: thus, since :math:`+ AC = - CA`, we get
+
+.. math::
+
+   AB \cdot CD + BC \cdot AD = - CA \cdot BD,
+
+or
+
+.. math::
+
+   AB \cdot CD + BC \cdot AD + CA \cdot BD = 0.
+
+**Prop. 8.**—*If perpendiculars be drawn from the angular points of a square to any line, the sum of the squares of the perpendiculars from one pair of opposite angles exceeds twice the rectangle of the perpendiculars from the other pair of opposite angles by the area of the square.*
+
+**Dem.**—Let ABCD be the square, L the line; let fall the :math:`\perp\text{s}` AM, BN, CP, DQ, on L: through A draw :math:`EF \parallel` to L. Now, since the :math:`\angle BAD` is right, the sum of the :math:`\angle\text{s}` BAE, DAF = one right :math:`\angle`, and :math:`\therefore =` to the sum of the :math:`\angle\text{s}` BAE, ABE; :math:`\therefore \angle ABE = DAF`, and :math:`\angle E = F`, and :math:`AB = AD`; :math:`\therefore AE = DF`.
+
+Again, put :math:`AM = a`, :math:`BE = b`, :math:`DF = c`. The four :math:`\perp\text{s}` can be expressed in terms of :math:`a`, :math:`b`, :math:`c`. For :math:`BN = a + b`, :math:`DQ = a + c`; and since O is the middle point both of AC and BD, we have :math:`BN + DQ = AM + CP`, each being :math:`=` twice the :math:`\perp` from O. Hence :math:`(a + b) + (a + c) = a + CP`;
+
+.. math::
+
+   \text{therefore}\qquad CP = (a + b + c).
+
+.. math::
+
+   \begin{aligned}
+   \text{Now,}\qquad BN^2 + DQ^2 - 2AM \cdot CP &= (a + b)^2 + (a + c)^2 \\
+   &\quad - 2a(a + b + c) = b^2 + c^2 = BE^2 + DF^2 \\
+   &= BE^2 + EA^2 = BA^2 = \text{area of square.}
+   \end{aligned}
+
+**Prop. 9.**—*If the base AB of a triangle be divided in D, so that* :math:`m AD = n DB`; *then* :math:`m AC^2 + n BC^2 = m AD^2 + n BD^2 + (m + n) CD^2`.
+
+.. picture:: 0050.g1.svg
+   :alt: Triangle ABC with base AB divided at D and altitude CE perpendicular to AB (Prop. 9, Stewart's Theorem)
+
+**Dem.**—Let fall the :math:`\perp` CE; then
+
+.. math::
+
+   \begin{aligned}
+   m AC^2 &= m(AD^2 + DC^2 + 2AD \cdot DE); & \text{(xii.)} \\
+   n BC^2 &= n(BD^2 + DC^2 - 2DB \cdot DE). & \text{(xiii.)}
+   \end{aligned}

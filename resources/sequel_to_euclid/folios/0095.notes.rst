@@ -1,0 +1,11 @@
+:folio: 0095
+:page: 69
+:unit: book_06/section_01
+
+Folio 0095 Notes
+================
+
+- Visually verified Book VI, Section I, Prop. 4 (Menelaus' Theorem) with demonstration, Observation on signed ratios, Cor. 1 (converse collinearity criterion), Cor. 2 (collinearity of external angle bisector feet), and the enunciation of Prop. 5.
+- Diagram ``0095.g1.svg`` (triangle ``ABC`` intersected by transversal ``C'B'A'`` with perpendiculars ``p'``, ``p''``, ``p'''``) verified against the scan and embedded via ``.. picture:: 0095.g1.svg``.
+- Typographic notes on the 1888 witness: the denominators of the first two ratios in Prop. 4 and Cor. 1 are misprinted as ``B'C'`` and ``C'A'`` (normalized mathematically to ``B'C`` and ``C'A``), and the third ratio on the left of Cor. 2 is misprinted ``AC'/CB'`` (normalized to ``AC'/C'B``); broken type ``BΛ`` for ``BA`` on the right of Cor. 2 normalized to ``BA``.
+- Verbatim prose slips in the 1888 print—``equal unity`` (missing ``to`` in Prop. 4 Dem.) and ``their produce is unity`` (for ``product`` in Cor. 2)—are preserved faithfully.

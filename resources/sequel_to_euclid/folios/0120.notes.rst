@@ -1,0 +1,11 @@
+:folio: 0120
+:page: 94
+:unit: book_06/section_03
+
+Folio 0120 Notes
+================
+
+- Visually verified conclusion of Book VI, Section III (p. 94): completion of Definition naming :math:`OPQ` the *harmonic triangle* of inscribed quadrilateral :math:`ABCD`, Prop. 11 (six intersections of the four tangents at :math:`A, B, C, D` lie in pairs on the sides of :math:`OPQ`), Cor. 1 (concurrency and harmonic pencil of diagonals of inscribed :math:`ABCD` and circumscribed :math:`KLMN`), and Cor. 2 (coincident third diagonals :math:`OP` with mutually harmonic conjugate extremities).
+- Verified key invariants: :math:`K` (tangents at :math:`A, B`) and :math:`M` (tangents at :math:`C, D`) lie on :math:`PQ`; :math:`L` (tangents at :math:`B, C`) and :math:`N` (tangents at :math:`A, D`) lie on :math:`OQ`; poles of harmonic conjugate lines :math:`BD, AC` and :math:`QP, QO` form a harmonic system on :math:`OP`.
+- No diagram on this folio (proof explicitly refers back to "(see fig., last Prop.)" on folio 0119).
+- Omitted running header ("94 A SEQUEL TO EUCLID.").

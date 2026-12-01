@@ -1,0 +1,38 @@
+:folio: 0076
+:page: 50
+:unit: book_03/section_02
+:kind: body
+:language: en
+
+Folio 0076 (p. 50)
+==================
+
+16. Given the base of a :math:`\triangle` and the vertical :math:`\angle`, what is the locus—(1) of the intersection of the :math:`\perp\text{s}`; (2) of the bisectors of the base angles?
+
+17. Of all :math:`\triangle\text{s}` inscribed in a given :math:`\odot`, the equilateral :math:`\triangle` is a maximum.
+
+18. The square of the third diagonal of a quadrilateral inscribed in a :math:`\odot` is equal to the sum of the squares of tangents to the :math:`\odot` from its extremities.
+
+19. The :math:`\odot`, whose diameter is the third diagonal of a quadrilateral inscribed in another :math:`\odot`, cuts the latter orthogonally.
+
+20. If from any point in the circumference of a :math:`\odot` three lines be drawn to the angular points of an inscribed equilateral :math:`\triangle`, one of these lines is equal to the sum of the other two.
+
+21. If the feet of the :math:`\perp` of a :math:`\triangle` be joined, the :math:`\triangle` thus formed will have its angles bisected by the :math:`\perp\text{s}` of the original triangle.
+
+22. If all the sides of a quadrilateral or polygon, except one, be given in magnitude and order, the area will be a maximum, when the remaining side is the diameter of a semicircle passing through all the vertices.
+
+23. The area will be the same in whatever order the sides are placed.
+
+24. If two quadrilaterals or polygons have their sides equal, each to each, and if one be inscribed in a :math:`\odot`, it will be greater than the other.
+
+25. If from any point :math:`P` without a :math:`\odot` a secant be drawn cutting the :math:`\odot` in the points :math:`A`, :math:`B`; then if :math:`C` be the middle point of the polar of :math:`P`, the :math:`\angle ACB` is bisected by the polar of :math:`P`.
+
+26. If :math:`OPP'` be any line cutting a :math:`\odot`, :math:`J`, in the points :math:`PP'`; then if two :math:`\odot\text{s}` passing through :math:`O` touch :math:`J` in the points :math:`P`, :math:`P'`, respectively, the difference between their diameters is equal to the diameter of :math:`J`.
+
+27. Given the base, the difference of the base :math:`\angle\text{s}`, and the sum or difference of the sides of a :math:`\triangle`, construct it.
+
+28. Given the base, the vertical :math:`\angle`, and the bisector of the vertical :math:`\angle` of a :math:`\triangle`, construct it.
+
+29. Draw a right line through the point of intersection of two :math:`\odot\text{s}`, so that the sum or the difference of the squares of the intercepted segments shall be given.
+
+30. If an arc of a :math:`\odot` be divided into two equal, and into two unequal parts, the rectangle contained by the chords of the unequal parts, together with the square of the chord of the arc between the points of section, is equal to the square of the chord of half the arc.

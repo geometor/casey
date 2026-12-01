@@ -1,0 +1,42 @@
+:folio: 0184
+:page: 158
+:unit: book_06/section_08
+:kind: body
+:language: en
+
+Folio 0184 (p. 158)
+===================
+
+**89.** If two :math:`\odot\text{s}` whose radii are :math:`R`, :math:`R'`, and the distance of whose centres is :math:`\delta`, be such that a hexagon can be inscribed in one and circumscribed to the other; then
+
+.. math::
+
+   \begin{aligned}
+   &\frac{1}{(R^2 - \delta^2)^2 + 4R'^2 R\delta} + \frac{1}{(R^2 - \delta^2)^2 - 4R'^2 R\delta} \\
+   &\qquad = \frac{1}{2R'^2 (R^2 + \delta^2) - (R^2 - \delta^2)^2}.
+   \end{aligned}
+
+**90.** In the same case, if an octagon be inscribed in one and circumscribed to the other,
+
+.. math::
+
+   \begin{aligned}
+   &\left\{ \frac{1}{(R^2 - \delta^2)^2 + 4R'^2 R\delta} \right\}^2 + \left\{ \frac{1}{(R^2 - \delta^2)^2 - 4R'^2 R\delta} \right\}^2 \\
+   &\qquad = \left\{ \frac{1}{2R'^2 (R^2 + \delta^2) - (R^2 - \delta)^2} \right\}^2.
+   \end{aligned}
+
+**91.** If a variable :math:`\odot` touch two fixed :math:`\odot\text{s}`, the polar of its centre with respect to either of the fixed :math:`\odot\text{s}` touches a fixed circle.
+
+**92.** If a :math:`\odot` touch three :math:`\odot\text{s}`, the polar of its centre, with respect to any of the three :math:`\odot\text{s}`, is a common tangent to two circles.
+
+[*]_ **93.** Prove that the Problem, to inscribe a quadrilateral, whose perimeter is a minimum in another quadrilateral, is indeterminate or impossible, according as the given quadrilateral has the sum of its opposite angles equal or not equal to two right angles.
+
+**94.** If a quadrilateral be inscribed in a :math:`\odot`, the lines joining the feet of the :math:`\perp\text{s}`, let fall on its sides from the point of intersection of its diagonals, will form an inscribed quadrilateral :math:`Q` of minimum perimeter; and an indefinite number of other quadrilaterals may be inscribed whose sides are respectively equal to the sides of :math:`Q`, the perimeter of each of them being equal to the perimeter of :math:`Q`.
+
+**95.** The perimeter of :math:`Q` is equal to the rectangle contained by the diagonals of the original quadrilateral divided by the radius of the circumscribed circle.
+
+**96.** Being given four lines forming four :math:`\triangle\text{s}`, the sixteen centres of the inscribed and escribed :math:`\odot\text{s}` to these :math:`\triangle\text{s}` lie four by four on four coaxal circles.
+
+**97.** If the base of a :math:`\triangle` be given, both in magnitude and position, and the ratio of the sum of the squares of the sides to the area, the locus of the vertex is a circle.
+
+.. [*] The Theorems 87 and 93–96 have been communicated to the author by Mr. W. S. M'CAY, F.T.C.D.

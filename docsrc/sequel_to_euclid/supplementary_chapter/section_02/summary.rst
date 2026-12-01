@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Supplementary Chapter, Section II Summary — Spiral Similarity & Brocard Points
 :layout: book
 :canonical_id: Supplementary Chapter, Section II Summary
 :order: 2
-:folio: 0199–0204 (p. 173–178)
+:folio: 0199
+:folios: 0199, 0200, 0201, 0202, 0203, 0204, 0205
 
 .. _casey-supp-sec-02-summary:
 .. _sequel-unit-6-summary:
@@ -12,9 +14,6 @@ Supplementary Chapter, Section II Summary: Two Figures Directly Similar & Brocar
 ========================================================================================
 
 .. rubric:: Mathematical Synthesis of Casey's Supplementary Chapter, Section II (pp. 173–178)
-
-.. folio:: 0199
-   :page: 173
 
 1. Spiral Similarity & The Brocard Invariants
 ---------------------------------------------
@@ -30,9 +29,6 @@ Section II establishes the synthetic theory of **two directly similar plane figu
 * **Bicentric Brocard Pair** :math:`(\Omega, \Omega')` (**f. ``0203``**): Homogeneous barycentrics :math:`\Omega = \left(\frac{1}{b^2} : \frac{1}{c^2} : \frac{1}{a^2}\right)` and :math:`\Omega' = \left(\frac{1}{c^2} : \frac{1}{a^2} : \frac{1}{b^2}\right)`, whose midpoint :math:`X(39)` lies on diameter :math:`[OK]`.
 
 ----
-
-.. folio:: 0203
-   :page: 177
 
 2. Verified Exact Ledger on :math:`\triangle ABC` :math:`(15, 13, 14)` (:mod:`geometor.casey.brocard`)
 ------------------------------------------------------------------------------------------------------

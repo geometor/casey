@@ -1,0 +1,10 @@
+:folio: 0229
+:page: 203
+:unit: supplementary_chapter/section_05
+
+Folio 0229 Notes
+================
+
+- Visually verified completion of theorem 5° demonstration (Feuerbach point of contact of nine-points circle and incircle, plus escribed-circle extension via :math:`A''J'`), and Section V Exercise 1 parts (1°)–(7°) on the reflected triangles :math:`A_1 BC, AB_1 C, ABC_1`.
+- No diagrams on this folio.
+- Omitted running header (``THEORY OF FIGURES DIRECTLY SIMILAR. 203``) and Google watermark.

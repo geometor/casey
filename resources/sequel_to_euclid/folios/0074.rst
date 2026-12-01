@@ -1,0 +1,18 @@
+:folio: 0074
+:page: 48
+:unit: book_03/section_02
+:kind: body
+:language: en
+
+Folio 0074 (p. 48)
+==================
+
+**Analysis.**—Let :math:`ABC` be the :math:`\triangle`, :math:`CD` the line bisecting the vertical :math:`\angle`. Then :math:`AD`, :math:`DB`, and the :math:`\angle ACB` are given. Now, since :math:`AD`, :math:`DB` are given, :math:`AB` is given; and since :math:`AB` and the :math:`\angle ACB` are given, the :math:`\odot ACB` is given (xxxiii.); and since :math:`CD` bisects the :math:`\angle ACB`, we have arc :math:`AE = EB`; :math:`\therefore E` is a given point, and :math:`D` is a given point. Hence the line :math:`ED` is given in position, and therefore the point :math:`C` is given.
+
+.. enunciation::
+
+   (3). Given the base, the vertical angle, and the rectangle of the sides, construct the triangle.
+
+**Analysis.**—Let :math:`ABC` be the :math:`\triangle`; let fall the :math:`\perp CD`; draw the diameter :math:`CE`; join :math:`AE`. Now the :math:`\angle CEA = CBA` (xxi.), and :math:`CAE` is right, being in a semicircle (xxxi.); :math:`\therefore = \angle CDB`. Hence the :math:`\triangle\text{s}` :math:`CAE`, :math:`CDB` are equiangular; :math:`\therefore` rectangle :math:`AC \cdot CB =` rectangle :math:`CE \cdot CD` (9); but rectangle :math:`AC \cdot CB` is given; :math:`\therefore` rectangle :math:`CE \cdot CD` is given; and since the base and vertical :math:`\angle` are given, the :math:`\odot ACB` is given; :math:`\therefore` the diameter :math:`CE` is given; :math:`\therefore CD` is given; and therefore the line drawn through :math:`C \parallel` to :math:`AB` is given in position. Hence the point :math:`C` is given.
+
+The method of construction is obvious.

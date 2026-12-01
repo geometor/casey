@@ -1,0 +1,10 @@
+:folio: 0262
+:page: 236
+:unit: supplementary_chapter/section_08
+
+Folio 0262 Notes
+================
+
+- Visually verified Miscellaneous Exercises 34 (with full demonstration) and 35 (enunciation and opening of demonstration, continuing onto folio ``0263``), deriving Neuberg circle properties from directly similar figures :math:`F_1`, :math:`F_2` on sides :math:`AB`, :math:`BC`.
+- Scan ``0262.png`` contains an uncalibrated centered geometric diagram (points :math:`A, B, C, A', C', S, D, F, E`) between the two paragraphs of Ex. 35 Dem.; no ``0262.g1.svg`` currently exists in ``folios/``, so no ``.. picture::`` directive is emitted yet.
+- Recorded two 1888 print quirks in Ex. 34: the exercise number is printed with a comma (``34,``) and the enunciation prints ``the loci of the points A, C are circles`` (omitting primes for :math:`A'`, :math:`C'`, whereas the demonstration proves the locus of :math:`A'`).

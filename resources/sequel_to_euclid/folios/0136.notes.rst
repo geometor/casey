@@ -1,0 +1,11 @@
+:folio: 0136
+:page: 110
+:unit: book_06/section_04
+
+Folio 0136 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 110): completion of Prop. 14 (Fuss's bicentric quadrilateral identity, with references to Durége's *Theorie der Elliptischen Functionen*, p. 185, and R. F. Davis, M.A., in *Educational Times* reprint, vol. xxxii) and Prop. 15 (four mutually orthogonal circles at vertices :math:`A, B, C` and orthocentre :math:`O`, including the imaginary polar circle for an acute triangle, breaking at "that is, the" onto folio 0137).
+- Verified key algebraic invariants: :math:`OR = \frac{r^2}{R - \delta}` giving :math:`\frac{1}{(R + \delta)^2} + \frac{1}{(R - \delta)^2} = \frac{1}{r^2}`; signed-segment orthogonality :math:`AO \cdot AD + BO \cdot BE = AB^2` and :math:`AO \cdot AD + OA \cdot OD = AO \cdot AD - AO \cdot OD = AO^2`.
+- Scan contains an unextracted marginal diagram for Prop. 15 showing triangle :math:`ABC` with altitudes :math:`AD, BE, CF` concurrent at orthocentre :math:`O` (no ``0136.g1.svg`` present in ``folios/``).
+- Preserved verbatim spelling ("Durége", "fulfils") and omitted running header ("110 A SEQUEL TO EUCLID.").

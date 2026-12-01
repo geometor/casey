@@ -1,0 +1,33 @@
+:folio: 0199
+:page: 173
+:unit: supplementary_chapter/section_01
+:kind: body
+:language: en
+
+Folio 0199 (p. 173)
+===================
+
+2. If the side :math:`BA` of the triangle :math:`ABC` be produced through :math:`A` until :math:`AB' = BA`; and at :math:`B'` and :math:`C` be erected perpendiculars to :math:`BA, AC`, respectively, meeting in :math:`I`; :math:`AI` is perpendicular to the symmedian passing through :math:`A`.
+
+3. If :math:`A''` be the pole of the line :math:`BC`, with respect to the circumcircle :math:`A_a'', A_b'', A_c''`, the feet of the perpendiculars from :math:`A''`, on the sides of :math:`ABC`; the area of the triangle :math:`A_a'', A_b'', A_c'' = \frac{12\Delta^3}{(b^2 + c^2 - a^2)^2}`.
+
+4. In the same case prove that the figure :math:`A'' A_b'' A_a'' A_c''` is a parallelogram.
+
+SECTION II.
+-----------
+
+*Two Figures Directly Similar.*
+
+**Defin.**—*Being given a system of points* :math:`A, B, C, D, \ldots` *If upon the line joining them to a fixed point* :math:`O` *points* :math:`A', B', C'`, *&c.,* :math:`\ldots` *be determined by the conditions* :math:`\frac{OA'}{OA} = \frac{OB'}{OB} = \frac{OC'}{OC} = \text{\&c.,} \ldots = k`, *the two systems of points* :math:`A, B, C`, *&c., and* :math:`A', B', C'`, *&c., are said to be homothetic, and* :math:`O` *is called their homothetic centre.*
+
+**Prop. 1.**—1°. *The figure homothetic to a right line is a parallel right line.*
+
+2°. *The figure homothetic to a circle is a circle.*
+
+**Dem.**—1°. This follows at once from the definition and *Euc.*, VI. II.
+
+2°. It is evident from Book VI., Section II., Prop. 1, *Cor.* 4.
+
+**Prop. 2.**—*In two homothetic figures—*1°. *Two homologous lines are in the constant ratio* :math:`k`. 2°. *Two corresponding triangles are similar.*
+
+These are evident.

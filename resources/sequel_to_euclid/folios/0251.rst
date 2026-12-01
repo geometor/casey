@@ -1,0 +1,67 @@
+:folio: 0251
+:page: 225
+:unit: supplementary_chapter/section_07
+:kind: body
+:language: en
+
+Folio 0251 (p. 225)
+===================
+
+follows that the lines joining the :math:`n(n + 1)/2` intersections
+of :math:`L_1, L_2, \ldots L_n` to :math:`K` pass respectively through
+the :math:`n(n + 1)/2` centres of similitude.
+
+.. rubric:: Def. IV.
+
+.. enunciation::
+
+   I shall call :math:`K` the perspective centre of the
+   polygon formed by the lines :math:`L_1, L_2, \ldots L_n`.
+
+.. rubric:: Prop. 4.
+
+.. enunciation::
+
+   In an associated system of :math:`n` figures, the
+   centre of similitude of any two polygons, :math:`G, G'`, each
+   formed by a system of :math:`n` homologous lines, is a point on the
+   circle of similitude.
+
+**Dem.**—Let :math:`K, K'` be the perspective centres of :math:`G`,
+:math:`G'`: thus :math:`K, K'` are corresponding points of :math:`G, G'`. Let
+:math:`I` be any of the invariable points. Join :math:`IK, IK'`, and
+let the joining lines meet any two corresponding lines
+of :math:`G, G'`, in :math:`N, N'`; then :math:`KN, K'N'` are corresponding
+lines of :math:`G, G'`. Hence the centre of similitude is the
+second intersection of the circumcircle of the triangle
+:math:`INN'` with the circle of similitude. Hence the proposition
+is proved.
+
+.. rubric:: Prop. 5.
+
+.. enunciation::
+
+   The six centres of similitude of an associated
+   system of four figures taken in pairs are in involution.
+
+**Dem.**—Let :math:`L_1, L_2, L_3, L_4` be four homologous lines
+of the figures, and :math:`K` the perspective centre of the
+figure formed by these lines. Then the pencil from :math:`K`
+to the six centres of perspective passes [Prop. 3]
+through the three pairs of opposite intersections of the
+sides of the quadrilateral :math:`L_1, L_2, L_3, L_4`, and therefore
+forms a pencil in involution.
+
+.. rubric:: Def. V.
+
+.. enunciation::
+
+   If in an associated system of :math:`n` figures :math:`F_1`,
+   :math:`F_2 \ldots F_n` there exist :math:`n + 1` points :math:`A_1, A_2 \ldots A_n, A_{n+1}`,
+   such that :math:`A_1A_2, A_2A_3, \ldots A_nA_{n+1}` are homologous lines
+   of the figures; then the broken line :math:`A_1A_2 \ldots A_nA_{n+1}` is
+   called a Tarry's Line; and, if :math:`A_{n+1}` coincides with :math:`A_1`, a
+   Tarry's Polygon.
+
+I have named the line of this definition after M. Gaston Tarry,
+“Receveur des contributions, à Alger,” to whom the theory of

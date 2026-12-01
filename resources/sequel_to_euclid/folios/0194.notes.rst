@@ -1,0 +1,11 @@
+:folio: 0194
+:page: 168
+:unit: supplementary_chapter/section_01
+
+Folio 0194 Notes
+================
+
+- Visually verified Definition of isotomic conjugates and Proposition 3 (concurrency of isotomic conjugates) with its full Ceva demonstration.
+- **Errata (folio 0025, p. 168, line 7)**: Printed text reads *"isotomic with respect to the side BC"* (a reader's pencil caret appears beside *isotomic* in the scan); the 1888 Errata directs: *"for isotomic read isotomic conjugates."* Transcribed verbatim from the printed scan.
+- Also noted an apparent unlisted 1888 typographic misprint in the penultimate line: the scan prints :math:`BC' \cdot AC'' = C''A \cdot C'A` where the algebraic product yields :math:`BC' \cdot BC'' = C''A \cdot C'A`, from which :math:`BC'' = C'A` follows.
+- Scan contains two unvectorized diagrams (isotomic conjugates :math:`AB', AC'` on side :math:`BC`, and isotomic points :math:`X, Y` in triangle :math:`ABC`); no ``0194.g*.svg`` files exist yet in ``folios/``.

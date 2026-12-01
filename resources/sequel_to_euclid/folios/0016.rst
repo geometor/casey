@@ -1,0 +1,55 @@
+:folio: 0016
+:page: xii
+:unit: front_matter
+:kind: front_matter
+:language: en
+
+Folio 0016 (p. xii)
+===================
+
+**BOOK VI.**
+
+**SECTION I.**
+
+.. list-table::
+   :widths: 88 12
+   :header-rows: 1
+
+   * -
+     - PAGE
+   * - Properties of segments of sides of a triangle made by concurrent lines,
+     - 67
+   * - Properties of segments of sides of a triangle made by collinear points,
+     - 69
+   * - Rectangle of two sides of a triangle,
+     - 69
+   * - Property of perpendiculars on sides and diagonals of inscribed polygon,
+     - 70
+   * - Locus of vertex of a triangle when base and ratio of sides are given,
+     - 71
+   * - Property of a parallel to one of the sides of a quadrilateral through intersection of diagonals,
+     - 72
+   * - \*Property of distances of vertices of a triangle from centres of inscribed and escribed circles,
+     - 73
+   * - Relation between radii of inscribed and circumscribed circles of a triangle,
+     - 74
+   * - \*Properties of centres and axes of perspective of two triangles,
+     - 76
+   * - Solutions of Geometrical Problems,
+     - 78
+
+**SECTION II.**
+
+.. list-table::
+   :widths: 88 12
+
+   * - **Centres of Similitude,**
+     - 82
+   * - Centres of similitude defined,
+     - 82
+   * - Properties of lines passing through centres of similitude of two circles,
+     - 83
+   * - Axes of similitude,
+     - 84
+   * - Circle of similitude,
+     - 86

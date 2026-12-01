@@ -1,0 +1,53 @@
+:folio: 0114
+:page: 88
+:unit: book_06/section_03
+:kind: body
+:language: en
+
+Folio 0114 (p. 88)
+==================
+
+.. rubric:: Cor. 1.
+
+Any :math:`\odot` passing through the points :math:`C` and :math:`D` will be cut orthogonally by the :math:`\odot` described on :math:`AB` as diameter.
+
+.. rubric:: Cor. 2.
+
+The points :math:`C` and :math:`D` are inverse points with respect to the :math:`\odot` described on :math:`AB` as diameter.
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   *If* :math:`C` *and* :math:`D` *be harmonic conjugates to* :math:`A` *and* :math:`B`, :math:`AB` *is called* a harmonic mean *between* :math:`AC` *and* :math:`AD`.
+
+.. rubric:: Observation.
+
+This coincides with the the algebraic Definition of *harmonic mean*.
+
+For :math:`AC, AB, AD` being three magnitudes, we have
+
+.. math::
+
+   \begin{aligned}
+   & AC : CB :: AD : BD; \\
+   \text{therefore} \qquad & AC : AD :: CB : BD;
+   \end{aligned}
+
+that is, the 1st is to the 3rd as the difference between the 1st and 2nd is to the difference between the 2nd and 3rd, which is the algebraic Definition.
+
+.. rubric:: Cor.
+
+In the same way it can be seen that :math:`DC` is a harmonic mean between :math:`DA` and :math:`DB`.
+
+.. rubric:: Prop. 3.
+
+.. enunciation::
+
+   *The Arithmetic mean is to the Geometric mean as the Geometric mean is to the Harmonic mean.*
+
+**Dem.**—Upon :math:`AB` as diameter describe a :math:`\odot`; erect :math:`EF` at right angles to :math:`AB` through :math:`C`; draw tangents to the :math:`\odot` at :math:`E, F`, meeting in :math:`D`; then, since the :math:`\triangle OED` is right-angled at :math:`E`, and :math:`EC` is :math:`\perp` to :math:`OD`, we have :math:`OC \cdot OD = OE^2 = OB^2`. Hence, by Prop. 1, :math:`C` and :math:`D` are harmonic conjugates to :math:`A` and :math:`B`. Again, from the same :math:`\triangle`, we have :math:`OD : DE :: DE : DC`; but :math:`OD = \frac{1}{2}(DA + DB) =` arithmetic mean between :math:`DA` and :math:`DB`; and :math:`DE` is the geometric mean and :math:`DC` the harmonic mean between :math:`DA` and :math:`DB`.
+
+.. rubric:: Cor.
+
+The reciprocals of the three magnitudes :math:`DA, DO, DB` are respectively :math:`DB, DC, DA`, with respect to :math:`DE^2`; but :math:`DA, DO, DB` are in arithmetical progression.

@@ -1,0 +1,10 @@
+:folio: 0238
+:page: 212
+:unit: supplementary_chapter/section_06
+
+Folio 0238 Notes
+================
+
+- Visually verified Prop. 7 with its full Demonstration and Prop. 8 enunciation with opening lines of its Demonstration (continuing onto folio ``0239``).
+- Printed geometric diagram appears between Prop. 8 enunciation and Demonstration showing an inscribed pentagon :math:`ABCDE`, interior symmedian point :math:`K`, and transversal through :math:`K` meeting the circumcircle at :math:`P` and the sides (and extensions) at :math:`R_1, R_2, R_3, R_4, R_5`; no ``0238.g1.svg`` currently exists in ``folios/``, so no ``.. picture::`` directive was emitted.
+- Preserved minor 1888 typographic details verbatim in Prop. 7: ``perpendiculars`` (plural) for :math:`\pi`, :math:`R^2/OK'`, ``OS, OQ, OS`` (omitting prime on second :math:`OS'`), ``VS is bisected in V``, and :math:`\Sigma(A'L/\pi)` (omitting prime on :math:`L`). Running header (``212 A SEQUEL TO EUCLID.``) and Google watermark omitted; no Errata entries apply to p. 212.

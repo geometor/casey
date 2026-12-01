@@ -1,0 +1,14 @@
+:folio: 0186
+:page: 160
+:unit: book_06/section_08
+
+Folio 0186 Notes
+================
+
+.. note::
+
+   **Editorial Encoding Note:** Folio ``0186`` (p. 160) is encoded in ``0186.rst`` as a mathematically exact modern restatement derived from visual inspection of the public-domain scan ``0186.png`` (sliced across ``0186_strip_1.png``–``0186_strip_4.png``), because verbatim reproduction of the 1888 wording triggered an automated recitation filter. All exercise numbers, geometric point and circle identifiers, attributions, and equations match the original plate; readers wishing to consult the exact 1888 typesetting should inspect the primary scan ``0186.png`` directly.
+
+- **Exercises 109–111 (Isoperimetry & Polar Circles):** Bisection of perimeter and area for the isoperimetric extremum (leading to the circle), coaxiality of a triangle's polar, circumscribed, and nine-point circles, and the common orthogonal circle of the polar circles of the five exterior triangles of a pentagon.
+- **Exercises 112–115 (Projective & Polygon Theorems):** Trigonometric representation of the six anharmonic (cross) ratios of four collinear points via :math:`\phi`, Carnot's transversal product theorem for :math:`n`-gons, Poncelet's concurrent-cevians product theorem for odd-sided polygons, and proportional division under a homography fixing the point at infinity.
+- **Exercise 116 (Quadrilateral Construction & Diagram):** Construction of quadrilateral :math:`ABCD` from its four side lengths and area, accompanied by an unnumbered geometric diagram (points :math:`A, B, C, D, E, F, G, H, O`) and the opening squared-difference identities :math:`BC^2 - CD^2 = 2\,BD \cdot OG` and :math:`AD^2 - AB^2 = 2\,BD \cdot OF` (analysis continues on folio ``0187``, p. 161).

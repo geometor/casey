@@ -1,0 +1,42 @@
+:folio: 0072
+:page: 46
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0072 (p. 46)
+==================
+
+**Dem.**—Let :math:`O` be the centre of the :math:`\odot ABF`. Join :math:`OC`, intersecting the :math:`\odot CED` in :math:`E`. Join :math:`ED`, and produce to :math:`F`. Join :math:`OA`. Now, because the :math:`\odot\text{s}` intersect orthogonally, :math:`OA` is a tangent to the :math:`\odot CED`. Hence :math:`OC \cdot OE = OA^2`; that is, :math:`OC \cdot OE =` square of radius of the :math:`\odot ABF`; and, since the :math:`\angle CED` is a right angle, being in a semicircle, the line :math:`ED` is the polar of :math:`C`. Hence :math:`C` and :math:`D` are conjugate points with respect to the :math:`\odot ABF`.
+
+.. rubric:: Prop. 27.
+
+.. enunciation::
+
+   If :math:`A` and :math:`B` be two points, and if from :math:`A` we draw a perpendicular :math:`AP` to the polar of :math:`B`, and from :math:`B` a perpendicular :math:`BQ` to the polar of :math:`A`; then, if :math:`C` be the centre of the circle, the rectangle :math:`CA \cdot BQ = CB \cdot AP` (Salmon).
+
+**Dem.**—Let fall the :math:`\perp\text{s}` :math:`AY`, :math:`BX`, on the lines :math:`CE`, :math:`CD`. Now, since :math:`X` and :math:`Y` are right angles, the semicircle on :math:`AB` passes through the points :math:`X`, :math:`Y`.
+
+.. math::
+
+   \begin{aligned}
+   \text{Therefore}\qquad & CA \cdot CX = CB \cdot CY; \\
+   \text{and}\qquad & CA \cdot CD = CB \cdot CE,
+   \end{aligned}
+
+because each :math:`= \text{radius}^2`; :math:`\therefore` we get, by subtraction,
+
+.. math::
+
+   \begin{aligned}
+   & CA \cdot DX = CB \cdot EY; \\
+   \text{or}\qquad & CA \cdot BQ = CB \cdot AP.
+   \end{aligned}
+
+.. rubric:: Prop. 28.
+
+.. enunciation::
+
+   The locus of the intersection of tangents to a circle, at the extremities of a chord which passes through a given point, is the polar of the point.
+
+**Dem.**—Let :math:`CD` be the chord, :math:`A` the given point, :math:`CE`, :math:`DE` the tangents. Join :math:`OA`, and let fall the :math:`\perp EB` on :math:`OA` produced. Join :math:`OC`, :math:`OD`. Now, since :math:`EC = ED`, and :math:`EO` common, and :math:`OC = OD`, the :math:`\angle CEO = DEO`. Again, since :math:`CE = DE`, and :math:`EF` common, and :math:`\angle CEF`

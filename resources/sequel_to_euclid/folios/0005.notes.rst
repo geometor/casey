@@ -1,0 +1,10 @@
+:folio: 0005
+:page: i
+:unit: front_matter
+
+Folio 0005 Notes
+================
+
+- Half-title page displaying ``A SEQUEL TO EUCLID.`` centered on an otherwise blank recto leaf.
+- No diagrams, footnotes, or errata appear on this folio.
+- Running header and page number are absent; bottom-right Google digitization watermark omitted.

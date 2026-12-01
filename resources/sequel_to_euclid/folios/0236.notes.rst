@@ -1,0 +1,10 @@
+:folio: 0236
+:page: 210
+:unit: supplementary_chapter/section_06
+
+Folio 0236 Notes
+================
+
+- Visually verified conclusion of Prop. 4 Demonstration, its Corollary on involution systems of vertices, and Prop. 5 (enunciation, diagram, and opening of Demonstration, continuing onto folio ``0237``).
+- Diagram ``0236.g1.svg`` verified against the scan: depicts the circumcircle with vertices :math:`A_0, A_1, A_2, A_{n-1}, A_{n-2}, A_0'`, symmedian point :math:`K`, pole :math:`\alpha`, and transversal :math:`R_n K \alpha` (the scan additionally labels intersection points :math:`R_1, R_2, R_{n-1}` along the transversal).
+- No Errata entries apply to p. 210.

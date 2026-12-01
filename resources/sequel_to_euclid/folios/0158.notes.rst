@@ -1,0 +1,10 @@
+:folio: 0158
+:page: 132
+:unit: book_06/section_06
+
+Folio 0158 Notes
+================
+
+- Visually verified completion of Prop. 5 Cor. 2 (Desargues's theorem), Cor. 3 (Maclaurin–Braikenridge linear-locus corollary for a triangle moving with two vertices on fixed lines and sides through three collinear points), and Prop. 6 (involution anharmonic invariance, opening of Demonstration continuing on p. 133).
+- Mathematical invariant verified: for pairs in involution :math:`OA \cdot OA' = OB \cdot OB' = OC \cdot OC' = k^2 = OY^2` with :math:`OY \perp OX`, tangency of :math:`OY` to the circumcircles :math:`\odot AA'Y, \odot BB'Y, \odot CC'Y` yields equal subtended angles :math:`\angle AYB = \angle A'YB'`, :math:`\angle BYC = \angle B'YC'`.
+- Typographic & scan notes: Cor. 3 prints ``AA'Q, BB'Q`` verbatim; bottom line ``∠s of the`` shows slight ink wear but is clearly legible. Diagram shows axis :math:`D'OABCDC'B'A'X` with perpendicular :math:`OY` and pencil rays from :math:`Y`; no calibrated ``0158.g1.svg`` exists yet in ``folios/``.

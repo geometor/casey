@@ -1,0 +1,22 @@
+:folio: 0087
+:page: 61
+:unit: book_04/section_01
+:kind: body
+:language: en
+
+Folio 0087 (p. 61)
+==================
+
+tangent to the two escribed :math:`\odot\text{s}` which touch the base produced, with respect to the :math:`\odot` whose centre is :math:`D`, and which cuts these :math:`\odot\text{s}` orthogonally; if we join :math:`D` to the points of contact of the fourth common tangent, the points where the joining lines meet these :math:`\odot\text{s}` again will be the inverses of the points of contact. Hence they will be common both to the "Nine-points Circle" and the escribed :math:`\odot\text{s}`; :math:`\therefore` the "Nine-points Circle" touches these escribed :math:`\odot\text{s}` in these points; and in a similar way the points of contact with the inscribed :math:`\odot` and the escribed :math:`\odot` which touch the base externally may be found.
+
+*Cor. 3.*—Since the "Nine-points Circle" of a plane :math:`\triangle` is also the "Nine-points Circle" of each of the three :math:`\triangle\text{s}` into which it is divided by the lines drawn from the intersection of its :math:`\perp\text{s}` to the angular points, we see that the "Nine-points Circle" touches also the inscribed and escribed circles of each of these triangles.
+
+.. rubric:: Prop. 8.
+
+The following Propositions, in connexion with the circle described about a triangle, are very important:—
+
+.. enunciation::
+
+   (1). The lines which join the extremities of the diameter, which is perpendicular to the base of a triangle, to the vertical angle, are the internal and external bisectors of the vertical angle.
+
+**Dem.**—Let :math:`DE` be the diameter :math:`\perp` to :math:`BC`. Join :math:`AD`, :math:`AE`. Produce :math:`AE` to meet :math:`CB` in :math:`I`. Now, from the construction, we have the arc :math:`CD =` the arc :math:`BD`. Hence the :math:`\angle CAD = DAB`; :math:`\therefore AD` is the internal bisector of the :math:`\angle CAB`. Again, since :math:`DE` is the diameter of the :math:`\odot`,

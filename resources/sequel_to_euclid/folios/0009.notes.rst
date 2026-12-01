@@ -1,0 +1,10 @@
+:folio: 0009
+:page: v
+:unit: front_matter
+
+Folio 0009 Notes
+================
+
+- Opening page of the Preface (unnumbered recto p. v), explaining the purpose of the Manual and introducing the five-chapter plan corresponding to Euclid's Books I, II, III, IV, and VI.
+- Second paragraph breaks mid-sentence at the bottom of the page (``... some of the``), continuing onto folio 0010 (p. vi).
+- Opening ``HAVE`` is set in small capitals; normalized to standard case. No diagrams or footnotes.

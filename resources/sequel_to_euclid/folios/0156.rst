@@ -1,0 +1,54 @@
+:folio: 0156
+:page: 130
+:unit: book_06/section_06
+:kind: body
+:language: en
+
+Folio 0156 (p. 130)
+===================
+
+*viz., 1st and 4th, 2nd and 5th, 3rd and 6th, are collinear.*
+
+Let :math:`ABCDEFA` be the hexagon.
+The points :math:`L, N, M` are collinear.
+
+.. picture:: 0156.g1.svg
+   :alt: Inscribed hexagon ABCDEFA in a circle with opposite-side intersections L, N, M collinear along secant PQ and auxiliary segment EN
+
+**Dem.**—Join :math:`EN`.
+Then the pencil :math:`(N\,.\,FMCE) =` the pencil :math:`(C\,.\,FBDE)`,
+because they have a common transversal :math:`EF` (*Cor.* 3, Prop. 2.)
+In like manner, the pencil :math:`(A\,.\,FBDE) = (N\,.\,ALDE)`; but
+:math:`(A\,.\,FBDE) = (C\,.\,FBDE)` (Prop. 2, *Cor.* 4).
+Hence the pencils :math:`(N\,.\,FMCE)`, :math:`(N\,.\,ALDE)` are equal;
+and therefore (*Cor.* 2, Prop. 2) the points :math:`L, N, M` are
+collinear.
+
+.. rubric:: Cor. 1.
+
+With six points on the circumference of a circle, sixty hexagons can be
+formed.
+For, starting with any point, say :math:`A`, we could go from :math:`A` to
+one of the remaining points in five ways.
+Suppose we select :math:`B`, then we could go from :math:`B` to a third
+point in four different ways, and so on; hence it is evident that we could
+join :math:`A` to another point, and that again to another, and so on, and
+finally return to :math:`A` in :math:`5 \times 4 \times 3 \times 2 \times 1`
+different ways.
+Hence we shall have that number of hexagons; but each is evidently counted
+twice, and we shall therefore have half the number, that is, sixty
+distinct hexagons.
+
+.. rubric:: Cor. 2.
+
+Pascal's Theorem holds for each of the sixty hexagons.
+
+.. rubric:: Cor. 3.
+
+Pascal's Theorem holds for six points, which are, three by three, on two
+lines.
+
+.. picture:: 0156.g2.svg
+   :alt: Pappus configuration of six points D, B, F and A, E, C on two lines meeting at R, with cross-join intersections L, N, M collinear
+
+Thus, let the

@@ -1,0 +1,10 @@
+:folio: 0227
+:page: 201
+:unit: supplementary_chapter/section_05
+
+Folio 0227 Notes
+================
+
+- Visually verified completion of the nine-points circle derivation as the circle of similitude of :math:`AB'C', A'BC', A'B'C` (containing :math:`A', B', C'`; :math:`A'', B'', C''`; :math:`A''', B''', C'''`), followed by theorems 1°–4° and the opening of 5° (continuing onto folio 0228).
+- Preserved verbatim print readings (e.g., ``The point of concurrence of these triads are``; ``middle A'' of AH``; ``homologous points F_1, F_2, F_3``).
+- No diagrams on this folio; omitted running header (``THEORY OF FIGURES DIRECTLY SIMILAR. 201``) and Google watermark.

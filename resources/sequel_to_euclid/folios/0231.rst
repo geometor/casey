@@ -1,0 +1,74 @@
+:folio: 0231
+:page: 205
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0231 (p. 205)
+===================
+
+SECTION VI.
+-----------
+
+*Theory of Harmonic Polygons.*
+
+.. rubric:: Def. I.
+
+.. enunciation::
+
+   A cyclic polygon of any number of sides, having a point :math:`K` in its
+   plane, such that perpendiculars from it on the sides are proportional to
+   the sides, is called a harmonic polygon.
+
+.. rubric:: Def. II.
+
+.. enunciation::
+
+   The point :math:`K` is called the symmedian point of the polygon.
+
+.. rubric:: Def. III.
+
+.. enunciation::
+
+   The lines drawn from :math:`K` to the angular points of the polygon are
+   called its symmedian lines.
+
+.. rubric:: Def. IV.
+
+.. enunciation::
+
+   Two figures having the same symmedian lines are called co-symmedian
+   figures.
+
+.. rubric:: Def. V.
+
+.. enunciation::
+
+   If :math:`O` be the circumcentre of the polygon, the circle on :math:`OK`,
+   as diameter, is called its Brocard circle.
+
+.. rubric:: Def. VI.
+
+.. enunciation::
+
+   If the sides of the polygon be denoted by :math:`a, b, c, d, \ldots` and
+   the perpendiculars on them from :math:`K` by :math:`x, y, z, u, \ldots`
+   then the angle :math:`\omega`, determined by any of the equations
+   :math:`x = \frac{1}{2}a\tan \omega`, :math:`y = \frac{1}{2}b\tan \omega`,
+   &c., is called the Brocard angle of the polygon.
+
+.. rubric:: Prop. 1.
+
+.. enunciation::
+
+   The inverses of the angular points of a regular polygon of any number of
+   sides, with respect to any arbitrary point, form the angular points of a
+   harmonic polygon of the same number of sides.
+
+**Dem.**—Let :math:`A, B, C \ldots` be the angular points of the regular
+polygon; :math:`A', B', C' \ldots` the points diametrically opposite to them.
+Now, inverting from any arbitrary point, the circumcircle of the regular
+polygon will invert into a circle :math:`X`, and its diameters
+:math:`AA', BB', CC' \ldots` into a coaxal system :math:`Y, Y_1, Y_2`, &c;
+then [VI., Section V., Prop. 4] the radical axes of the pairs of circles
+:math:`X, Y`; :math:`X, Y_1`; :math:`X, Y_2`, &c., are concurrent.

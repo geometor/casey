@@ -1,0 +1,11 @@
+:folio: 0184
+:page: 158
+:unit: book_06/section_08
+
+Folio 0184 Notes
+================
+
+- Visually verified Book VI, Section VIII, Miscellaneous Exercises 89–97, including Fuss's bicentric hexagon and octagon equations (Ex. 89–90), W. S. M'Cay's minimum-perimeter quadrilateral and sixteen-centre coaxal theorems (Ex. 93–96) with footnote, and Ex. 97.
+- No printed geometric diagram appears on this folio; no ``.g*.svg`` asset is expected.
+- **Errata (folio 0024, p. [errata 1])**: *Page 158, line 22, for* equal *read* parallel — applies to Ex. 94 ("whose sides are respectively equal to the sides of :math:`Q`", printed verbatim here; read *parallel* to the sides of :math:`Q`).
+- Additional unrecorded misprint noted in Ex. 90: the final denominator prints :math:`(R^2 - \delta)^2` verbatim (omitting the exponent ``2`` on :math:`\delta`, where mathematically :math:`(R^2 - \delta^2)^2` is required as in Ex. 89).

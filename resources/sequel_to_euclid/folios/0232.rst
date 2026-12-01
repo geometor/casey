@@ -1,0 +1,61 @@
+:folio: 0232
+:page: 206
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0232 (p. 206)
+===================
+
+Hence, if the inverses of the systems of points :math:`A, B, C \ldots`
+:math:`A', B', C' \ldots` be the systems :math:`\alpha\beta\gamma, \ldots`
+:math:`\alpha'\beta'\gamma' \ldots`, the lines :math:`\alpha\alpha'`,
+:math:`\beta\beta'`, :math:`\gamma\gamma' \ldots` are concurrent. Let their
+common point be :math:`K`; and since, evidently, the points :math:`A, B, C, B'`
+form a harmonic system, their inverses, the points
+:math:`\alpha, \beta, \gamma, \beta'`, form a harmonic system; but the line
+:math:`\beta\beta'` passes through :math:`K`. Therefore the perpendiculars
+from :math:`K` on the lines :math:`\alpha\beta, \beta\gamma` are proportional
+to these lines. Hence the proposition is proved.
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   If the vertices of a harmonic polygon of :math:`n` sides be
+   :math:`1, 2, 3 \ldots n`, and :math:`K` its symmedian point, the re-entrant
+   polygon formed by the chords :math:`13, 24, 35`, &c., is a harmonic
+   polygon, and :math:`K` is its symmedian point.
+
+This is proved by showing that the perpendiculars from :math:`K` on these
+chords are proportional to the chords.
+
+Thus, let :math:`A, B, C` be any three consecutive vertices; :math:`p, p'`
+perpendiculars from :math:`K` on the lines :math:`AB, AC`; and let :math:`AK`
+produced meet the circumcircle again in :math:`A`; then it is easy to see that
+the ratio :math:`\frac{p}{AB} : \frac{p'}{AC}` is equal to the anharmonic
+ratio :math:`(ABCA')`, which is constant, because [Book VI., Section IV.,
+Prop. 9] it is equal to the corresponding anharmonic ratio in a regular
+polygon, and :math:`\frac{p}{AB}` is constant. Hence :math:`\frac{p'}{AC}` is
+constant.
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   In the same manner the polygon formed by the chords :math:`14, 25, 36` is a
+   harmonic polygon, and :math:`K` is its symmedian point, &c.
+
+.. rubric:: Cor. 3.
+
+.. enunciation::
+
+   The vertices of any triangle may be considered as the inverses of the
+   angular points of an equilateral triangle.
+
+.. rubric:: Cor. 4.
+
+.. enunciation::
+
+   A harmonic quadrilateral is the inverse of a square; and its symmedian
+   point is the intersection of its diagonals.

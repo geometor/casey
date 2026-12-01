@@ -1,0 +1,10 @@
+:folio: 0167
+:page: 141
+:unit: book_06/section_07
+
+Folio 0167 Notes
+================
+
+- Visually verified opening of Book VI, Section VII (*Theory of Poles and Polars, and Reciprocation*), including Prop. 1 (cross-ratio equality of four collinear points and their four polars) and application (1) (two self-conjugate triangles with respect to a circle, proof continuing on p. 142).
+- Mathematical invariant verified: the four collinear points :math:`B, A, E, D` on :math:`AB` are the poles of the four concurrent rays :math:`CA, CB, CA', CB'`, preparing the cross-ratio equality :math:`(C\,.\,ABA'B') = (C'\,.\,ABA'B')`.
+- Embedded calibrated diagram ``0167.g1.svg`` cleanly before ``Dem.``; note that the scan figure labels :math:`A, B, C, A', B', C', D, E` around the circle while ``0167.g1.svg`` currently renders labels :math:`A, B, C, C'` and titles itself "Inverse Points C and C' with Respect to Circle".

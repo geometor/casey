@@ -1,0 +1,10 @@
+:folio: 0193
+:page: 167
+:unit: supplementary_chapter/section_01
+
+Folio 0193 Notes
+================
+
+- Visually verified Definition of isogonal conjugate points with respect to a triangle, Cor. 1, Cor. 2, and Exercises 1–10 (including Steiner's proportion in Exercise 3 and the Apollonian circles reference in Exercise 7).
+- No diagrams on this folio.
+- Omitted running header (``THEORY OF ISOGONAL AND ISOTOMIC POINTS. 167``), gathering signature ``N 2``, and Google watermark.

@@ -1,0 +1,10 @@
+:folio: 0171
+:page: 145
+:unit: book_06/section_07
+
+Folio 0171 Notes
+================
+
+- Visually verified Poncelet reciprocation remark following Prop. 4 and reciprocation Theorems (1) and (2) with complete demonstrations.
+- One printed geometric diagram appears alongside Theorem (1) Dem.: circle inscribed in triangle :math:`TCD` touching fixed tangents :math:`TC`, :math:`TD` at :math:`A`, :math:`B` and variable tangent :math:`CD` at :math:`P`, with chords :math:`AP`, :math:`BP` drawn; no calibrated ``0171.g1.svg`` exists in ``folios/`` yet.
+- Typographic note: printer's signature ``L`` appears at the bottom centre; Casey's original wording (``equal`` in Theorem (1) Dem. and singular ``the fixed tangent`` in the closing clause of Theorem (2) Dem.) is preserved verbatim.

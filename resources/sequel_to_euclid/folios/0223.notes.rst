@@ -1,0 +1,10 @@
+:folio: 0223
+:page: 197
+:unit: supplementary_chapter/section_05
+
+Folio 0223 Notes
+================
+
+- Visually verified demonstration of Prop. 3 Cor. 2, Cor. 3–5, Definition of Brocard's second triangle :math:`A''B''C''`, Prop. 4 with demonstration, and Prop. 5 with opening of its demonstration (ending with cross-page hyphenation ``respec-`` continuing onto folio 0224).
+- Preserved verbatim citation in Cor. 5 (``Section II., Prop. 2, Cor. 2``, referring to Section III., Prop. 2, Cor. 2).
+- No diagrams on this folio; omitted running header (``THEORY OF FIGURES DIRECTLY SIMILAR. 197``), gathering signature ``P``, and Google watermark.

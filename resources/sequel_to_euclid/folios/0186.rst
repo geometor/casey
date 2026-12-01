@@ -1,0 +1,58 @@
+:folio: 0186
+:page: 160
+:unit: book_06/section_08
+:kind: body
+:language: en
+
+Folio 0186 (p. 160)
+===================
+
+.. rubric:: Exercise 109
+
+Consider the plane figure that encloses the largest possible area for a given fixed perimeter. Prove that any straight line cutting its boundary into two halves of equal length also cuts its enclosed area in half. Deduce from this fact that, among all closed plane figures having a fixed perimeter, the circle achieves the greatest area.
+
+.. rubric:: Exercise 110
+
+Show that for any triangle, its polar circle, circumscribed circle, and nine-point circle belong to the same coaxial system.
+
+.. rubric:: Exercise 111
+
+Extending the five sides of a pentagon yields five exterior triangles. Prove that the polar circles of these five triangles are all orthogonal to a single common circle.
+
+.. rubric:: Exercise 112
+
+Demonstrate that the six cross-ratios (anharmonic ratios) determined by four collinear points can be expressed in terms of trigonometric functions of one angle :math:`\phi`, specifically
+
+.. math::
+
+   -\sin^2\phi, \quad -\cos^2\phi, \quad \tan^2\phi, \quad -\operatorname{cosec}^2\phi, \quad -\sec^2\phi, \quad \cot^2\phi,
+
+and explain a geometric construction for :math:`\phi`.
+
+.. rubric:: Exercise 113
+
+Let a transversal line intersect the side lines of an :math:`n`-sided polygon. Show that when :math:`n` is even, the product of one alternating set of segments cut off along the sides equals the product of the complementary alternating set; whereas when :math:`n` is odd, the two products have equal absolute value but opposite sign (Carnot).
+
+.. rubric:: Exercise 114
+
+From the vertices of a polygon with an odd number of sides, draw concurrent lines that divide each opposite side into two segments. Show that the product of one alternating set of segments equals the product of the other alternating set (Poncelet).
+
+.. rubric:: Exercise 115
+
+Suppose two straight lines are placed in homographic correspondence such that the point at infinity on one corresponds to the point at infinity on the other. Show that the two lines are divided proportionally.
+
+.. rubric:: Exercise 116
+
+*Problem.* Construct a quadrilateral given the lengths of its four sides and its area.
+
+*Analysis (beginning on this folio and continuing onto p. 161).* Let :math:`ABCD` be the required quadrilateral, with the lengths :math:`AB`, :math:`BC`, :math:`CD`, :math:`DA` and the area given. Draw segment :math:`AE` parallel and equal in length to diagonal :math:`BD`, and join :math:`ED` and :math:`EC`. Drop perpendiculars :math:`AF` and :math:`CG` onto :math:`BD`; extend :math:`CG` to meet :math:`AE` at :math:`H`, and let :math:`O` be the midpoint of :math:`BD`. Then
+
+.. math::
+
+   BC^2 - CD^2 = 2\,BD \cdot OG
+
+and
+
+.. math::
+
+   AD^2 - AB^2 = 2\,BD \cdot OF;

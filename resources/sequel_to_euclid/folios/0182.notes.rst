@@ -1,0 +1,10 @@
+:folio: 0182
+:page: 156
+:unit: book_06/section_08
+
+Folio 0182 Notes
+================
+
+- Visually verified Book VI, Section VIII, Miscellaneous Exercises 63–75 (orthogonal circles, coaxal systems, cyclic quadrilateral diagonal circles, homographic axes, and equianharmonic configurations).
+- No printed geometric diagram appears on this folio; no ``.g*.svg`` asset is expected.
+- Typographic note: verified subscripted and primed labels :math:`O, O', O_1, O'_1` in Ex. 68, singular ``the centre of similitude`` in Ex. 69, and italic homographic point pairs :math:`ab', a'b, ac', a'c, ad', a'd` in Ex. 70.

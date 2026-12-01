@@ -1,0 +1,49 @@
+:folio: 0079
+:page: 53
+:unit: book_04/section_01
+:kind: body
+:language: en
+
+Folio 0079 (p. 53)
+==================
+
+BOOK FOURTH.
+------------
+
+SECTION I.
+~~~~~~~~~~
+
+Additional Propositions.
+^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. rubric:: Prop. 1.
+
+.. enunciation::
+
+   If a circle be inscribed in a triangle, the distances from the angular points of the triangle to the points of contact on the sides are respectively equal to the remainders that are left, when the lengths of the sides are taken separately from their half sum.
+
+.. picture:: 0079.g1.svg
+   :alt: Triangle ABC with inscribed circle centred at O touching sides BC, CA, AB at D, E, F (Prop. 1)
+
+**Dem.**—Let :math:`ABC` be the :math:`\triangle`, :math:`D`, :math:`E`, :math:`F`, the points of contact. Now, since the tangents from an external point are equal, we have :math:`AE = AF`, :math:`BD = BF`, :math:`CD = CE`. Hence :math:`AE + BC = AB + CE =` half sum of the three sides :math:`BC`, :math:`CA`, :math:`AB`; and denoting these sides by the letters :math:`a`, :math:`b`, :math:`c`, respectively, and half their sum by :math:`s`, we have
+
+.. math::
+
+   \begin{aligned}
+   & AE + a = s \\
+   \text{therefore}\qquad & AE = s - a. \\
+   \text{In like manner}\qquad & BD = s - b;\quad CE = s - c.
+   \end{aligned}
+
+*Cor. 1.*—If :math:`r` denote the radius of the inscribed :math:`\odot`, the area of the triangle :math:`= rs`.
+
+For, let :math:`O` be the centre of the inscribed :math:`\odot`, then we have
+
+.. math::
+
+   \begin{aligned}
+   & BC \cdot r = 2\triangle BOC, \\
+   & CA \cdot r = 2\triangle COA, \\
+   & AB \cdot r = 2\triangle AOB; \\
+   \text{therefore}\qquad & (BC + CA + AB)r = 2\triangle ABC;
+   \end{aligned}

@@ -1,0 +1,32 @@
+:folio: 0258
+:page: 232
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0258 (p. 232)
+===================
+
+half :math:`LM`. Through :math:`L` draw :math:`QR` parallel to :math:`PC`. Bisect :math:`BC` in :math:`I`, and draw :math:`IO` at right angles, and make :math:`2IO \cdot MN = BI^2`.
+
+Now, because the Brocard angle is given, the line :math:`FE` parallel to the base through the symmedian point is given in position. Hence :math:`QR` is given in position; therefore :math:`MN` is given in magnitude. Hence :math:`IO` is given in magnitude; therefore :math:`O` is a given point. Again, because :math:`FE` is drawn through the symmedian point, :math:`BA^2 + AC^2 : BC^2 :: AM : ML`; therefore :math:`BI^2 + IA^2 : BI^2 :: MN + NA : MN`. Hence :math:`BI^2 : IA^2 :: MN : NA`; therefore :math:`IA^2 = 2IO \cdot NA`; and since :math:`I`, :math:`O` are given points, and :math:`QR` a given line, the locus of :math:`A` is a circle coaxal with the point :math:`I` and the line :math:`QR` [VI., Section v., Prop. 1].
+
+**6.** If on a given line :math:`BC`, and on the same side of it, be described six triangles equiangular to a given triangle, the vertices are concyclic.
+
+**7.** If from the point :math:`I`, fig., Ex. 5, tangents be drawn to the Neuberg circle, the intercept between the point of contact and :math:`I` is bisected by :math:`QR`.
+
+**8.** The Neuberg circles of the vertices of triangles having a common base are coaxal.
+
+**9.** In the fig., Prop. 4, p. 175, if the segment :math:`A'B'` slide along the line :math:`CB'`, prove that the locus of :math:`O` is a right line.
+
+**10.** If two triangles be co-symmedians, the sides of one are proportional to the medians of the other.
+
+**11.** The six vertices of two co-symmedian triangles form the vertices of a harmonic hexagon.
+
+**12.** The angle :math:`BOC`, fig., Ex. 5, is equal to twice the Brocard angle of :math:`BAC`.
+
+**13.** If the lines joining the vertices of two triangles which have a common centroid be parallel, their axis of perspective passes through the centroid. (M'CAY.)
+
+**14.** The Brocard points of one of two co-symmedian triangles are also Brocard points of the other.
+
+**15.** If :math:`L`, :math:`M`, :math:`N`, :math:`P`, :math:`Q`, :math:`R` be the angles of intersection of the sides of two co-symmedian triangles (omitting the intersections

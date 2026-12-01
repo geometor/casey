@@ -1,0 +1,34 @@
+:folio: 0245
+:page: 219
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0245 (p. 219)
+===================
+
+*polygon are concurrent; the locus of their point of concurrence
+is the Brocard circle of the polygon.*
+
+.. rubric:: Prop. 13.
+
+.. enunciation::
+
+   The centres of similitude of the pairs of
+   consecutive sides of a harmonic polygon form the vertices of
+   a harmonic polygon.—(Tarry.)
+
+**Dem.**—Let :math:`A` be a vertex of the harmonic polygon,
+:math:`K` its harmonic pole. Join :math:`AK`, and produce to meet the
+Brocard circle in :math:`M`. Join :math:`MS`, cutting the Brocard
+circle in :math:`N`, and :math:`AS`, cutting the circumcircle in :math:`A'`.
+Join :math:`ON`. Now the polar :math:`PQ` of :math:`S` passes through the
+intersection of :math:`MK` and :math:`ON`; and since the points :math:`P, S`
+are harmonic conjugates to :math:`A, A'`, and :math:`S', S` to :math:`K, O`,
+the pencils :math:`Q(SKS'O)`, :math:`Q(SAPA')`, are equal, and they
+have three common rays, viz. :math:`QS, QA, QP`. Hence
+their fourth rays, :math:`QO, QA'`, coincide; therefore the
+points :math:`Q, O, A'` are collinear. Again, :math:`A'`, being the
+inverse of :math:`A` with respect to :math:`Z`, is a vertex of a regular
+polygon inscribed in :math:`Z`. Hence :math:`N` is the vertex of a
+regular polygon inscribed in the Brocard circle; and

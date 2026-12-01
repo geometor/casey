@@ -1,0 +1,51 @@
+:folio: 0158
+:page: 132
+:unit: book_06/section_06
+:kind: body
+:language: en
+
+Folio 0158 (p. 132)
+===================
+
+to :math:`O`, the centre of perspective; then each of the pencils
+:math:`(A\,.\,PCA'B)`, :math:`(A'\,.\,PC'AB')` is equal to the pencil
+:math:`(O\,.\,PCAB)`; hence they are equal to one another, and they have
+the ray :math:`AA'` common.
+Hence the intersections of the three corresponding pairs of rays
+:math:`AC, A'C'`, :math:`AP, A'P`, :math:`AB, A'B'`, are collinear.
+
+.. rubric:: Cor. 3.
+
+If two vertices of a variable :math:`\triangle ABC` move on fixed right
+lines :math:`LM, LN`, and if the three sides pass through three fixed
+collinear points :math:`O, P, Q`, the locus of the third vertex is a right
+line.
+
+Let the side :math:`AB` pass through :math:`O`, :math:`BC` through
+:math:`P`, :math:`CA` through :math:`Q`, and let :math:`A'B'C'` be another
+position of the :math:`\triangle`; then the two :math:`\triangle\text{s}`
+:math:`AA'Q, BB'Q`, have the lines joining their corresponding vertices
+concurrent; hence the intersections of the corresponding sides are
+collinear.
+Hence the Proposition is proved.
+
+.. rubric:: Prop. 6.
+
+.. enunciation::
+
+   *If on a right line* :math:`OX` *three pairs of points*
+   :math:`A, A'; B, B'; C, C'` *be taken, such that the three rectangles*
+   :math:`OA \cdot OA', OB \cdot OB', OC \cdot OC'`, *are each equal to a
+   constant, say* :math:`k^2`, *then the anharmonic ratio of any four of
+   the six points is equal to the anharmonic ratio of their four
+   conjugates.*
+
+**Dem.**—Erect :math:`OY` at right :math:`\angle\text{s}` to :math:`OX`,
+and make :math:`OY = k`; join :math:`AY, A'Y, BY, B'Y, CY, C'Y`.
+Now, by hypothesis, :math:`OA \cdot OA' = OY^2`; :math:`\therefore` the
+:math:`\odot` described about the :math:`\triangle AA'Y` touches
+:math:`OY` at :math:`Y`; :math:`\therefore` the :math:`\angle OYA = OA'Y`.
+In like manner, the :math:`\angle OYB = OB'Y`; hence the
+:math:`\angle AYB = A'YB'`: similarly the :math:`\angle BYC = B'YC'`,
+&c.; :math:`\therefore` the :math:`\angle\text{s}` of the pencil
+:math:`(Y\,.\,ABCC') =` the :math:`\angle\text{s}` of the pencil

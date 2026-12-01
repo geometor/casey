@@ -1,0 +1,10 @@
+:folio: 0269
+:page: 243
+:unit: supplementary_chapter/section_08
+
+Folio 0269 Notes
+================
+
+- Visually verified Miscellaneous Exercises 97–106 covering harmonic polygons, Brocard-circle loci (Ex. 97–98), the Brocard-point distance product :math:`(R \sec \frac{\pi}{n} \sin \omega)^n` (Ex. 99), Brocard-cevian triangle area ratio :math:`\Delta ABC / \Delta A'B'C'` (Ex. 101), projective reduction to regular polygons and Lemoine's minimum-sum-of-squares property (Ex. 102–103), Neuberg's triangle-of-similitude theorem :math:`\Omega O \Omega'` (Ex. 104), inversion of the circumcircle/Brocard coaxal system into concentric circles in GP. (Ex. 105), and isogonal conjugate pairs of a complete quadrilateral (Ex. 106).
+- Used a display ``.. math::`` block for the indented area-ratio equation in Ex. 101.
+- Page ends cleanly after Ex. 106; no diagrams on this folio.

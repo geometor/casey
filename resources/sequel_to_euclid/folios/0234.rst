@@ -1,0 +1,77 @@
+:folio: 0234
+:page: 208
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0234 (p. 208)
+===================
+
+**Dem.**—Let :math:`AB, A'B'`, produced, intersect in :math:`P`, and meet the
+line :math:`OK` in :math:`C, C'`. Now the polar of :math:`S` will pass through
+:math:`P` and through :math:`S'`; then the pencil :math:`P(SCS'C')` is
+harmonic.
+
+.. math::
+
+   \therefore\; 2/SS' = 1/SC + 1/SC' = 1/SK + 1/SO.
+
+Hence
+
+.. math::
+
+   (SK - SC)/(SK \cdot SC) = (SC' - SO)/(SC' \cdot SO);
+
+.. math::
+
+   \therefore\; KC/SC : OC'/SC :: SK : SO;
+
+or,
+
+.. math::
+
+   (K, AB)/(S, AB) : (O, A'B')/(S, A'B') :: SK : SO.
+
+But :math:`(S, AB) : (S, A'B') :: AB : A'B'`. [Book VI., Sect. IV., Prop. 6.]
+
+Hence
+
+.. math::
+
+   (K, AB)/AB : (O, A'B')/A'B' :: SK : SO.
+
+Now, since :math:`AB` is a side of a harmonic polygon whose symmedian point is
+:math:`K`, the ratio :math:`(K, AB)/AB` is constant; and since :math:`S, K, O`
+are given points, the ratio :math:`SK : SO` is given; hence the ratio
+:math:`(O, A'B')/A'B'` is constant; :math:`\therefore A'B'` is constant. Hence
+the proposition is proved.
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   If we join the points :math:`A, B` to :math:`S'`, and produce to meet
+   :math:`Z` again in :math:`A'', B''`, the points :math:`A'', B''` are the
+   reflexions of :math:`A, B`, with respect to the diameter :math:`DD'` of
+   :math:`Z`.
+
+.. rubric:: Def. VII.
+
+.. enunciation::
+
+   The points :math:`S, S'` are called the centres of inversion of the harmonic
+   polygon.
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   The centres of inversion of a harmonic polygon are harmonic conjugates with
+   respect to its circumcentre and symmedian point.
+
+**Observation.**—It is evident that this proposition gives a new demonstration
+of Prop. 1. It is also plain, if, instead of :math:`O`, we take a point
+:math:`K'` collinear with :math:`O` and :math:`K`, and repeat the foregoing
+construction, only using :math:`K'` instead of :math:`O`, that we shall have
+the harmonic polygon, whose symmedian point is :math:`K`, inverted into another
+whose symmedian point is :math:`K'`.

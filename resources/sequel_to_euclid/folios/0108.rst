@@ -1,0 +1,44 @@
+:folio: 0108
+:page: 82
+:unit: book_06/section_02
+:kind: body
+:language: en
+
+Folio 0108 (p. 82)
+==================
+
+is an inscribed triangle given in species. Hence, if :math:`M` be the point of intersection of circles described about the :math:`\triangle\text{s}` :math:`PAQ, QDR`, the :math:`\triangle MAD` is given in species.—See Demonstration of (III., 17).
+
+In like manner, if :math:`N` be the point of intersection of the :math:`\odot\text{s}` about the :math:`\triangle\text{s}` :math:`QAP, PBS`, the :math:`\triangle ABN` is given in species. Hence the ratios :math:`AM : AD` and :math:`AN : AB` are given; but the ratio of :math:`AB` to :math:`AD` is given, because the figure :math:`ABCD` is given in species. Hence the ratio of :math:`AM : AN` is given; and :math:`M, N` are given points; therefore the locus of :math:`A` is a circle (7); and where this circle intersects the circle :math:`PAQ` is a given point. Hence :math:`A` is given.
+
+.. rubric:: Cor.
+
+A suitable modification of the foregoing, and making use of (III., 16), will enable us to solve the cognate Problem—To describe a quadrilateral of given species whose four vertices shall be on four given lines.
+
+.. rubric:: (6).
+
+.. enunciation::
+
+   *Given the base of a triangle, the difference of the base angles, and the rectangle of the sides, construct it.*
+
+.. rubric:: (7).
+
+.. enunciation::
+
+   *Given the base of a triangle, the vertical angle, and the ratio of the sum of the sides to the altitude: construct it.*
+
+----
+
+SECTION II.
+-----------
+
+Centres of Similitude.
+~~~~~~~~~~~~~~~~~~~~~~
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   *If the line joining the centres of two circles be divided internally and externally in the ratio of the radii of the circles, the points of division are called, respectively, the internal and the external centre of similitude of the two circles.*
+
+From the Definitions it follows that the point of contact of two circles which touch *externally* is an *internal* centre of similitude of the two circles; and the point of contact of two circles, one of which touches another *internally*, is an *external* centre of similitude. Also, since a right line may be regarded as an infinitely

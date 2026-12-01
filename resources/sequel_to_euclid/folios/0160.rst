@@ -1,0 +1,57 @@
+:folio: 0160
+:page: 134
+:unit: book_06/section_06
+:kind: body
+:language: en
+
+Folio 0160 (p. 134)
+===================
+
+(3). *The two double points, and any two pairs of conjugate points, form a
+system in involution.*
+
+(4). *Any line cutting three coaxal circles is cut in involution.*
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   *If a system of points in involution be joined to any point* :math:`P`
+   *not on the line of collinearity of the points, the six joining lines
+   will have the anharmonic ratio of the pencil formed by any four rays
+   equal to the anharmonic ratio of the pencil formed by their four
+   conjugate rays. Such a pencil is called a* pencil in involution.
+   *The rays passing through the double points are called the double* rays
+   of the involution.
+
+.. rubric:: Prop. 7.
+
+.. enunciation::
+
+   *If four points be collinear, they belong to three systems in
+   involution.*
+
+**Dem.**—Let the four points be :math:`A, B, C, D`; upon :math:`AB` and
+:math:`CD`, as diameters, describe circles; then any circle coaxal with
+these will intersect the line of collinearity of :math:`A, B, C, D` in a
+pair of points, which form an involution with the pairs
+:math:`A, B, C, D`.
+Again, describe circles on the segments :math:`AD, BC`, and circles coaxal
+with them will give us a second involution.
+Lastly, the circles described on :math:`CA, BD` will give us a third
+system.
+The central points of these systems will be the points where the radical
+axes of the coaxal systems intersect the line of collinearity of the
+points.
+
+.. rubric:: Prop. 8.
+
+The following examples will illustrate the theory of involution:—
+
+(1). *Any right line cutting the sides and diagonals of a quadrilateral is
+cut in involution.*
+
+**Dem.**—Let :math:`ABCD` be the quadrilateral, :math:`LL'` the
+transversal intersecting the diagonals in the points :math:`N, N'`.
+Join :math:`AN', CN'`; then the anharmonic ratio of the pencil
+:math:`(A\,.\,LMNN') = (A\,.\,DBON') = (C\,.\,DBON') = (C\,.\,M'L'ON) = (C\,.\,L'M'N'N)`.

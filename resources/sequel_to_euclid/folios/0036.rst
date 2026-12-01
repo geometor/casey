@@ -1,0 +1,30 @@
+:folio: 0036
+:page: 10
+:unit: book_01/section_01
+:kind: body
+:language: en
+
+Folio 0036 (p. 10)
+==================
+
+*Cor.* 3.—The lines :math:`GD`, :math:`GE`, :math:`GF` are respectively :math:`= \frac{1}{2} IA, \frac{1}{2} IB, \frac{1}{2} IC`.
+
+*Cor.* 4.—The point of concurrence of :math:`\perp`\ s from the :math:`\angle`\ s on the opposite sides, the point of concurrence of bisectors of sides, and the point of concurrence of :math:`\perp`\ s at middle points of sides of a :math:`\triangle`, are collinear.
+
+.. rubric:: Prop. 13.
+
+.. enunciation::
+
+   If two triangles :math:`ABC`, :math:`ABD`, be on the same base :math:`AB` and between the same parallels, and if a parallel to :math:`AB` intersect the lines :math:`AC`, :math:`BC`, in :math:`E` and :math:`F`, and the lines :math:`AD`, :math:`BD`, in :math:`G` and :math:`H`, :math:`EF` is :math:`= GH`.
+
+**Dem.**—If not, let :math:`GH` be greater than :math:`EF`, and cut off :math:`GK = EF`. Join :math:`AK`, :math:`KB`, :math:`KD`, :math:`AF`; then (xxxviii.) :math:`\triangle AGK = AEF`, and :math:`DGK = CEF`, and (xxxvii.) :math:`ABK = ABF`; :math:`\therefore` the quadrilateral :math:`ABKD = \triangle ABC`; but :math:`\triangle ABC = ABD`; :math:`\therefore` the quadrilateral :math:`ABKD = \triangle ABD`, which is impossible. Hence :math:`EF = GH`.
+
+*Cor.* 1.—If instead of two :math:`\triangle`\ s on the same base and between the same :math:`\parallel`\ s, we have two :math:`\triangle`\ s on equal bases and between the same :math:`\parallel`\ s, the intercepts made by the sides of the :math:`\triangle`\ s on a :math:`\parallel` to the line joining the vertices are equal.
+
+*Cor.* 2.—The line drawn from the vertex of a :math:`\triangle` to the middle point of the base bisects any line parallel to the base, and terminated by the sides of the triangle.
+
+.. rubric:: Prop. 14.
+
+.. enunciation::
+
+   To inscribe a square in a triangle.

@@ -1,0 +1,32 @@
+:folio: 0269
+:page: 243
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0269 (p. 243)
+===================
+
+**97.** If the sides :math:`AB`, :math:`BC`, :math:`CD`, :math:`DE`, &c., of a harmonic polygon of any number of sides, be divided proportionally in the points :math:`L'`, :math:`M'`, :math:`N'`, :math:`P'`, &c., the circumcircles of the :math:`n` triangles :math:`L'BM'`, :math:`M'CN'`, :math:`N'DP'`, :math:`P'EQ'`, &c., have one point common to all, and each of them bisects one of the symmedian chords of the polygon.
+
+**98.** The locus of the common point in Ex. 97, as the points :math:`L'`, :math:`M'`, :math:`N'`, &c., vary, is the Brocard circle of the polygon.
+
+**99.** If :math:`\Omega`, :math:`\Omega'` be the Brocard points of a harmonic polygon of any number of sides :math:`(n)`; then the products :math:`A\Omega \cdot B\Omega \cdot C\Omega \ldots = A\Omega' \cdot B\Omega' \cdot C\Omega' \ldots = (R \sec \frac{\pi}{n} \sin \omega)^n`.
+
+**100.** If :math:`ABCDEF` be a harmonic hexagon; :math:`L`, :math:`M`, :math:`N`, :math:`P`, :math:`Q`, :math:`R` points which divide proportionally the sides :math:`AB`, :math:`BC`, :math:`CD`, &c.; the circles through the pairs of points :math:`L`, :math:`R`; :math:`M`, :math:`Q`; :math:`N`, :math:`P`, and through any common point on the Brocard circle of the hexagon, are coaxal.
+
+**101.** If the lines :math:`A\Omega`, :math:`B\Omega`, :math:`C\Omega` meet the opposite sides in :math:`A'`, :math:`B'`, :math:`C'`, prove that
+
+.. math::
+
+   \Delta ABC / \Delta A'B'C' = (a^2 + b^2)(b^2 + c^2)(c^2 + a^2) / (2 a^2 b^2 c^2).
+
+**102.** A harmonic polygon of any number of sides can be projected into a regular polygon of the same number of sides, and the projection of the symmedian point of the former will be the circumcentre of the latter.
+
+**103.** The sum of the squares of the perpendiculars from the symmedian point of a harmonic polygon on the sides of the polygon is a minimum.
+
+**104.** Similar isosceles triangles, :math:`BA'C`, :math:`CB'A`, :math:`AC'B`, are described on the sides of a triangle :math:`ABC`; then if :math:`ABC`, and the triangles whose sides are :math:`AB'`, :math:`BC'`, :math:`CA'` and :math:`A'B`, :math:`B'C`, :math:`C'A`, respectively, be denoted by :math:`F_1`, :math:`F_2`, :math:`F_3`, the triangle of similitude of :math:`F_1`, :math:`F_2`, :math:`F_3` is :math:`\Omega O \Omega'`, formed by the Brocard points and circumcentre of :math:`ABC`; and their symmedian points are also their invariable points. (NEUBERG.)
+
+**105.** If the coaxal system, consisting of the circumcircle of a harmonic polygon of any number of sides, its Brocard circle, and their radical axis, be inverted into a concentric system, the radii of the three inverse circles are in GP.
+
+**106.** If two pairs of opposite summits of a complete quadrilateral be isogonal conjugates with respect to a triangle, the remaining summits are isogonal conjugates.

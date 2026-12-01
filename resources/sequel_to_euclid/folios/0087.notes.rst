@@ -1,0 +1,10 @@
+:folio: 0087
+:page: 61
+:unit: book_04/section_01
+
+Folio 0087 Notes
+================
+
+- Visually verified conclusion of Prop. 7 Cor. 2 (Feuerbach tangency construction) and Cor. 3 (16-circle tangency across the orthocentric system), followed by Prop. 8 introduction and part (1) (perpendicular diameter endpoints give internal and external angle bisectors; Dem. continues on p. 62).
+- One centered geometric diagram appears at Prop. 8(1) showing triangle ABC in its circumcircle, perpendicular diameter ELFD, altitude AK, angle bisectors AD and EAHI, and auxiliary points G, H, I, J, L; no ``.g*.svg`` exists in ``folios/`` yet.
+- Typographic note: ``which touch the base externally`` (in Cor. 2, referring to the single escribed circle) is preserved verbatim from the 1888 print.

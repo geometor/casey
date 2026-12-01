@@ -1,0 +1,11 @@
+:folio: 0138
+:page: 112
+:unit: book_06/section_04
+
+Folio 0138 Notes
+================
+
+- Visually verified conclusion of Book VI, Section IV (p. 112): completion of Prop. 16, Casey's citation of his *Phil. Trans.* vol. 167, Part ii paper ("On a New Form of Tangential Equation") on rectifying bicircular and sphero-quartics via elliptic integrals, W. S. M‘Cay's short inversion proof using concentric real/imaginary circles (:math:`R` and :math:`R\sqrt{-1}`) and two rectangular diameters, and the 3D generalization to five mutually orthogonal spheres.
+- Verified key algebraic invariants: :math:`OP'' \cdot OP''' = OC \cdot OF` (negative squared radius at :math:`O`), concyclicity of :math:`O, F, P''', P` yielding :math:`CP \cdot CP''' = CO \cdot CF`, and concentric inversions mapping :math:`P \mapsto Q` with :math:`OP = -OQ` cancelled by two orthogonal reflections.
+- Scan contains an unextracted marginal diagram for M‘Cay's proof showing a circle (centre :math:`O`, radius :math:`R`), two perpendicular diameters, and centrally opposite points :math:`P, Q` with their reflections (no ``0138.g1.svg`` present in ``folios/``).
+- Preserved verbatim spelling ("M‘Cay", "reflexions") and omitted running header ("112 A SEQUEL TO EUCLID.").

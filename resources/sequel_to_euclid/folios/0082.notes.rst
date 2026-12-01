@@ -1,0 +1,10 @@
+:folio: 0082
+:page: 56
+:unit: book_04/section_01
+
+Folio 0082 Notes
+================
+
+- Visually verified conclusion of Prop. 2, complete Prop. 3 (sum of perpendiculars from contact points of regular circumscribed polygon onto any tangent equals nR) with Corollaries 1–3 (centre of mean position coincides with circumcentre), and enunciation of Prop. 4 (sum of squared distances from P to vertices of regular inscribed n-gon; Dem. on p. 57).
+- No diagrams appear on this folio.
+- Typographic note: plural verb ``equal`` after ``sum of the perpendiculars`` in Prop. 3, Cor. 1, and Cor. 2 is preserved verbatim from the 1888 print.

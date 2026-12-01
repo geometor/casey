@@ -1,0 +1,10 @@
+:folio: 0027
+:page: 1
+:unit: book_01/section_01
+
+Folio 0027 Notes
+================
+
+- Opening page of Book First, Section I (*Additional Propositions*, unnumbered recto p. 1), introducing Casey's bracketed Roman/Arabic citation convention and table of six geometric symbols.
+- The printed symbol for *Parallelogram* is a horizontal rectangle (encoded in LaTeX as ``:math:`\square```); printed ditto marks (``„``) are preserved.
+- Printer's signature ``B`` at the foot of the page omitted from body transcription; no diagrams appear on this folio.

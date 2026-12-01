@@ -1,0 +1,36 @@
+:folio: 0267
+:page: 241
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0267 (p. 241)
+===================
+
+5°. When the sum of the squares of the sides of the triangle :math:`D_1 D_2 D_3`, each multiplied by a given constant, is given.
+
+6°. When the Brocard angle of the triangle :math:`D_1 D_2 D_3` is given.
+
+**73.** The poles of the sides of the triangle :math:`ABC`, with respect to the corresponding M'Cay's circles, are the vertices of Brocard's first triangle.
+
+**74.** The mean centre of three corresponding points in the system of figures, Ex. 60, for the system of multiplies :math:`a_2`, :math:`b_2`, :math:`c_2`, is the symmedian point of the triangle :math:`ABC`.
+
+**75.** If from the middle points of the sides of the triangle :math:`ABC` tangents be drawn to the corresponding Neuberg's circles, the points of contact lie on two right lines through the centroid of :math:`ABC`.
+
+**76.** The circumcentre of a triangle, its symmedian point, and the orthocentre of its pedal triangle, are collinear. (TUCKER.)
+
+**77.** The orthocentre of a triangle, its symmedian point, and the orthocentre of its pedal triangle, are collinear. (E. VAN AUBEL.)
+
+**78.** The perpendicular from the angular points of the triangle :math:`ABC` on the sides of Brocard's first triangle are concurrent, and their point of concurrence (called TARRY'S POINT) is on the circumcircle of :math:`ABC`.
+
+**79.** The Simson's line of Tarry's point is perpendicular to :math:`OK`.
+
+**80.** The parallels drawn through :math:`A`, :math:`B`, :math:`C` to the sides (:math:`B'C'` :math:`C'A'`, :math:`A'B'`), or to (:math:`C'A'`, :math:`A'B'`, :math:`B'C'`), or (:math:`A'B'`, :math:`B'C'`, :math:`C'A'`) of the first triangle of Brocard, concur in three points, :math:`R`, :math:`R'`, :math:`R''`. (NEUBERG.)
+
+**81.** The triangles :math:`RR'R''`, :math:`ABC` have the same centroid. (*Ibid.*)
+
+**82.** :math:`R` is the point on the circumcircle whose Simson's line is parallel to :math:`OK`.
+
+**83.** If from Tarry's point, Ex. 78, perpendiculars be drawn to the sides :math:`BC`, :math:`CA`, :math:`AB` of the triangle, meeting those sides in (:math:`\alpha` :math:`\alpha_1`, :math:`\alpha_2`), (:math:`\beta`, :math:`\beta_1`, :math:`\beta_2`), (:math:`\gamma`, :math:`\gamma_1`, :math:`\gamma_2`), the points :math:`\alpha`, :math:`\beta_1`, :math:`\gamma`, are collinear (Simson's line). So also :math:`\alpha_1`, :math:`\beta_2`, :math:`\gamma`, and :math:`\alpha_2`, :math:`\beta`, :math:`\gamma_1` are collinear systems. (NEUBERG.)
+
+**84.** M'Cay's circles are the inverses of the sides of Brocard's first triangle, with respect to the circle whose centre is the centroid of :math:`ABC`, and which cuts its Brocard circle orthogonally.

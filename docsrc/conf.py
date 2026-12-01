@@ -36,7 +36,7 @@ html_static_path = ["_static"]
 # Restrict AutoAPI strictly to `src/geometor` and avoid duplicate root index with modules/index.rst
 autoapi_dirs = [str(_REPO_ROOT / "src" / "geometor")]
 autoapi_add_toctree_entry = False
-suppress_warnings = ["autoapi.python_import_resolution"]
+suppress_warnings = ["autoapi.python_import_resolution", "toc.not_included"]
 if "modules/api/geometor/casey/index.rst" not in exclude_patterns:  # noqa: F405
     exclude_patterns.append("modules/api/geometor/casey/index.rst")  # noqa: F405
 

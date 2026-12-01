@@ -1,0 +1,26 @@
+:folio: 0037
+:page: 11
+:unit: book_01/section_01
+:kind: body
+:language: en
+
+Folio 0037 (p. 11)
+==================
+
+**Con.**—Let :math:`ABC` be the :math:`\triangle`: let fall the :math:`\perp CD`; cut off :math:`BE = AD`; join :math:`EC`; bisect the :math:`\angle EDC` by the line :math:`DF`, meeting :math:`EC` in :math:`F`; through :math:`F` draw a :math:`\parallel` to :math:`AB`, cutting the sides :math:`BC`, :math:`AC` in the points :math:`G`, :math:`H`; from :math:`G`, :math:`H` let fall the :math:`\perp`\ s :math:`GI`, :math:`HJ`: the figure :math:`GIJH` is a square.
+
+**Dem.**—Since the :math:`\angle EDC` is bisected by :math:`DF`, and the :math:`\angle`\ s :math:`K` and :math:`L` right angles, and :math:`DF` common, :math:`FK = FL` (xxvi.); but :math:`FL = GH` (Prop. 13, *Cor.* 1), and :math:`FK = GI` (xxxiv.); :math:`\therefore GI = GH`, and the figure :math:`IGHJ` is a square, and it is inscribed in the triangle.
+
+*Cor.*—If we bisect the :math:`\angle ADC` by the line :math:`DF'`, meeting :math:`EC` produced in :math:`F'`, and through :math:`F'` draw a line :math:`\parallel` to :math:`AB` meeting :math:`BC`, and :math:`AC` produced in :math:`G'`, :math:`H'`, and from :math:`G'`, :math:`H'` let fall :math:`\perp`\ s :math:`G'I'`, :math:`H'J'` on :math:`AB`, we shall have an escribed square.
+
+.. rubric:: Prop. 15.
+
+.. enunciation::
+
+   To divide a given line :math:`AB` into any number of equal parts.
+
+**Con.**—Draw through :math:`A` any line :math:`AF`, making an :math:`\angle` with :math:`AB`; in :math:`AF` take any point :math:`C`, and cut off :math:`CD`, :math:`DE`, :math:`EF`, &c., each :math:`= AC`, until we have as many equal parts as the number into which we want to divide :math:`AB`—say, for instance, four equal parts. Join :math:`BF`; and draw :math:`CG`, :math:`DH`, :math:`EI`, each :math:`\parallel` to :math:`BF`; then :math:`AB` is divided into four equal parts.
+
+**Dem.**—Since :math:`ADH` is a :math:`\triangle`, and :math:`AD` is bisected in :math:`C`, and :math:`CG` is :math:`\parallel` to :math:`DH`; then (2) :math:`AH` is bisected in :math:`G`; :math:`\therefore AG = GH`. Again, through :math:`C` draw a line :math:`\parallel` to :math:`AB`, cutting :math:`DH` and :math:`EI` in :math:`K` and :math:`L`; then, since :math:`CD = DE`, we have (2) :math:`CK = KL`; but :math:`CK = GH`, and :math:`KL = HI`; :math:`\therefore GH = HI`. In like manner, :math:`HI = IB`. Hence the parts into which :math:`AB` is divided are all equal.
+
+This Proposition may be enunciated as a theorem as follows:—If one side of a :math:`\triangle` be divided into any number of equal parts, and through the points of division lines be drawn :math:`\parallel` to the base, these :math:`\parallel`\ s will divide the second side into the same number of equal parts,

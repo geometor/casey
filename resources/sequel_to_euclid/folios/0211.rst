@@ -1,0 +1,26 @@
+:folio: 0211
+:page: 185
+:unit: supplementary_chapter/section_03
+:kind: body
+:language: en
+
+Folio 0211 (p. 185)
+===================
+
+the Taylor circle of the triangle. I shall denote it by the letter :math:`T`, and the Taylor circles of the triangles :math:`BHC, CHA, AHB`, respectively, by :math:`T_1, T_2, T_3`.
+
+.. rubric:: Prop. 5.
+
+.. enunciation::
+
+   The chords :math:`KN, K'N', K''N''` of :math:`T` meet the sides of the triangles :math:`BHC, CHA, AHB`, respectively, in their points of intersection with the Taylor's circles of these triangles.
+
+**Dem.**—Let :math:`KN` meet :math:`BH` in :math:`L`, and :math:`HC` in :math:`M`. Now it is evident that the point :math:`A'` is common to the circumcircles of the four triangles formed by the lines :math:`AB, AC, BB', CC'`. Hence [Book III., Prop. 12, *Cor.* 2] the projections of :math:`A` on these lines are collinear; therefore the points :math:`L, M` are the projections of :math:`A'` on :math:`BH, HC`, respectively. Similarly :math:`M'` is the projection of :math:`B'` on :math:`HC`, and :math:`M''` of :math:`C'` on :math:`BH`. Therefore the circle :math:`T_1` passes through the points :math:`L, M`; :math:`M', N'`; :math:`M'', N''`; that is, through the points of intersection of :math:`KN, K'N', K''N''`, with the sides of the triangle :math:`BHC`. Hence the proposition is proved.
+
+.. rubric:: Prop. 6.
+
+.. enunciation::
+
+   The centres of :math:`T, T_1, T_2, T_3` coincide respectively with the incentre and the excentres of the triangle formed by joining the middle points of the sides of the orthocentric triangle of :math:`ABC`.
+
+**Dem.**—The line :math:`KN` is evidently the Simson's line of the point :math:`A'` with respect to the triangle :math:`BHC'`, and :math:`C'` is the orthocentre of :math:`BHC'`. Hence :math:`A'C'` is bisected by :math:`KN` [Book III., Prop. 14]. Similarly, :math:`KN` bisects :math:`A'B'`, therefore it bisects two of the sides of the triangle :math:`A'B'C'`, and similar properties hold for :math:`K'N'`, and :math:`K''N`. Hence, if :math:`\alpha, \beta, \gamma` be the middle points of the sides of :math:`A'B'C'`, each of the lines :math:`KN, K'N', K''N''` passes through two of these points. Again, since :math:`B'C'` is bisected in :math:`\alpha`, the triangle :math:`\alpha N'N''` is isosceles, and the bisector of the angle :math:`\alpha` bisects :math:`N'N''` perpendicularly, and therefore passes through the centre of :math:`T`. Similarly, the bisectors of the other angles of the triangle :math:`\alpha\beta\gamma` pass through the

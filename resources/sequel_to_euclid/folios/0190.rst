@@ -1,0 +1,50 @@
+:folio: 0190
+:page: 164
+:unit: book_06/section_08
+:kind: body
+:language: en
+
+Folio 0190 (p. 164)
+===================
+
+.. rubric:: Exercise 135
+
+If :math:`R`, :math:`r` be the radii of two circles, :math:`C`, :math:`C'`, of which the former is supposed to include the latter; then if a series of circles :math:`O_1, O_2, O_3, \ldots O_m` be described touching both and touching each other in succession, prove that if traversing the space between :math:`C`, :math:`C'` :math:`n` times consecutively the circle :math:`O_m` touch :math:`O_1` if :math:`\delta` be the distance between the centres,
+
+.. math::
+
+   (R - r)^2 - 4Rr \tan^2 \frac{n\pi}{m} = \delta^2.
+
+—(STEINER.)
+
+.. rubric:: Exercise 136
+
+If :math:`A`, :math:`B`, :math:`C`, :math:`D` be any four points, and if the three pairs of lines which join them intersect in the points :math:`b`, :math:`c`, :math:`d`, then the nine-points circles of the four triangles :math:`ABC`, :math:`ABD`, :math:`ACD`, :math:`BCD`, and the circle about the triangle :math:`bcd`, all pass through a common point :math:`P`.
+
+.. rubric:: Exercise 137
+
+If :math:`A_1`, :math:`B_1`, :math:`C_1`, :math:`D_1` be the orthocentres of the triangles :math:`A`, :math:`B`, :math:`C`, &c., and :math:`b_1`, :math:`c_1`, :math:`d_1` the points determined by joining :math:`A_1`, :math:`B_1`, :math:`C_1`, :math:`D_1`, in pairs; then the nine-points circles of the four triangles :math:`A_1`, :math:`B_1`, :math:`C_1`, &c., and the circumscribed circle of the triangle :math:`b_1 c_1 d_1`, all pass through the former point :math:`P`.—(Ex. 29.)
+
+.. rubric:: Exercise 138
+
+The Simson's lines (Book III. Prop. 12) of the extremities of any diameter of the circumcircle of a triangle intersect at right angles on the nine-points circle of the triangle.
+
+.. rubric:: Exercise 139 [*]_
+
+Every tangent to a circle is cut harmonically by the sides of a circumscribed square, and also by the sides of a circumscribed trapezoid whose non-parallel sides are equal.
+
+.. rubric:: Exercise 140
+
+A variable chord of a circle passes through a fixed point; its extremities and the fixed point are joined to the centre; prove that the circumcircles of the three triangles so formed touch in every position a pair of circles belonging to two given coaxal systems.
+
+.. rubric:: Exercise 141
+
+*Weill's Theorem.*—If two circles be so related that a polygon of :math:`n` sides can be inscribed in one and circumscribed to the other, the mean centre of the points of contact is a fixed point.
+
+.. rubric:: Exercise 142
+
+In the same case the locus of the mean centre of any number :math:`(n - r)` of the points is a circle.
+
+Weill's Theorem was published in *Liouville's Journal*, Third Series, Tome IV., page 270, for the year 1878. A proposition, of which Weill's is an immediate inference, was published by the Author in 1862, in the *Quarterly Journal of Pure and Applied Mathematics*, Vol. V., page 44, *Cor.* 2.
+
+.. [*] Theorems 139, 140, have been communicated to the author by ROBERT GRAHAM, Esq., A.M., T.C.D.

@@ -1,0 +1,24 @@
+:folio: 0141
+:page: 115
+:unit: book_06/section_05
+:kind: body
+:language: en
+
+Folio 0141 (p. 115)
+===================
+
+equal : hence :math:`OA` is the radical axis of :math:`Y` and :math:`Z`; :math:`\therefore` the three :math:`\odot\text{s}` :math:`X, Y, Z` are coaxal. In like manner, we can get another circle coaxal with :math:`X` and :math:`Y` by taking any other point in the :math:`\odot` :math:`CDE`, and drawing a tangent, and repeating the same construction as with the :math:`\odot` :math:`Z`. In this way we evidently get two infinite systems of circles coaxal with :math:`X` and :math:`Y`, namely, one system at each side of the radical axis. The smallest circle of each system is a point, namely, the point at each side of the radical axis in which the line joining the centres of :math:`X` and :math:`Y` cuts the :math:`\odot` :math:`CDE`. These are the limiting points, and in this point of view we see that each limiting point is to be regarded as an infinitely small circle. The two infinite systems of circles are to be regarded as one coaxal system, the circles of which range from infinitely large to infinitely small—the radical axis being the infinitely large circle, and the limiting points the infinitely small.
+
+*Cor.* 1.—No circle of a system with real limiting points can have its centre between the limiting points.
+
+*Cor.* 2.—The centres of the circles of a coaxal system are collinear.
+
+*Cor.* 3.—The circle described on the distance between the limiting points as diameter cuts all the circles of the system orthogonally.
+
+*Cor.* 4.—Every circle passing through the limiting points cuts all the circles of the system orthogonally.
+
+*Cor.* 5.—The limiting points are inverse points with respect to each circle of the system.
+
+*Cor.* 6.—The polar of either limiting point, with respect to every circle of the system, passes through the other, and is perpendicular to the line of collinearity of their centres.
+
+**Prop. 3.**—*If two circles* :math:`X` *and* :math:`Y` *cut orthogonally, the polar with respect to* :math:`X` *of any point* :math:`A` *in* :math:`Y` *passes through* :math:`B`, *the point diametrically opposite to* :math:`A`.

@@ -1,0 +1,10 @@
+:folio: 0180
+:page: 154
+:unit: book_06/section_08
+
+Folio 0180 Notes
+================
+
+- Visually verified Book VI, Section VIII, Miscellaneous Exercises 56–60 (including Poncelet envelope centre-distance and radius formulas in Ex. 57–58) and the opening Analysis of Ex. 61 (Malfatti's Problem, continuing with diagram and construction on p. 155).
+- No printed geometric diagram appears on this folio; the diagram for Malfatti's Problem appears on the facing page (folio ``0181``, p. 155).
+- Algebraic verification: verified Ex. 57 and Ex. 58 formulas with :math:`R, r, \delta, \rho = (R^2-\delta^2)/(2R)` against the scan and checked the incircle porism special case :math:`r = \rho`.

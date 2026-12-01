@@ -1,0 +1,10 @@
+:folio: 0263
+:page: 237
+:unit: supplementary_chapter/section_08
+
+Folio 0263 Notes
+================
+
+- Visually verified the completion of Ex. 35 Dem. (Neuberg circle locus) and Miscellaneous Exercises 36–43 (Ex. 43 continuing onto folio ``0264``), including Tucker's co-symmedian and Brocard circumradii identities (Ex. 37–39) and the definition and full demonstration of **M'Cay's circles** (Ex. 40).
+- Preserved verbatim minor 1888 print anomalies: ``locus of A`` at line 2 (missing prime for :math:`A'`), ``MB' = 3MD`` in Ex. 40 Dem. (dropped subscript ``2`` for :math:`3MD_2`), and the printed formula :math:`2^n \cos^n \frac{\pi}{2n} R^n` in Ex. 39.
+- Ex. 41–42 relate Lemoine's first circle, the circumcircle, and the Brocard circle via poles and polars. No diagrams on this folio.

@@ -1,0 +1,10 @@
+:folio: 0057
+:page: 31
+:unit: book_03/section_01
+
+Folio 0057 Notes
+================
+
+- Visually verified conclusion of Prop. 5 Dem., complete Prop. 6 (Archimedean/chord-tangent circle diameter identity) with external-tangency remark and corollary, and opening of Prop. 7 (construction of common tangent to two circles; continues on p. 32).
+- Two printed diagrams appear on this folio: Prop. 6 (circle ABC with chord AB, diameter CEF, tangent circle PGD, and perpendicular GPH) and Prop. 7 (circles centred at P and Q with auxiliary difference-radius circle IGH and direct common tangent EF); neither has a calibrated ``.g*.svg`` in ``folios/`` yet.
+- Typographic note: Prop. 6 Cor. omits the em-dash after ``Cor.`` in the 1888 print; preserved verbatim.

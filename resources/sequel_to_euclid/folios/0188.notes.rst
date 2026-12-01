@@ -1,0 +1,10 @@
+:folio: 0188
+:page: 162
+:unit: book_06/section_08
+
+Folio 0188 Notes
+================
+
+- Visually verified Book VI, Section VIII (p. 162): conclusion of W. S. M'Cay's demonstration of Ex. 122 (continued from folio 0187), attribution note referencing Casey's *Conics* (p. 184) and Ex. 116, and Miscellaneous Exercises 123–124.
+- Printed geometric diagram appears inside the Ex. 122 demonstration between ``Hence AG : BH :: OL : O'L,`` and ``that is, in a given ratio.``, showing two nested coaxal circles centred at :math:`O` and :math:`O'`, limiting point :math:`L` on line :math:`LO'O`, right-angled radii vectors :math:`LA`, :math:`LB`, secant :math:`GBEDHCA`, perpendiculars :math:`LE`, :math:`O'D`, :math:`OC`, and tangents :math:`AK`, :math:`BK` meeting at :math:`K`; no ``0188.g1.svg`` exists in ``folios/``, so no ``.. picture::`` directive was emitted.
+- Mathematically verified the proportion chain (:math:`AE : AH :: OL : OO'` yielding :math:`AE : HE :: OL : O'L` by dividendo, and :math:`AG : BH :: OL : O'L`) and double-prime notation :math:`O''`, :math:`LO''` in Ex. 124.

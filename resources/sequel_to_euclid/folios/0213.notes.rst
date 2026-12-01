@@ -1,0 +1,11 @@
+:folio: 0213
+:page: 187
+:unit: supplementary_chapter/section_03
+
+Folio 0213 Notes
+================
+
+- Visually verified completion of Prop. 7 demonstration, Prop. 8 (radii of Taylor's circles :math:`T, T_1, T_2, T_3`) with demonstration and trigonometric Corollary (sum of squares of radii equals :math:`4R^2`), and Exercises 1–2.
+- **Errata (folio 0025, p. 187, line 2)**: Printed text reads *"circles whose centres B, C,"* (a reader penciled ``are`` above a caret in the scan); the 1888 Errata directs: *"after centres supply are."* Transcribed verbatim from the printed scan.
+- Also preserved two minor 1888 print readings in Prop. 8 enunciation: ``circumcircles`` (for excircles) and ``\sigma_1^2`` (where the demonstration proves :math:`\rho^2 + \sigma^2`).
+- No diagrams on this folio; omitted running header (``LEMOINE'S, TUCKER'S, AND TAYLOR'S CIRCLES. 187``) and Google watermark.

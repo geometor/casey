@@ -1,0 +1,10 @@
+:folio: 0139
+:page: 113
+:unit: book_06/section_05
+
+Folio 0139 Notes
+================
+
+- Visually verified opening of Book VI, Section V (*Coaxal Circles*): recalls Book III, Section I, Prop. 24 and enumerates special cases (1)–(5).
+- Scan contains an unextracted marginal diagram alongside the opening theorem showing two circles with centres :math:`O`, :math:`O'`, their radical axis, and tangents/perpendicular from :math:`P` (no ``0139.g1.svg`` present in ``folios/``).
+- Preserved verbatim Casey phrasing ("equal twice", "coaxal") and omitted running header ("BOOK VI. 113") and bottom sheet signature mark ("I").

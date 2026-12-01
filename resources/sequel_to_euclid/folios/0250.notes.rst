@@ -1,0 +1,10 @@
+:folio: 0250
+:page: 224
+:unit: supplementary_chapter/section_07
+
+Folio 0250 Notes
+================
+
+- Visually verified Section VII Prop. 1 with Demonstration, Def. III (*circle of similitude*), Prop. 2 with proof note and Cor., and Prop. 3 enunciation with opening of Demonstration (continuing onto folio ``0251``). Note that Def. II at the bottom of folio ``0249`` concluded with a printed comma instead of a period; this folio opens directly with Prop. 1.
+- Preserved minor 1888 typographic omissions verbatim in Prop. 3 Demonstration: ``Let the homologous be`` (omitting *"lines"*) and ``parallel to them Then,`` (omitting the period after *"them"*).
+- No geometric diagrams appear on this folio; omitted running header (``224 A SEQUEL TO EUCLID.``) and Google watermark. No Errata entries apply to p. 224.

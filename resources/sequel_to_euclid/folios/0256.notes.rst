@@ -1,0 +1,10 @@
+:folio: 0256
+:page: 230
+:unit: supplementary_chapter/section_08
+
+Folio 0256 Notes
+================
+
+- Visually verified the concluding exercises of Supplementary Chapter, Section VII (Ex. 19 continuation from p. 229 through Ex. 30); mapped under ``supplementary_chapter/section_08`` per ``structure_map.json``.
+- Exercises 19–30 cover concyclic projections, the circle of similitude of directly similar triangles (:math:`ABC`, :math:`FDE`, :math:`E'F'D'`, citing fig., p. 177), rotated equal triangles and their centres (orthocentre, circumcentre, centroid, Brocard point), cyclic even polygons, and homographic chords (Lemoine point, Brocard circle, inversion to equal chords).
+- Preserved cross-page continuation fragment ``tions of the centre ...`` at the top of the folio; page ends cleanly after Ex. 30 with no diagrams.

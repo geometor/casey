@@ -1,0 +1,36 @@
+:folio: 0007
+:page: iii
+:unit: front_matter
+:kind: title_page
+:language: en
+
+Folio 0007 (p. iii)
+===================
+
+DUBLIN UNIVERSITY PRESS SERIES.
+
+----
+
+A SEQUEL TO THE FIRST SIX BOOKS
+OF THE
+ELEMENTS OF EUCLID,
+
+CONTAINING
+
+AN EASY INTRODUCTION TO MODERN GEOMETRY,
+
+With Numerous Examples,
+
+BY
+
+**JOHN CASEY, LL.D., F.R.S.,**
+
+*Fellow of the Royal University of Ireland; Member of the Council of the Royal Irish Academy; Member of the Mathematical Societies of London and France; Corresponding Member of the Royal Society of Sciences of Liege; and Professor of the Higher Mathematics and Mathematical Physics in the Catholic University of Ireland.*
+
+*FIFTH EDITION, REVISED AND ENLARGED.*
+
+DUBLIN: HODGES, FIGGIS, & CO., GRAFTON-ST.
+
+LONDON: LONGMANS, GREEN, & CO.
+
+1888\.

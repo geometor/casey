@@ -1,0 +1,30 @@
+:folio: 0030
+:page: 4
+:unit: book_01/section_01
+:kind: body
+:language: en
+
+Folio 0030 (p. 4)
+=================
+
+figure :math:`EFHG` is evidently a :math:`\square`, since the opposite sides :math:`EF`, :math:`GH` are each :math:`\parallel` to :math:`AB` (3), and :math:`= \frac{1}{2} AB` (Prop. 2, *Cor.*). Again, let the lines :math:`EG`, :math:`FH` meet :math:`AB` in the points :math:`M`, :math:`N`; then :math:`\square EFNM = \frac{1}{2} \triangle ABC` (Prop. 3, *Cor.* 2), and :math:`\square GHNM = \frac{1}{2} \triangle ABD`. Hence :math:`\square EFHG = \frac{1}{2} (ABC + ABD)`.
+
+**Dem. 2.**—When :math:`ABC`, :math:`ABD` are on the same side of :math:`AB`, we have evidently :math:`\square EFGH = EFNM - GHNM = \frac{1}{2} (ABC - ABD)`.
+
+**Observation.**—The second case of this proposition may be inferred from the first if we make the convention of regarding the sign of the area of the :math:`\triangle ABD` to change from positive to negative, when the :math:`\triangle` goes to the other side of the base. This affords a simple instance of a convention universally adopted by modern geometers, namely—when a geometrical magnitude of any kind, which varies continuously according to any law, passes through a zero value to give it the algebraic signs, plus and minus, on different sides of the zero—in other words, to suppose it to change sign in passing through zero, unless zero is a maximum or minimum.
+
+.. rubric:: Prop. 6.
+
+.. enunciation::
+
+   If two equal triangles :math:`ABC`, :math:`ABD` be on the same base :math:`AB`, but on opposite sides, the line joining the vertices :math:`C`, :math:`D` is bisected by :math:`AB`.
+
+**Dem.**—Through :math:`A` and :math:`B` draw :math:`AE`, :math:`BE \parallel` respectively to :math:`BD`, :math:`AD`; join :math:`EC`. Now, since :math:`AEBD` is a :math:`\square`, the :math:`\triangle AEB = ADB` (xxxiv.); but :math:`ADB = ACB` (hyp.); :math:`\therefore AEB = ACB`; :math:`\therefore CE` is :math:`\parallel` to :math:`AB` (xxxix.). Let :math:`CD`, :math:`ED` meet :math:`AB` in the points :math:`M`, :math:`N`, respectively. Now, since :math:`AEBD` is a :math:`\square`, :math:`ED` is bisected in :math:`N` (1); and since :math:`NM` is :math:`\parallel` to :math:`EC`, :math:`CD` is bisected in :math:`M` (2).
+
+*Cor.*—If the line joining the vertices of two :math:`\triangle`\ s on the same base, but on opposite sides, be bisected by the base, the :math:`\triangle`\ s are equal.
+
+.. rubric:: Prop. 7.
+
+.. enunciation::
+
+   If the opposite sides :math:`AB`, :math:`CD` of a quadrilateral

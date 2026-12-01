@@ -1,0 +1,11 @@
+:folio: 0233
+:page: 207
+:unit: supplementary_chapter/section_06
+
+Folio 0233 Notes
+================
+
+- Visually verified Prop. 1 Cor. 5–6 (harmonic quadrilateral and even-sided harmonic polygon alternation) and Prop. 2 (*To invert a harmonic polygon into a regular polygon*) with its solution.
+- Preserved stray closing bracket ``]`` at the end of Cor. 5 verbatim from the 1888 print.
+- Scan contains an unvectorized geometric diagram inside Prop. 2 Sol. showing circumcircle :math:`Z` (centre :math:`O`), Brocard circle :math:`OKX`, limiting points :math:`S, S'`, radical axis :math:`QULRL'`, side :math:`AB`, and inverted chord :math:`A'B'`; no ``0233.g1.svg`` exists yet in ``folios/``.
+- Omitted running header (``THEORY OF HARMONIC POLYGONS. 207``) and Google watermark.

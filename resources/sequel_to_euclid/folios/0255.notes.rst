@@ -1,0 +1,10 @@
+:folio: 0255
+:page: 229
+:unit: supplementary_chapter/section_07
+
+Folio 0255 Notes
+================
+
+- Visually verified Section VII Exercises 7–19 (Ex. 19 breaks across the page with the cross-page hyphenated ending ``projec-``, continuing onto folio ``0256``).
+- Preserved verbatim minor 1888 quirks in Ex. 14 (``tangent`` singular and ``symmedian of the segments`` omitting *"point"*); normalized the misplaced kerning space in Ex. 19 (printed ``Pascal'sl ine``) to ``Pascal's line``, and distinguished Latin italic :math:`(a, a'), (b, b'), (c, c')` in Exx. 16–17 from Greek :math:`(\alpha, \alpha')` in Exx. 18–19.
+- No geometric diagrams appear on this folio; omitted running header (``GENERAL THEORY OF ASSOCIATED FIGURES. 229``), bottom gathering signature ``R``, and Google watermark. No Errata entries apply to p. 229.

@@ -1,0 +1,23 @@
+{
+  "folio": "0071",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0071.g1.png",
+      "svg_file": "0071.g1.svg",
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Casey 1888 Folio 0071 Figure g1"
+    },
+    {
+      "id": "g2",
+      "file": "0071.g2.png",
+      "svg_file": "0071.g2.svg",
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Casey 1888 Folio 0071 Figure g2"
+    }
+  ]
+}

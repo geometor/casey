@@ -1,0 +1,10 @@
+:folio: 0205
+:page: 179
+:unit: supplementary_chapter/section_03
+
+Folio 0205 Notes
+================
+
+- Visually verified Exercises 9–10 concluding Section II, followed by the Section III heading (*Lemoine's, Tucker's, and Taylor's Circles*), Prop. 1 (First Lemoine circle—six concyclic points on parallels through :math:`K`), and opening of its demonstration (continuing onto folio 0206).
+- Verified geometric diagram ``0205.g1.svg`` matching the printed figure of triangle :math:`ABC`, circumcentre :math:`O`, symmedian point :math:`K`, parallels :math:`DE', EF', FD'`, and the six-point circle through :math:`D, D', E, E', F, F'`.
+- Omitted running header (``LEMOINE'S, TUCKER'S, AND TAYLOR'S CIRCLES. 179``) and Google watermark.

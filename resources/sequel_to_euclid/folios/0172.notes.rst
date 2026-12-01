@@ -1,0 +1,10 @@
+:folio: 0172
+:page: 146
+:unit: book_06/section_07
+
+Folio 0172 Notes
+================
+
+- Visually verified reciprocation Theorems (3) (involution pencil from a point to the six vertices of a complete quadrilateral), (4) (dual triangle-locus theorems), (5) (circumscribing a triangle about a circle with vertices on three given lines), and the opening of Brianchon's Theorem (proof continues on p. 147).
+- One printed geometric diagram appears alongside Theorem (3): complete quadrilateral :math:`ABCD` with opposite sides meeting in :math:`E` and :math:`F`, diagonal :math:`EF`, external point :math:`O`, transversal :math:`EXOY` cutting :math:`AD` in :math:`X` and :math:`BC` in :math:`Y`, and rays from :math:`O` to the six vertices; no calibrated ``0172.g1.svg`` exists in ``folios/`` yet.
+- Typographic note: Brianchon's Theorem is printed as ``(4). BRIANCHON'S THEOREM.`` (misnumbered for ``(6)`` in the 1888 5th edition, not listed in Errata); preserved verbatim.

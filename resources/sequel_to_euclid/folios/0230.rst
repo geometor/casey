@@ -1,0 +1,59 @@
+:folio: 0230
+:page: 204
+:unit: supplementary_chapter/section_05
+:kind: body
+:language: en
+
+Folio 0230 (p. 204)
+===================
+
+2. If through the orthocentre of a triangle be drawn any line :math:`L`
+meeting the sides in :math:`A', B', C'`, the lines through :math:`A', B', C'`,
+which are the reflections of :math:`L`, with respect to the sides of the
+triangle, are concurrent.
+
+3. If upon the sides of a triangle, :math:`ABC`, be constructed three
+triangles, :math:`BCA_1, CAB_1, ABC_1`, such that :math:`A` is an excentre of
+:math:`BCA_1`, :math:`B` an excentre of :math:`CAB_1`, :math:`C` an excentre
+of :math:`ABC_1`,
+
+Prove that—
+
+(1°) The triangles :math:`BCA_1, CAB_1, ABC_1`, are directly similar.
+
+(2°) :math:`A, B, C` are the double points.
+
+(3°) The incentres of :math:`A_1 BC, B_1 CA, C_1 AB` are the invariable points.
+
+(4°) :math:`A_1, B_1, C_1` are the adjoint points.
+
+(5°) The circumcentre of :math:`ABC` is the director point.
+
+\(6) The perspective centre of the triangle formed by three homologous lines
+is the orthocentre of that triangle.
+
+(7°) Three homologous lines form a triangle inversely similar to :math:`ABC`.
+
+(8°) The lines joining the incentre of :math:`A_1 BC, AB_1 C, ABC_1`, are
+concurrent.
+
+4. Prove that the triangles, :math:`AE'F, DBF', D'EC`, fig., p. 183, are
+directly similar, and that—
+
+(1°) The invariable points are the centroids of these triangles.
+
+(2°) The double points are the intersections of the symmedians of the triangle
+:math:`ABC` with the circle through the invariable points.
+
+(3°) The director point is the symmedian point of :math:`ABC`.
+
+(4°) The perspective centre of the triangle formed by any three homologous
+lines is the centroid of that triangle.
+
+.. note::
+
+   The application of Tarry's theory of similar figures contained in this
+   sub-section, with the exception of the theorems 3° and 5°, and the
+   Exercises 2 and 4, are due to Neuberg. The demonstration of 5°, given in
+   the text, is nearly the same as one given by Mr. M'Cay shortly after I
+   communicated the theorem to him.

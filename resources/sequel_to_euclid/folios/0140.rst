@@ -1,0 +1,21 @@
+:folio: 0140
+:page: 114
+:unit: book_06/section_05
+:kind: body
+:language: en
+
+Folio 0140 (p. 114)
+===================
+
+(6). *If* :math:`A` *and* :math:`B` *be the points of contact, upon two circles* :math:`X` *and* :math:`Y`, *of tangents drawn from any point of their circle of similitude, then the tangent from* :math:`A` *to* :math:`Y` *is equal to the tangent from* :math:`B` *to* :math:`X`.
+
+**Prop. 2.**—*Two circles being given, it is required to describe a system of circles coaxal with them.*
+
+**Con.**—If the circles have real points of intersection, the problem is solved by describing circles through these points and any third point taken arbitrarily.
+
+If the given circles have not real points of intersection, we proceed as follows:—
+
+.. picture:: 0140.g1.svg
+   :alt: Construction of a coaxal circle Z from two non-intersecting circles X and Y using their radical axis AB, orthogonal circle CDE centred at O, and tangent ER meeting PQ at R
+
+Let :math:`X` and :math:`Y` be the given :math:`\odot\text{s}`, :math:`P` and :math:`Q` their centres: draw :math:`AB`, the radical axis of :math:`X` and :math:`Y`, intersecting :math:`PQ` in :math:`O`: from :math:`O` draw two tangents :math:`OC`, :math:`OD` to :math:`X` and :math:`Y`; then :math:`OC = OD`, and the :math:`\odot` described with :math:`O` as centre and :math:`OD` as radius will cut the two :math:`\odot\text{s}` :math:`X` and :math:`Y` orthogonally. Now take any point :math:`E` in this orthogonal :math:`\odot`, and draw the tangent :math:`ER` meeting the line :math:`PQ` in :math:`R`: from :math:`R` as centre, and :math:`RE` as radius, describe a :math:`\odot` :math:`Z`; then :math:`Z` will be coaxal with :math:`X` and :math:`Y`. For the line :math:`ER` being a tangent to the :math:`\odot` :math:`CDE`, the :math:`\angle OER` is right, :math:`\therefore OE` is a tangent to :math:`Z`; and since :math:`OD = OE`, the tangents from :math:`O` to the :math:`\odot\text{s}` :math:`Y` and :math:`Z` are

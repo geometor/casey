@@ -1,0 +1,10 @@
+:folio: 0078
+:page: 52
+:unit: book_03/section_02
+
+Folio 0078 Notes
+================
+
+- Visually verified concluding Exercises Nos. 45–49 of Book III, Section II (completing Book Third).
+- No diagrams appear on this folio.
+- Typographic note: clean half-page layout ending cleanly after Exercise 49.

@@ -1,0 +1,20 @@
+:folio: 0181
+:page: 155
+:unit: book_06/section_08
+:kind: body
+:language: en
+
+Folio 0181 (p. 155)
+===================
+
+Again, :math:`HN = HP = QL`, and :math:`NS = ER = EL`; :math:`\therefore HS = EQ`; :math:`\therefore` (see 6, Prop. 1, Section V.) the tangents at :math:`E` and :math:`H` to the :math:`\odot\text{s}` :math:`ES` and :math:`HQ` meet on their :math:`\odot` of similitude; :math:`\therefore C` is a point on the :math:`\odot` of similitude of the :math:`\odot\text{s}` :math:`ES` and :math:`HQ`; and therefore these :math:`\odot\text{s}` subtend equal :math:`\angle\text{s}` at :math:`C`. Also, three common tangents of the :math:`\odot\text{s}` :math:`HQ`, :math:`ES`, :math:`PNR`, viz., :math:`QL`, :math:`SN`, :math:`KF`, are concurrent; :math:`\therefore` (see Ex. 48, Section II., Book III.) :math:`C` must be the point of concurrence of three other common tangents to the same :math:`\odot\text{s}`. Hence the second transverse common tangent to :math:`HQ` and :math:`ES` must pass through :math:`C`; and since :math:`C` is a point on their :math:`\odot` of similitude, this transverse common tangent must bisect the :math:`\angle ACB`. In like manner it is proved that the bisectors of :math:`A` and :math:`B` are transverse common tangents to the :math:`\odot\text{s}` :math:`ES` and :math:`GT`, and to :math:`HQ` and :math:`GT`, respectively. Hence, we have the following elegant construction :—Let :math:`V` be the point of concurrence of the three bisectors of the :math:`\angle\text{s}` of the :math:`\triangle` :math:`ABC`. In the :math:`\triangle\text{s}` :math:`VAB`, :math:`VBC`, :math:`VCA`, describe three :math:`\odot\text{s}` : these :math:`\odot\text{s}` will evidently, taken in pairs, have :math:`VB`, :math:`VC`, :math:`VA` as transverse common tangents; then to the same pairs of :math:`\odot\text{s}` draw the three other transverse tangents; these will be respectively :math:`ED`, :math:`GF`, :math:`HI`; and the :math:`\odot\text{s}` described touching the triads of lines :math:`AB`, :math:`AC`, :math:`ED`; :math:`AB`, :math:`BC`, :math:`GF`; :math:`AB`, :math:`BC`, :math:`HI`, will be the required circles.
+
+This construction is due to Steiner, and the foregoing simple and elementary proof to Dr. Hart (see *Quarterly Journal*, vol. i. p. 219).
+
+**62.** If a transversal passing through a fixed point :math:`O` cut any number of fixed lines in the points :math:`A`, :math:`B`, :math:`C`, &c., and if :math:`P` be a point such that
+
+.. math::
+
+   \frac{1}{OP} = \frac{1}{OA} + \frac{1}{OB} + \frac{1}{OC} + \text{\&c.},
+
+the locus of :math:`P` is a right line.

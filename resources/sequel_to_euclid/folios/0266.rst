@@ -1,0 +1,34 @@
+:folio: 0266
+:page: 240
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0266 (p. 240)
+===================
+
+linear with the centre of perspective and the circumcentre of :math:`ABC`. (*Ibid.*)
+
+**60.** If the three perpendiculars of a triangle be corresponding lines of three figures directly similar, the circle whose diameter is the line joining the centroid to the orthocentre is their circle of similitude.
+
+**61.** If the base of a triangle be given in magnitude and position, and the symmedian through one of the extremities of the base in position, the locus of the vertex is a circle which touches that symmedian.
+
+**62.** If through the Brocard point :math:`\Omega` three circles be described, each passing through two vertices of :math:`ABC`, the triangle formed by their centres has the circumcentre of :math:`ABC` for one of its Brocard points. (DEWULF.)
+
+**63.** If through the Brocard point :math:`\Omega` of a harmonic polygon of any number of sides circles be described, each passing through two vertices of the polygon, their centres from the vertices of a harmonic polygon are similar to the original.
+
+**64.** In the same manner, by means of the other Brocard point, we get another harmonic polygon. The two polygons are equal and in perspective, their centre of perspective being the circumcentre of the original polygon.
+
+**65.** In the same case, the circumcentre of the original polygon is a Brocard point of each of the two new polygons.
+
+**66.** If :math:`\rho` be the circumradius of either of the new polygons, the radius of Lemoine's first circle of the original harmonic polygon is :math:`\rho \tan \omega`.
+
+**67–72.** If :math:`D_1`, :math:`D_2`, :math:`D_3` be corresponding points of :math:`F_1`, :math:`F_2`, :math:`F_3`, three figures directly similar, the loci of these points are circles in the following cases:—
+
+1°. When one of the sides of the triangle :math:`D_1 D_2 D_3` is given in magnitude.
+
+2°. When one angle of the triangle :math:`D_1 D_2 D_3` is given in magnitude.
+
+3°. When tangents from any two of the points :math:`D_1`, :math:`D_2`, :math:`D_3` to a given circle have a given ratio.
+
+4°. When the sum of the squares of the distances of :math:`D_1`, :math:`D_2`, :math:`D_3` from given points, each multiplied by a given constant, is given,

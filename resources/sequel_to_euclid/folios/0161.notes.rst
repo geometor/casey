@@ -1,0 +1,11 @@
+:folio: 0161
+:page: 135
+:unit: book_06/section_06
+
+Folio 0161 Notes
+================
+
+- Visually verified Prop. 8 examples (2) (Desargues's Involution Theorem for a circle and inscribed quadrilateral, with Cor. including diagonal intersections :math:`N, N'`) and (3) (six concyclic intersections of three concurrent secants in involution, with Cor.), Prop. 9 (projectivity via constant product :math:`OA \cdot O'A' = k^2` on two lines), and opening of the Definition of homographic ranges (continuing on p. 136).
+- Mathematical invariants verified: :math:`(A\,.\,LRMR') = (C\,.\,L'R'M'R)` for circle plus inscribed quadrilateral :math:`ABCD`; :math:`(A\,.\,CA'B'C') = (B'\,.\,C'ABC)` for concurrent chords :math:`AA', BB', CC'`.
+- Typographic notes: Prop. 8 (3) Cor. drops primes in ``A, A' ; B, B ; C, C`` (intended as :math:`B', C'`); Prop. 9 prints ``equal constant`` and ``equal the anharmonic ratio`` verbatim and cites ``(see Prop. 7)`` (referring to the involution metric in Prop. 6).
+- Diagram note: scan contains two inset figures (cyclic quadrilateral :math:`ABCD` cut by transversal :math:`L'R'M'N'NMRL`, and circle with concurrent secants :math:`OAA', OBB', OCC'`); no calibrated SVGs exist yet in ``folios/``.

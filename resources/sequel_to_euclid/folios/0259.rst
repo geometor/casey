@@ -1,0 +1,26 @@
+:folio: 0259
+:page: 233
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0259 (p. 233)
+===================
+
+which are collinear), these angles are respectively equal to those subtended at either Brocard point by the sides of the harmonic hexagon. (Ex. 11.)
+
+**16.** If two corresponding points, :math:`D`, :math:`E` of two directly similar figures, :math:`F_1`, :math:`F_2`, be conjugated points with respect to a given circle :math:`(X)`, the locus of each of the points :math:`D`, :math:`E` is a circle.
+
+**Dem.**—Let :math:`S` be the double point of :math:`F_1`, :math:`F_2`, and let :math:`DE` intersect :math:`X` in :math:`L`, :math:`M`. Bisect :math:`DE` in :math:`N`. Join :math:`SN`. Then, from the property of double points, the triangle :math:`SDE` is given in species; therefore the ratio :math:`SN : ND` is given. Again, because :math:`E`, :math:`D` (hyp.) are harmonic conjugates with respect to :math:`L`, :math:`M`, and :math:`N` is the middle point of :math:`ED`, :math:`ND^2` is equal to the rectangle :math:`NM \cdot NL`; that is, equal to the square of the tangent from :math:`N` to the circle :math:`X`. Hence the ratio of :math:`SN` to the tangent from :math:`N` to :math:`X` is given. Hence the locus of :math:`N` is a circle, and the triangle :math:`SND` is given in species; therefore the locus of :math:`D` is a circle.
+
+**17.** If we consider each side of a triangle :math:`ABC` in succession as given in magnitude, and also the Brocard angle of the triangle, the triangle formed by the centres of the three corresponding Neuberg's circles is in perspective with :math:`ABC`.
+
+**18.** If in any triangle :math:`ABC` triangles similar to its co-symmedian be inscribed, the centre of similitude of the inscribed triangles is the symmedian point of the original triangle.
+
+**19.** If figures directly similar be described on the sides of a harmonic hexagon, the middle point of each of its symmedian lines is a double point for three pairs of figures.
+
+**20.** If :math:`F_1`, :math:`F_2`, :math:`F_3`, :math:`F_4` be figures directly similar described on the sides of a harmonic quadrilateral, :math:`K` its symmedian point, :math:`K'`, :math:`K''` the extremities of its third diagonal, and if the lines :math:`KK'`, :math:`KK''` meet the Brocard circle again in the points :math:`H`, :math:`I`; :math:`H` is the double point of the figures :math:`F_1`, :math:`F_3`; :math:`I` of the figures :math:`F_2`, :math:`F_4`.
+
+**Def.**—*The quadrilateral formed by the four invariable points of a harmonic quadrilateral is called Brocard's first quadrilateral, and that formed by the middle points of its diagonals, and the double points* :math:`H`, :math:`I`, *Brocard's second quadrilateral.*
+
+This nomenclature may evidently be extended,

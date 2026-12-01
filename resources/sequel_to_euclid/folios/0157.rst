@@ -1,0 +1,52 @@
+:folio: 0157
+:page: 131
+:unit: book_06/section_06
+:kind: body
+:language: en
+
+Folio 0157 (p. 131)
+===================
+
+two triads of points be :math:`A, E, C, D, B, F`, and the proof of the
+Proposition can be applied, word for word, except that the pencil
+:math:`(A\,.\,FBDE)` is equal to the pencil :math:`(C\,.\,FBDE)`, for a
+different reason, viz., they have a common transversal.
+
+.. rubric:: Prop. 5.
+
+.. enunciation::
+
+   *If two equal pencils have a common ray, the intersections of the
+   remaining three homologous pairs of rays are collinear.*
+
+Let the pencils be :math:`(O\,.\,O'ABC)`, :math:`(O'\,.\,OABC)`, having
+the common ray :math:`OO'`; then, if possible, let the line joining the
+points :math:`A` and :math:`C` intersect the rays :math:`OB, O'B` in
+different points :math:`B', B''`; then, since the pencils are equal, the
+anharmonic ratio of the points :math:`D, A, B', C` equal the anharmonic
+ratio of the points :math:`D, A, B'', C`, which is impossible.
+Hence the points :math:`A, B, C` must be collinear.
+
+.. rubric:: Cor. 1.
+
+If :math:`A, B, C; A', B', C'` be two triads of points on two lines
+intersecting in :math:`O`, and if the anharmonic ratio
+:math:`(OABC) = (OA'B'C')`, the three lines :math:`AA', BB', CC'` are
+concurrent.
+For, let :math:`AA', BB'`, intersect in :math:`D`; join :math:`CD`,
+intersecting :math:`OA'` in :math:`E`; then the anharmonic ratio
+:math:`(OA'B'E) = (OABC) = (OA'B'C')` by hypothesis; therefore the point
+:math:`E` coincides with :math:`C'`.
+Hence the Proposition is proved.
+
+.. rubric:: Cor. 2.
+
+If two :math:`\triangle\text{s}` :math:`ABC, A'B'C'` have lines joining
+corresponding vertices concurrent, the intersections of corresponding
+sides must be collinear.
+
+.. picture:: 0157.g1.svg
+   :alt: Desargues's perspective triangles ABC and A'B'C' with concurrent vertex joins and collinear intersections of corresponding sides
+
+For, join :math:`P`, the point of intersection of the sides
+:math:`BC, B'C'`,

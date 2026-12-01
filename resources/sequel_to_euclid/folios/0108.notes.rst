@@ -1,0 +1,10 @@
+:folio: 0108
+:page: 82
+:unit: book_06/section_02
+
+Folio 0108 Notes
+================
+
+- Visually verified the conclusion of Book VI, Section I (completion of Problem (5) via Apollonius locus Prop. 7, its dual Corollary, and Problems (6)–(7)) and the opening of Section II (*Centres of Similitude*) with the Definition of internal and external centres of similitude and the tangency-contact remark.
+- No printed diagrams appear on this folio.
+- Typographic note: ``DEF.`` and ``CENTRES OF SIMILITUDE.`` are set in small capitals in the 1888 scan; the final sentence breaks mid-clause after ``an infinitely`` to continue on folio 0109 (p. 83).

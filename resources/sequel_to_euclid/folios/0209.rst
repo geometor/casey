@@ -1,0 +1,22 @@
+:folio: 0209
+:page: 183
+:unit: supplementary_chapter/section_03
+:kind: body
+:language: en
+
+Folio 0209 (p. 183)
+===================
+
+see *Mathesis*, vol. i., 1881, pp. 185–190; by M'Cay, *Educational Times*, 1883, Question 7551; by Tucker, *Quarterly Journal of Pure and Applied Mathematics*, vol. xx., 1885, pp. 57–59. Neuberg has called them Tucker's Circles.
+
+.. rubric:: Cor. 3.
+
+.. enunciation::
+
+   If the triangle :math:`\alpha\beta\gamma` reduce to the point :math:`K`, the Tucker's Circle, whose centre is the middle point of :math:`OK`, is Lemoine's Circles.
+
+.. rubric:: Cor. 4.
+
+.. enunciation::
+
+   If parallels to the sides af the orthocentre triangle pass through :math:`K`, the centre of the Tucker's circle will be :math:`K`, the inscribed triangles will have their sides perpendicular to those of :math:`ABC`, and the intercepts which the circle makes on the sides of :math:`ABC` will be proportional to the cosines of its angles. This is called the Cosine Circle.

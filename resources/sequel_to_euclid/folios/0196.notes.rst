@@ -1,0 +1,10 @@
+:folio: 0196
+:page: 170
+:unit: supplementary_chapter/section_01
+
+Folio 0196 Notes
+================
+
+- Visually verified demonstration of Prop. 4, Cor. 1–2, Definition of a symmedian and the symmedian point :math:`K`, and statement and demonstration of Prop. 5 (perpendiculars from :math:`K` are proportional to the sides).
+- Verified geometric diagram ``0196.g1.svg`` matching the printed figure of triangle :math:`ABC` with circumcircle, tangential triangle :math:`A'B'C'`, median :math:`AM`, feet :math:`D, E`, symmedian :math:`AS` containing :math:`K`, and points :math:`F, G`.
+- Omitted running header (``170 A SEQUEL TO EUCLID.``) and Google watermark.

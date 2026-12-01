@@ -1,0 +1,34 @@
+:folio: 0122
+:page: 96
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0122 (p. 96)
+==================
+
+at :math:`R`; then the rectangle :math:`OP \cdot OR =` square of tangent from :math:`O` (III. xxxvi.), and :math:`\therefore =` constant, and :math:`OP \cdot OQ` is constant (hyp.); :math:`\therefore` the ratio of :math:`OP \cdot OR : OP \cdot OQ` is constant: hence the ratio of :math:`OR : OQ` is constant. Let :math:`C` be the centre of :math:`Y`; join :math:`OC, CR`, and draw :math:`QD \parallel` to :math:`CR`. Now :math:`OR : OQ :: CR : QD`; :math:`\therefore` the ratio of :math:`CR : QD` is constant, and :math:`CR` is constant; :math:`\therefore QD` is constant. In like manner :math:`OD` is constant; :math:`\therefore D` is a given point; :math:`\therefore` the locus of :math:`Q` is a :math:`\odot`, whose centre is the given point :math:`D`, and whose radius is :math:`DQ`.
+
+.. rubric:: Cor. 1.
+
+The centre of inversion :math:`O` is the centre of similitude of the original circle :math:`Y`, and its inverse.
+
+.. rubric:: Cor. 2.
+
+The circle :math:`Y`, its inverse, and the circle of inversion are coaxal. For if the :math:`\odot Y` be cut in any point by the :math:`\odot` of inversion, the :math:`\odot` inverse to :math:`Y` will pass through that point.
+
+.. rubric:: Prop. 2.
+
+.. enunciation::
+
+   *If two circles, or a line and a circle, touch each other, their inverses will also touch each other.*
+
+**Dem.**—If two :math:`\odot\text{s}`, or a line and a :math:`\odot` touch each other, they have two consecutive points common; hence their inverses will have two consecutive points common, and therefore they touch each other.
+
+.. rubric:: Prop. 3.
+
+.. enunciation::
+
+   *If two circles, or a line and a circle, intersect each other, their angle of intersection is equal to the angle of intersection of their inverses.*
+
+**Dem.**—Let :math:`PQ, PS` be parts of two :math:`\odot\text{s}` intersecting in :math:`P`; let :math:`O` be the centre of inversion. Join :math:`OP`; let :math:`Q` and :math:`S` be two points on the :math:`\odot\text{s}` very near :math:`P`. Join :math:`OQ, OS, PQ, PS`; and let :math:`R, U, V` be the inverses of the points :math:`P, Q, S`. Join :math:`UR, VR`, and produce :math:`OP` to :math:`X`. Now, from the construction, :math:`U` and :math:`V` are points on the inverses of the :math:`\odot\text{s}` :math:`PQ, PS`. And since the rectangle :math:`OP \cdot OR =` rectangle :math:`OQ \cdot OU`, the quadrilateral

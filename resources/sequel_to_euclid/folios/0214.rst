@@ -1,0 +1,34 @@
+:folio: 0214
+:page: 188
+:unit: supplementary_chapter/section_03
+:kind: body
+:language: en
+
+Folio 0214 (p. 188)
+===================
+
+3. The system of circles which are circles of similitude of the circumcircle and Tucker's circles, respectively, are coaxal.
+
+4. The perpendiculars from :math:`K` on the sides of the triangle Ex. 2 are proportional to :math:`a^2, b^2, c^2`.
+
+5. The perimeter of Lemoine's hexagon is :math:`\frac{a^3 + b^3 + c^3 + 3abc}{a^2 + b^2 + c^2}`, and its area :math:`\frac{\Delta(a^4 + b^4 + c^4 + a^2 b^2 + b^2 c^2 + c^2 a^2)}{(a^2 + b^2 + c^2)^2}`.
+
+6. If the cosine circle intersect the sides of :math:`ABC` in the points :math:`D, D', E', E', F, F'`, the figures :math:`DD'E'F, EE'F'D, FF'D'E` are rectangles; and their areas are proportional to :math:`\sin 2A, \sin 2B, \sin 2C`.
+
+7. In the same case, the diagonal of each rectangle passes through the symmedian point. This affords a proof of the theorem, that the middle point of any side, the middle point of its corresponding perpendicular, and the symmedian point, are collinear.
+
+8. If the sides of the triangle :math:`\alpha\beta\gamma` (fig., Prop. 3) produced, if necessary, meet the tangents at :math:`A, B, C` to the circumcircle, six of the points of intersection are concyclic, and three are collinear.
+
+9. If the distance :math:`OK` between the circumcentre and symmedian point be divided in the ratio :math:`l : m` by the centre of one of Tucker's circles, and if :math:`R, R'` be the radii of the circumcircle and the cosine circle, the radius of Tucker's circle is :math:`\frac{\sqrt{l^2 R'^2 + m^2 R^2}}{l + m}`.
+
+10. The square of the diameter of Lemoine's circle is :math:`R^2 + R'^2`.
+
+11. If a variable triangle :math:`\alpha\beta\gamma` of given species be inscribed in a fixed triangle :math:`ABC`, and if the vertices of :math:`\alpha\beta\gamma` move along the sides of :math:`ABC`, the centre of similitude :math:`F` of :math:`\alpha\beta\gamma`, in any two of its positions, is a fixed point. (Townsend.)
+
+12. In the same case, if the circumcircle of :math:`\alpha\beta\gamma` meet the sides of :math:`ABC` in the three additional points :math:`\alpha', \beta', \gamma'`; the triangle :math:`\alpha'\beta'\gamma'` is given in species, and the centre of similitude :math:`F'` of it, in any two of its positions, is a fixed point. (Taylor.)
+
+13. Also :math:`F, F'` are isogonal conjugates with respect to the triangle.
+
+14. The locus of the centre of the circle :math:`\alpha\beta\gamma` is a right line.
+
+15. If through the Brocard points and the centre of any of Tucker's circles a circle be described, cutting Tucker's circle in :math:`X, Y`; prove :math:`\Omega X + \Omega' X = \Omega Y + \Omega' Y = \text{constant}`.

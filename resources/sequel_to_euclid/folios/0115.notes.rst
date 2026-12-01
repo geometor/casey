@@ -1,0 +1,10 @@
+:folio: 0115
+:page: 89
+:unit: book_06/section_03
+
+Folio 0115 Notes
+================
+
+- Visually verified the conclusion of Prop. 3 Cor., Prop. 4 (harmonic division of any secant through a pole ``D`` by the circle and polar ``EF``) with both Casey's mean-proportion proof (:math:`KD \cdot DJ = DE^2`) and the classical cyclic-quadrilateral / angle-bisector proof (``HOCG`` cyclic), plus Corollaries 1–2 (polar as harmonic-mean locus; circle on ``OD`` as arithmetic-mean locus).
+- One printed diagram appears at Prop. 4 showing circle centred at ``O``, pole ``D``, tangent ``DE``, polar ``ECF``, secant ``DGJKH`` with midpoint foot ``K`` of ``OK \perp HD``, and segments ``OH, OG, CH, CG``; no calibrated ``.g*.svg`` exists in ``folios/``.
+- Typographic note: the final punctuation of Cor. 2 prints as a comma (``is right,``) in the 1888 scan; preserved verbatim.

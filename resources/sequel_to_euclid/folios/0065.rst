@@ -1,0 +1,22 @@
+:folio: 0065
+:page: 39
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0065 (p. 39)
+==================
+
+in species. Now, since the :math:`\triangle ABC` is a minimum, the side :math:`AB` is a minimum; :math:`\therefore OA` is a minimum; and since :math:`O` is a given point, :math:`OA` must be :math:`\perp` to :math:`EF`. Hence the method of inscribing the minimum :math:`\triangle` has been found.
+
+*Cor.*—From the foregoing analysis the method is obvious of inscribing in a given :math:`\triangle` another :math:`\triangle` whose sides shall be respectively equal to three given right lines.
+
+.. rubric:: Prop. 18.
+
+.. enunciation::
+
+   If :math:`ABC` be a triangle, and :math:`CD` a perpendicular to :math:`AB`; then if :math:`AE = DB`, it is required to prove that :math:`AB` is the minimum line that can be drawn through :math:`E`, meeting the two fixed lines :math:`AC`, :math:`BC`.
+
+**Dem.**—Describe a :math:`\odot` about the :math:`\triangle ABC`; produce :math:`CD` to meet it in :math:`L`, and erect :math:`EK \perp` to :math:`AB`. Join :math:`AK`, :math:`BK`. Through :math:`E` draw any other line :math:`FG`; draw :math:`KO \perp` to :math:`FG`, and produce it to meet :math:`AB` in :math:`H`; through :math:`H` draw :math:`JI \parallel` to :math:`FG`. Join :math:`JK`, :math:`IK`, :math:`CK`, :math:`KL`. Now, since :math:`AE = DB`, it is evident that :math:`EK = DL`. Hence :math:`KL` is :math:`\parallel` to :math:`AB`; :math:`\therefore` the :math:`\angle KLC = ADC`, and is consequently a right :math:`\angle`; :math:`\therefore KC` is the diameter of the :math:`\odot`; :math:`\therefore` the :math:`\angle KBC` is right, and the :math:`\angle KHI` is right; :math:`\therefore KHIB` is a quadrilateral inscribed in a circle; :math:`\therefore` the :math:`\angle KIH = KBA`. In like manner, the :math:`\angle KJH = KAB`; :math:`\therefore` the :math:`\triangle\text{s}` :math:`IJK` and :math:`BAK` are equiangular; and since :math:`IK` is greater than :math:`KB` (the :math:`\angle IBK` being right), it follows that :math:`IJ` is greater than :math:`AB`; but :math:`FG` is evidently greater than :math:`IJ`; :math:`\therefore` much more is :math:`FG` greater than :math:`AB`. Hence :math:`AB` is the minimum line that can be drawn through :math:`E`.
+
+If in the foregoing fig. the line :math:`BA` receive an infinitely small change of position, namely, :math:`B` along :math:`BC`, and :math:`A` along :math:`AC`; then

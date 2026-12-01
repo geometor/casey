@@ -1,0 +1,10 @@
+:folio: 0270
+:page: 244
+:unit: supplementary_chapter/section_08
+
+Folio 0270 Notes
+================
+
+- Visually verified Miscellaneous Exercises 107–118 (Ex. 118 continuing onto folio ``0271``), including the proportion :math:`OS : OS'` (Ex. 108, citing fig., p. 207), M'Cay's radical-centre locus theorem (Ex. 109), tangent circles to the Brocard circle (Ex. 112), cosine circles of harmonic polygons with complementary Brocard angles (Ex. 113–117), and orthogonal circles through the vertices of a harmonic polygon (Ex. 118).
+- Used a display ``.. math::`` block for the centered proportion in Ex. 108 and inline ``:math:`` with stacked fractions for Ex. 115–117 items 1° and 3°.
+- No diagrams on this folio.

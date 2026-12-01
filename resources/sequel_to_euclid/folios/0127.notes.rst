@@ -1,0 +1,11 @@
+:folio: 0127
+:page: 101
+:unit: book_06/section_04
+
+Folio 0127 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 101): completion of Prop. 8 (cross-ratio invariance via :math:`\beta\gamma = \alpha\delta` from Book III, Sec. I, Prop. 11), Cor. 1–3 (extended ratio of three chord products, invariance of harmonic systems, and midpoint :math:`AB = BC` inverting to harmonic system :math:`A', B', C', O`), and opening of Prop. 9 (inversive invariance of :math:`t_{12}^2 / (d_1 d_2)`, breaking mid-enunciation at a trailing comma onto folio 0128).
+- Verified algebraic identities: :math:`AC = \frac{A'C' \cdot p}{\beta}`, :math:`BD = \frac{B'D' \cdot p}{\gamma}`, :math:`AB = \frac{A'B' \cdot p}{\alpha}`, :math:`CD = \frac{C'D' \cdot p}{\delta}`, and :math:`AC \cdot BD : AB \cdot CD : AD \cdot BC :: A'C' \cdot B'D' : A'B' \cdot C'D' : A'D' \cdot B'C'`.
+- No diagrams appear on this folio.
+- Omitted running header ("BOOK VI. 101").

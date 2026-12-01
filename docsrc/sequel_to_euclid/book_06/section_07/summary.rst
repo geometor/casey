@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Book VI, Section VII Summary — Poles, Polars & Reciprocation
 :layout: book
 :canonical_id: Book VI, Section VII Summary
 :order: 7
-:folio: 0167–0173 (p. 141–147)
+:folio: 0167
+:folios: 0167, 0168, 0169, 0170, 0171, 0172, 0173, 0174
 
 .. _casey-book-06-sec-07-summary:
 .. _unit-4-poles-polars-summary:
@@ -12,9 +14,6 @@ Book VI, Section VII Summary: Poles, Polars & Reciprocation
 ===========================================================
 
 .. rubric:: Mathematical Synthesis of Casey's Book VI, Section VII (pp. 141–147)
-
-.. folio:: 0167
-   :page: 141
 
 1. Key Theorems of Polar Duality & Reciprocation
 ------------------------------------------------

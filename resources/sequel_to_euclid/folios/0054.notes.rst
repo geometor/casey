@@ -1,0 +1,10 @@
+:folio: 0054
+:page: 28
+:unit: book_02/section_02
+
+Folio 0054 Notes
+================
+
+- Visually verified Book II, Section II Exercises Nos. 6–17 (including Exercise 11 sub-parts (1)–(5) on Euclid II.11, golden-section identities in Ex. 10, and the parallel-lines weighted-moment identity in Ex. 17).
+- No diagrams appear on this folio.
+- Typographic note: bold summation glyph in Exercise 17 is encoded with ``\Sigma`` in displayed math.

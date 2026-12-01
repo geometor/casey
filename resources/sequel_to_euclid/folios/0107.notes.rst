@@ -1,0 +1,10 @@
+:folio: 0107
+:page: 81
+:unit: book_06/section_01
+
+Folio 0107 Notes
+================
+
+- Visually verified the completion and sum-of-sides Corollary of Problem (4), together with the enunciation and opening analysis of Problem (5) (constructing a quadrilateral of given species whose four sides pass through four given points ``P, Q, R, S``).
+- One printed diagram appears at Problem (5) showing complete quadrilateral ``ABCD`` (external vertices ``E, F``), given points ``P, Q, R, S`` on its four sides, and three auxiliary locus circles intersecting in ``M`` and ``N``; no calibrated ``.g*.svg`` exists in ``folios/``.
+- Printer's gathering signature ``G`` at the foot of the page omitted from body text; the final line breaks mid-clause after ``and PQR`` to continue on folio 0108 (p. 82).

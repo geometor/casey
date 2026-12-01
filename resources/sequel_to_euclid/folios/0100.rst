@@ -1,0 +1,54 @@
+:folio: 0100
+:page: 74
+:unit: book_06/section_01
+:kind: body
+:language: en
+
+Folio 0100 (p. 74)
+==================
+
+:math:`OA^2 : AB \cdot AC :: OA^2 : O'A \cdot OA :: OA : O'A :: AD : AE`; but :math:`AD = s - a`, and :math:`AE = s`;
+
+.. math::
+
+   \text{therefore} \qquad OA^2 : AB \cdot AC :: (s - a) : s.
+
+.. rubric:: Cor. 1.
+
+.. math::
+
+   \frac{OA^2}{bc} + \frac{OB^2}{ca} + \frac{OC^2}{ab} = 1.
+
+.. math::
+
+   \begin{aligned}
+   \text{For} \qquad & \frac{OA^2}{bc} = \frac{s - a}{s}. \\
+   \text{In like manner,} \qquad & \frac{OB^2}{ca} = \frac{s - b}{s}, \\
+   \text{and} \qquad & \frac{OC^2}{ab} = \frac{s - c}{s};
+   \end{aligned}
+
+therefore, by addition,
+
+.. math::
+
+   \frac{OA^2}{bc} + \frac{OB^2}{ca} + \frac{OC^2}{ab} = 1.
+
+.. rubric:: Cor. 2.
+
+If :math:`O', O'', O'''` be the centres of the escribed circles,
+
+.. math::
+
+   \frac{O'B^2}{ca} + \frac{O'C^2}{ab} - \frac{O'A^2}{bc} = -1, \text{ \&c.}
+
+.. rubric:: Prop. 11.
+
+.. enunciation::
+
+   *If* :math:`r, R` *be the radii of the inscribed and circumscribed circles of a plane triangle,* :math:`\delta` *the distance between their centres; then*
+
+   .. math::
+
+      \frac{r}{R + \delta} + \frac{r}{R - \delta} = 1.
+
+**Dem.**—Let :math:`O, P` be the centres of the :math:`\odot\text{s}`. Join :math:`CP`, and let it meet the circumscribed :math:`\odot` in :math:`D`. Join :math:`DO`, and produce to meet the circumscribed :math:`\odot` in :math:`E`. Join :math:`EB, OP, PF, PB, BD`. Since :math:`P` is the centre of the inscribed :math:`\odot`, :math:`CP` bisects the :math:`\angle ACB`; :math:`\therefore` the arc :math:`AD =` the arc :math:`DB`. Hence the :math:`\angle ABD = DCB` (III., 21); and because :math:`PB` bisects the :math:`\angle ABC`, the :math:`\angle PBA = PBC`; :math:`\therefore` the :math:`\angle PBD = PCB + PBC = DPB`; :math:`\therefore DP = DB`.

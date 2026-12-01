@@ -1,0 +1,24 @@
+:folio: 0143
+:page: 117
+:unit: book_06/section_05
+:kind: body
+:language: en
+
+Folio 0143 (p. 117)
+===================
+
+and :math:`V` are equal; hence the radical axis of :math:`W` and :math:`V` passes through the centre of :math:`X`. In like manner the radical axis of :math:`W` and :math:`V` passes through the centre of :math:`Y`; :math:`\therefore` the line joining the centres of the :math:`\odot\text{s}` :math:`X` and :math:`Y` is the radical axis of the :math:`\odot\text{s}` :math:`W` and :math:`V`. In the same way it can be shown that the line joining the centres of :math:`W` and :math:`V` is the radical axis of :math:`X` and :math:`Y`.
+
+*Cor.* 1.—If one pair of the :math:`\odot\text{s}`, such as :math:`W` and :math:`V`, do not intersect, the other pair, :math:`X, Y`, will intersect, because they must pass through the limiting points of :math:`W` and :math:`V`.
+
+*Cor.* 2.—Coaxal :math:`\odot\text{s}` may be divided into two classes—one system not intersecting each other in real points, but having real limiting points; the other system intersecting in real points, and having imaginary limiting points.
+
+*Cor.* 3.—If a system of circles be cut orthogonally by two circles they are coaxal.
+
+*Cor.* 4.—If four circles be mutually orthogonal, the six lines joining their centres, two by two, are also their radical axes, taken two by two.
+
+**Prop. 6.**—*If a system of concentric circles be inverted from any arbitrary point, the inverse circles will form a coaxal system.*
+
+**Dem.**—Let :math:`O` be the centre of inversion, and :math:`P` the common centre of the concentric system. Through :math:`P` draw any two lines : these lines will cut the concentric system orthogonally, and therefore their inverses, which will be two circles passing through the point :math:`O` and through the inverse of :math:`P`, will cut the inverse of the concentric system orthogonally ; hence the inverse of the concentric system will be a coaxal system (Prop. 5, *Cor.* 3).
+
+*Cor.* 1.—The limiting points will be the centre of

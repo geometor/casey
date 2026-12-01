@@ -1,0 +1,61 @@
+:folio: 0247
+:page: 221
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0247 (p. 221)
+===================
+
+symmedian of the triangle :math:`A'B'C'`. Similarly, :math:`B'B, C'C` are
+symmedians.
+
+2. The centres of inversion of a harmonic polygon are the
+limiting points of its circumcircle and Brocard circle, and the
+Lemoine line is their radical axis.
+
+3. The product of any two alternate sides of a harmonic polygon
+is proportional to the product of the sines of their inclinations
+to their included side.
+
+   For if :math:`A, B, C, D` be four consecutive vertices, :math:`A', B', C', D'` the
+   corresponding vertices of a regular polygon, the anharmonic
+   ratio :math:`(ABCD) = (A'B'C'D')`. Hence :math:`(AB \cdot CD)/(AC \cdot BD) =`
+   :math:`(A'B' \cdot C'D')/(A'C' \cdot B'D') = (\sec^2 \pi/n)/4`; but :math:`AC = 2R \sin`
+   :math:`ABC`, :math:`BD = 2R \sin BCD`.
+
+   Hence :math:`(AB \cdot CD)/\sin ABC \cdot \sin BCD = R^2 \sec^2 \pi/n`.
+
+4. If we invert the sides :math:`A'B'` (see fig. p. 207) of a regular
+polygon with respect to :math:`S`, we get a circle passing through :math:`AB`
+and :math:`S`. Hence, if through the extremities of each side of a
+harmonic polygon circles be described passing through either of
+the centres of inversion, these circles cut the circumcircle at a
+constant angle :math:`\pi/n`.
+
+5. In the same case they all touch another circle, and the
+points of contact are the vertices of a harmonic polygon.
+
+6. If through the symmedian point, and any two adjacent
+vertices of a harmonic polygon, a circle be described, it cuts the
+circumcircle at a constant angle.
+
+7. A system of circles passing through the two centres of
+inversion of a harmonic polygon, and passing respectively
+through its vertices, cut each other at equal angles, and cut its
+circumcircle and Brocard circle orthogonally.
+
+8. In the same case the points of intersection on the Brocard
+circle are the vertices of a harmonic polygon.
+
+9. Prove that the centre of similitude of the two polygons
+formed by the alternate vertices in Prop. 9 is the symmedian
+point of the original polygon, and that the centre of similitude of
+either, and the original polygon, is a Brocard point of the
+original polygon.
+
+10. Prove that the circles in Ex. 5, described through the symmedian
+point, and through adjacent vertices of a harmonic polygon,
+all touch a circle coaxal with the Brocard circle and the
+circumcircle, and that the points of contact are the vertices of a
+harmonic polygon.

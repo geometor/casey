@@ -1,0 +1,40 @@
+:folio: 0147
+:page: 121
+:unit: book_06/section_05
+:kind: body
+:language: en
+
+Folio 0147 (p. 121)
+===================
+
+also the triangles :math:`BDE, BD'E'`; hence
+
+.. math::
+
+   CD : DB :: C'D' : D'B;
+
+.. math::
+
+   DB : DE :: D'B : D'E';
+
+therefore, *ex aequali*,
+
+.. math::
+
+   CD : DE :: C'D' : D'E'.
+
+*Cor.* 1.—If two lines be divided proportionally, the circles passing through their point of intersection and through pairs of homologous points are coaxal.
+
+*Cor.* 2.—If from the point :math:`B` perpendiculars be drawn to the lines joining homologous points, the feet of these perpendiculars are collinear. For each lies on the line joining the feet of the perpendiculars from :math:`B` on the lines :math:`AC, AC'`.
+
+*Cor.* 3.—The circles described about the triangles formed by the lines joining any three pairs of homologous points all pass through :math:`B`.
+
+*Cor.* 4.—The intersection of the perpendiculars of all the triangles formed by the lines joining homologous points are collinear.
+
+*Cor.* 5.—Any two lines joining homologous points are divided proportionally by the remaining lines of the system.
+
+**Prop. 10.**—*To describe a circle touching three given circles.*
+
+**Analysis.**—Let :math:`X, Y, Z` be the three given :math:`\odot\text{s}`, :math:`ABC, A'B'C'` two :math:`\odot\text{s}` which it is required to describe touching the three given :math:`\odot\text{s}`; then, by *Cor.* 2, Prop. 4, Section IV., the :math:`\odot` :math:`DEF`, which cuts :math:`X, Y, Z` orthogonally, will be the :math:`\odot` of inversion of :math:`ABC, A'B'C'`, and the three :math:`\odot\text{s}` :math:`ABC, DEF, A'B'C'` will be coaxal (*Cor.* 2, Prop. 1, Section IV.).
+
+Now, consider the :math:`\odot` :math:`X`, and the three :math:`\odot\text{s}` :math:`ABC, DEF, A'B'C'`; the radical axes of :math:`X` and these :math:`\odot\text{s}` are concurrent (Prop. 4); but two of the radical axes are tangents at :math:`A, A'`, and the third is the common chord of :math:`X` and the orthogonal :math:`\odot` :math:`DEF`; let :math:`P` be their point of concurrence. Again, from Prop. 4, Section II., it follows that the axis of similitude of :math:`X, Y, Z` is the

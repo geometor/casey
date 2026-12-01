@@ -1,0 +1,10 @@
+:folio: 0010
+:page: vi
+:unit: front_matter
+
+Folio 0010 Notes
+================
+
+- Continuation of the Preface (p. vi), detailing the eight sections of Book VI, acknowledging Chasles, Salmon, and Townsend, describing the new Supplemental Chapter (including the Theory of Harmonic Polygons), and thanking Professor Neuberg (Liege) and M. Brocard.
+- Final paragraph breaks mid-sentence (``... Brocard Circle is``), continuing onto folio 0011 (p. vii).
+- Small-cap author names (Chasles, Salmon, Townsend, Neuberg, Brocard) normalized to title case; tiny ink speck before ``Geometry`` on line 1 is not punctuation.

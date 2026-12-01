@@ -1,0 +1,40 @@
+:folio: 0088
+:page: 62
+:unit: book_04/section_01
+:kind: body
+:language: en
+
+Folio 0088 (p. 62)
+==================
+
+the :math:`\angle DAE` is right; :math:`\therefore` the :math:`\angle DAE = DAH`; and from these, taking away the equal :math:`\angle\text{s}` :math:`CAD`, :math:`DAB`, we have the :math:`\angle CAE = BAH`; :math:`\therefore JAH = BAH`. Hence :math:`AH` is the external bisector.
+
+.. enunciation::
+
+   (2). If from :math:`D` a perpendicular be let fall on :math:`AC`, the segments :math:`AG`, :math:`GC` into which it divides :math:`AC` are respectively the half sum and the half difference of the sides :math:`AB`, :math:`AC`.
+
+**Dem.**—Join :math:`CD`, :math:`GF`. Draw :math:`FH \parallel` to :math:`AC`. Since the :math:`\angle\text{s}` :math:`CGD`, :math:`CFD` are right, the figure :math:`CGFD` is a quadrilateral in a :math:`\odot`. Hence the :math:`\angle AGF = CDE` (III., xxii.) :math:`= CAE` (III., xxi.); :math:`\therefore GF` is :math:`\parallel` to :math:`AE`. Hence :math:`AHFG` is a :math:`\Box`; and :math:`AG = FH = \frac{1}{2}` sum of :math:`AB`, :math:`AC` (I., 11, *Cor. 1*). Again, :math:`GC = AC - AG = AC - \frac{1}{2}(AB + AC) = \frac{1}{2}(AC - AB)`.
+
+.. enunciation::
+
+   (3). If from :math:`E` a perpendicular :math:`EG'` be drawn to :math:`AC`, :math:`CG'` and :math:`AG'` are respectively the half sum and the half difference of :math:`AC`, :math:`AB`.
+
+This may be proved like the last.
+
+.. enunciation::
+
+   (4). Through :math:`A` draw :math:`AL` perpendicular to :math:`DE`. The rectangle :math:`DL \cdot EF` is equal to the square of half the sum of the sides :math:`AC`, :math:`AB`.
+
+**Dem.**—The :math:`\triangle\text{s}` :math:`ALD`, :math:`EFI` have evidently the :math:`\angle\text{s}` at :math:`D` and :math:`I` equal, and the right :math:`\angle\text{s}` at :math:`L` and :math:`F` are equal. Hence the :math:`\triangle\text{s}` are equiangular; :math:`\therefore DL \cdot EF = AL \cdot FI = FK \cdot FI =` the square of half the sum of the sides (Prop. 7).
+
+.. enunciation::
+
+   (5). In like manner it may be proved that :math:`EL \cdot FD` is equal to the square of half the difference of :math:`AC`, :math:`AB`.
+
+.. rubric:: Prop. 9.
+
+.. enunciation::
+
+   If :math:`a`, :math:`b`, :math:`c` denote, as in Prop. 1, the lengths of the sides of the triangle :math:`ABC`, then the centre of the inscribed circle will be the centre of mean position of its angular points for the system of multiples :math:`a`, :math:`b`, :math:`c`.
+
+**Dem.**—Let :math:`O` be the centre of the inscribed :math:`\odot`. Join :math:`CO`; and on :math:`CO` produced let fall the :math:`\perp\text{s}` :math:`AL`, :math:`BM`. Now, the :math:`\triangle\text{s}` :math:`ACL`, :math:`BCM` have the :math:`\angle ACL = BCM`;

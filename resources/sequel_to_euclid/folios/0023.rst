@@ -1,0 +1,71 @@
+:folio: 0023
+:page: xix
+:unit: front_matter
+:kind: front_matter
+:language: en
+
+Folio 0023 (p. xix)
+===================
+
+.. list-table::
+   :widths: 88 12
+   :header-rows: 1
+
+   * -
+     - PAGE
+   * - Pole and polar of harmonic polygons,
+     - 211
+   * - Harmonic polygons, cosine circles of,
+     - 216
+   * - „ Lemoine’s circle of,
+     - 216
+   * - „ Brocard points of,
+     - 218
+   * - „ double points of,
+     - 218
+   * - „ invariable points of,
+     - 218
+   * - Tarry’s property of double points of harmonic polygons,
+     - 219
+   * - Properties of centres of similitude of harmonic polygon,
+     - 220
+
+**SECTION VII.**
+
+.. list-table::
+   :widths: 88 12
+
+   * - **General Theory of Associated Figures,**
+     - 223
+   * - Associated figures defined,
+     - 223
+   * - Invariable points of associated figures,
+     - 223
+   * - Centres of similitude of associated figures,
+     - 224
+   * - Properties of invariable points,
+     - 224
+   * - Properties of centres of similitude,
+     - 224
+   * - Perspective centre defined,
+     - 225
+   * - Locus of centre of similitude of two polygons, each formed by a system of homologous lines,
+     - 225
+   * - Tarry’s line defined,
+     - 225
+   * - Properties of Tarry’s line,
+     - 226
+   * - Brocard angles of Tarry’s line,
+     - 226
+   * - Construction of Tarry’s line,
+     - 226
+   * - If the Brocard angles be equal, Tarry’s line becomes a harmonic polygon,
+     - 227
+   * - If they be unequal, Tarry’s line is not a closed polygon,
+     - 228
+   * - Exercises,
+     - 228
+   * - Miscellaneous Exercises,
+     - 230
+   * - Longchamps’ circle,
+     - 247

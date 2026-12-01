@@ -1,0 +1,70 @@
+:folio: 0244
+:page: 218
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0244 (p. 218)
+===================
+
+are in the ratio :math:`1 : 2`; and the squares of tangents from
+:math:`C, D, A` to the same circles are in the same ratio.
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   If the two harmonic polygons of Cor. 2 have
+   an even number of sides, the :math:`n` points of intersection of the
+   sides of the first with the corresponding opposite sides of
+   the second, respectively, are collinear.
+
+**Dem.**—For simplicity, suppose the figures are quadrilaterals,
+but the proof is general. Let :math:`P` be the point
+of intersection; then the angle :math:`ABE = AC'D'`. Hence
+:math:`ABC'D'` is a cyclic quadrilateral. Therefore :math:`P` is a
+point on the radical axis of the circumcircles. Hence
+the proposition is proved.
+
+.. rubric:: Cor. 3.
+
+.. enunciation::
+
+   In the general case the lines :math:`\alpha\alpha', \beta\beta', \gamma\gamma'` are
+   the sides of a polygon, homothetic with that formed by the
+   tangents at the angular points :math:`A, B, C,` &c. Hence it
+   follows, if the harmonic polygon :math:`ABC \ldots` be of an even
+   number of sides, that the intersections of the lines :math:`\alpha\alpha'`,
+   :math:`\beta\beta', \gamma\gamma'`, taken in opposite pairs, are collinear.
+
+.. rubric:: Prop. 12.
+
+.. enunciation::
+
+   The perpendiculars from the circumcentre
+   of a harmonic polygon, of any number of sides :math:`n` on the sides,
+   meet its Brocard circle in :math:`n` points, which connect concurrently
+   in two ways with the vertices of the polygon.
+
+This general proposition may be proved exactly in
+the same way as Prop. 2, page 196.
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   If the points of concurrence of the lines in this
+   proposition be :math:`\Omega, \Omega'`, these are called the Brocard Points
+   of the polygon; and the :math:`n` points :math:`L, M, N,` &c., in which
+   the perpendiculars meet the Brocard circle, for the same
+   reasons as in Cor. 2, p. 194, are called its Invariable
+   Points. Also the points of bisection of the symmedian
+   chords :math:`AK, BK, CK,` &c., will be its Double Points.
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   The :math:`n` lines joining respectively the invariable
+   points :math:`L, M, N \ldots` to :math:`n` corresponding points of figures
+   directly similar described on the sides of the harmonic

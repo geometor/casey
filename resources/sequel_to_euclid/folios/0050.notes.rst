@@ -1,0 +1,10 @@
+:folio: 0050
+:page: 24
+:unit: book_02/section_01
+
+Folio 0050 Notes
+================
+
+- Visually verified conclusion of Euler's four-point sign-convention remark from Prop. 7, complete Prop. 8 (perpendiculars from vertices of a square to a line), and enunciation plus opening equations of Prop. 9 (Stewart's Theorem; proof concludes on p. 25).
+- Two printed diagrams appear on this folio: Prop. 8 (square ABCD with diagonals meeting at O and perpendiculars AM, BN, CP, DQ to line L; not yet calibrated as SVG) and Prop. 9 (triangle ABC with cevian CD and altitude CE), wired via ``0050.g1.svg`` matching ``0050.json``.
+- Typographic note: plural symbols for perpendiculars and angles are encoded as ``\perp\text{s}`` and ``\angle\text{s}``.

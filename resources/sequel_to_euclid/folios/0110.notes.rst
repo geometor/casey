@@ -1,0 +1,10 @@
+:folio: 0110
+:page: 84
+:unit: book_06/section_02
+
+Folio 0110 Notes
+================
+
+- Visually verified the completion and demonstration of Prop. 2 (invariance of anti-homologous secant products :math:`OR \cdot OS' = OR' \cdot OS`) and Prop. 3 (axes of similitude of three circles via Menelaus' converse, establishing collinearity of the three external centres ``A', B', C'``).
+- One printed diagram appears at Prop. 2 showing two circles, their external centre of similitude ``O``, line of centres, and secant ``ORR'SS'``; no calibrated ``.g*.svg`` exists in ``folios/``.
+- Typographic note: Prop. 2 Dem. prints ``(Cor. 3, Prop. 2)`` (author's/printer's slip for Prop. 1, Cor. 3–4); preserved verbatim.

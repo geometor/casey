@@ -1,0 +1,10 @@
+:folio: 0154
+:page: 128
+:unit: book_06/section_06
+
+Folio 0154 Notes
+================
+
+- Visually verified completion of Prop. 1 Dem. (via *Componendo* and Euler's identity :math:`AB \cdot CD + BC \cdot AD = AC \cdot BD`), Prop. 2 (projective invariance of cross-ratio across transversals), Cor. 1, the Definition of the anharmonic ratio of a pencil, and Corollaries 2–3.
+- Mathematical invariants verified: :math:`MB : BN : NM :: AB \cdot CD : BC \cdot AD : CA \cdot BD` and :math:`\frac{AB \cdot CD}{BC \cdot AD} = \frac{A'B' \cdot C'D'}{B'C' \cdot A'D'}`.
+- Typographic note: Prop. 2 enunciation prints turned letter ``correspondiug`` (slip for ``corresponding``), normalized to ``corresponding``. No diagram appears on this folio (references Prop. 1 figure on p. 127).

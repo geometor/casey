@@ -1,0 +1,26 @@
+:folio: 0256
+:page: 230
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0256 (p. 230)
+===================
+
+tions of the centre :math:`O` on the lines :math:`PL`, :math:`PL'`; then :math:`(\alpha, \alpha')`, and the two other pairs of points similarly determined, are concyclic.
+
+**20.** Let :math:`M`, :math:`M'` be points of the radii :math:`OA`, :math:`OA'`, such that the anharmonic ratios :math:`(OAML)`, :math:`(OA'M'L')` are equal. The projections of :math:`O` on the lines :math:`PM`, :math:`P'M'`, and the other pairs of points determined in the same manner from the chords :math:`BB'`, :math:`CC'`, are concyclic.
+
+**21.** The circle of similitude of the three directly similar triangles :math:`ABC`, :math:`FDE`, :math:`E'F'D'` (fig., p. 177) passes through the Brocard points and Brocard centre of :math:`ABC`.
+
+**22–25.** If :math:`a`, :math:`b`, :math:`c` be the points of intersection of the corresponding sides of two equal and directly similar triangles, :math:`ABC`, :math:`A'B'C'`, whose centre of similitude is :math:`S`; then, 1°, if :math:`S` be the circumcentre of :math:`ABC`, it is the orthocentre of :math:`abc`; 2°, if it be the incentre of :math:`ABC`, it is the circumcentre of :math:`abc`; 3°, if :math:`S` be the symmedian point of :math:`ABC`, it is the centroid of :math:`abc`; 4°, if it be a Brocard point of :math:`ABC`, it is a Brocard point of :math:`abc`.
+
+**26.** State the corresponding propositions for :math:`ABC`, and the triangle formed by the lines joining corresponding vertices of :math:`ABC`, :math:`A'B'C'`.
+
+**27.** If a cyclic polygon of an even number of sides :math:`ABCD`, &c., turn round its circumcentre into the position :math:`A'B'C'D'`, &c., each pair of opposite sides of the polygon whose vertices are the intersection of corresponding sides are parallel.
+
+**28.** If a variable chord of a circle divide it homographically, prove that there is a fixed point (Lemoine point) whose distance from the chord is in a constant ratio to its length.
+
+**29.** In the same case, prove that there are two Brocard points, a Brocard angle, a Brocard circle, and systems of invariable points, and double points.
+
+**30.** Prove also that the circle can be inverted so that the inverses of the extremities of the homographic chords will be the extremities of a system of equal chords.

@@ -1,0 +1,51 @@
+:folio: 0098
+:page: 72
+:unit: book_06/section_01
+:kind: body
+:language: en
+
+Folio 0098 (p. 72)
+==================
+
+ratio :math:`BD : DC` is given, and :math:`BC` is given (Hyp.); :math:`\therefore` the point :math:`D` is given. In like manner the point :math:`E` is given. Again, the angle :math:`DAE` is evidently equal half the sum of the angles :math:`BAC, CAF`. Hence :math:`DAE` is right, and the circle described on the line :math:`DE` as diameter will pass through :math:`A`, and will be the required locus.
+
+.. rubric:: Cor. 1.
+
+The circle described about the triangle :math:`ABC` will cut the circle :math:`DAE` orthogonally.
+
+For, let :math:`O` be the centre of the :math:`\odot DAE`. Join :math:`AO`; then the angle :math:`DAO = ADO`, that is, :math:`DAC + CAO = BAD + ABO`; but :math:`BAD = DAC`; :math:`\therefore CAO = ABO`; :math:`\therefore AO` touches the :math:`\odot` described about the :math:`\triangle BAC`. Hence the :math:`\odot\text{s}` cut orthogonally.
+
+.. rubric:: Cor. 2.
+
+Any circle passing through the points :math:`B, C`, is cut orthogonally by the circle :math:`DAE`.
+
+.. rubric:: Cor. 3.
+
+If we consider each side of the triangle as base in succession, the three circles which are the loci of the vertices have two points common.
+
+.. rubric:: Prop. 8.
+
+.. enunciation::
+
+   *If through* :math:`O`, *the intersection of the diagonals of a quadrilateral* :math:`ABCD`, *a line* :math:`OH` *be drawn parallel to one of the sides* :math:`AB`, *meeting the opposite side* :math:`CD` *in* :math:`G`, *and the third diagonal in* :math:`H`, :math:`OH` *is bisected in* :math:`G`.
+
+**Dem.**—Produce :math:`HO` to meet :math:`AD` in :math:`I`, and let it meet :math:`BC` in :math:`J`.
+
+.. math::
+
+   \begin{aligned}
+   \text{Now} \qquad & IJ : JH :: AB : BF, \qquad \text{(Prop. 3.)} \\
+   \text{and} \qquad & OJ : JG :: AB : BF; \\
+   \text{therefore} \qquad & IO : GH :: AB : BF; \\
+   \text{but} \qquad & AB : BF :: IO : OG; \quad \therefore OG = GH.
+   \end{aligned}
+
+.. rubric:: Cor.
+
+:math:`GO` is a mean proportional between :math:`GJ` and :math:`GI`.
+
+.. rubric:: Prop. 9.
+
+.. enunciation::
+
+   *If a triangle given in species have one angular point fixed, and if a second angular point moves along a given line, the third will also move along a given line.*

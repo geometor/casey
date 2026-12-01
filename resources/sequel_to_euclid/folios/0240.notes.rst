@@ -1,0 +1,10 @@
+:folio: 0240
+:page: 214
+:unit: supplementary_chapter/section_06
+
+Folio 0240 Notes
+================
+
+- Visually verified Cor. 1 and Cor. 2 of Prop. 9 (with proof of Cor. 2 referencing :math:`KV \parallel A'T` on folio ``0239``) and full enunciation of Prop. 10 (Demonstration begins on folio ``0241``).
+- Printed geometric diagram splits the enunciation of Prop. 10, showing circumcircle centred at :math:`O`, vertices :math:`A, B` with tangents at :math:`A` and :math:`B`, symmedian point :math:`K`, centre :math:`O'` on :math:`OK`, division points :math:`A'', B''` on :math:`KA, KB`, and intersections :math:`U, V` formed by parallels through :math:`A'', B''`; no ``0240.g1.svg`` exists in ``folios/``, so no ``.. picture::`` directive was emitted.
+- Omitted running header (``214 A SEQUEL TO EUCLID.``) and Google watermark; no Errata entries apply to p. 214.

@@ -1,0 +1,24 @@
+:folio: 0144
+:page: 118
+:unit: book_06/section_05
+:kind: body
+:language: en
+
+Folio 0144 (p. 118)
+===================
+
+inversion, and the inverse of the common centre of the original system.
+
+*Cor.* 2.—If a variable circle touch two concentric circles, it will cut any other circle concentric with them at a constant angle. Hence, by inversion, if a variable circle touch two circles of a coaxal system, it will cut any other circle of the system at a constant angle.
+
+*Cor.* 3.—If a variable circle touch two fixed circles, its radius has a constant ratio to the perpendicular from its centre on the radical axis of the two circles, for it cuts the radical axis at a constant angle.
+
+*Cor.* 4.—The inverse of a system of concurrent lines is a system of coaxal :math:`\odot\text{s}` intersecting in two real points.
+
+*Cor.* 5.—If a system of coaxal circles having real limiting points be inverted from either limiting point, they will invert into a concentric system of circles.
+
+*Cor.* 6.—If a coaxal system of either species be inverted from any arbitrary point, it inverts into another system of the same species.
+
+**Prop. 7.**—*If a variable circle touch two fixed circles, its radius has a constant ratio to the perpendicular from its centre on the radical axis.*
+
+**Dem.**—This is *Cor.* 3 of the last Proposition; but it is true universally, and not only as proved there for the case where the :math:`\odot` cuts the radical axis. On account of its importance we give an independent proof here. Let the centres of the fixed :math:`\odot\text{s}` be :math:`O`, :math:`O'`, and that of the variable :math:`\odot` :math:`O''`. Join :math:`OO'`, and produce it to meet the fixed :math:`\odot\text{s}` in the points :math:`C, C'`: upon :math:`CC'` describe a :math:`\odot`: let :math:`O'''` be its centre : let fall the :math:`\perp\text{s}` :math:`O''A, O'''B` on the radical axis : let :math:`D` be the point of contact of :math:`O''` with :math:`O`; then the lines :math:`CD` and :math:`O'''O''` will meet in the centre

@@ -1,0 +1,33 @@
+:folio: 0025
+:page: [errata 2]
+:unit: front_matter
+:kind: front_matter
+:language: en
+
+Folio 0025 (p. [errata 2])
+==========================
+
+ERRATA.
+-------
+
+.. list-table::
+   :widths: 18 22 60
+
+   * - Page 168,
+     - line 7,
+     - *for* isotomic *read* isotomic conjugates.
+   * - „ 187,
+     - „ 2,
+     - *after* centres *supply* are.
+   * - „ 209,
+     - lines 3, 10, 11,
+     - *for* :math:`\delta^2 R^2` *read* :math:`\delta^2 / R^2`.
+   * - „ 209,
+     - line 25,
+     - *after* :math:`A_2 A_{n-2}` *supply* &c.
+   * - „ 216,
+     - „ 6,
+     - *for* radius *read* diameter.
+   * - „ 248,
+     - „ 15,
+     - *for* :math:`2 : 1` *read* ratio :math:`2 : 1`.

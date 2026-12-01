@@ -1,0 +1,11 @@
+:folio: 0128
+:page: 102
+:unit: book_06/section_04
+
+Folio 0128 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 102): opening of the demonstration of Prop. 9 (inversive invariance of the squared common tangent divided by the product of diameters, breaking at "equal respectively" onto folio 0129; note that Prop. 9's enunciation on folio 0127 ended with a printer's comma in the 1888 edition).
+- Verified key invariant: via the mutually orthogonal circle :math:`A'B'C'D'` (Prop. 4, Cor. 3) and cross-ratio invariance (Prop. 8), :math:`\frac{AC \cdot BD}{AB \cdot CD} = \frac{A'C' \cdot B'D'}{A'B' \cdot C'D'} = \frac{ac \cdot bd}{ab \cdot cd}`.
+- Linked calibrated vector diagram ``0128.g1.svg`` depicting original circles :math:`X, Y` (line of centres :math:`ABCD`), inverse circles :math:`X', Y'` (line of centres :math:`abcd`), inversion centre :math:`O`, and orthogonal circle :math:`A'B'C'D'`.
+- Omitted running header ("102 A SEQUEL TO EUCLID.").

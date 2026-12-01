@@ -1,0 +1,10 @@
+:folio: 0142
+:page: 116
+:unit: book_06/section_05
+
+Folio 0142 Notes
+================
+
+- Visually verified Prop. 3 reference (Book III, Sec. I, Prop. 26) and Corollaries 1–4, Prop. 4 with proof, and Prop. 5 with opening of proof.
+- Scan includes an unextracted marginal diagram beside Cor. 1–2 showing orthogonal circles :math:`X` (centre :math:`O`) and :math:`Y`, points :math:`A, B, C, D` (no ``0142.g1.svg`` present in ``folios/``).
+- Page ends mid-sentence ("the tangents drawn from the centre of :math:`X` to :math:`W`"), continuing onto folio 0143 (p. 117).

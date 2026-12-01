@@ -1,0 +1,10 @@
+:folio: 0069
+:page: 43
+:unit: book_03/section_01
+
+Folio 0069 Notes
+================
+
+- Visually verified complete Prop. 23 (existence and perpendicularity of the radical axis), definitions of radical axis, limiting points, and radical centre, and Corollaries 1–3 (orthogonal circle pencil through limiting points and orthogonal circle centred at the radical centre).
+- One printed geometric diagram appears at Prop. 23 showing circles C, C', radical axis DG, tangents DE, DE', GF, GF', and limiting points I, I', wired via ``0069.g1.svg`` matching ``0069.json``.
+- Typographic note: in Cor. 3 line 2, a stray inked type-space/bracket mark appears after ``and`` (``and] which``); omitted in clean transcription.

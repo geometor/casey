@@ -1,0 +1,10 @@
+:folio: 0257
+:page: 231
+:unit: supplementary_chapter/section_08
+
+Folio 0257 Notes
+================
+
+- Visually verified the opening of *Miscellaneous Exercises* (Supplementary Chapter, Section VIII), covering Exercises 1–4 (symmedian point, medians, antiparallels, circumcircle diameters) and Exercise 5 (Neuberg's theorem on the circular locus of vertex :math:`A` given base :math:`BC` and Brocard angle, i.e. the Neuberg circle, proof opening and continuing onto folio ``0258``).
+- Embedded calibrated diagram ``0257.g1.svg`` via ``.. picture:: 0257.g1.svg`` (placed cleanly between the enunciation of Ex. 5 and its proof so the sentence ``Through K draw FE parallel to BC`` is not split mid-clause).
+- Omitted running header (``MISCELLANEOUS EXERCISES. 231``) and printer's gathering signature ``R 2`` at the foot of the page.

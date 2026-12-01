@@ -1,0 +1,14 @@
+{
+  "folio": "0196",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0196.g1.png",
+      "svg_file": "0196.g1.svg",
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Casey 1888 Folio 0196 Figure g1"
+    }
+  ]
+}

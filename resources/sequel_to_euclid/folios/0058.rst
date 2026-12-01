@@ -1,0 +1,36 @@
+:folio: 0058
+:page: 32
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0058 (p. 32)
+==================
+
+Join PH, and produce it to meet the circumference of the larger :math:`\odot` in E. Draw :math:`QF \parallel` to PE. Join EF, which will be the common tangent required.
+
+**Dem.**—The lines HE and QF are, from the construction, equal; and since they are :math:`\parallel`, the fig. HEFQ is a :math:`\Box`; :math:`\therefore` the :math:`\angle PEF = PHQ =` right angle; :math:`\therefore` EF is a tangent at E; and since :math:`\angle EFQ = EHQ =` right angle, EF is a tangent at F. The tangent EF is called a *direct* common tangent.
+
+If with P as centre, and a radius equal to the sum of the radii of the two given :math:`\odot\text{s}`, we shall describe a :math:`\odot`, we shall have a common tangent which will pass between the :math:`\odot\text{s}`, and one which is called a transverse common tangent.
+
+**Prop. 8.**—*If a line passing through the centres of two circles cut them in the points A, B, C, D, respectively; then the square of their direct common tangent is equal to the rectangle* :math:`AC \cdot BD`.
+
+**Dem.**—We have (see last fig.) :math:`AI = CQ`; to each add IC, and we get :math:`AC = IQ`. In like manner, :math:`BD = GQ`. Hence :math:`AC \cdot BD = IQ \cdot QG = EF^2`.
+
+*Cor. 1.*—If the two :math:`\odot\text{s}` touch, the square of their common tangent is equal to the rectangle contained by their diameters.
+
+*Cor. 2.*—The square of the transverse common tangent of the two :math:`\odot\text{s} = AD \cdot BC`.
+
+*Cor. 3.*—If ABC be a semicircle, PE a :math:`\perp` to AB from any point P, CQD a :math:`\odot` touching PE, the semicircle ACB, and the semicircle on PB; then, if QR be the diameter of CQD, :math:`AB \cdot QR = EP^2`.
+
+**Dem.**
+
+.. math::
+
+   \begin{aligned}
+   PB \cdot QR &= PQ^2, & (\textit{Cor.}\ 1) \\
+   AP \cdot QR &= EP^2 - PQ^2; & \text{(6)} \\
+   \text{therefore, by addition,}\qquad AB \cdot QR &= EP^2.
+   \end{aligned}
+
+*Cor. 4.*—If two :math:`\odot\text{s}` be described to touch an ordi-

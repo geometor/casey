@@ -1,0 +1,28 @@
+:folio: 0073
+:page: 47
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0073 (p. 47)
+==================
+
+:math:`= DEF`; :math:`\therefore` the :math:`\angle EFC = EFD`. Hence each is right. Now, since the :math:`\triangle OCE` is right-angled at :math:`C`, and :math:`CF` perpendicular to :math:`OE`, :math:`OF \cdot OE = OC^2`; but since the quadrilateral :math:`AFEB` has the opposite angles :math:`B` and :math:`F` right angles, it is inscribed in a :math:`\odot`. The rectangle :math:`OF \cdot OE = OA \cdot OB`; but :math:`OF \cdot OE = OC^2`; :math:`\therefore OA \cdot OB = OC^2 = \text{radius}^2`; :math:`\therefore BE` is the polar of :math:`A`, and this is the locus of the point :math:`E`.
+
+*Cor. 1.*—If from every point in a given line tangents be drawn to a given circle, the chord of contact passes through the pole of the given line.
+
+*Cor. 2.*—If from any given point two tangents be drawn to a given circle, the chord of contact is the polar of the given point.
+
+.. rubric:: Prop. 29.
+
+The older geometers devoted much time to the solution of problems which required the construction of triangles under certain conditions. Three independent data are required for each problem. We give here a few specimens of the modes of investigation employed in such questions, and we shall give some additional ones under the Sixth Book.
+
+.. enunciation::
+
+   (1). Given the base of a triangle the vertical angle, and the sum of the sides: construct it.
+
+**Analysis.**—Let :math:`ABC` be the :math:`\triangle`; produce :math:`AC` to :math:`D`, and make :math:`CD = CB`; then :math:`AD =` sum of sides, and is given; and the :math:`\angle ADB =` half the :math:`\angle ACB`, and is given. *Hence we have the following method of construction*:—On the base :math:`AB` describe a segment of a :math:`\odot` containing an :math:`\angle =` half the given vertical :math:`\angle`, and from the centre :math:`A`, with a distance equal to the sum of the sides as radius, describe a :math:`\odot` cutting this segment in :math:`D`. Join :math:`AD`, :math:`DB`, and make the :math:`\angle DBC = ADB`; then :math:`ABC` is the :math:`\triangle` required.
+
+.. enunciation::
+
+   (2). Given the vertical angle of a triangle, and the segments into which the line bisecting it divides the base: construct it.

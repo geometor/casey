@@ -1,0 +1,32 @@
+:folio: 0221
+:page: 195
+:unit: supplementary_chapter/section_05
+:kind: body
+:language: en
+
+Folio 0221 (p. 195)
+===================
+
+.. note::
+
+   The Brocard circle is called after M. H. Brocard, *Chef de Bataillon*,
+   who first studied its properties in the *Nouvelle Correspondance,
+   Mathematique*, tomes III., IV., V., VI. (1876, '77, '78, '79); and
+   subsequently in two Papers read before the Association Française pour
+   l'avancement des Sciences, Congrès d'Alger, 1881, and Congrès de Rouen,
+   1883. Several Geometers have since studied its properties, especially
+   Neuberg, M'Cay, and Tucker.
+
+.. rubric:: Prop. 1.
+
+.. enunciation::
+
+   Brocard's first triangle is inversely similar to :math:`ABC`.
+
+.. picture:: 0221.g1.svg
+   :alt: Triangle ABC in its circumcircle (centre O) with Brocard circle on diameter OK, Brocard points Omega and Omega', Brocard's First Triangle A'B'C', Lemoine hexagon vertices D, D', E, E', F, F', and side midpoints X, Y, Z.
+
+**Dem.**—Since :math:`OA'` is perpendicular to :math:`BC`, and :math:`OB'`
+to :math:`AC`, the angle :math:`A'OB'` is equal to :math:`ACB`; but
+[*Euc.* III. XXI.] :math:`A'OB'` is equal to :math:`A'C'B'`. Hence
+:math:`A'C'B'` is equal

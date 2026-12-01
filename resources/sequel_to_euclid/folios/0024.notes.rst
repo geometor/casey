@@ -1,0 +1,10 @@
+:folio: 0024
+:page: [errata 1]
+:unit: front_matter
+
+Folio 0024 Notes
+================
+
+- First unnumbered Errata leaf (verso following p. xix), recording three typographical corrections for pp. 158, 183, and 226.
+- Italicized ``for`` and ``read`` and printed ditto marks (``„``) preserved faithfully.
+- No diagrams or page numbers appear on this folio.

@@ -1,0 +1,38 @@
+:folio: 0270
+:page: 244
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0270 (p. 244)
+===================
+
+**107.** Prove a corresponding property for isotomic conjugates.
+
+**108.** In fig., p. 207, prove that
+
+.. math::
+
+   OS : OS' :: \cos \left(\omega - \frac{\pi}{n}\right) : \cos \left(\omega + \frac{\pi}{n}\right).
+
+**109.** If :math:`AA'`, :math:`BB'`, :math:`CC'` be fixed chords of a circle :math:`X`, and circles cutting :math:`X` at equal angles be described through the points :math:`A`, :math:`A'`; :math:`B`, :math:`B'`; :math:`C`, :math:`C'`, respectively, the locus of their radical centre is a right line. (M'CAY.)
+
+**110.** Find the locus of a point in the plane of a triangle, which is such that the triangle formed by joining the feet of its perpendiculars may have a given Brocard angle.
+
+**111.** If the extremities of the base of a triangle be given in position, and also the symmedian passing through one of the extremities, the locus of the vertex is a circle.
+
+**112.** If through the extremities :math:`A`, :math:`B`; :math:`B`, :math:`C`; :math:`C`, :math:`D`, &c., of the sides of a harmonic polygon circles be described touching the Brocard circle, the contacts being all of the same species, these circles cut the circumcircle at equal angles, and are all tangential to a circle coaxal with the Brocard circle and circumcircle.
+
+**113.** The radical axis of the circumcircle and cosine circles of a harmonic quadrilateral passes through the symmedian point of the quadrilateral.
+
+**114.** If the Brocard angles of two harmonic polygons, :math:`A`, :math:`B`, be complementary, and if the cosine circle of :math:`A` be the circumcircle of :math:`B`, the cosine circle of :math:`B` is equal to the circumcircle of :math:`A`.
+
+**115–117.** In the same case, if the cosine circle of :math:`B` coincide with the circumcircle of :math:`A`; and :math:`n`, :math:`n'` be the numbers of sides of the polygons; :math:`\omega`, :math:`\omega'` their Brocard angles; :math:`\delta` the diameter of their common Brocard circle; then—
+
+1°. :math:`\tan \omega = \cos \frac{\pi}{n} \div \cos \frac{\pi}{n'}`.
+
+2°. The Brocard points of :math:`A` coincide with those of :math:`B`.
+
+3°. :math:`\delta^2 \cos^2 \frac{\pi}{n} = R^2 \cos \left(\frac{\pi}{n} + \frac{\pi}{n'}\right) \cos \left(\frac{\pi}{n} - \frac{\pi}{n'}\right)`.
+
+**118.** If through the vertices of a harmonic polygon of any number of sides circles be described, cutting its circumcircle and Brocard circle orthogonally, their points of intersection with the

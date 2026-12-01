@@ -1,0 +1,32 @@
+:folio: 0135
+:page: 109
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0135 (p. 109)
+===================
+
+chord which subtends a right :math:`\angle` at a fixed point :math:`P`; :math:`AE, BE` tangents at :math:`A` and :math:`B`, then :math:`E` is the pole of :math:`AB`: it is required to find the locus of :math:`E`. Let :math:`O` be the centre of :math:`X`. Join :math:`OE`, intersecting :math:`AB` in :math:`I`; then, denoting the radius of :math:`X` by :math:`r`, we have :math:`OI^2 + AI^2 = r^2`; but :math:`AI = IP`, since the :math:`\angle APB` is right; :math:`\therefore OI^2 + IP^2 = r^2`; :math:`\therefore` in the :math:`\triangle OIP` there are given the base :math:`OP` in magnitude and position, and the sum of the squares of :math:`OI, IP` in magnitude. Hence the locus of the point :math:`I` is a :math:`\odot` (Prop. 2, *Cor.*, Book II.). Let this be the :math:`\odot INR`. Again, since the :math:`\angle OAE` is right, and :math:`AI` is :math:`\perp` to :math:`OE`, we have :math:`OI \cdot OE = OA^2 = r^2`. Hence the point :math:`E` is the inverse of the point :math:`I` with respect to the :math:`\odot X`; and since the locus of :math:`I` is a :math:`\odot`, the locus of :math:`E` will be a circle (see Prop. 1).
+
+.. rubric:: Prop. 14.
+
+.. enunciation::
+
+   *If two circles, whose radii are* :math:`R, r`, *and distance between their centres* :math:`\delta`, *be such that a quadrilateral inscribed in one is circumscribed about the other; then*
+
+   .. math::
+
+      \frac{1}{(R + \delta)^2} + \frac{1}{(R - \delta)^2} = \frac{1}{r^2}.
+
+**Dem.**—Produce :math:`AP, BP` (see last fig.) to meet the :math:`\odot X` again in the points :math:`C` and :math:`D`; then, since the chords :math:`AD, DC, CB` subtend right :math:`\angle\text{s}` at :math:`P`, the poles of these chords, viz., the points :math:`H, G, F`, will be points on the locus of :math:`E`; then, denoting that locus by :math:`Y`, we see that the quadrilateral :math:`EFGH` is inscribed in :math:`Y` and circumscribed about :math:`X`. Let :math:`Q` be the centre of :math:`Y`; then radius of :math:`Y = R`, and :math:`OQ = \delta`. Now, since :math:`N` is a point on the locus of :math:`I` (see Dem. of last Prop.), :math:`ON^2 + PN^2 = r^2`; but :math:`PN = OR`; :math:`\therefore ON^2 + OR^2 = r^2`. Again, let :math:`OQ` produced meet :math:`Y` in the points :math:`L` and :math:`M`; then :math:`L` and :math:`M` are the inverses of the points :math:`N` and :math:`R` with respect to :math:`X`. Hence
+
+.. math::
+
+   ON \cdot OL = r^2; \quad \text{that is } ON \cdot (R + \delta) = r^2;
+
+therefore
+
+.. math::
+
+   ON = \frac{r^2}{R + \delta}.

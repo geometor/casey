@@ -1,0 +1,21 @@
+:folio: 0011
+:page: vii
+:unit: front_matter
+:kind: front_matter
+:language: en
+
+Folio 0011 (p. vii)
+===================
+
+named). The other writers to whom I am indebted are mentioned in the text.
+
+The principles of Modern Geometry contained in the Work are, in the present state of science, indispensable in Pure and Applied Mathematics,\ [*]_ and in Mathematical Physics;\ [*]_ and it is important that the Student should become early acquainted with them.
+
+JOHN CASEY.
+
+| 86, South Circular Road,
+| Dublin, *Aug.* 31, 1886.
+
+.. [*] See Chalmers’ “Graphical Determination of Forces in Engineering Structures,” and Lévy’s “Statique Graphique.”
+
+.. [*] See Sir W. Thomson’s Papers on “Electrostatics and Magnetism”; Clerk Maxwell’s “Electricity.”

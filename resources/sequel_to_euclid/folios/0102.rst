@@ -1,0 +1,48 @@
+:folio: 0102
+:page: 76
+:unit: book_06/section_01
+:kind: body
+:language: en
+
+Folio 0102 (p. 76)
+==================
+
+Let :math:`ABC, A'B'C'` be the two :math:`\triangle\text{s}`, having the lines joining their corresponding vertices meeting in a point :math:`O`: it is required to prove that the three points :math:`X, Y, Z`, which are the intersections of corresponding sides, are collinear.
+
+**Dem.**—From :math:`A, B, C` let fall three pairs of :math:`\perp\text{s}` on the sides of the :math:`\triangle A'B'C'`; and from :math:`O` let fall three :math:`\perp\text{s}` :math:`p', p'', p'''` on the sides :math:`B'C', C'A', A'B'`.
+
+Now we have, from *Cor.*, Prop. 3,
+
+.. math::
+
+   \frac{AP}{AP'} = \frac{p'''}{p''}, \quad \frac{BQ}{BQ'} = \frac{p'}{p'''}, \quad \frac{CR}{CR'} = \frac{p''}{p'}.
+
+Hence the product of the ratios,
+
+.. math::
+
+   \frac{AP}{AP'}, \quad \frac{BQ}{BQ'}, \quad \frac{CR}{CR'} = \text{unity}.
+
+Again we have, independent of sign, :math:`\text{(IV.)}`
+
+.. math::
+
+   \frac{AZ}{ZB} = \frac{AP}{BQ'}, \quad \frac{BX}{XC} = \frac{BQ}{CR'}, \quad \frac{CY}{AY} = \frac{CR}{AP'}.
+
+Hence the product of the three ratios
+
+.. math::
+
+   \frac{AZ}{ZB}, \quad \frac{BX}{XC}, \quad \frac{CY}{YA}
+
+is equal to the product of the three ratios
+
+.. math::
+
+   \frac{AP}{BQ'}, \quad \frac{BQ}{CR'}, \quad \frac{CR}{AP'};
+
+and, therefore, equal to unity. Hence, by *Cor.*, Prop. 4, the points :math:`X, Y, Z` are collinear.
+
+.. rubric:: Cor.
+
+If two :math:`\triangle\text{s}` be such that the points of intersection of corresponding sides are collinear, then the lines joining corresponding vertices are concurrent.

@@ -1,0 +1,10 @@
+:folio: 0011
+:page: vii
+:unit: front_matter
+
+Folio 0011 Notes
+================
+
+- Conclusion of the Preface (p. vii), signed ``JOHN CASEY.`` and dated ``86, South Circular Road, Dublin, Aug. 31, 1886.`` (noting the 4th-edition preface date retained in the 1888 5th edition).
+- Contains two symbol-marked footnotes (``*`` and ``†``) citing Chalmers, Lévy, Sir W. Thomson, and Clerk Maxwell; encoded with reST auto-symbol footnotes (``[*]_``).
+- Running header ``PREFACE.`` and page number ``vii`` omitted per protocol.

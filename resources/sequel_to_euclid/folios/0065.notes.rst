@@ -1,0 +1,10 @@
+:folio: 0065
+:page: 39
+:unit: book_03/section_01
+
+Folio 0065 Notes
+================
+
+- Visually verified conclusion and corollary of Prop. 17, complete Prop. 18 (Philo's minimum line through E between AC and BC), and opening of the small-print infinitesimal-motion scholium (continues on p. 40).
+- One printed geometric diagram appears at Prop. 18 showing triangle ABC in its circumcircle, extended altitude CDL, perpendicular EK, diameter KC, comparison line FEG, and parallel JHI; no ``.g*.svg`` exists in ``folios/`` yet.
+- Typographic note: capital ``I`` in ``IK`` and ``If`` appears lightly inked on the scan; confirmed from context and figure labels.

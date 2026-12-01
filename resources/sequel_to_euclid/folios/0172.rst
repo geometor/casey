@@ -1,0 +1,44 @@
+:folio: 0172
+:page: 146
+:unit: book_06/section_07
+:kind: body
+:language: en
+
+Folio 0172 (p. 146)
+===================
+
+.. rubric:: (3)
+
+.. enunciation::
+
+   Lines drawn from any variable point in the plane of a quadrilateral to the six points of intersection of its four sides form a pencil in involution.
+
+This Proposition is evidently the reciprocal of (1), Prop. 9, Section VI. The following is a direct proof : Let :math:`ABCD` be the quadrilateral, and let its opposite sides meet in the points :math:`E` and :math:`F`, and let :math:`O` be the point in the plane of the quadrilateral; the pencil from :math:`O` to the points :math:`A`, :math:`B`, :math:`C`, :math:`D`, :math:`E`, :math:`F` is in involution.
+
+**Dem.**—Join :math:`OE`, cutting the sides :math:`AD`, :math:`BC` in :math:`X` and :math:`Y`. Join :math:`EF`. Now, the pencil :math:`(O . XADF) = (E . XADF) = (E . YBCF) = (O . YBCF) = (O . XBCF)`; :math:`\therefore (O . EADF) = (O . EBCF)`. Hence the pencil is in involution.
+
+.. rubric:: (4)
+
+.. enunciation::
+
+   If two vertices of a triangle move on fixed lines, while the three sides pass through three collinear points, the locus of the third vertex is a right line.
+
+Hence, reciprocally, *If two sides of a triangle pass through fixed points, while the vertices move on three concurrent lines, the third side will pass through a fixed point.*
+
+.. rubric:: (5)
+
+.. enunciation::
+
+   To describe a triangle about a circle, so that its three vertices may be on three given lines.
+
+This is solved by inscribing in the circle a triangle whose three sides shall pass through the poles of the three given lines, and drawing tangents at the angular points of the inscribed triangle.
+
+.. rubric:: (4). BRIANCHON'S THEOREM.
+
+.. enunciation::
+
+   If a hexagon be described about a circle, the three lines joining the opposite angular points are concurrent.
+
+This is the reciprocal of Pascal's Theorem : we prove it as follows:—
+
+Let :math:`ABCDEF` be the circumscribed hexagon; the three diagonals :math:`AD`, :math:`BE`, :math:`CF` are concurrent. For, let

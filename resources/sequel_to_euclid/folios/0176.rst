@@ -1,0 +1,32 @@
+:folio: 0176
+:page: 150
+:unit: book_06/section_08
+:kind: body
+:language: en
+
+Folio 0176 (p. 150)
+===================
+
+**21.** If a variable :math:`\odot` touch two fixed :math:`\odot\text{s}`, its radius varies as the square of the tangent drawn to it from either limiting point.
+
+**22.** If two :math:`\odot\text{s}`, whose centres are :math:`O`, :math:`O'`, intersect, as in Euclid (I. 1), and :math:`OO'` be joined, and produced to :math:`A`, and a :math:`\odot` :math:`GDH` be described, touching the :math:`\odot\text{s}` whose centres are :math:`O`, :math:`O'`, and also touching the line :math:`AO`; then, if we draw the radical axis :math:`EE'` of the :math:`\odot\text{s}`, intersecting :math:`OO'` in :math:`C`, and the diameter :math:`DF` of the :math:`\odot` :math:`GHD`, and join :math:`EF`, the figure :math:`CDFE` is a square.
+
+**Dem.**—The line joining the points of contact :math:`G` and :math:`H` will pass through :math:`C`, the internal centre of similitude of the :math:`\odot\text{s}` :math:`O`, :math:`O'`; therefore :math:`CG \cdot CH = CE^2`; but :math:`CD^2 = CG \cdot CH`; therefore :math:`CD = CE`.
+
+Again, let :math:`O''` be the centre of :math:`GDH`, and :math:`D'` the middle point of :math:`AO`; then the :math:`\odot` whose centre is :math:`D'` and radius :math:`D'A` touches the :math:`\odot\text{s}` :math:`O`, :math:`O'`; hence (by Theorem 7, Section V.) the :math:`\perp` from :math:`O''` on :math:`EE' : O''D :: CD' : D'A`; that is, in the ratio of :math:`2 : 1`. Hence the Proposition is proved.
+
+**23.** If a quadrilateral be circumscribed to a :math:`\odot`, the centre and the middle points of the diagonals are collinear.
+
+**24.** If one diagonal of a quadrilateral inscribed in a :math:`\odot` be bisected by the other, the square of the latter :math:`=` half the sum of the squares of the sides.
+
+**25.** If a :math:`\triangle` given in species moves with its vertices on three fixed lines, it marks off proportional parts on these lines.
+
+**26.** Through the point of intersection of two :math:`\odot\text{s}` draw a line so that the sum or the difference of the squares of the chords of the :math:`\odot\text{s}` shall be given.
+
+**27.** If two :math:`\odot\text{s}` touch at :math:`A`, and :math:`BC` be any chord of one touching the other; then the sum or difference of the chords :math:`AB`, :math:`AC` bears to the chord :math:`BC` a constant ratio. Distinguish the two cases.
+
+**28.** If :math:`ABC` be a :math:`\triangle` inscribed in a :math:`\odot`, and if a :math:`\parallel` to :math:`AC` through the pole of :math:`AB` meet :math:`BC` in :math:`D`, then :math:`AD` is :math:`= CD`.
+
+**29.** The centres of the four :math:`\odot\text{s}` circumscribed about the :math:`\triangle\text{s}` formed by four right lines are concyclic.
+
+**30.** Through a given point draw two transversals which shall intercept given lengths on two given lines.

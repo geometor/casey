@@ -1,0 +1,10 @@
+:folio: 0068
+:page: 42
+:unit: book_03/section_01
+
+Folio 0068 Notes
+================
+
+- Visually verified complete Prop. 21 (tangent-length squared along a line via centre perpendicular) and complete Prop. 22 (construction of an orthogonal circle from a given centre) with Corollaries 1–2.
+- Two printed geometric diagrams appear on this folio: Prop. 21 (circle C, perpendicular CD to line GD, tangents DE and GF) and Prop. 22 (orthogonal circles BED centred at C and BFD centred at A meeting at B, D); neither has a calibrated ``.g*.svg`` in ``folios/`` yet.
+- Typographic note: circle letterings vary slightly across lines in Prop. 22 (``BED``/``BDE`` and ``BFD``/``BDF``); preserved verbatim.

@@ -1,0 +1,10 @@
+:folio: 0219
+:page: 193
+:unit: supplementary_chapter/section_04
+
+Folio 0219 Notes
+================
+
+- Visually verified completion of Prop. 5 and its demonstration, Def. 5 (adjoint points :math:`S_1', S_2', S_3'`), Prop. 6 (collinear triads of corresponding points passing through director point :math:`E` with circular loci) with demonstration, and Cor. 1.
+- No diagrams on this folio.
+- Omitted running header (``A SYSTEM OF THREE SIMILAR FIGURES. 193``) and Google watermark.

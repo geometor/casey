@@ -1,0 +1,10 @@
+:folio: 0181
+:page: 155
+:unit: book_06/section_08
+
+Folio 0181 Notes
+================
+
+- Visually verified conclusion of Ex. 61 (Steiner's construction and Dr. Hart's elementary proof of Malfatti's Problem, citing *Quarterly Journal*, vol. i. p. 219) and Ex. 62 (harmonic-mean transversal locus).
+- One printed geometric diagram appears in the upper half of the folio for Malfatti's Problem: triangle :math:`ABC` containing the three Malfatti circles and the auxiliary circles :math:`GT`, :math:`HQ`, :math:`ES`, common tangents :math:`DE`, :math:`FG`, :math:`HI` concurrent at :math:`K`, and contact labels :math:`L, M, N, O, P, Q, R, S, T`; no calibrated ``0181.g1.svg`` exists in ``folios/`` yet.
+- Typographic notes: the third triad at the end of Steiner's construction is printed verbatim as ``AB, BC, HI`` (an unrecorded misprint for ``AC, BC, HI``); the letter ``e`` in ``tangents`` (line 4 below diagram) and three of the four vincula in Ex. 62 are lightly inked/dropped in the scan.

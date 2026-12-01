@@ -1,0 +1,29 @@
+:folio: 0228
+:page: 202
+:unit: supplementary_chapter/section_05
+:kind: body
+:language: en
+
+Folio 0228 (p. 202)
+===================
+
+.. enunciation::
+
+   :math:`A'BC', A'B'C`, pass through the point of contact of the nine-points
+   circle of :math:`ABC` with its inscribed circle.
+
+**Dem.**—Let :math:`O` be the circumcentre. Join :math:`OA`, and draw
+:math:`A''E` parallel to :math:`OA`, meeting :math:`OH` in :math:`E`; then
+:math:`EA'` is a radius of the nine-points circle.
+
+.. picture:: 0228.g1.svg
+   :alt: Triangle ABC in its circumcircle (centre O) with orthocentre H, nine-points centre E on OH, Euler point A'', angle bisector AD containing incentres I and I', foot L on AB, and intersection F.
+
+Let :math:`AD` be the bisector of the angle :math:`BAC`; then the incentres of
+the triangles :math:`ABC, ABC'` are in the line :math:`AD`. Let these be
+:math:`I, I'`. Join :math:`I'A''`. It is required to prove that :math:`I'A''`
+passes through the point of contact of the nine-points circle with the incircle
+of :math:`ABC`. From :math:`I` let fall the perpendicular :math:`IL` on
+:math:`AB`. Join :math:`LI'`. It is easy to see that the triangle :math:`ILI'`
+is isosceles;—in fact :math:`IL` is equal to :math:`LI'`. Hence if :math:`r`
+be the inradius of the triangle :math:`ABC`,

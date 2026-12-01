@@ -1,0 +1,10 @@
+:folio: 0153
+:page: 127
+:unit: book_06/section_06
+
+Folio 0153 Notes
+================
+
+- Visually verified completion of the Section VI opening Definition (listing all six anharmonic ratios of four collinear points :math:`A, B, C, D` and their reciprocals) and Prop. 1 (enunciation and opening of the Demonstration, continuing on p. 128).
+- Mathematical invariants verified: the six anharmonic ratios formed from the three segment-pair rectangles :math:`AB \cdot CD`, :math:`BC \cdot AD`, :math:`CA \cdot BD`, and the similar-triangle proportions :math:`\frac{MB}{OD} = \frac{AB}{AD}` and :math:`\frac{OD}{BN} = \frac{CD}{BC}` for :math:`MN \parallel OD`.
+- Diagram note: scan displays a right-hand figure of pencil :math:`(O\,.\,ABCD)` cut by transversals :math:`ABCD`, :math:`A'B'C'D'` and parallels :math:`MBN`, :math:`M'B'N'` to :math:`OD`; no calibrated ``0153.g1.svg`` exists yet in ``folios/``, so no ``.. picture::`` directive was inserted.

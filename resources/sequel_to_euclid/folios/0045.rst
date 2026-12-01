@@ -1,0 +1,50 @@
+:folio: 0045
+:page: 19
+:unit: book_01/section_02
+:kind: body
+:language: en
+
+Folio 0045 (p. 19)
+==================
+
+27. Given the sum of the perimeter and altitude of an equilateral :math:`\triangle`: construct it.
+
+28. Given the sum of the diagonal and two sides of a square: construct it.
+
+29. From the extremities of the base :math:`\angle`\ s of an isosceles :math:`\triangle` right lines are drawn :math:`\perp` to the sides, prove that the base :math:`\angle`\ s of the :math:`\triangle` are each :math:`=` half the :math:`\angle` between the :math:`\perp`\ s.
+
+30. The line joining the middle point of the hypotenuse of a right-angled triangle to the right angle is :math:`=` half the hypotenuse.
+
+31. The lines joining the feet of the :math:`\perp`\ s of a :math:`\triangle` form an inscribed :math:`\triangle` whose perimeter is a minimum.
+
+32. If from the extremities :math:`A`, :math:`B` of the base of a :math:`\triangle ABC` :math:`\perp`\ s :math:`AD`, :math:`BE` be drawn to the opposite sides, prove that
+
+    .. math::
+
+       AB^2 = AC \cdot AE + BC \cdot BD.
+
+33. If :math:`A`, :math:`B`, :math:`C`, :math:`D`, &c., be any number (:math:`n`) of points on a line, and :math:`O` their centre of mean position; then, if :math:`P` be any other point on the line,
+
+    .. math::
+
+       AP + BP + CP + DP + \text{\&c.} = nOP.
+
+34. If :math:`O`, :math:`O'` be the centres of mean position for two systems of collinear points, :math:`A`, :math:`B`, :math:`C`, :math:`D`, &c., :math:`A'`, :math:`B'`, :math:`C'`, :math:`D'`, &c., each system having the same number (:math:`n`) of points; then
+
+    .. math::
+
+       nOO' = AA' + BB' + CC' + DD' + \text{\&c.}
+
+35. If :math:`G` be the point of intersection of the bisectors of the :math:`\angle`\ s :math:`A`, :math:`B` of a :math:`\triangle`, right-angled at :math:`C`, and :math:`GD` a :math:`\perp` on :math:`AB`; then, the rectangle :math:`AD \cdot DB =` area of the :math:`\triangle`.
+
+36. The sides :math:`AB`, :math:`AC` of a :math:`\triangle` are bisected in :math:`D`, :math:`E`; :math:`CD`, :math:`BE` intersect in :math:`F`: prove :math:`\triangle BFC =` quadrilateral :math:`ADFE`.
+
+37. If lines be drawn from a fixed point to all the points of the circumference of a given :math:`\odot`, the locus of all their points of bisection is a :math:`\odot`.
+
+38. Show by drawing :math:`\parallel` lines how to construct a :math:`\triangle =` to any given rectilineal figure.
+
+39. :math:`ABCD` is a :math:`\square`: show that if :math:`B` be joined to the middle point of :math:`CD`, and :math:`D` to the middle point of :math:`AB`, the joining lines will trisect :math:`AC`.
+
+40. The equilateral :math:`\triangle` described on the hypotenuse of a right-angled :math:`\triangle =` sum of equilateral :math:`\triangle`\ s described on the sides.
+
+41. If squares be described on the sides of any :math:`\triangle`, and the adjacent corners joined, the three :math:`\triangle`\ s thus formed are equal.

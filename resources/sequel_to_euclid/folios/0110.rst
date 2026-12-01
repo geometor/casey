@@ -1,0 +1,41 @@
+:folio: 0110
+:page: 84
+:unit: book_06/section_02
+:kind: body
+:language: en
+
+Folio 0110 (p. 84)
+==================
+
+*the rectangles* :math:`OR \cdot OS'`, :math:`OR' \cdot OS` *are constant and equal.*
+
+**Dem.**—Let :math:`a, b` denote the radii of the circles; then we have (*Cor.* 3, Prop. 2),
+
+.. math::
+
+   \begin{aligned}
+   & a : b :: OS : OR; \\
+   \text{therefore} \qquad & a : b :: OS \cdot OS' : OR \cdot OS';
+   \end{aligned}
+
+but :math:`OS \cdot OS' =` square of the tangent from :math:`O` to the circle whose radius is :math:`a`, and is therefore constant. Hence, since the three first terms of the proportion are constant, the fourth term is constant.
+
+In like manner, it may be proved that :math:`OR' \cdot OS` is a fourth proportional to :math:`a, b` and :math:`OS \cdot OS'`; :math:`\therefore OR' \cdot OS` is constant.
+
+.. rubric:: Prop. 3.
+
+.. enunciation::
+
+   *The six centres of similitude of three circles lie three by three on four lines, called axes of similitude of the circles.*
+
+**Dem.**—Let the radii of the :math:`\odot\text{s}` be denoted by :math:`a, b, c`, their centres by :math:`A, B, C`; the external centres of similitude by :math:`A', B', C'`, and their internal centres by :math:`A'', B'', C''`. Now, by Definition,
+
+.. math::
+
+   \begin{aligned}
+   \frac{AC'}{C'B} &= -\frac{a}{b}; \\
+   \frac{BA'}{A'C} &= -\frac{b}{c}; \\
+   \frac{CB'}{B'A} &= -\frac{c}{a}.
+   \end{aligned}
+
+Hence the product of the three ratios on the right is negative unity; and therefore the points :math:`A', B', C'` are collinear (*Cor.* 1, Prop. 4).

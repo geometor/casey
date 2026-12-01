@@ -1,0 +1,10 @@
+:folio: 0093
+:page: 67
+:unit: book_06/section_01
+
+Folio 0093 Notes
+================
+
+- Visually verified opening of Book Sixth, Section I (*Additional Propositions*), containing Prop. 1 with full demonstration and the enunciation of Prop. 2 (Ceva's Theorem).
+- Diagram `0093.g1.svg` (triangle `ABC` with interior point `O` and concurrent cevians meeting opposite sides at `A'`, `B'`, `C'`) verified against the scan and embedded via `.. picture:: 0093.g1.svg`.
+- Printer's gathering signature `F 2` at the foot of the page omitted from the verbatim body text.

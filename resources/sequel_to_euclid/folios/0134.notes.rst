@@ -1,0 +1,11 @@
+:folio: 0134
+:page: 108
+:unit: book_06/section_04
+
+Folio 0134 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 108): completion of Prop. 12, Cor. 3 (inversive derivation of Euler's circumcircle-incircle distance formula, cross-referencing Book VI, Sec. I, Prop. 11) and enunciation + opening line of Prop. 13 (locus of pole of a chord subtending a right angle at a fixed point, breaking at "the variable" onto folio 0135).
+- Verified key algebraic invariants: :math:`O'P = \frac{r^2}{R + \delta}`, :math:`O'Q = \frac{r^2}{R - \delta}`, :math:`O'P + O'Q = PQ = r \implies \frac{1}{R + \delta} + \frac{1}{R - \delta} = \frac{1}{r}` (equivalent to :math:`\delta^2 = R^2 - 2Rr`).
+- Scan contains an unextracted central diagram for Prop. 13 showing given circle :math:`X` (centre :math:`O`), inscribed quadrilateral :math:`ABCD` with diagonals perpendicular at :math:`P`, tangential quadrilateral :math:`EFGH` inscribed in outer locus circle :math:`Y` (diameter :math:`LM`), and auxiliary circle/points :math:`I, N, Q, R` (no ``0134.g1.svg`` present in ``folios/``).
+- Omitted running header ("108 A SEQUEL TO EUCLID.").

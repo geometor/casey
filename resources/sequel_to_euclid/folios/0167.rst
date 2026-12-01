@@ -1,0 +1,56 @@
+:folio: 0167
+:page: 141
+:unit: book_06/section_07
+:kind: body
+:language: en
+
+Folio 0167 (p. 141)
+===================
+
+SECTION VII.
+------------
+
+Theory of Poles and Polars, and Reciprocation.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. rubric:: Prop. 1.
+
+.. enunciation::
+
+   *If four points be collinear, their anharmonic ratio is equal to the
+   anharmonic ratio of their four polars.*
+
+This Proposition may be proved exactly the same as Proposition 8, Section
+III.
+Thus (see fig., Prop. 8. Section III.) the pencil
+:math:`(O\,.\,A'B'C'D') = (P\,.\,A'B'C'D')`; but the pencil
+:math:`(O\,.\,A'B'C'D') =` anharmonic ratio of the four points
+:math:`A, B, C, D`, and the pencil :math:`(P\,.\,A'B'C'D')` consists of
+the four polars.
+Hence the Proposition is proved.
+
+The two following Propositions are interesting applications of this
+Proposition:—
+
+*(1). If two triangles be self-conjugate with respect to a circle, any two
+sides are divided equianharmonically by the four remaining sides; and any
+two vertices are subtended equianharmonically by the four remaining
+vertices.*
+
+Let :math:`ABC, A'B'C'` be the two self-conjugate :math:`\triangle\text{s}`;
+it is required to prove that the pencil
+:math:`(C\,.\,ABA'B') = (C'\,.\,ABA'B')`.
+
+.. picture:: 0167.g1.svg
+   :alt: Two self-conjugate triangles ABC and A'B'C' with respect to a circle, with A'C' and B'C' meeting AB produced at D and E
+
+**Dem.**—Let :math:`A'C', B'C'` meet :math:`AB` produced in :math:`D` and
+:math:`E`.
+Join :math:`A'C, B'C, AC', BC'`.
+Now, since :math:`A'C'` is the polar of :math:`B'`, and :math:`AB` the
+polar of :math:`C`, their point of intersection :math:`D` is the pole of
+:math:`B'C` (see *Cor.*, Prop. 25, Section I., Book III.).
+In like manner, the point :math:`E` is the pole of :math:`A'C`; hence the
+four points :math:`B, A, E, D` are the poles of the four lines
+:math:`CA, CB, CA', CB'`.
+Therefore the anharmonic ratio of the four points :math:`B`,

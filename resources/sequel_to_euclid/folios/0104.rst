@@ -1,0 +1,24 @@
+:folio: 0104
+:page: 78
+:unit: book_06/section_01
+:kind: body
+:language: en
+
+Folio 0104 (p. 78)
+==================
+
+.. rubric:: Prop. 14.
+
+.. enunciation::
+
+   *When three triangles which are two by two in perspective have the same centre of homology, their three axes of homology are concurrent.*
+
+Let :math:`abc, a'b'c', a''b''c''` be three :math:`\triangle\text{s}`, having the point :math:`O` as a common centre of perspective. Now, let us consider the two :math:`\triangle\text{s}` formed by the two systems of lines :math:`ab, a'b', a''b''`; and :math:`ac, a'c', a''c''`; these two :math:`\triangle\text{s}` are in perspective, the line :math:`Oaa'a''` being their axis of perspective. Hence the line joining their corresponding vertices are concurrent, which proves the Proposition.
+
+.. rubric:: Cor.
+
+The two systems of :math:`\triangle\text{s}`, viz., that formed by the lines :math:`ab, a'b', a''b''`; :math:`bc, b'c', b''c''`; :math:`ca, c'a', c''a''`; and the system :math:`abc, a'b'c', a''b''c''`, have corresponding properties—namely, the three axes of perspective of either system meet in the centre of perspective of the other system.
+
+.. rubric:: Prop. 15.
+
+We shall conclude this section with the solution of a few Problems:—

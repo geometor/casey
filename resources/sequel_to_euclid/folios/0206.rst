@@ -1,0 +1,50 @@
+:folio: 0206
+:page: 180
+:unit: supplementary_chapter/section_03
+:kind: body
+:language: en
+
+Folio 0206 (p. 180)
+===================
+
+is antiparallel to :math:`BC`. Similarly :math:`DF'` is antiparallel to :math:`AC`. Hence the angles :math:`AFE', BF'D` are equal; hence it is easy to see that :math:`FE'` is equal to :math:`F'D`. In like manner it is equal to :math:`ED'`.
+
+Again, if :math:`O` be the circumcentre, :math:`OA` is perpendicular to :math:`FE'`; therefore the perpendicular to :math:`FE'`, at its middle point, passes through the middle point of :math:`KO`. Hence, since :math:`FE' = ED' = DF'`, the middle point of :math:`KO` is equally distant from the six points :math:`F, E', E, D', D, F`.
+
+This proposition was first published in 1873, at the Congress of Lyons, *Association Francaise pour l'avancement des Sciences*, by M. Lemoine, who may be regarded as the founder of the modern Geometry of the triangle. It was rediscovered in 1883 by Mr. Tucker, *Quarterly Journal of Pure and Applied Mathematics*, p. 340.
+
+I proved, in January, 1886 (*Proceedings of the Royal Irish Academy*), that polygons of any number of sides called harmonic polygons, can be constructed, for which a corresponding proposition is true. [See Section VI.]
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   We shall call the circle through the six points :math:`F, E', E, D', D, F'` Lemoine's circle, and the hexagon of which they are the angular points Lemoine's hexagon.
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   The sides of the triangle :math:`ABC` are divided symmetrically by Lemoine's circle.
+
+For it is easy to see that
+
+.. math::
+
+   \begin{aligned}
+   AF : FF' &:: F'B : b^2 : c^2 : a^2; \\
+   BD : DD' &:: D'C : c^2 : a^2 : b^2; \\
+   CE : EE' &:: E'A : a^2 : b^2 : c^2.
+   \end{aligned}
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   The intercepts :math:`DD', EE', FF'` are proportional to :math:`a^3, b^3, c^3`.
+
+**Dem.**—Let fall the perpendicular :math:`AL`; then, since the triangles :math:`DKD', BAC` are similar,
+
+.. math::
+
+   DD' : x :: BC : AL :: a^2 : 2\Delta.

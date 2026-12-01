@@ -1,0 +1,10 @@
+:folio: 0006
+:page: ii
+:unit: front_matter
+
+Folio 0006 Notes
+================
+
+- Publisher's advertisement leaf (verso of half-title) listing eight works by John Casey, Esq., LL.D., F.R.S., published by Longmans & Co. (London) and Hodges, Figgis, & Co. (Dublin).
+- Notes this edition as ``Fifth Edition, Revised and Enlarged, Price 3s. 6d., Cloth.`` and announces *A Treatise on Spherical Trigonometry* as *In the Press.*
+- Decorative wavy and straight horizontal rules rendered as standard reST transitions (``----``); blackletter display lines normalized to plain text.

@@ -1,0 +1,16 @@
+:folio: 0194
+:page: 168
+:unit: supplementary_chapter/section_01
+:kind: body
+:language: en
+
+Folio 0194 (p. 168)
+===================
+
+**Def.**—*The right lines* :math:`AB', AC'` *are said to be isotomic conjugates, with respect to a side* :math:`BC`, *of the triangle* :math:`ABC`, *when the intercepts* :math:`BB', CC'` *on that side are equal.*
+
+**Prop. 3.**—*If two points* :math:`X, Y`, *in the plane of a triangle, be such that the lines* :math:`AX, AY` *are isotomic with respect to the side* :math:`BC`; :math:`BX, BY` *with respect to* :math:`AC`; *then* :math:`CX, CY` *are isotomic conjugates with respect to* :math:`AB`.
+
+**Dem.**—Produce :math:`AX, AY` to meet :math:`BC` in :math:`A', A''`; :math:`BX, BY` to meet :math:`AC` in :math:`B', B''`; and :math:`CX, CY` to meet :math:`AB` in :math:`C', C''`, respectively. Then :math:`AB' \cdot BC' \cdot CA' = A'B \cdot B'C \cdot C'A`; and :math:`AB'' \cdot BC'' \cdot CA'' = A''B \cdot B''C \cdot C''A`. [VI., Section I., Prop. 2.]
+
+Hence, multiplying these equations, and omitting terms that cancel each other, we get :math:`BC' \cdot AC'' = C''A \cdot C'A`. Hence :math:`BC'' = C'A`. Q.E.D.

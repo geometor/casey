@@ -1,0 +1,11 @@
+:folio: 0258
+:page: 232
+:unit: supplementary_chapter/section_08
+
+Folio 0258 Notes
+================
+
+- Visually verified the completion of Neuberg's proof (Ex. 5, Neuberg circle as locus coaxal with midpoint :math:`I` and line :math:`QR`) and Miscellaneous Exercises 6–15 (Ex. 15 continuing onto folio ``0259``).
+- Preserved verbatim the 1888 print's ``Through L draw QR parallel to PC`` at line 1 (typographical misprints for ``N`` and ``BC``, as shown in diagram ``0257.g1.svg``).
+- Covers Neuberg circle properties (Ex. 5, 7, 8, 12), co-symmedian triangles and harmonic hexagons (Ex. 10, 11, 14, 15), and M'Cay's theorem on perspective triangles with a common centroid (Ex. 13).
+- No diagrams on this folio.

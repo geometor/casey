@@ -1,0 +1,64 @@
+:folio: 0248
+:page: 222
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0248 (p. 222)
+===================
+
+11. If :math:`A, B, C` be any three consecutive vertices of a harmonic
+polygon, whose symmedian point is :math:`K`, prove, if :math:`K'` be the symmedian
+point of the triangle :math:`ABC`, and :math:`B'` the point where :math:`KK'`
+intersects :math:`AC`, that the anharmonic ratio :math:`(KB'K'B)` is constant.
+
+12. If through the vertices :math:`A, B, C,` &c., of a harmonic polygon
+:math:`F`, be drawn lines making the same angle :math:`\phi` with the sides
+:math:`AB, BC,` &c., and in the same direction of rotation, prove that
+the polygon :math:`F_2` formed by these lines is a harmonic polygon, and
+similar to the original.
+
+13. If a polygon :math:`F_3` be formed by lines which are the isogonal
+conjugates of :math:`F_2`, with respect to the angles of :math:`F_1`, prove that :math:`F_3`
+is equal to :math:`F_2` in every respect.
+
+14. If :math:`F_1, F_2, F_3` be considered as three directly similar figures,
+prove that their symmedian points are the invariable points, and
+that the double points are the circumcentre of :math:`F`, and its Brocard
+points.
+
+15. The symmedian point of a harmonic polygon is the mean
+centre of the feet of isogonal lines drawn from it to the sides of
+the polygon.
+
+    This follows from the fact that the isogonal lines make
+    equal angles with, and are proportional to, the sides of a closed
+    polygon.
+
+16. The square of any side of a harmonic polygon is proportional
+to the rectangle contained by the perpendiculars from its
+extremities on the harmonic polar.
+
+17. If from the angular points of a harmonic polygon tangents
+:math:`t_1, t_2, \ldots t_n` be drawn to its Brocard circle, prove that
+
+    .. math::
+
+       \Sigma(1/t^2) = n/(R^2 - \delta^2).
+
+18. If :math:`ABCD,` &c., be a harmonic polygon, :math:`\Omega` one of its
+Brocard points, prove that the lines :math:`A\Omega, B\Omega,` &c., meet the circumcircle
+again in points which form the vertices of a harmonic
+polygon equal in every respect, and that :math:`\Omega` will be one of its
+Brocard points.
+
+The extension of recent Geometry to a harmonic quadrilateral
+was made by Mr. Tucker in a Paper read before the Mathematical
+Society of London, February 12, 1885. His researches were
+continued by Neuberg in *Mathesis*, vol. v., Sept., Oct., Nov.,
+Dec., 1885. The next generalization was made by me in a Paper
+read before the Royal Irish Academy, January 26, 1886, “On
+the Harmonic Hexagon of a Triangle.” Both extensions are
+special cases of the theory contained in this section, the whole
+of which I discovered since the date of the latter Paper, and
+which M. Brocard remarks, “parait être le couronnement de ces

@@ -1,0 +1,33 @@
+:folio: 0210
+:page: 184
+:unit: supplementary_chapter/section_03
+:kind: body
+:language: en
+
+Folio 0210 (p. 184)
+===================
+
+.. rubric:: Cor. 5.
+
+.. enunciation::
+
+   The centre of perspective of :math:`ABC`, and the triangle formed by the points :math:`F, D, E`, is the Brocard point :math:`\Omega`, and of :math:`ABC` and :math:`E'F'D'` is :math:`\Omega'`.
+
+.. rubric:: Cor. 6.
+
+.. enunciation::
+
+   If :math:`O_1` be the centre of a Tucker's circle, and :math:`R_1` its radius, :math:`O\Omega : O_1\Omega :: R : R_1 :: O\Omega' : O_1\Omega'`.
+
+.. rubric:: Prop. 4.
+
+.. enunciation::
+
+   If :math:`A', B', C'` be the vertices of the orthocentric triangle of :math:`ABC`, and :math:`K, N`; :math:`K', N'`; :math:`K'', N''` their projections on the sides, these projections are concyclic.
+
+.. picture:: 0210.g1.svg
+   :alt: Triangle ABC with altitudes AA', BB', CC' meeting at orthocentre H, orthic triangle A'B'C', and the six Taylor-circle projections K, N, K', N', K'', N'' on the sides.
+
+**Dem.**—Let :math:`H` be the orthocentre. Then the figures :math:`AKA'N, AC'HB'` are homothetic, :math:`A` being the homothetic centre. Hence :math:`KN` is parallel to :math:`C'B'`, and evidently :math:`K'K''` is antiparallel to :math:`C'B'`; :math:`\therefore K'K''` is antiparallel to :math:`KN`. Hence the points :math:`KK'K''N` are concyclic. Similarly :math:`K'K''KN'` are concyclic. Hence the proposition is proved.
+
+This circle was first discussed in England by H. M. Taylor in a Paper published in the *Proc.* of the London Mathematical Society, vol. xv., p. 122. It is called

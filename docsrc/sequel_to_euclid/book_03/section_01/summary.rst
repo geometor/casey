@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Book III, Section I Summary — Additional Propositions
 :layout: book
 :canonical_id: Book III, Section I Summary
 :order: 1
-:folio: 0055–0074 (p. 29–48)
+:folio: 0055
+:folios: 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074
 
 .. _casey-book-03-sec-01-summary:
 .. _sequel-unit-2-summary:
@@ -12,9 +14,6 @@ Book III, Section I Summary: Additional Propositions
 ====================================================
 
 .. rubric:: Structured Decomposition & Invariant Ledger for Casey's Book III Section I (pp. 29–48)
-
-.. folio:: 0055
-   :page: 29
 
 1. Architectural Overview
 -------------------------
@@ -31,9 +30,6 @@ Section I develops the foundational theory of the circle beyond Euclid (pp. 29�
 * **Poles, Polars & Reciprocity (Props. 25–28):** Harmonic conjugation on secants; :person:`La Hire's <la-hire>` reciprocity: :math:`A \in \operatorname{polar}(B) \iff B \in \operatorname{polar}(A)`.
 
 ----
-
-.. folio:: 0060
-   :page: 34
 
 2. Structured Decompositions
 ----------------------------

@@ -1,0 +1,10 @@
+:folio: 0183
+:page: 157
+:unit: book_06/section_08
+
+Folio 0183 Notes
+================
+
+- Visually verified Book VI, Section VIII, Miscellaneous Exercises 76–88, including Bellavitis's quadrilateral theorem (Ex. 86) with its bottom-of-page footnote citing *Méthode des Equipollences*.
+- No printed geometric diagram appears on this folio; no ``.g*.svg`` asset is expected.
+- Typographic note: Ex. 81 prints ``is involution.`` verbatim (omitting ``in``); Ex. 88 prints ``centre of a circumscribed ⊙`` verbatim; Ex. 87 cross-references problem 17 on page 38.

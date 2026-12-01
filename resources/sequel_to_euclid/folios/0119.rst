@@ -1,0 +1,32 @@
+:folio: 0119
+:page: 93
+:unit: book_06/section_03
+:kind: body
+:language: en
+
+Folio 0119 (p. 93)
+==================
+
+contained by one pair of opposite sides is equal to the rectangle contained by the other pair.
+
+.. rubric:: Prop. 10.
+
+.. enunciation::
+
+   *If through any point* :math:`O` *two lines be drawn cutting a circle in four points, then joining these points both directly and transversely; and if the direct lines meet in* :math:`P` *and the transverse lines meet in* :math:`Q`, *the line* :math:`PQ` *will be the polar of the point* :math:`O`.
+
+**Dem.**—Join :math:`OP`; then the pencil :math:`(P\,.\,OAEB)` is harmonic (Prop. 7); :math:`\therefore` the points :math:`O, E` are harmonic conjugates to the points :math:`A, B`. Hence the polar of :math:`O` passes through :math:`E` (Prop. 4). In like manner, the polar of :math:`O` passes through :math:`F`; :math:`\therefore` the line :math:`PQ`, which passes through the points :math:`E` and :math:`F`, is the polar of :math:`O`. Q. E. D.
+
+.. rubric:: Cor. 1.
+
+If we join the points :math:`O` and :math:`Q`, it may be proved in like manner that :math:`OQ` is the polar of :math:`P`.
+
+.. rubric:: Cor. 2.
+
+Since :math:`PQ` is the polar of :math:`O`, and :math:`OQ` the polar of :math:`P`, then (*Cor.* 1, Prop. 16, Section I., Book III.) :math:`OP` is the polar of :math:`Q`.
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   *Triangles such as* :math:`OPQ`, *which possess the property that each side is the polar of the opposite angular point with respect to a given circle, are called self-conjugate triangles with respect to the circle. Again, if we*

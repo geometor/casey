@@ -1,0 +1,10 @@
+:folio: 0261
+:page: 235
+:unit: supplementary_chapter/section_08
+
+Folio 0261 Notes
+================
+
+- Visually verified Miscellaneous Exercises 29–33, including the full demonstration of Ex. 29 (circular locus when triangle :math:`B_1 B_2 B_3` has constant area), M'Cay's theorem on the pedal triangles of the circumcircle-inverses of the Brocard points (Ex. 30), circular envelopes for constant-area triangles and harmonic :math:`n`-gons (Ex. 31–32), and the opening/statement of Ex. 33 (trailing comma preserved verbatim).
+- Scan ``0261.png`` includes a printed right-margin diagram for Ex. 29 (circle through :math:`S_3, L, S_1` with inscribed angle :math:`\alpha` at :math:`L` and external point :math:`B_2` on :math:`S_3 L` produced); no calibrated ``0261.g1.svg`` currently exists in ``folios/``, so no ``.. picture::`` directive is emitted yet.
+- Preserved verbatim two minor 1888 typographic slips in Ex. 29 Dem.: :math:`B_1 B_2 B_3 = \alpha \pm S_3 B_2 S_1` (where the sign reverses to :math:`\alpha - S_3 B_2 S_1` in the next line) and :math:`S_3 B \cdot S_1 B_2 \cdot \sin B_2 S_1 L` (dropped subscript ``2`` on :math:`S_3 B_2`).

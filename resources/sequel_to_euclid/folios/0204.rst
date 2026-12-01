@@ -1,0 +1,46 @@
+:folio: 0204
+:page: 178
+:unit: supplementary_chapter/section_02
+:kind: body
+:language: en
+
+Folio 0204 (p. 178)
+===================
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   The three angles :math:`\Omega AB, \Omega BC, \Omega CA` are equal to one another, and each is equal to the Brocard angle of the triangle.
+
+**Dem.**—The angles are equal [*Euc.* III. XXXII.]. Let their common value be :math:`\omega`. Then, since the lines :math:`A\Omega, B\Omega, C\Omega` are concurrent, we have, from Trigonometry,
+
+.. math::
+
+   \sin^3 \omega = \sin(A - \omega) \sin(B - \omega) \sin(C - \omega).
+
+Hence
+
+.. math::
+
+   \cot \omega = \cot A + \cot B + \cot C.
+
+Therefore :math:`\omega` is the Brocard angle of the triangle (Section I., Prop. 8).
+
+.. rubric:: Exercises.
+
+1. Inscribe in a given triangle :math:`ABC` a rectangle similar to a given rectangle, and having one side on the side :math:`BC` of the triangle. :math:`A` is the homothetic centre of the sought rectangle, and a similar rectangle constructed on the side :math:`BC`.
+
+2. Inscribe in a given triangle a triangle whose sides will be parallel to the three given lines.
+
+3. From the fact that a triangle :math:`ABC`, and the triangle :math:`A'B'C'`, whose vertices are the middle points of the sides of :math:`ABC`, are homothetic; prove—1°, that the medians of :math:`ABC` are concurrent; 2°, that the orthocentre, the circumcentre, and the centroid of :math:`ABC` are collinear.
+
+4. Show that Proposition 9 of Book VI., Section I., and its *Cor.* are applications of the theory of figures directly similar.
+
+5. If figures directly similar be described on the perpendiculars of a triangle, prove that their double points are the feet of perpendiculars let fall from the orthocentre on the medians.
+
+6. The Brocard points are isogonal conjugates with respect to the triangle :math:`BAC`.
+
+7. The system of multiples for which :math:`\Omega` is the mean centre of :math:`A, B, C` is :math:`\frac{1}{b^2}, \frac{1}{c^2}, \frac{1}{a^2}`; and the system for :math:`\Omega'` is :math:`\frac{1}{c^2}, \frac{1}{a^2}, \frac{1}{b^2}`.
+
+8. If the line :math:`A'B'` (Fig., Prop. 4) turn round any given point in the plane, while :math:`AB` remains fixed, the locus of the double point :math:`O` is a circle.

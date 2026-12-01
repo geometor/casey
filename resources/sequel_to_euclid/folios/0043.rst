@@ -1,0 +1,54 @@
+:folio: 0043
+:page: 17
+:unit: book_01/section_02
+:kind: body
+:language: en
+
+Folio 0043 (p. 17)
+==================
+
+.. math::
+
+   \begin{aligned}
+   \text{but} \qquad EN &= AB, \text{ and } NK = 2AC; \\
+   \text{therefore} \qquad EK^2 &= AB^2 + 4AC^2.
+   \end{aligned}
+
+In like manner
+
+.. math::
+
+   \begin{aligned}
+   FD^2 &= 4AB^2 + AC^2; \\
+   \text{therefore} \qquad EK^2 + FD^2 &= 5(AB^2 + AC^2) = 5BC^2.
+   \end{aligned}
+
+(4). The intercepts :math:`AQ`, :math:`AR` are equal.
+
+(5). The lines :math:`CF`, :math:`BK`, :math:`AL` are concurrent.
+
+----
+
+.. rubric:: SECTION II.
+
+.. rubric:: Exercises.
+
+1. The line which bisects the vertical :math:`\angle` of an isosceles :math:`\triangle` bisects the base perpendicularly.
+
+2. The diagonals of a quadrilateral whose four sides are equal bisect each other perpendicularly.
+
+3. If the line which bisects the vertical :math:`\angle` of a :math:`\triangle` also bisects the base, the :math:`\triangle` is isosceles.
+
+4. From a given point in one of the sides of a :math:`\triangle` draw a right line bisecting the area of the :math:`\triangle`.
+
+5. The sum of the :math:`\perp`\ s from any point in the base of an isosceles :math:`\triangle` on the equal sides is :math:`=` to the :math:`\perp` from one of the base angles on the opposite side.
+
+6. If the point be taken in the base produced, prove that the difference of the :math:`\perp`\ s on the equal sides is :math:`=` to the :math:`\perp` from one of the base angles on the opposite side; and show that, having regard to the convention respecting the signs plus and minus, this theorem is a case of the last.
+
+7. If the base :math:`BC` of a :math:`\triangle` be produced to :math:`D`, the :math:`\angle` between the bisectors of the :math:`\angle`\ s :math:`ABC`, :math:`ACD =` half :math:`\angle BAC`.
+
+8. The bisectors of the three internal angles of a :math:`\triangle` are concurrent.
+
+9. Any two external bisectors and the third internal bisector of the angles of a :math:`\triangle` are concurrent.
+
+10. The quadrilaterals formed either by the four external or the four internal bisectors of the angles of any quadrilateral have their opposite :math:`\angle`\ s :math:`=` two right :math:`\angle`\ s.

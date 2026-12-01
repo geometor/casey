@@ -1,0 +1,28 @@
+:folio: 0039
+:page: 13
+:unit: book_01/section_01
+:kind: body
+:language: en
+
+Folio 0039 (p. 13)
+==================
+
+*Cor.*—If from any number of points :math:`\perp`\ s be let fall on any line passing through their mean centre, the sum of the :math:`\perp`\ s is zero. Hence some of the :math:`\perp`\ s must be negative, and we have the sum of the :math:`\perp`\ s on the positive side equal to the sum of those on the negative side.
+
+.. rubric:: Prop. 18.
+
+.. enunciation::
+
+   We may extend the foregoing Definition as follows:—Let there be any system of points :math:`A`, :math:`B`, :math:`C`, :math:`D`, &c., and a corresponding system of multiples :math:`a`, :math:`b`, :math:`c`, :math:`d`, &c., connected with them; then divide the line joining the points :math:`AB` into :math:`(a + b)` equal parts, and let :math:`AG` contain :math:`b` of these parts, and :math:`GB` contain :math:`a` parts. Again, join :math:`G` to a third point :math:`C`, and divide :math:`GC` into :math:`(a + b + c)` equal parts, and let :math:`GH` contain :math:`c` of these parts, and :math:`HC` the remaining parts, and so on; then the point last found will be the mean centre for the system of multiples :math:`a`, :math:`b`, :math:`c`, :math:`d`, &c.
+
+From this Definition we may prove exactly the same as in Prop. 17, that if :math:`AL`, :math:`BL`, :math:`CL`, &c., be the :math:`\perp`\ s from the points :math:`A`, :math:`B`, :math:`C`, &c., on any line :math:`L`, then
+
+.. math::
+
+   a \cdot AL + b \cdot BL + c \cdot CL + d \cdot DL + \text{\&c.}
+
+:math:`= (a + b + c + d + \text{\&c.})` times the :math:`\perp` from the centre of mean position on the line :math:`L`.
+
+**Def.**—*If a geometrical magnitude varies its position continuously according to any law, and if it retains the same value throughout, it is said to be a constant; but if it goes on increasing for some time, and then begins to decrease, it is said to be a maximum at the end of the increase: again, if it decreases for some time, and then begins to increase, it is a minimum when it commences to increase.*
+
+From these Definitions it will be seen that a maximum value is greater than the ones which immediately precede and follow; and that a minimum is less than the value of that which immediately precedes, and less than that which immediately follows. We give here a few simple but important Propositions bearing on this part of Geometry.

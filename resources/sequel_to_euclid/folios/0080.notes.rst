@@ -1,0 +1,10 @@
+:folio: 0080
+:page: 54
+:unit: book_04/section_01
+
+Folio 0080 Notes
+================
+
+- Visually verified Book IV, Prop. 1 Cor. 1 conclusion (eq. alpha), Cor. 2 (escribed circle contact segments), Cor. 3 (area = r'(s - a), eq. beta), and Cor. 4 (r·r' = (s - b)(s - c), eq. gamma).
+- One printed geometric diagram appears at Cor. 2 showing triangle ABC, incircle O (touching at D, E, F), and escribed circle O' (touching at D', E', F'); no ``.g*.svg`` exists in ``folios/`` yet.
+- Typographic note: Greek equation tags ``(\alpha)``, ``(\beta)``, ``(\gamma)`` are preserved in aligned display math.

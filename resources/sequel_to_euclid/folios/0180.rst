@@ -1,0 +1,38 @@
+:folio: 0180
+:page: 154
+:unit: book_06/section_08
+:kind: body
+:language: en
+
+Folio 0180 (p. 154)
+===================
+
+**56.** If a segment :math:`AB` of a given line be cut in a given anharmonic ratio in two variable points :math:`X`, :math:`X'`, then the anharmonic ratio of any four positions of :math:`X` will be equal to the anharmonic ratio of the four corresponding positions of :math:`X'`.
+
+**57.** If a variable :math:`\triangle` inscribed in a :math:`\odot`, :math:`X`, whose radius is :math:`R`, has two of its sides touching another :math:`\odot`, :math:`Y`, whose radius is :math:`r`, and whose centre is distant from the centre of :math:`X` by :math:`\delta`; then the distance of the centre of the :math:`\odot` coaxal with :math:`X` and :math:`Y`, which is the envelope of the third side of the :math:`\triangle` from the centre of :math:`X`,
+
+.. math::
+
+   = r^2 \delta \div \frac{(R^2 - \delta^2)^2}{4R^2}.
+
+**58.** In the same case the radius of the :math:`\odot` which is the envelope of the third side is
+
+.. math::
+
+   \frac{r^2 (R - \rho) - R\rho^2}{\rho^2}\,;
+
+where
+
+.. math::
+
+   \rho = \frac{R^2 - \delta^2}{2R}.
+
+**59.** If two tangents be drawn to a :math:`\odot`, the points where any third tangent is cut by these will be harmonic conjugates to the point of contact and the point where it is cut by the chord of contact.
+
+**60.** If two points be inverse to each other with respect to any :math:`\odot`, then the inverses of these will be inverse to each other with respect to the inverse of the :math:`\odot`. Hence it follows that if two figures be inverse to each other with respect to any :math:`\odot`, their inverses will be inverse to each other with respect to the inverse of the circle.
+
+**61.** MALFATTI'S PROBLEM.—To inscribe in a :math:`\triangle` three :math:`\odot\text{s}` which touch each other, and each of which touches two sides of the :math:`\triangle`.
+
+**Analysis.**—Let :math:`L`, :math:`M`, :math:`N` be the points of contact of three :math:`\odot\text{s}` which touch one another, and each touch two sides of the :math:`\triangle` :math:`ABC`; draw the common tangents :math:`DE`, :math:`FG`, :math:`HI` to these :math:`\odot\text{s}` at their points of contact :math:`L`, :math:`M`, :math:`N`; then, since these lines are the radical axes of the :math:`\odot\text{s}` taken in pairs, they are concurrent : let them meet in :math:`K`.
+
+Now, it is evident that :math:`FH - HD = FO - DP = FM - DL = FK - DK`. Hence :math:`H` is the point of contact with :math:`FD` of the :math:`\odot` described in the :math:`\triangle` :math:`FKD`. In like manner, :math:`E` and :math:`G` are the points of contact of :math:`\odot\text{s}` which touch the triads of lines :math:`IK`, :math:`KF`, :math:`AC`; and :math:`IK`, :math:`DK`, :math:`AB`, respectively.

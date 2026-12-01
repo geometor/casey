@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Supplementary Chapter, Section III Summary — Lemoine, Cosine, Tucker & Taylor Circles
 :layout: book
 :canonical_id: Supplementary Chapter, Section III Summary
 :order: 3
-:folio: 0205–0214 (p. 179–188)
+:folio: 0205
+:folios: 0205, 0206, 0207, 0208, 0209, 0210, 0211, 0212, 0213, 0214, 0215
 
 .. _casey-supp-sec-03-summary:
 
@@ -11,9 +13,6 @@ Supplementary Chapter, Section III Summary: Lemoine, Cosine, Tucker & Taylor Cir
 ====================================================================================
 
 .. rubric:: Mathematical Synthesis of Casey's Supplementary Chapter, Section III (pp. 179–188)
-
-.. folio:: 0205
-   :page: 179
 
 1. The One-Parameter Tucker Pencil of Six-Point Circles
 -------------------------------------------------------
@@ -25,9 +24,6 @@ Section III unifies the classical six-point triangle circles as specializations 
 * **Taylor's Circle (f. ``0210``):** The six perpendicular projections of the orthic triangle's feet upon the other two sides of :math:`\triangle ABC` form a Tucker circle centered at the incentre of the medial triangle of the orthic triangle.
 
 ----
-
-.. folio:: 0210
-   :page: 184
 
 2. Verified Exact Ledger on :math:`\triangle ABC` :math:`(15, 13, 14)` (:mod:`geometor.casey.brocard`)
 ------------------------------------------------------------------------------------------------------

@@ -1,0 +1,10 @@
+:folio: 0085
+:page: 59
+:unit: book_04/section_01
+
+Folio 0085 Notes
+================
+
+- Visually verified conclusion of Prop. 6 Dem. (fourth common tangent HI to two escribed circles) and Cor. 1 (orthogonality of circle centred at midpoint D with radius DG = (b + c)/2 to those two escribed circles).
+- One centered geometric diagram appears below Prop. 6 Dem. showing triangle ABC, two escribed circles, fourth common tangent HKI, external angle bisector AGI, and points D, L, M, O, P; no ``.g*.svg`` exists in ``folios/`` yet.
+- Typographic note: fractions ``\frac{1}{2}`` and equations for PD and DG are rendered in displayed Sphinx math.

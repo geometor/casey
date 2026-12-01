@@ -1,0 +1,10 @@
+:folio: 0190
+:page: 164
+:unit: book_06/section_08
+
+Folio 0190 Notes
+================
+
+- Visually verified the concluding page of Book VI, Section VIII (p. 164), Miscellaneous Exercises 135–142, including Steiner's porism formula (Ex. 135), the Poncelet point of four points and their orthocentres (Ex. 136–137), Simson's lines of opposite diameter endpoints (Ex. 138), Robert Graham's Theorems 139–140 (with footnote), and Weill's Theorem (Ex. 141–142) with Casey's priority note citing *Liouville's Journal* (1878) and *Quarterly Journal of Pure and Applied Mathematics* (1862).
+- No printed geometric diagram appears on this folio; no ``.g*.svg`` asset is expected.
+- Mathematically verified Steiner's chain condition :math:`(R - r)^2 - 4Rr \tan^2 \frac{n\pi}{m} = \delta^2` (Ex. 135) and confirmed all subscripts (:math:`O_1, O_2, O_3, \ldots O_m`, :math:`A_1, B_1, C_1, D_1`, :math:`b_1 c_1 d_1`), footnote wiring (``[*]_``), and italics (*Weill's Theorem.*, *Liouville's Journal*, *Quarterly Journal of Pure and Applied Mathematics*, *Cor.* 2) against a zoomed crop of the scan.
