@@ -17,7 +17,7 @@ Book II, Section II Notes: Exercises Commentary
 1. The Law of Cosines in Geometric Algebra
 ------------------------------------------
 
-Euclid's Propositions II.12 and II.13 are the geometric precursors to the modern Law of Cosines for obtuse and acute angles. In Exercises 4 and 5 (p. 27), Casey gives the explicit algebraic evaluation when the angle is :math:`60^\circ` or :math:`120^\circ`, directly bridging ancient geometric algebra with modern trigonometry.
+Euclid's Propositions :ref:`II.12 <euclid:ii.12>` and :ref:`II.13 <euclid:ii.13>` are the geometric precursors to the modern Law of Cosines for obtuse and acute angles. In Exercises 4 and 5 (p. 27), Casey gives the explicit algebraic evaluation when the angle is :math:`60^\circ` or :math:`120^\circ`, directly bridging ancient geometric algebra with modern trigonometry.
 
 2. Vecten Configuration & Outer Squares Flank Geometry
 ------------------------------------------------------

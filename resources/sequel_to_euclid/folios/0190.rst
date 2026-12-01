@@ -27,7 +27,7 @@ If :math:`A_1`, :math:`B_1`, :math:`C_1`, :math:`D_1` be the orthocentres of the
 
 .. rubric:: Exercise 138
 
-The Simson's lines (Book III. Prop. 12) of the extremities of any diameter of the circumcircle of a triangle intersect at right angles on the nine-points circle of the triangle.
+The Simson's lines (:ref:`Book III. Prop. 12 <unit-2-simson-line>`) of the extremities of any diameter of the circumcircle of a triangle intersect at right angles on the nine-points circle of the triangle.
 
 .. rubric:: Exercise 139 [*]_
 

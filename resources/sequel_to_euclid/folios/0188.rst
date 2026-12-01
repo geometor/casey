@@ -17,7 +17,7 @@ therefore :math:`AE : HE :: OL : O'L`.
 
 In like manner :math:`GE : BE :: OL : O'L`.
 
-Hence :math:`AG : BH :: OL : O'L`, that is, in a given ratio. Therefore the tangents :math:`AK`, :math:`BK` are in a given ratio [EUCLID, VI. IV. Ex. 2]; and the locus of :math:`K` is a circle coaxal with :math:`O`, :math:`O'`.
+Hence :math:`AG : BH :: OL : O'L`, that is, in a given ratio. Therefore the tangents :math:`AK`, :math:`BK` are in a given ratio :just:`[EUCLID, VI. IV. Ex. 2] <euclid:vi.4>`; and the locus of :math:`K` is a circle coaxal with :math:`O`, :math:`O'`.
 
 This theorem is the reciprocal of a remarkable one in Confocal Conics (see *Conics*, page 184). The demonstration of it here given, as well as that of the Proposition Ex. 116, have been communicated to me by W. S. M'CAY, F.T.C.D.
 

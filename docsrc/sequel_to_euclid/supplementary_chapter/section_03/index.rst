@@ -1,5 +1,7 @@
 :title: Supplementary Chapter, Section III: Lemoine's, Tucker's, and Taylor's Circles (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Lemoine's First (triplicate-ratio) Circle, the Cosine (Second Lemoine) Circle, the one-parameter Tucker family of six-point circles, and Taylor's Circle through six altitude-foot projections.
+:card_image: sequel_to_euclid/supplementary_chapter/0205.g1.svg
 :layout: book
 :canonical_id: Supplementary Chapter, Section III
 :order: 3
@@ -245,7 +247,7 @@ For, :math:`H, A, B, C` are the incentre and the excentres of the triangle :math
 
    If :math:`\sigma` be the semiperimeter of the triangle :math:`\alpha\beta\gamma`, and :math:`\rho, \rho_1, \rho_2, \rho_3` the radii of its incircle and circumcircles; then the squares of the radii of Taylor's circle are, respectively, :math:`\rho^2 + \sigma_1^2`, :math:`\rho_1^2 + (\sigma - \alpha)^2`, :math:`\rho_2^2 + (\sigma - \beta)^2`, :math:`\rho_3^2 + (\sigma - \gamma)^2`.
 
-**Dem.**—Since the triangle :math:`A'N''C'` is right-angled at :math:`N''`, and :math:`A'C'` is bisected in :math:`\beta`, :math:`N''\beta` is equal to :math:`A'\beta`; that is [*Euc.* I. XXXIV.], equal to :math:`\alpha\gamma`. In like manner, :math:`\alpha K''` is equal to :math:`\beta\gamma`. Hence :math:`N''K'' = 2\sigma`; and since the circle :math:`T` passes through the points :math:`N'', K''`, and is concentric with the incircle of :math:`\alpha\beta\gamma`, we have the square of the radius of :math:`T = \rho^2 + \frac{1}{4}N''K''^2 = \rho^2 + \sigma^2`.
+**Dem.**—Since the triangle :math:`A'N''C'` is right-angled at :math:`N''`, and :math:`A'C'` is bisected in :math:`\beta`, :math:`N''\beta` is equal to :math:`A'\beta`; that is :just:`[Euc. I. XXXIV.] <euclid:i.34>`, equal to :math:`\alpha\gamma`. In like manner, :math:`\alpha K''` is equal to :math:`\beta\gamma`. Hence :math:`N''K'' = 2\sigma`; and since the circle :math:`T` passes through the points :math:`N'', K''`, and is concentric with the incircle of :math:`\alpha\beta\gamma`, we have the square of the radius of :math:`T = \rho^2 + \frac{1}{4}N''K''^2 = \rho^2 + \sigma^2`.
 
 Again, if :math:`M''C'` be joined, the figure :math:`C'M''B'K''` is a rectangle. Hence :math:`M''K'' = 2\alpha B' = 2\beta\gamma = 2\alpha`, but :math:`N''K'' = 2\sigma`; :math:`\therefore N''M'' = 2(\sigma - \alpha)`, and, as before, the square of the radius of :math:`T_1 = \rho_1^2 + (\sigma - \alpha)^2`. Hence the proposition is proved.
 

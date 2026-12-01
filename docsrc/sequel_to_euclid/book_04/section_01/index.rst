@@ -1,5 +1,7 @@
 :title: Book IV, Section I: Additional Propositions (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Incircle and excircle contact segments, Heron's area formula, regular-polygon squared-distance sums, the Nine-Points Circle, and Casey's orthogonal-inversion proof of Feuerbach's theorem.
+:card_image: sequel_to_euclid/book_04/0083.g1.svg
 :layout: book
 :canonical_id: Book IV, Section I
 :order: 1
@@ -262,7 +264,7 @@ For, since the :math:`\angle\text{s}` :math:`ALB`, :math:`AGB` are right, :math:
 
    The "Nine-points Circle" is the inverse of the fourth common tangent to the two escribed circles which touch the base produced, with respect to the circle whose centre is at the middle point of the base, and which cuts these circles orthogonally.
 
-**Dem.**—The :math:`\angle DML` (see fig., last Prop.) :math:`=` twice :math:`DGL` (III. xx.); and the :math:`\angle HIL =` twice :math:`AIL`; but :math:`DML = HIL`, since :math:`MKIL` is a quadrilateral in a :math:`\odot`; :math:`\therefore` the :math:`\angle DGL = GIL`. Hence, if a :math:`\odot` be described about the :math:`\triangle GIL` it will touch the line :math:`GD` (III. xxxii.); :math:`\therefore DL \cdot DI = DG^2`; :math:`\therefore` the point :math:`L` is the inverse of the point :math:`I`, with respect to the :math:`\odot` whose centre is :math:`D` and radius :math:`DG`. Again, since :math:`MKIL` is a quadrilateral in a :math:`\odot`, :math:`DM \cdot DK = DL \cdot DI`, and, :math:`\therefore = DG^2`. Hence the point :math:`M` is the inverse of :math:`K`, and :math:`\therefore` the :math:`\odot` described through the points :math:`DLM` is the inverse of the line :math:`HI` (III. 20); that is, the "Nine-points Circle" is the inverse of the fourth common tangent, with respect to the :math:`\odot` whose centre is the middle point of the base, and whose radius is equal to half the sum of the two remaining sides.
+**Dem.**—The :math:`\angle DML` (see fig., last Prop.) :math:`=` twice :math:`DGL` :just:`(III. xx.) <euclid:iii.20>`; and the :math:`\angle HIL =` twice :math:`AIL`; but :math:`DML = HIL`, since :math:`MKIL` is a quadrilateral in a :math:`\odot`; :math:`\therefore` the :math:`\angle DGL = GIL`. Hence, if a :math:`\odot` be described about the :math:`\triangle GIL` it will touch the line :math:`GD` :just:`(III. xxxii.) <euclid:iii.32>`; :math:`\therefore DL \cdot DI = DG^2`; :math:`\therefore` the point :math:`L` is the inverse of the point :math:`I`, with respect to the :math:`\odot` whose centre is :math:`D` and radius :math:`DG`. Again, since :math:`MKIL` is a quadrilateral in a :math:`\odot`, :math:`DM \cdot DK = DL \cdot DI`, and, :math:`\therefore = DG^2`. Hence the point :math:`M` is the inverse of :math:`K`, and :math:`\therefore` the :math:`\odot` described through the points :math:`DLM` is the inverse of the line :math:`HI` (III. 20); that is, the "Nine-points Circle" is the inverse of the fourth common tangent, with respect to the :math:`\odot` whose centre is the middle point of the base, and whose radius is equal to half the sum of the two remaining sides.
 
 *Cor. 1.*—In like manner, it may be proved that the "Nine-points Circle" is the inverse of the fourth common tangent to the inscribed :math:`\odot` and the escribed :math:`\odot`, which touches the base externally, with respect to the :math:`\odot` whose centre is the middle point of the base, and whose radius is :math:`=` to half the difference of the remaining sides.
 
@@ -286,7 +288,7 @@ The following Propositions, in connexion with the circle described about a trian
 
    (2). If from :math:`D` a perpendicular be let fall on :math:`AC`, the segments :math:`AG`, :math:`GC` into which it divides :math:`AC` are respectively the half sum and the half difference of the sides :math:`AB`, :math:`AC`.
 
-**Dem.**—Join :math:`CD`, :math:`GF`. Draw :math:`FH \parallel` to :math:`AC`. Since the :math:`\angle\text{s}` :math:`CGD`, :math:`CFD` are right, the figure :math:`CGFD` is a quadrilateral in a :math:`\odot`. Hence the :math:`\angle AGF = CDE` (III., xxii.) :math:`= CAE` (III., xxi.); :math:`\therefore GF` is :math:`\parallel` to :math:`AE`. Hence :math:`AHFG` is a :math:`\Box`; and :math:`AG = FH = \frac{1}{2}` sum of :math:`AB`, :math:`AC` (I., 11, *Cor. 1*). Again, :math:`GC = AC - AG = AC - \frac{1}{2}(AB + AC) = \frac{1}{2}(AC - AB)`.
+**Dem.**—Join :math:`CD`, :math:`GF`. Draw :math:`FH \parallel` to :math:`AC`. Since the :math:`\angle\text{s}` :math:`CGD`, :math:`CFD` are right, the figure :math:`CGFD` is a quadrilateral in a :math:`\odot`. Hence the :math:`\angle AGF = CDE` :just:`(III., xxii.) <euclid:iii.22>` :math:`= CAE` :just:`(III., xxi.) <euclid:iii.21>`; :math:`\therefore GF` is :math:`\parallel` to :math:`AE`. Hence :math:`AHFG` is a :math:`\Box`; and :math:`AG = FH = \frac{1}{2}` sum of :math:`AB`, :math:`AC` (I., 11, *Cor. 1*). Again, :math:`GC = AC - AG = AC - \frac{1}{2}(AB + AC) = \frac{1}{2}(AC - AB)`.
 
 .. enunciation::
 

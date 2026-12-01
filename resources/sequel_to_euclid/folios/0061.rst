@@ -7,7 +7,7 @@
 Folio 0061 (p. 35)
 ==================
 
-:math:`PAC`, are :math:`=` two right :math:`\angle\text{s}` (xxii.); :math:`\therefore \angle PFD = PAC`; and since :math:`PFAE` is a quadrilateral in a circle, the :math:`\angle EAP = EFP`; :math:`\therefore PFD + PFE = PAC + PAE =` two right :math:`\angle\text{s}`. Hence the points :math:`D`, :math:`F`, :math:`E`, are collinear.
+:math:`PAC`, are :math:`=` two right :math:`\angle\text{s}` :just:`(xxii.) <euclid:iii.22>`; :math:`\therefore \angle PFD = PAC`; and since :math:`PFAE` is a quadrilateral in a circle, the :math:`\angle EAP = EFP`; :math:`\therefore PFD + PFE = PAC + PAE =` two right :math:`\angle\text{s}`. Hence the points :math:`D`, :math:`F`, :math:`E`, are collinear.
 
 .. picture:: 0061.g1.svg
    :alt: Triangle ABC inscribed in a circle with point P on the circumference and collinear perpendicular feet D, F, E (Prop. 12, Simson's Pedal Line)
@@ -26,4 +26,4 @@ Folio 0061 (p. 35)
 
 Let :math:`AD`, :math:`CF` intersect in :math:`O`; produce :math:`CF` to meet the :math:`\odot` in :math:`G`; then :math:`OF = FG`.
 
-**Dem.**—The :math:`\angle AOF = COD` (I. xv.) and :math:`AFO = CDO`,
+**Dem.**—The :math:`\angle AOF = COD` :just:`(I. xv.) <euclid:i.15>` and :math:`AFO = CDO`,

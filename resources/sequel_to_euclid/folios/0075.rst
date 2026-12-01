@@ -41,4 +41,4 @@ Exercises.
 
 14. Describe the maximum rectangle in a given segment of a circle.
 
-15. Through a given point inside a :math:`\odot` draw a chord which shall be divided as in Euclid, Prop. XI., Book II.
+15. Through a given point inside a :math:`\odot` draw a chord which shall be divided as in :ref:`Euclid, Prop. XI., Book II. <euclid:ii.11>`

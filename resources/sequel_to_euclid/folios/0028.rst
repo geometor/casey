@@ -18,7 +18,7 @@ Let :math:`ABCD` be the :math:`\square`, its diagonals :math:`AC`, :math:`BD` bi
 .. picture:: 0028.g1.svg
    :alt: Casey Book I Prop. 1 — Diagonals of a Parallelogram Bisect Each Other
 
-**Dem.**—Because :math:`AC` meets the :math:`\parallel`\ s :math:`AB`, :math:`CD`, the :math:`\angle BAO = DCO`. In like manner, the :math:`\angle ABO = CDO` (xxix.), and the side :math:`AB` = side :math:`CD` (xxxiv.); :math:`\therefore AO = OC`; :math:`BO = OD` (xxvi.).
+**Dem.**—Because :math:`AC` meets the :math:`\parallel`\ s :math:`AB`, :math:`CD`, the :math:`\angle BAO = DCO`. In like manner, the :math:`\angle ABO = CDO` :just:`(xxix.) <euclid:i.29>`, and the side :math:`AB` = side :math:`CD` :just:`(xxxiv.) <euclid:i.34>`; :math:`\therefore AO = OC`; :math:`BO = OD` :just:`(xxvi.) <euclid:i.26>`.
 
 *Cor.* 1.—If the diagonals of a quadrilateral bisect each other it is a :math:`\square`.
 
@@ -30,9 +30,9 @@ Let :math:`ABCD` be the :math:`\square`, its diagonals :math:`AC`, :math:`BD` bi
 
    The line :math:`DE` drawn through the middle point :math:`D` of the side :math:`AB` of a triangle, parallel to a second side :math:`BC`, bisects the third side :math:`AC`.
 
-**Dem.**—Through :math:`C` draw :math:`CF \parallel` to :math:`AB`, meeting :math:`DE` produced in :math:`F`. Since :math:`BCFD` is a :math:`\square`, :math:`CF = BD` (xxxiv.); but :math:`BD = AD` (hyp.); :math:`\therefore CF = AD`.
+**Dem.**—Through :math:`C` draw :math:`CF \parallel` to :math:`AB`, meeting :math:`DE` produced in :math:`F`. Since :math:`BCFD` is a :math:`\square`, :math:`CF = BD` :just:`(xxxiv.) <euclid:i.34>`; but :math:`BD = AD` (hyp.); :math:`\therefore CF = AD`.
 
-Again, the :math:`\angle FCE = DAE`, and :math:`\angle EFC = ADE` (xxix.); :math:`\therefore AE = EC` (xxvi.). Hence :math:`AC` is bisected.
+Again, the :math:`\angle FCE = DAE`, and :math:`\angle EFC = ADE` :just:`(xxix.) <euclid:i.29>`; :math:`\therefore AE = EC` :just:`(xxvi.) <euclid:i.26>`. Hence :math:`AC` is bisected.
 
 *Cor.*—:math:`DE = \frac{1}{2} BC`. For :math:`DE = EF = \frac{1}{2} DF`.
 
@@ -42,6 +42,6 @@ Again, the :math:`\angle FCE = DAE`, and :math:`\angle EFC = ADE` (xxix.); :math
 
    The line :math:`DE` which joins the middle points :math:`D` and :math:`E` of the sides :math:`AB`, :math:`AC` of a triangle is parallel to the base :math:`BC`.
 
-**Dem.**—Join :math:`BE`, :math:`CD` (fig. 2), then :math:`\triangle BDE = ADE` (xxxviii.), and :math:`CDE = ADE`; therefore the :math:`\triangle BDE = CDE`, and the line :math:`DE` is :math:`\parallel` to :math:`BC` (xxxix.).
+**Dem.**—Join :math:`BE`, :math:`CD` (fig. 2), then :math:`\triangle BDE = ADE` :just:`(xxxviii.) <euclid:i.38>`, and :math:`CDE = ADE`; therefore the :math:`\triangle BDE = CDE`, and the line :math:`DE` is :math:`\parallel` to :math:`BC` :just:`(xxxix.) <euclid:i.39>`.
 
 *Cor.* 1.—If :math:`D`, :math:`E`, :math:`F` be the middle points of the sides :math:`AB`, :math:`AC`, :math:`BC` of a :math:`\triangle`, the four :math:`\triangle`\ s into which the lines :math:`DE`, :math:`EF`, :math:`FD` divide the :math:`\triangle ABC` are all equal. This follows from

@@ -23,14 +23,14 @@ Folio 0042 (p. 16)
 
 .. enunciation::
 
-   A large number of deducibles may be given in connexion with Euclid, fig., Prop. xlvii. We insert a few here, confining ourselves to those that may be proved by the First Book.
+   A large number of deducibles may be given in connexion with :ref:`Euclid, fig., Prop. xlvii. <euclid:i.47>` We insert a few here, confining ourselves to those that may be proved by the :ref:`First Book <euclid:book-i>`.
 
 (1). The transverse lines :math:`AE`, :math:`BK` are :math:`\perp` to each other. For, in the :math:`\triangle`\ s :math:`ACE`, :math:`BCK`, which are in every respect equal, the :math:`\angle EAC = BKC`, and the :math:`\angle AQO = KQC`; hence the angle :math:`AOQ = KCQ`, and is :math:`\therefore` a right angle.
 
 (2). :math:`\triangle KCE = DBF`.
 
-**Dem.**—Produce :math:`KC`, and let fall the :math:`\perp EN`. Now, the :math:`\angle ACN = BCE`, each being a right angle; :math:`\therefore` the :math:`\angle ACB = ECN`, and :math:`\angle BAC = ENC`, each being a right angle, and side :math:`BC = CE`; hence (xxvi.) :math:`EN = AB` and :math:`CN = AC`; but :math:`AC = CK`; :math:`\therefore CN = CK`, and the :math:`\triangle ENC = ECK` (xxxviii.); but the :math:`\triangle ENC = ABC`; hence the :math:`\triangle ECK = ABC`. In like manner, the :math:`\triangle DBF = ABC`; :math:`\therefore` the :math:`\triangle ECK = DBF`.
+**Dem.**—Produce :math:`KC`, and let fall the :math:`\perp EN`. Now, the :math:`\angle ACN = BCE`, each being a right angle; :math:`\therefore` the :math:`\angle ACB = ECN`, and :math:`\angle BAC = ENC`, each being a right angle, and side :math:`BC = CE`; hence :just:`(xxvi.) <euclid:i.26>` :math:`EN = AB` and :math:`CN = AC`; but :math:`AC = CK`; :math:`\therefore CN = CK`, and the :math:`\triangle ENC = ECK` :just:`(xxxviii.) <euclid:i.38>`; but the :math:`\triangle ENC = ABC`; hence the :math:`\triangle ECK = ABC`. In like manner, the :math:`\triangle DBF = ABC`; :math:`\therefore` the :math:`\triangle ECK = DBF`.
 
 (3). :math:`EK^2 + FD^2 = 5BC^2`.
 
-**Dem.**—:math:`EK^2 = EN^2 + NK^2` (xlvii.);
+**Dem.**—:math:`EK^2 = EN^2 + NK^2` :just:`(xlvii.) <euclid:i.47>`;

@@ -20,7 +20,7 @@ Book IV, Section II Summary: Exercises
 The 33 exercises of Book IV (numbered 1–32 and 34 on pp. 64–66) systematically exercise the metric and contact properties of triangles and regular polygons:
 
 * **Regular Polygons & Metric Identities (Ex. 1–6, 10, 14, 15, 25, 29):**
-  - Side relation of regular pentagon, hexagon, and decagon: :math:`s_{10}^2 + s_6^2 = s_5^2` (Euclid ``XIII.10``).
+  - Side relation of regular pentagon, hexagon, and decagon: :math:`s_{10}^2 + s_6^2 = s_5^2` (:ref:`Euclid XIII.10 <euclid:xiii.10>`).
   - Sum of squared perpendiculars on a diameter: :math:`\sum p_i^2 = \frac{n}{2} R^2`.
   - Sum of squared perpendiculars from boundary point on sides of circumscribed polygon: :math:`\sum p_i^2 = \frac{3n}{2} R^2`.
 * **Incircle & Excircle Metric Relations (Ex. 11, 13, 16–20, 22, 32):**

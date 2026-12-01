@@ -17,7 +17,7 @@ Book II, Section I Summary: Additional Propositions
 1. Architectural Overview
 -------------------------
 
-Section I extends Euclid's geometric algebra (Book II) to metric quadratic relations in triangles, quadrilaterals, and general point configurations:
+Section I extends Euclid's geometric algebra (:ref:`Book II <euclid:book-ii>`) to metric quadratic relations in triangles, quadrilaterals, and general point configurations:
 
 * **Apollonius's Median Theorem (Prop. 2):** In any triangle, the sum of the squares of two sides equals twice the square of half the base plus twice the square of the median (:math:`b^2 + c^2 = 2 m_a^2 + \frac{1}{2} a^2`).
 * **Euler's Quadrilateral Midpoint Identity (Prop. 4):** The sum of the squares of the four sides of any quadrilateral equals the sum of the squares of the two diagonals plus four times the square of the segment joining the midpoints of the diagonals (:math:`\sum s_i^2 = d_1^2 + d_2^2 + 4\,EF^2`).
@@ -35,7 +35,7 @@ Apollonius Median Theorem (Prop. 2)
 
 * **Given:** Triangle :math:`\triangle ABC` with median :math:`A M_a` (:math:`B M_a = M_a C = \frac{1}{2} a`).
 * **Construct:** Drop altitude :math:`A D_a \perp BC`.
-* **Demonstrate:** By Euclid ``II.12`` (obtuse triangle :math:`\triangle A M_a B` or :math:`\triangle A M_a C`) and ``II.13`` (acute triangle),
+* **Demonstrate:** By :ref:`Euclid II.12 <euclid:ii.12>` (obtuse triangle :math:`\triangle A M_a B` or :math:`\triangle A M_a C`) and :ref:`II.13 <euclid:ii.13>` (acute triangle),
   :math:`c^2 = A M_a^2 + M_a B^2 + 2 M_a B \cdot M_a D_a` and :math:`b^2 = A M_a^2 + M_a C^2 - 2 M_a C \cdot M_a D_a`.
   Since :math:`M_a B = M_a C = \frac{1}{2} a`, the rectangular projection terms cancel: :math:`b^2 + c^2 = 2 A M_a^2 + 2\left(\frac{a}{2}\right)^2 = 2 m_a^2 + \frac{1}{2} a^2`.
 * **Invariants:**

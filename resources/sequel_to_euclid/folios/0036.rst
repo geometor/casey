@@ -17,7 +17,7 @@ Folio 0036 (p. 10)
 
    If two triangles :math:`ABC`, :math:`ABD`, be on the same base :math:`AB` and between the same parallels, and if a parallel to :math:`AB` intersect the lines :math:`AC`, :math:`BC`, in :math:`E` and :math:`F`, and the lines :math:`AD`, :math:`BD`, in :math:`G` and :math:`H`, :math:`EF` is :math:`= GH`.
 
-**Dem.**—If not, let :math:`GH` be greater than :math:`EF`, and cut off :math:`GK = EF`. Join :math:`AK`, :math:`KB`, :math:`KD`, :math:`AF`; then (xxxviii.) :math:`\triangle AGK = AEF`, and :math:`DGK = CEF`, and (xxxvii.) :math:`ABK = ABF`; :math:`\therefore` the quadrilateral :math:`ABKD = \triangle ABC`; but :math:`\triangle ABC = ABD`; :math:`\therefore` the quadrilateral :math:`ABKD = \triangle ABD`, which is impossible. Hence :math:`EF = GH`.
+**Dem.**—If not, let :math:`GH` be greater than :math:`EF`, and cut off :math:`GK = EF`. Join :math:`AK`, :math:`KB`, :math:`KD`, :math:`AF`; then :just:`(xxxviii.) <euclid:i.38>` :math:`\triangle AGK = AEF`, and :math:`DGK = CEF`, and :just:`(xxxvii.) <euclid:i.37>` :math:`ABK = ABF`; :math:`\therefore` the quadrilateral :math:`ABKD = \triangle ABC`; but :math:`\triangle ABC = ABD`; :math:`\therefore` the quadrilateral :math:`ABKD = \triangle ABD`, which is impossible. Hence :math:`EF = GH`.
 
 *Cor.* 1.—If instead of two :math:`\triangle`\ s on the same base and between the same :math:`\parallel`\ s, we have two :math:`\triangle`\ s on equal bases and between the same :math:`\parallel`\ s, the intercepts made by the sides of the :math:`\triangle`\ s on a :math:`\parallel` to the line joining the vertices are equal.
 

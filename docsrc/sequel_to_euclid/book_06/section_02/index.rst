@@ -1,5 +1,7 @@
 :title: Book VI, Section II: Centres of Similitude (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: External and internal centres of similitude of circles, Monge's four axes of similitude for three circles, circles of similitude, and variable circles tangent to two fixed circles.
+:card_image: sequel_to_euclid/book_06/0109.g1.svg
 :layout: book
 :canonical_id: Book VI, Section II
 :order: 2

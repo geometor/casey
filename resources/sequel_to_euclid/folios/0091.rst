@@ -41,6 +41,6 @@ Folio 0091 (p. 65)
 
 26. Given the base and vertical :math:`\angle` of a :math:`\triangle`, find the locus of the centre of the :math:`\odot` which passes through the centres of the three escribed circles.
 
-27. If a :math:`\odot` touch the arcs :math:`AC`, :math:`BC`, and the line :math:`AB` in the construction of Euclid (I. i.), prove its radius equal to :math:`\frac{3}{8}` of :math:`AB`.
+27. If a :math:`\odot` touch the arcs :math:`AC`, :math:`BC`, and the line :math:`AB` in the construction of :ref:`Euclid (I. i.) <euclid:i.1>`, prove its radius equal to :math:`\frac{3}{8}` of :math:`AB`.
 
 28. Given the base and the vertical :math:`\angle` of a :math:`\triangle`, find the locus of the centre of its "Nine-point Circle."

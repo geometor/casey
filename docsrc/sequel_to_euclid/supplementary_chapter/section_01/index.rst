@@ -1,5 +1,7 @@
 :title: Supplementary Chapter, Section I: Isogonal & Isotomic Points, Antiparallels & Symmedians (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Isogonal and isotomic conjugate pairs, antiparallel transversals, symmedian lines, Lemoine's symmedian point K = X(6), and its minimum-squared-distance and harmonic properties.
+:card_image: sequel_to_euclid/supplementary_chapter/0196.g1.svg
 :layout: book
 :canonical_id: Supplementary Chapter, Section I
 :order: 1
@@ -37,7 +39,7 @@ SECTION I.
 
 3°. :math:`MP` *is perpendicular to* :math:`AY`, *and* :math:`NQ` *to* :math:`AX`.
 
-**Dem.**—1°. From the construction, we have evidently :math:`XM : AX :: YQ : AY`, and :math:`AX : XP :: AY` :math:`: YN`. Hence [*Euc.* V. XXII.] :math:`XM : XP :: YQ : YN`; therefore :math:`XM \cdot YN = XP \cdot YQ`.
+**Dem.**—1°. From the construction, we have evidently :math:`XM : AX :: YQ : AY`, and :math:`AX : XP :: AY` :math:`: YN`. Hence :just:`[Euc. V. XXII.] <euclid:v.22>` :math:`XM : XP :: YQ : YN`; therefore :math:`XM \cdot YN = XP \cdot YQ`.
 
 2°. In the same manner :math:`AM : AX :: AQ : AY`, and :math:`AX : AP :: AY : AN`. Hence :math:`AM : AP :: AQ : AN`; therefore :math:`AM \cdot AN = AP \cdot AQ`. Hence the points :math:`M, N, P, Q` are concyclic.
 
@@ -109,7 +111,7 @@ There are three systems of antiparallels with respect to a triangle :math:`ABC`.
 
 **Prop. 4.**—*The antiparallels to the sides of a triangle are parallel to the tangents to its circumcircle at the angular points.*
 
-For if :math:`LMN` be the triangle formed by the tangents, the angle :math:`MAC` is [*Euc.* III. XXXII.] equal to :math:`ABC`; therefore :math:`MAC = AC'B'`, and hence :math:`AM` is parallel to :math:`C'B'`.
+For if :math:`LMN` be the triangle formed by the tangents, the angle :math:`MAC` is :just:`[Euc. III. XXXII.] <euclid:iii.32>` equal to :math:`ABC`; therefore :math:`MAC = AC'B'`, and hence :math:`AM` is parallel to :math:`C'B'`.
 
 **Cor. 1**—*The points* :math:`B', C'`; :math:`B, C` *are concyclic.*
 

@@ -1,5 +1,7 @@
 :title: Supplementary Chapter, Section II: Two Figures Directly Similar (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Homothetic systems, centres of similitude and double points of two directly similar plane figures, equiangular inscribed triangles, Brocard points Ω and Ω', and the Brocard angle ω.
+:card_image: sequel_to_euclid/supplementary_chapter/0203.g1.svg
 :layout: book
 :canonical_id: Supplementary Chapter, Section II
 :order: 2
@@ -25,7 +27,7 @@ Supplementary Chapter, Section II: Two Figures Directly Similar
 
 2°. *The figure homothetic to a circle is a circle.*
 
-**Dem.**—1°. This follows at once from the definition and *Euc.*, VI. II.
+**Dem.**—1°. This follows at once from the definition and :ref:`Euc., VI. II. <euclid:vi.2>`
 
 2°. It is evident from Book VI., Section II., Prop. 1, *Cor.* 4.
 
@@ -35,9 +37,9 @@ These are evident.
 
 **Prop. 3.**—*Being given two homothetic systems, viz.,* :math:`ABC, \ldots A'B'C' \ldots` *If one of them,* :math:`A'B'C', \ldots` *be turned round the homothetic centre* :math:`O`, *through a constant angle* :math:`\alpha`, *into a new position* :math:`A''B''C''; \ldots` *then—*1°. *Any two homologous lines* (:math:`AB, A''B''`) *are inclined at an angle* :math:`\alpha` *to each other.* 2°. *The triangles* :math:`OAA'', OBB''`, *&c., are similar to each other.*
 
-**Dem.**—By hypothesis, the angle :math:`OAB = OA'B' = OA''B''`, and the angle :math:`OZA'' = OZQ` [*Euc.* I. XV.]. Hence [*Euc.* I. XXXII.] the angle :math:`A''OZ = ZQA`. Hence :math:`ZQA = \alpha`.
+**Dem.**—By hypothesis, the angle :math:`OAB = OA'B' = OA''B''`, and the angle :math:`OZA'' = OZQ` :just:`[Euc. I. XV.] <euclid:i.15>`. Hence :just:`[Euc. I. XXXII.] <euclid:i.32>` the angle :math:`A''OZ = ZQA`. Hence :math:`ZQA = \alpha`.
 
-Again, the triangles :math:`OAB, OA'B'` are equiangular. Therefore :math:`OAB` and :math:`OA''B''` are equiangular. Hence :math:`OA : OB :: OA'' : OB''`; :math:`\therefore OA : OA'' :: OB : OB''`, and the angle :math:`AOA'' = BOB''`. Therefore [*Euc.* VI. VI.] the triangles :math:`AOA'', BOB''` are similar.
+Again, the triangles :math:`OAB, OA'B'` are equiangular. Therefore :math:`OAB` and :math:`OA''B''` are equiangular. Hence :math:`OA : OB :: OA'' : OB''`; :math:`\therefore OA : OA'' :: OB : OB''`, and the angle :math:`AOA'' = BOB''`. Therefore :just:`[Euc. VI. VI.] <euclid:vi.6>` the triangles :math:`AOA'', BOB''` are similar.
 
 **Cor. 1.**—*Reciprocally.—If upon the lines drawn from a fixed point* :math:`O` *to all the angles of a polygon* :math:`ABCD`, *&c., similar triangles* :math:`OAA'', OBB'', OCC''` *be described, the polygon formed by the vertices* :math:`A'', B'', C''`, *&c., is similar to the original polygon* :math:`ABCD`.
 
@@ -53,7 +55,7 @@ Observation.—The foregoing construction must be modified when the homologous s
 
 **Cor. 1.**—*If* :math:`AO` *be produced to meet the circumcircle of the triangle* :math:`ABC` *in* :math:`D`, :math:`AO` *is bisected in* :math:`D`.
 
-**Dem.**—Produce :math:`BO` to meet the circle in :math:`E`. Join :math:`ED`. Now since the triangles :math:`BOA, AOC` are directly similar, the angle :math:`OAC = ABO`, and therefore :math:`= ODE`. In like manner, the angle :math:`ACO = DEO`. Now, because the angles :math:`DAC` and :math:`ADE` are equal, the arc :math:`CD = AE`. Hence :math:`DE = AC`; :math:`\therefore` chord :math:`DE = AC`; :math:`\therefore` [*Euc.* I. XXVI.] :math:`DO = OA`.
+**Dem.**—Produce :math:`BO` to meet the circle in :math:`E`. Join :math:`ED`. Now since the triangles :math:`BOA, AOC` are directly similar, the angle :math:`OAC = ABO`, and therefore :math:`= ODE`. In like manner, the angle :math:`ACO = DEO`. Now, because the angles :math:`DAC` and :math:`ADE` are equal, the arc :math:`CD = AE`. Hence :math:`DE = AC`; :math:`\therefore` chord :math:`DE = AC`; :math:`\therefore` :just:`[Euc. I. XXVI.] <euclid:i.26>` :math:`DO = OA`.
 
 **Cor. 2.**—*The distances of the double point from any two homologous points* :math:`A, A'` *are in a given ratio, because the distances are homologous lines.*
 
@@ -92,7 +94,7 @@ Observation.—The foregoing construction must be modified when the homologous s
 
    The three angles :math:`\Omega AB, \Omega BC, \Omega CA` are equal to one another, and each is equal to the Brocard angle of the triangle.
 
-**Dem.**—The angles are equal [*Euc.* III. XXXII.]. Let their common value be :math:`\omega`. Then, since the lines :math:`A\Omega, B\Omega, C\Omega` are concurrent, we have, from Trigonometry,
+**Dem.**—The angles are equal :just:`[Euc. III. XXXII.] <euclid:iii.32>`. Let their common value be :math:`\omega`. Then, since the lines :math:`A\Omega, B\Omega, C\Omega` are concurrent, we have, from Trigonometry,
 
 .. math::
 

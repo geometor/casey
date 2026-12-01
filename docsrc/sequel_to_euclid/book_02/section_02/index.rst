@@ -1,5 +1,6 @@
 :title: Book II, Section II: Exercises (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Seventeen Book II exercises exploring Law of Cosines specializations at 60° and 120°, golden-section identities from Euclid II.11, Vecten outer-square flank sums, and weighted quadratic loci.
 :layout: book
 :canonical_id: Book II, Section II
 :order: 2
@@ -14,11 +15,11 @@ Book II, Section II: Exercises
 
 .. rubric:: *A Sequel to the First Six Books of the Elements of Euclid* (5th ed., 1888, pp. 27–28)
 
-1. The second and third Propositions of the Second Book are special cases of the First.
+1. The :ref:`second <euclid:ii.2>` and :ref:`third <euclid:ii.3>` Propositions of the :ref:`Second Book <euclid:book-ii>` are special cases of the :ref:`First <euclid:ii.1>`.
 
-2. Prove the fourth Proposition by the second and third.
+2. Prove the :ref:`fourth Proposition <euclid:ii.4>` by the :ref:`second <euclid:ii.2>` and :ref:`third <euclid:ii.3>`.
 
-3. Prove the sixth by the fifth, and the tenth by the ninth.
+3. Prove the :ref:`sixth <euclid:ii.6>` by the :ref:`fifth <euclid:ii.5>`, and the :ref:`tenth <euclid:ii.10>` by the :ref:`ninth <euclid:ii.9>`.
 
 4. If the :math:`\angle C` of a :math:`\triangle ACB` be :math:`\frac{1}{3}` of two right :math:`\angle\text{s}`, prove
 
@@ -42,7 +43,7 @@ Book II, Section II: Exercises
 
 10. If a line AB be divided in C, so that :math:`AB \cdot BC = AC^2`, prove :math:`AB^2 + BC^2 = 3AC^2`, and :math:`(AB + BC)^2 = 5AC^2`.
 
-11. In the fig. of Prop. xi. prove that—
+11. In the fig. of :ref:`Prop. xi. <euclid:ii.11>` prove that—
 
     (1). The lines GB, DF, AK, are parallel.
 

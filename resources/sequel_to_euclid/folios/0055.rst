@@ -40,6 +40,6 @@ but :math:`OA^2 = OB^2`; :math:`\therefore AP^2 = BP^2`, and :math:`AP = BP`.
    \angle EPB &= PDB.
    \end{aligned}
 
-Hence :math:`\angle PCA = PDB`, and AC is :math:`\parallel` to BD. (I. xxiii.)
+Hence :math:`\angle PCA = PDB`, and AC is :math:`\parallel` to BD. :just:`(I. xxiii.) <euclid:i.23>`
 
 *Cor.*—If the angle APC be a right angle, AC and BD will be diameters of the :math:`\odot\text{s}`, and then we have the

@@ -1,5 +1,7 @@
 :title: Book I, Section I: Additional Propositions (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Parallelogram diagonals, triangle midlines, concurrency of altitudes (orthocentre), medians (centroid), and perpendicular bisectors, centres of mean position, and deductions from Euclid I.47.
+:card_image: sequel_to_euclid/book_01/0035.g1.svg
 :layout: book
 :canonical_id: Book I, Section I
 :order: 1
@@ -60,7 +62,7 @@ Let :math:`ABCD` be the :math:`\square`, its diagonals :math:`AC`, :math:`BD` bi
 .. picture:: ../0028.g1.svg
    :alt: Casey Book I Prop. 1 — Diagonals of a Parallelogram Bisect Each Other
 
-**Dem.**—Because :math:`AC` meets the :math:`\parallel`\ s :math:`AB`, :math:`CD`, the :math:`\angle BAO = DCO`. In like manner, the :math:`\angle ABO = CDO` (xxix.), and the side :math:`AB` = side :math:`CD` (xxxiv.); :math:`\therefore AO = OC`; :math:`BO = OD` (xxvi.).
+**Dem.**—Because :math:`AC` meets the :math:`\parallel`\ s :math:`AB`, :math:`CD`, the :math:`\angle BAO = DCO`. In like manner, the :math:`\angle ABO = CDO` :just:`(xxix.) <euclid:i.29>`, and the side :math:`AB` = side :math:`CD` :just:`(xxxiv.) <euclid:i.34>`; :math:`\therefore AO = OC`; :math:`BO = OD` :just:`(xxvi.) <euclid:i.26>`.
 
 *Cor.* 1.—If the diagonals of a quadrilateral bisect each other it is a :math:`\square`.
 
@@ -72,9 +74,9 @@ Let :math:`ABCD` be the :math:`\square`, its diagonals :math:`AC`, :math:`BD` bi
 
    The line :math:`DE` drawn through the middle point :math:`D` of the side :math:`AB` of a triangle, parallel to a second side :math:`BC`, bisects the third side :math:`AC`.
 
-**Dem.**—Through :math:`C` draw :math:`CF \parallel` to :math:`AB`, meeting :math:`DE` produced in :math:`F`. Since :math:`BCFD` is a :math:`\square`, :math:`CF = BD` (xxxiv.); but :math:`BD = AD` (hyp.); :math:`\therefore CF = AD`.
+**Dem.**—Through :math:`C` draw :math:`CF \parallel` to :math:`AB`, meeting :math:`DE` produced in :math:`F`. Since :math:`BCFD` is a :math:`\square`, :math:`CF = BD` :just:`(xxxiv.) <euclid:i.34>`; but :math:`BD = AD` (hyp.); :math:`\therefore CF = AD`.
 
-Again, the :math:`\angle FCE = DAE`, and :math:`\angle EFC = ADE` (xxix.); :math:`\therefore AE = EC` (xxvi.). Hence :math:`AC` is bisected.
+Again, the :math:`\angle FCE = DAE`, and :math:`\angle EFC = ADE` :just:`(xxix.) <euclid:i.29>`; :math:`\therefore AE = EC` :just:`(xxvi.) <euclid:i.26>`. Hence :math:`AC` is bisected.
 
 *Cor.*—:math:`DE = \frac{1}{2} BC`. For :math:`DE = EF = \frac{1}{2} DF`.
 
@@ -84,11 +86,11 @@ Again, the :math:`\angle FCE = DAE`, and :math:`\angle EFC = ADE` (xxix.); :math
 
    The line :math:`DE` which joins the middle points :math:`D` and :math:`E` of the sides :math:`AB`, :math:`AC` of a triangle is parallel to the base :math:`BC`.
 
-**Dem.**—Join :math:`BE`, :math:`CD` (fig. 2), then :math:`\triangle BDE = ADE` (xxxviii.), and :math:`CDE = ADE`; therefore the :math:`\triangle BDE = CDE`, and the line :math:`DE` is :math:`\parallel` to :math:`BC` (xxxix.).
+**Dem.**—Join :math:`BE`, :math:`CD` (fig. 2), then :math:`\triangle BDE = ADE` :just:`(xxxviii.) <euclid:i.38>`, and :math:`CDE = ADE`; therefore the :math:`\triangle BDE = CDE`, and the line :math:`DE` is :math:`\parallel` to :math:`BC` :just:`(xxxix.) <euclid:i.39>`.
 
-*Cor.* 1.—If :math:`D`, :math:`E`, :math:`F` be the middle points of the sides :math:`AB`, :math:`AC`, :math:`BC` of a :math:`\triangle`, the four :math:`\triangle`\ s into which the lines :math:`DE`, :math:`EF`, :math:`FD` divide the :math:`\triangle ABC` are all equal. This follows from (xxxiv.), because the figures :math:`ADFE`, :math:`CEDF`, :math:`BFED`, are :math:`\square`\ s.
+*Cor.* 1.—If :math:`D`, :math:`E`, :math:`F` be the middle points of the sides :math:`AB`, :math:`AC`, :math:`BC` of a :math:`\triangle`, the four :math:`\triangle`\ s into which the lines :math:`DE`, :math:`EF`, :math:`FD` divide the :math:`\triangle ABC` are all equal. This follows from :just:`(xxxiv.) <euclid:i.34>`, because the figures :math:`ADFE`, :math:`CEDF`, :math:`BFED`, are :math:`\square`\ s.
 
-*Cor.* 2.—If through the points :math:`D`, :math:`E`, any two :math:`\parallel`\ s be drawn meeting the base :math:`BC` in two points :math:`M`, :math:`N`, the :math:`\square DENM` is :math:`= \frac{1}{2} \triangle ABC`. For :math:`DENM = \square DEFB` (xxxv.).
+*Cor.* 2.—If through the points :math:`D`, :math:`E`, any two :math:`\parallel`\ s be drawn meeting the base :math:`BC` in two points :math:`M`, :math:`N`, the :math:`\square DENM` is :math:`= \frac{1}{2} \triangle ABC`. For :math:`DENM = \square DEFB` :just:`(xxxv.) <euclid:i.35>`.
 
 **Def.**—*When three or more lines pass through the same point they are said to be concurrent.*
 
@@ -122,7 +124,7 @@ Because :math:`AO = OG` and :math:`OG = 2OF`, :math:`AO = 2OF`.
 
    If two equal triangles :math:`ABC`, :math:`ABD` be on the same base :math:`AB`, but on opposite sides, the line joining the vertices :math:`C`, :math:`D` is bisected by :math:`AB`.
 
-**Dem.**—Through :math:`A` and :math:`B` draw :math:`AE`, :math:`BE \parallel` respectively to :math:`BD`, :math:`AD`; join :math:`EC`. Now, since :math:`AEBD` is a :math:`\square`, the :math:`\triangle AEB = ADB` (xxxiv.); but :math:`ADB = ACB` (hyp.); :math:`\therefore AEB = ACB`; :math:`\therefore CE` is :math:`\parallel` to :math:`AB` (xxxix.). Let :math:`CD`, :math:`ED` meet :math:`AB` in the points :math:`M`, :math:`N`, respectively. Now, since :math:`AEBD` is a :math:`\square`, :math:`ED` is bisected in :math:`N` (1); and since :math:`NM` is :math:`\parallel` to :math:`EC`, :math:`CD` is bisected in :math:`M` (2).
+**Dem.**—Through :math:`A` and :math:`B` draw :math:`AE`, :math:`BE \parallel` respectively to :math:`BD`, :math:`AD`; join :math:`EC`. Now, since :math:`AEBD` is a :math:`\square`, the :math:`\triangle AEB = ADB` :just:`(xxxiv.) <euclid:i.34>`; but :math:`ADB = ACB` (hyp.); :math:`\therefore AEB = ACB`; :math:`\therefore CE` is :math:`\parallel` to :math:`AB` :just:`(xxxix.) <euclid:i.39>`. Let :math:`CD`, :math:`ED` meet :math:`AB` in the points :math:`M`, :math:`N`, respectively. Now, since :math:`AEBD` is a :math:`\square`, :math:`ED` is bisected in :math:`N` (1); and since :math:`NM` is :math:`\parallel` to :math:`EC`, :math:`CD` is bisected in :math:`M` (2).
 
 *Cor.*—If the line joining the vertices of two :math:`\triangle`\ s on the same base, but on opposite sides, be bisected by the base, the :math:`\triangle`\ s are equal.
 
@@ -234,7 +236,7 @@ Hence the line :math:`CO` produced will be :math:`\perp` to :math:`AB`.
 
    The three perpendiculars to the sides of a triangle at their middle points are concurrent.
 
-**Dem.**—Let the middle points be :math:`D`, :math:`E`, :math:`F`. Draw :math:`FG`, :math:`EG \perp` to :math:`AB`, :math:`AC`, and let these :math:`\perp`\ s meet in :math:`G`; join :math:`GD`: the prop. will be proved by showing that :math:`GD` is :math:`\perp` to :math:`BC`. Join :math:`AG`, :math:`BG`, :math:`CG`. Now, in the :math:`\triangle`\ s :math:`AFG` and :math:`BFG`, since :math:`AF = FB`, and :math:`FG` common, and the :math:`\angle AFG = BFG`, :math:`AG` is :math:`= GB` (iv.). In like manner :math:`AG = GC`; hence :math:`BG = GC`. And since the :math:`\triangle`\ s :math:`BDG`, :math:`CDG` have the side :math:`BD = DC` and :math:`DG` common, and the base :math:`BG = GC`, the :math:`\angle BDG = CDG` (viii.); :math:`\therefore GD` is :math:`\perp` to :math:`BC`.
+**Dem.**—Let the middle points be :math:`D`, :math:`E`, :math:`F`. Draw :math:`FG`, :math:`EG \perp` to :math:`AB`, :math:`AC`, and let these :math:`\perp`\ s meet in :math:`G`; join :math:`GD`: the prop. will be proved by showing that :math:`GD` is :math:`\perp` to :math:`BC`. Join :math:`AG`, :math:`BG`, :math:`CG`. Now, in the :math:`\triangle`\ s :math:`AFG` and :math:`BFG`, since :math:`AF = FB`, and :math:`FG` common, and the :math:`\angle AFG = BFG`, :math:`AG` is :math:`= GB` :just:`(iv.) <euclid:i.4>`. In like manner :math:`AG = GC`; hence :math:`BG = GC`. And since the :math:`\triangle`\ s :math:`BDG`, :math:`CDG` have the side :math:`BD = DC` and :math:`DG` common, and the base :math:`BG = GC`, the :math:`\angle BDG = CDG` :just:`(viii.) <euclid:i.8>`; :math:`\therefore GD` is :math:`\perp` to :math:`BC`.
 
 .. picture:: ../0035.g1.svg
    :alt: Casey Book I Prop. 12 Cor. 1 — Concurrence of Circumcentre G, Centroid H & Orthocentre I
@@ -253,7 +255,7 @@ Hence the line :math:`CO` produced will be :math:`\perp` to :math:`AB`.
 
    If two triangles :math:`ABC`, :math:`ABD`, be on the same base :math:`AB` and between the same parallels, and if a parallel to :math:`AB` intersect the lines :math:`AC`, :math:`BC`, in :math:`E` and :math:`F`, and the lines :math:`AD`, :math:`BD`, in :math:`G` and :math:`H`, :math:`EF` is :math:`= GH`.
 
-**Dem.**—If not, let :math:`GH` be greater than :math:`EF`, and cut off :math:`GK = EF`. Join :math:`AK`, :math:`KB`, :math:`KD`, :math:`AF`; then (xxxviii.) :math:`\triangle AGK = AEF`, and :math:`DGK = CEF`, and (xxxvii.) :math:`ABK = ABF`; :math:`\therefore` the quadrilateral :math:`ABKD = \triangle ABC`; but :math:`\triangle ABC = ABD`; :math:`\therefore` the quadrilateral :math:`ABKD = \triangle ABD`, which is impossible. Hence :math:`EF = GH`.
+**Dem.**—If not, let :math:`GH` be greater than :math:`EF`, and cut off :math:`GK = EF`. Join :math:`AK`, :math:`KB`, :math:`KD`, :math:`AF`; then :just:`(xxxviii.) <euclid:i.38>` :math:`\triangle AGK = AEF`, and :math:`DGK = CEF`, and :just:`(xxxvii.) <euclid:i.37>` :math:`ABK = ABF`; :math:`\therefore` the quadrilateral :math:`ABKD = \triangle ABC`; but :math:`\triangle ABC = ABD`; :math:`\therefore` the quadrilateral :math:`ABKD = \triangle ABD`, which is impossible. Hence :math:`EF = GH`.
 
 *Cor.* 1.—If instead of two :math:`\triangle`\ s on the same base and between the same :math:`\parallel`\ s, we have two :math:`\triangle`\ s on equal bases and between the same :math:`\parallel`\ s, the intercepts made by the sides of the :math:`\triangle`\ s on a :math:`\parallel` to the line joining the vertices are equal.
 
@@ -267,7 +269,7 @@ Hence the line :math:`CO` produced will be :math:`\perp` to :math:`AB`.
 
 **Con.**—Let :math:`ABC` be the :math:`\triangle`: let fall the :math:`\perp CD`; cut off :math:`BE = AD`; join :math:`EC`; bisect the :math:`\angle EDC` by the line :math:`DF`, meeting :math:`EC` in :math:`F`; through :math:`F` draw a :math:`\parallel` to :math:`AB`, cutting the sides :math:`BC`, :math:`AC` in the points :math:`G`, :math:`H`; from :math:`G`, :math:`H` let fall the :math:`\perp`\ s :math:`GI`, :math:`HJ`: the figure :math:`GIJH` is a square.
 
-**Dem.**—Since the :math:`\angle EDC` is bisected by :math:`DF`, and the :math:`\angle`\ s :math:`K` and :math:`L` right angles, and :math:`DF` common, :math:`FK = FL` (xxvi.); but :math:`FL = GH` (Prop. 13, *Cor.* 1), and :math:`FK = GI` (xxxiv.); :math:`\therefore GI = GH`, and the figure :math:`IGHJ` is a square, and it is inscribed in the triangle.
+**Dem.**—Since the :math:`\angle EDC` is bisected by :math:`DF`, and the :math:`\angle`\ s :math:`K` and :math:`L` right angles, and :math:`DF` common, :math:`FK = FL` :just:`(xxvi.) <euclid:i.26>`; but :math:`FL = GH` (Prop. 13, *Cor.* 1), and :math:`FK = GI` :just:`(xxxiv.) <euclid:i.34>`; :math:`\therefore GI = GH`, and the figure :math:`IGHJ` is a square, and it is inscribed in the triangle.
 
 *Cor.*—If we bisect the :math:`\angle ADC` by the line :math:`DF'`, meeting :math:`EC` produced in :math:`F'`, and through :math:`F'` draw a line :math:`\parallel` to :math:`AB` meeting :math:`BC`, and :math:`AC` produced in :math:`G'`, :math:`H'`, and from :math:`G'`, :math:`H'` let fall :math:`\perp`\ s :math:`G'I'`, :math:`H'J'` on :math:`AB`, we shall have an escribed square.
 
@@ -350,7 +352,7 @@ From these Definitions it will be seen that a maximum value is greater than the 
 
 **Dem.**—Through :math:`D` draw :math:`QR`, so as to be bisected in :math:`D`; then the :math:`\triangle ABC` is greater than :math:`CQR`; but the :math:`\square`\ s are halves of the :math:`\triangle`\ s; hence :math:`CP` is greater than :math:`CD`.
 
-A very simple proof of this *Cor.* can also be given by means of (xliii.)
+A very simple proof of this *Cor.* can also be given by means of :just:`(xliii.) <euclid:i.43>`
 
 .. rubric:: Prop. 20.
 
@@ -358,7 +360,7 @@ A very simple proof of this *Cor.* can also be given by means of (xliii.)
 
    When two sides of a triangle are given in magnitude, the area is a maximum when they contain a right angle.
 
-**Dem.**—Let :math:`BAC` be a :math:`\triangle` having the :math:`\angle A` right; with :math:`A` as centre and :math:`AC` as radius, describe a :math:`\odot`; take any other point :math:`D` in the circumference; it is evident the Prop. will be proved by showing that the :math:`\triangle BAC` is greater than :math:`BAD`. Let fall the :math:`\perp DE`; then (xix.) :math:`AD` is greater than :math:`DE`; :math:`\therefore AC` is greater than :math:`DE`; and since the base :math:`AB` is common, the :math:`\triangle ABC` is greater than :math:`ABD`.
+**Dem.**—Let :math:`BAC` be a :math:`\triangle` having the :math:`\angle A` right; with :math:`A` as centre and :math:`AC` as radius, describe a :math:`\odot`; take any other point :math:`D` in the circumference; it is evident the Prop. will be proved by showing that the :math:`\triangle BAC` is greater than :math:`BAD`. Let fall the :math:`\perp DE`; then :just:`(xix.) <euclid:i.19>` :math:`AD` is greater than :math:`DE`; :math:`\therefore AC` is greater than :math:`DE`; and since the base :math:`AB` is common, the :math:`\triangle ABC` is greater than :math:`ABD`.
 
 *Cor.*—If the diagonals of a quadrilateral be given in magnitude, the area is a maximum when they are at right angles to each other.
 
@@ -392,17 +394,17 @@ A very simple proof of this *Cor.* can also be given by means of (xliii.)
 
 .. enunciation::
 
-   A large number of deducibles may be given in connexion with Euclid, fig., Prop. xlvii. We insert a few here, confining ourselves to those that may be proved by the First Book.
+   A large number of deducibles may be given in connexion with :ref:`Euclid, fig., Prop. xlvii. <euclid:i.47>` We insert a few here, confining ourselves to those that may be proved by the :ref:`First Book <euclid:book-i>`.
 
 (1). The transverse lines :math:`AE`, :math:`BK` are :math:`\perp` to each other. For, in the :math:`\triangle`\ s :math:`ACE`, :math:`BCK`, which are in every respect equal, the :math:`\angle EAC = BKC`, and the :math:`\angle AQO = KQC`; hence the angle :math:`AOQ = KCQ`, and is :math:`\therefore` a right angle.
 
 (2). :math:`\triangle KCE = DBF`.
 
-**Dem.**—Produce :math:`KC`, and let fall the :math:`\perp EN`. Now, the :math:`\angle ACN = BCE`, each being a right angle; :math:`\therefore` the :math:`\angle ACB = ECN`, and :math:`\angle BAC = ENC`, each being a right angle, and side :math:`BC = CE`; hence (xxvi.) :math:`EN = AB` and :math:`CN = AC`; but :math:`AC = CK`; :math:`\therefore CN = CK`, and the :math:`\triangle ENC = ECK` (xxxviii.); but the :math:`\triangle ENC = ABC`; hence the :math:`\triangle ECK = ABC`. In like manner, the :math:`\triangle DBF = ABC`; :math:`\therefore` the :math:`\triangle ECK = DBF`.
+**Dem.**—Produce :math:`KC`, and let fall the :math:`\perp EN`. Now, the :math:`\angle ACN = BCE`, each being a right angle; :math:`\therefore` the :math:`\angle ACB = ECN`, and :math:`\angle BAC = ENC`, each being a right angle, and side :math:`BC = CE`; hence :just:`(xxvi.) <euclid:i.26>` :math:`EN = AB` and :math:`CN = AC`; but :math:`AC = CK`; :math:`\therefore CN = CK`, and the :math:`\triangle ENC = ECK` :just:`(xxxviii.) <euclid:i.38>`; but the :math:`\triangle ENC = ABC`; hence the :math:`\triangle ECK = ABC`. In like manner, the :math:`\triangle DBF = ABC`; :math:`\therefore` the :math:`\triangle ECK = DBF`.
 
 (3). :math:`EK^2 + FD^2 = 5BC^2`.
 
-**Dem.**—:math:`EK^2 = EN^2 + NK^2` (xlvii.);
+**Dem.**—:math:`EK^2 = EN^2 + NK^2` :just:`(xlvii.) <euclid:i.47>`;
 
 .. math::
 

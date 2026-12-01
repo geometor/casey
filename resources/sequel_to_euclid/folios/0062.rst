@@ -7,7 +7,7 @@
 Folio 0062 (p. 36)
 ==================
 
-each being right; :math:`\therefore FAO = OCD`; but :math:`OCD = GAF` (xxi.); :math:`\therefore FAO = FAG`, and :math:`AFO = AFG`, each being right, and :math:`AF` common. Hence :math:`OF = FG`.
+each being right; :math:`\therefore FAO = OCD`; but :math:`OCD = GAF` :just:`(xxi.) <euclid:iii.21>`; :math:`\therefore FAO = FAG`, and :math:`AFO = AFG`, each being right, and :math:`AF` common. Hence :math:`OF = FG`.
 
 .. rubric:: Prop. 14.
 

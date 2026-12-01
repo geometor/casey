@@ -23,7 +23,7 @@ Folio 0040 (p. 14)
 
 **Dem.**—Through :math:`D` draw :math:`QR`, so as to be bisected in :math:`D`; then the :math:`\triangle ABC` is greater than :math:`CQR`; but the :math:`\square`\ s are halves of the :math:`\triangle`\ s; hence :math:`CP` is greater than :math:`CD`.
 
-A very simple proof of this *Cor.* can also be given by means of (xliii.)
+A very simple proof of this *Cor.* can also be given by means of :just:`(xliii.) <euclid:i.43>`
 
 .. rubric:: Prop. 20.
 

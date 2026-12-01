@@ -9,7 +9,7 @@ Folio 0037 (p. 11)
 
 **Con.**—Let :math:`ABC` be the :math:`\triangle`: let fall the :math:`\perp CD`; cut off :math:`BE = AD`; join :math:`EC`; bisect the :math:`\angle EDC` by the line :math:`DF`, meeting :math:`EC` in :math:`F`; through :math:`F` draw a :math:`\parallel` to :math:`AB`, cutting the sides :math:`BC`, :math:`AC` in the points :math:`G`, :math:`H`; from :math:`G`, :math:`H` let fall the :math:`\perp`\ s :math:`GI`, :math:`HJ`: the figure :math:`GIJH` is a square.
 
-**Dem.**—Since the :math:`\angle EDC` is bisected by :math:`DF`, and the :math:`\angle`\ s :math:`K` and :math:`L` right angles, and :math:`DF` common, :math:`FK = FL` (xxvi.); but :math:`FL = GH` (Prop. 13, *Cor.* 1), and :math:`FK = GI` (xxxiv.); :math:`\therefore GI = GH`, and the figure :math:`IGHJ` is a square, and it is inscribed in the triangle.
+**Dem.**—Since the :math:`\angle EDC` is bisected by :math:`DF`, and the :math:`\angle`\ s :math:`K` and :math:`L` right angles, and :math:`DF` common, :math:`FK = FL` :just:`(xxvi.) <euclid:i.26>`; but :math:`FL = GH` (Prop. 13, *Cor.* 1), and :math:`FK = GI` :just:`(xxxiv.) <euclid:i.34>`; :math:`\therefore GI = GH`, and the figure :math:`IGHJ` is a square, and it is inscribed in the triangle.
 
 *Cor.*—If we bisect the :math:`\angle ADC` by the line :math:`DF'`, meeting :math:`EC` produced in :math:`F'`, and through :math:`F'` draw a line :math:`\parallel` to :math:`AB` meeting :math:`BC`, and :math:`AC` produced in :math:`G'`, :math:`H'`, and from :math:`G'`, :math:`H'` let fall :math:`\perp`\ s :math:`G'I'`, :math:`H'J'` on :math:`AB`, we shall have an escribed square.
 

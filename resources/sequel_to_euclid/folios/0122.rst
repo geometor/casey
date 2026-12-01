@@ -7,7 +7,7 @@
 Folio 0122 (p. 96)
 ==================
 
-at :math:`R`; then the rectangle :math:`OP \cdot OR =` square of tangent from :math:`O` (III. xxxvi.), and :math:`\therefore =` constant, and :math:`OP \cdot OQ` is constant (hyp.); :math:`\therefore` the ratio of :math:`OP \cdot OR : OP \cdot OQ` is constant: hence the ratio of :math:`OR : OQ` is constant. Let :math:`C` be the centre of :math:`Y`; join :math:`OC, CR`, and draw :math:`QD \parallel` to :math:`CR`. Now :math:`OR : OQ :: CR : QD`; :math:`\therefore` the ratio of :math:`CR : QD` is constant, and :math:`CR` is constant; :math:`\therefore QD` is constant. In like manner :math:`OD` is constant; :math:`\therefore D` is a given point; :math:`\therefore` the locus of :math:`Q` is a :math:`\odot`, whose centre is the given point :math:`D`, and whose radius is :math:`DQ`.
+at :math:`R`; then the rectangle :math:`OP \cdot OR =` square of tangent from :math:`O` :just:`(III. xxxvi.) <euclid:iii.36>`, and :math:`\therefore =` constant, and :math:`OP \cdot OQ` is constant (hyp.); :math:`\therefore` the ratio of :math:`OP \cdot OR : OP \cdot OQ` is constant: hence the ratio of :math:`OR : OQ` is constant. Let :math:`C` be the centre of :math:`Y`; join :math:`OC, CR`, and draw :math:`QD \parallel` to :math:`CR`. Now :math:`OR : OQ :: CR : QD`; :math:`\therefore` the ratio of :math:`CR : QD` is constant, and :math:`CR` is constant; :math:`\therefore QD` is constant. In like manner :math:`OD` is constant; :math:`\therefore D` is a given point; :math:`\therefore` the locus of :math:`Q` is a :math:`\odot`, whose centre is the given point :math:`D`, and whose radius is :math:`DQ`.
 
 .. rubric:: Cor. 1.
 

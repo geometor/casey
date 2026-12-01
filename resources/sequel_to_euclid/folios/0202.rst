@@ -11,7 +11,7 @@ Folio 0202 (p. 176)
 
 **Cor. 1.**—*If* :math:`AO` *be produced to meet the circumcircle of the triangle* :math:`ABC` *in* :math:`D`, :math:`AO` *is bisected in* :math:`D`.
 
-**Dem.**—Produce :math:`BO` to meet the circle in :math:`E`. Join :math:`ED`. Now since the triangles :math:`BOA, AOC` are directly similar, the angle :math:`OAC = ABO`, and therefore :math:`= ODE`. In like manner, the angle :math:`ACO = DEO`. Now, because the angles :math:`DAC` and :math:`ADE` are equal, the arc :math:`CD = AE`. Hence :math:`DE = AC`; :math:`\therefore` chord :math:`DE = AC`; :math:`\therefore` [*Euc.* I. XXVI.] :math:`DO = OA`.
+**Dem.**—Produce :math:`BO` to meet the circle in :math:`E`. Join :math:`ED`. Now since the triangles :math:`BOA, AOC` are directly similar, the angle :math:`OAC = ABO`, and therefore :math:`= ODE`. In like manner, the angle :math:`ACO = DEO`. Now, because the angles :math:`DAC` and :math:`ADE` are equal, the arc :math:`CD = AE`. Hence :math:`DE = AC`; :math:`\therefore` chord :math:`DE = AC`; :math:`\therefore` :just:`[Euc. I. XXVI.] <euclid:i.26>` :math:`DO = OA`.
 
 **Cor. 2.**—*The distances of the double point from any two homologous points* :math:`A, A'` *are in a given ratio, because the distances are homologous lines.*
 
