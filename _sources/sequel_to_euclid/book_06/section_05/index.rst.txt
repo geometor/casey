@@ -1,5 +1,7 @@
 :title: Book VI, Section V: Coaxal Circles (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Intersecting and non-intersecting coaxal pencils, orthogonal conjugate systems through Poncelet's limiting points, Gergonne's solution of Apollonius's tangency problem, and Poncelet's closure theorem.
+:card_image: sequel_to_euclid/book_06/0148.g1.svg
 :layout: book
 :canonical_id: Book VI, Section V
 :order: 5
@@ -129,7 +131,7 @@ Let :math:`CF` be the chord, :math:`K` the point of contact, :math:`E` one of th
 
    \therefore EC : EF :: KC : KF.
 
-Hence the angle :math:`CEF` is bisected (VI. iii).
+Hence the angle :math:`CEF` is bisected :just:`(VI. iii) <euclid:vi.3>`.
 
 In like manner, if :math:`G` be the other limiting point, the angle :math:`CGF` is bisected by :math:`GK`.
 

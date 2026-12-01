@@ -2,6 +2,8 @@
 :tracks: Overview: index | Summary: summary
 :layout: book
 :order: 7
+:excerpt: The first English textbook synthesis of modern triangle geometry: isogonal conjugates, symmedians, Brocard points and circle, Lemoine–Tucker–Taylor circles, harmonic polygons, Steiner and Tarry points, and 158 exercises.
+:card_image: sequel_to_euclid/supplementary_chapter/0220.g1.svg
 
 .. _casey-supplementary-chapter:
 .. _casey-supplementary-chapter-index:
@@ -26,85 +28,92 @@ Section I — Isogonal & Isotomic Conjugates, Antiparallels & Symmedians (pp. 16
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. collection::
-
    :sort: order
+
    :doc: section_01/index
    :doc: section_01/summary
    :doc: section_01/notes
+
 .. _supp-sec-2:
 
 Section II — Two Figures Directly Similar, Brocard Points & Brocard Angle (pp. 173–178)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. collection::
-
    :sort: order
+
    :doc: section_02/index
    :doc: section_02/summary
    :doc: section_02/notes
+
 .. _supp-sec-3:
 
 Section III — Three Similar Figures: Lemoine, Cosine, Tucker & Taylor Circles (pp. 179–188)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. collection::
-
    :sort: order
+
    :doc: section_03/index
    :doc: section_03/summary
    :doc: section_03/notes
+
 .. _supp-sec-4:
 
 Section IV — General Theory of a System of Three Similar Figures (pp. 189–194)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. collection::
-
    :sort: order
+
    :doc: section_04/index
    :doc: section_04/summary
    :doc: section_04/notes
+
 .. _supp-sec-5:
 
 Section V — Brocard's Circle, First Triangle & Feuerbach's Theorem (pp. 194–204)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. collection::
-
    :sort: order
+
    :doc: section_05/index
    :doc: section_05/summary
    :doc: section_05/notes
+
 .. _supp-sec-6:
 
 Section VI — Theory of Harmonic Polygons (pp. 205–222)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. collection::
-
    :sort: order
+
    :doc: section_06/index
    :doc: section_06/summary
    :doc: section_06/notes
+
 .. _supp-sec-7:
 
 Section VII — General Theory of Associated Figures (pp. 223–230)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. collection::
-
    :sort: order
+
    :doc: section_07/index
    :doc: section_07/summary
    :doc: section_07/notes
+
 .. _supp-sec-8:
 
 Section VIII — Miscellaneous Exercises: Neuberg, Steiner, Tarry & de Longchamps (pp. 231–248)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. collection::
-
    :sort: order
+
    :doc: section_08/index
    :doc: section_08/summary
    :doc: section_08/notes

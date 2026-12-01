@@ -1,5 +1,7 @@
 :title: Supplementary Chapter, Section VII: General Theory of Associated Figures (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: General theory of associated polygons inscribed in a circle, centres of perspective, Tarry's point X(98), Steiner's point X(99), and antipodal circumcircle configurations.
+:card_image: sequel_to_euclid/supplementary_chapter/0249.g1.svg
 :layout: book
 :canonical_id: Supplementary Chapter, Section VII
 :order: 7

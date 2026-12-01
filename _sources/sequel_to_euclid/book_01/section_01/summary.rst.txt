@@ -18,7 +18,7 @@ Book I, Section I Summary: Additional Propositions
 1. Architectural Overview
 -------------------------
 
-Section I extends Euclid's Book I by deriving the classical triangle concurrencies and barycentric theory using strictly elementary methods (congruence and parallelograms, without appealing to Book III circle theorems or Book VI ratios):
+Section I extends :ref:`Euclid's Book I <euclid:book-i>` by deriving the classical triangle concurrencies and barycentric theory using strictly elementary methods (congruence and parallelograms, without appealing to Book III circle theorems or Book VI ratios):
 
 * **Parallelogram & Midline Theorems (Props. 1–3):** Bisection of diagonals; midline parallel to base and equal to half the base (:math:`DE = \frac{1}{2} BC`).
 * **Locus of Vertex under Difference of Squares (Props. 9–10):** The locus of vertices of triangles on a given base with given difference of squares of sides is a straight line perpendicular to the base.
@@ -37,7 +37,7 @@ Orthocentre Concurrency (Prop. 10 Cor. 1)
 
 * **Given:** Arbitrary triangle :math:`\triangle ABC` with altitudes :math:`A D_a, B D_b, C D_c`.
 * **Construct:** Anticomplementary triangle :math:`\triangle A'B'C'` by drawing lines through :math:`A, B, C` parallel to :math:`BC, CA, AB` respectively.
-* **Demonstrate:** Quadrilaterals :math:`ABCB'` and :math:`ABA'C` are parallelograms; hence :math:`B'A = BC = AC'`, making :math:`A` the midpoint of :math:`B'C'`. Similarly :math:`B` and :math:`C` are midpoints of :math:`C'A'` and :math:`A'B'`. Since :math:`A D_a \perp BC \parallel B'C'`, the altitude :math:`A D_a` is the perpendicular bisector of :math:`B'C'`. By Euclid I, the perpendicular bisectors of :math:`\triangle A'B'C'` concur at a single point :math:`H`.
+* **Demonstrate:** Quadrilaterals :math:`ABCB'` and :math:`ABA'C` are parallelograms; hence :math:`B'A = BC = AC'`, making :math:`A` the midpoint of :math:`B'C'`. Similarly :math:`B` and :math:`C` are midpoints of :math:`C'A'` and :math:`A'B'`. Since :math:`A D_a \perp BC \parallel B'C'`, the altitude :math:`A D_a` is the perpendicular bisector of :math:`B'C'`. By :ref:`Euclid I <euclid:book-i>`, the perpendicular bisectors of :math:`\triangle A'B'C'` concur at a single point :math:`H`.
 * **Invariants:**
   - :math:`AH = 2\,O M_a`, :math:`BH = 2\,O M_b`, :math:`CH = 2\,O M_c` (where :math:`O` is circumcentre and :math:`M_a, M_b, M_c` side midpoints).
   - Exact rational locus on Heronian :math:`\triangle ABC` :math:`(15, 13, 14)`: :math:`H = \left(5, \frac{15}{4}\right)`.

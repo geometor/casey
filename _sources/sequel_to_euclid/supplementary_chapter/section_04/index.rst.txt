@@ -1,5 +1,7 @@
 :title: Supplementary Chapter, Section IV: General Theory of a System of Three Similar Figures (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Tarry and Neuberg's theory of three directly similar plane figures: invariant points and lines, the Circle of Similitude, the triangle of similitude, and collinear homologous triads.
+:card_image: sequel_to_euclid/supplementary_chapter/0216.g1.svg
 :layout: book
 :canonical_id: Supplementary Chapter, Section IV
 :order: 4
@@ -159,7 +161,7 @@ Hence the lines :math:`S_1 P_1, S_2 P_2, S_3 P_3` are concurrent.
 
    In three figures, :math:`F_1, F_2, F_3`, directly similar, there exists an infinite number of systems of three corresponding points which are collinear. Their loci are three circles, each passing through two double points and through :math:`E`, the centre of perspective of the triangle of similitude, and the invariable triangle. Also the line of collinearity of each triad of corresponding points passes through :math:`E`.
 
-**Dem.**—Let :math:`C_1, C_2, C_3` be three homologous collinear points. Since :math:`S_2` is the double point of the figures :math:`F_3, F_1`; the triangles :math:`S_2 C_3 C_1, S_2 P_3 P_1` are similar; therefore the angle :math:`S_2 C_3 C_1` is equal to the angle :math:`S_2 P_3 P_1`, and therefore [*Euc.* III., XXI.] equal to the angle :math:`S_2 S_1 E`. In like manner, the angle :math:`C_2 C_3 S_1` is equal to :math:`S_1 S_2 E`; therefore the angle :math:`S_2 C_3 S_1` is equal to :math:`S_2 E S_1`. Hence the locus of :math:`C_3` is the circumcircle of the triangle :math:`S_1 E S_2`.
+**Dem.**—Let :math:`C_1, C_2, C_3` be three homologous collinear points. Since :math:`S_2` is the double point of the figures :math:`F_3, F_1`; the triangles :math:`S_2 C_3 C_1, S_2 P_3 P_1` are similar; therefore the angle :math:`S_2 C_3 C_1` is equal to the angle :math:`S_2 P_3 P_1`, and therefore :just:`[Euc. III., XXI.] <euclid:iii.21>` equal to the angle :math:`S_2 S_1 E`. In like manner, the angle :math:`C_2 C_3 S_1` is equal to :math:`S_1 S_2 E`; therefore the angle :math:`S_2 C_3 S_1` is equal to :math:`S_2 E S_1`. Hence the locus of :math:`C_3` is the circumcircle of the triangle :math:`S_1 E S_2`.
 
 Again, since :math:`S_2 C_3 E S_1` is a cyclic quadrilateral, the angles :math:`S_2 S_1 E, EC_3 S_2` are supplemental. Hence the angles :math:`S_2 C_3 C_1, EC_3 S_2` are supplemental; therefore the points :math:`C_1, C_3, E` are collinear, and the proposition is proved.
 

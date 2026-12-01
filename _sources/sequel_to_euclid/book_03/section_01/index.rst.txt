@@ -1,5 +1,7 @@
 :title: Book III, Section I: Additional Propositions (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Modern circle geometry: touching circles, common tangents, Simson's pedal line, inverse points, orthogonal circles, the radical axis and radical centre, Poncelet's limiting points, and La Hire's poles and polars.
+:card_image: sequel_to_euclid/book_03/0069.g1.svg
 :layout: book
 :canonical_id: Book III, Section I
 :order: 1
@@ -42,7 +44,7 @@ but :math:`OA^2 = OB^2`; :math:`\therefore AP^2 = BP^2`, and :math:`AP = BP`.
    \angle EPB &= PDB.
    \end{aligned}
 
-Hence :math:`\angle PCA = PDB`, and AC is :math:`\parallel` to BD. (I. xxiii.)
+Hence :math:`\angle PCA = PDB`, and AC is :math:`\parallel` to BD. :just:`(I. xxiii.) <euclid:i.23>`
 
 *Cor.*—If the angle APC be a right angle, AC and BD will be diameters of the :math:`\odot\text{s}`, and then we have the following *important* theorem. The lines drawn from the point of contact of two touching circles to the extremities of any diameter of one of them, will meet the other in points which will be the extremities of a parallel diameter.
 
@@ -74,11 +76,11 @@ Hence, by subtraction, :math:`\angle APB = CPD`.
 
 **Dem.**—Complete the circle, and produce EP to meet it again in G. Let C and F be the centres; then the line CF will pass through D. Let it meet the outside circle again in H.
 
-Now, :math:`EF \cdot FG = DF \cdot FH` (xxxv.), and :math:`PF^2 = DF^2`. Hence, by addition, making use of II. v., and II. iii., :math:`EP^2 = DF \cdot DH =` twice rectangle contained by the radii.
+Now, :math:`EF \cdot FG = DF \cdot FH` :just:`(xxxv.) <euclid:iii.35>`, and :math:`PF^2 = DF^2`. Hence, by addition, making use of :ref:`II. v. <euclid:ii.5>`, and :ref:`II. iii. <euclid:ii.3>`, :math:`EP^2 = DF \cdot DH =` twice rectangle contained by the radii.
 
 **Prop. 6.**—*If a circle PGD touch a circle ABC in D and a chord AB in P, and if EF be perpendicular to AB at its middle point, and at the side opposite to that of the circle PGD, the rectangle contained by EF and the diameter of the circle PGD is equal to the rectangle* :math:`AP \cdot PB`.
 
-**Dem.**—Let PG be at right :math:`\angle\text{s}` to AB, then PG is the diameter of the :math:`\odot` PGD. Join DG, DP, and produce them to meet the :math:`\odot` ABC in C and F; then CF is the diameter of the :math:`\odot` ABC, and is :math:`\parallel` to PG (2); :math:`\therefore` CF is :math:`\perp` to AB; hence it bisects AB in E (iii.). Through F draw :math:`FH \parallel` to AB, and produce GP to meet it in H.
+**Dem.**—Let PG be at right :math:`\angle\text{s}` to AB, then PG is the diameter of the :math:`\odot` PGD. Join DG, DP, and produce them to meet the :math:`\odot` ABC in C and F; then CF is the diameter of the :math:`\odot` ABC, and is :math:`\parallel` to PG (2); :math:`\therefore` CF is :math:`\perp` to AB; hence it bisects AB in E :just:`(iii.) <euclid:iii.3>`. Through F draw :math:`FH \parallel` to AB, and produce GP to meet it in H.
 
 Now, since the :math:`\angle\text{s}` H and D are right :math:`\angle\text{s}`, a semicircle described on GF will pass through the points D and H.
 
@@ -131,7 +133,7 @@ If with P as centre, and a radius equal to the sum of the radii of the two given
 
    In equiangular triangles the rectangles under the non-corresponding sides about equal angles are equal to one another.
 
-**Dem.**—Let the equiangular :math:`\triangle\text{s}` be :math:`ABO`, :math:`DCO`, and let them be placed so that the equal :math:`\angle\text{s}` at :math:`O` may be vertically opposite, and that the non-corresponding sides :math:`AO`, :math:`CO` may be in one right line, then the non-corresponding sides :math:`BO`, :math:`OD` shall be in one right line. Now, since the :math:`\angle ABD = ACD`, the four points :math:`A`, :math:`B`, :math:`C`, :math:`D` are concyclic (in the circumference of the same :math:`\odot`). Hence the rectangle :math:`AO \cdot OC =` rectangle :math:`BO \cdot OD`. (xxxv.)
+**Dem.**—Let the equiangular :math:`\triangle\text{s}` be :math:`ABO`, :math:`DCO`, and let them be placed so that the equal :math:`\angle\text{s}` at :math:`O` may be vertically opposite, and that the non-corresponding sides :math:`AO`, :math:`CO` may be in one right line, then the non-corresponding sides :math:`BO`, :math:`OD` shall be in one right line. Now, since the :math:`\angle ABD = ACD`, the four points :math:`A`, :math:`B`, :math:`C`, :math:`D` are concyclic (in the circumference of the same :math:`\odot`). Hence the rectangle :math:`AO \cdot OC =` rectangle :math:`BO \cdot OD`. :just:`(xxxv.) <euclid:iii.35>`
 
 .. rubric:: Prop. 10.
 
@@ -139,7 +141,7 @@ If with P as centre, and a radius equal to the sum of the radii of the two given
 
    The rectangle contained by the perpendiculars from any point :math:`O` in the circumference of a circle on two tangents :math:`AC`, :math:`BC`, is equal to the square of the perpendicular from the same point on their chord of contact :math:`AB`.
 
-**Dem.**—Let the :math:`\perp\text{s}` be :math:`OD`, :math:`OE`, :math:`OF`. Join :math:`OA`, :math:`OB`, :math:`EF`, :math:`DF`. Now, since the :math:`\angle\text{s}` :math:`ODB`, :math:`OFB`, are right, the quadrilateral :math:`ODBF` is inscribed in a :math:`\odot`. In like manner, the quadrilateral :math:`OEAF` is inscribed in a :math:`\odot`. Again, since :math:`BC` is a tangent, the :math:`\angle DBO = BAO` (xxxii.); but :math:`DBO = DFO` (xxi.); and :math:`FAO = FEO`; :math:`\therefore \angle DFO = FEO`. In like manner, :math:`\angle ODF = EFO`; hence the :math:`\triangle\text{s}` :math:`ODF`, :math:`FEO` are equiangular, and :math:`\therefore` the rectangles contained by the non-corresponding sides about the equal :math:`\angle\text{s}` :math:`DOF`, :math:`FOE`, are equal (9). Hence :math:`OD \cdot OE = OF^2`.
+**Dem.**—Let the :math:`\perp\text{s}` be :math:`OD`, :math:`OE`, :math:`OF`. Join :math:`OA`, :math:`OB`, :math:`EF`, :math:`DF`. Now, since the :math:`\angle\text{s}` :math:`ODB`, :math:`OFB`, are right, the quadrilateral :math:`ODBF` is inscribed in a :math:`\odot`. In like manner, the quadrilateral :math:`OEAF` is inscribed in a :math:`\odot`. Again, since :math:`BC` is a tangent, the :math:`\angle DBO = BAO` :just:`(xxxii.) <euclid:iii.32>`; but :math:`DBO = DFO` :just:`(xxi.) <euclid:iii.21>`; and :math:`FAO = FEO`; :math:`\therefore \angle DFO = FEO`. In like manner, :math:`\angle ODF = EFO`; hence the :math:`\triangle\text{s}` :math:`ODF`, :math:`FEO` are equiangular, and :math:`\therefore` the rectangles contained by the non-corresponding sides about the equal :math:`\angle\text{s}` :math:`DOF`, :math:`FOE`, are equal (9). Hence :math:`OD \cdot OE = OF^2`.
 
 .. rubric:: Prop. 11.
 
@@ -152,7 +154,7 @@ the diagonals of an inscribed quadrilateral, the rectangle contained by the perp
 .. picture:: ../0060.g1.svg
    :alt: Inscribed quadrilateral ABCD with point O on the circle and perpendiculars OE, OF to opposite sides AB, CD and OG, OH to diagonals AC, BD (Prop. 11)
 
-**Dem.**—Let :math:`OE`, :math:`OF` be the :math:`\perp\text{s}` on the opposite sides :math:`AB`, :math:`CD`; :math:`OG`, :math:`OH`, the :math:`\perp\text{s}` on the diagonals. Join :math:`EG`, :math:`FH`, :math:`OA`, :math:`OD`. Now, as in the last Prop., we see that the quadrilaterals :math:`AEOG`, :math:`DFOH`, are inscribed in :math:`\odot\text{s}`. Hence :math:`\angle OEG = OAG`, and :math:`OHF = ODF`. Again, since :math:`AODC` is a quadrilateral in a :math:`\odot`, the :math:`\angle OAC + ODC =` two right :math:`\angle\text{s}` (xxii.) :math:`= ODC + ODF`; :math:`\therefore` the :math:`\angle OAC = ODF`. Hence the :math:`\angle OEG = OHF`. In like manner, the :math:`\angle OGE = OFH`. Hence the :math:`\triangle\text{s}` :math:`OEG`, :math:`OHF` are equiangular, and the rectangle :math:`OE \cdot OF =` the rectangle :math:`OG \cdot OH`.
+**Dem.**—Let :math:`OE`, :math:`OF` be the :math:`\perp\text{s}` on the opposite sides :math:`AB`, :math:`CD`; :math:`OG`, :math:`OH`, the :math:`\perp\text{s}` on the diagonals. Join :math:`EG`, :math:`FH`, :math:`OA`, :math:`OD`. Now, as in the last Prop., we see that the quadrilaterals :math:`AEOG`, :math:`DFOH`, are inscribed in :math:`\odot\text{s}`. Hence :math:`\angle OEG = OAG`, and :math:`OHF = ODF`. Again, since :math:`AODC` is a quadrilateral in a :math:`\odot`, the :math:`\angle OAC + ODC =` two right :math:`\angle\text{s}` :just:`(xxii.) <euclid:iii.22>` :math:`= ODC + ODF`; :math:`\therefore` the :math:`\angle OAC = ODF`. Hence the :math:`\angle OEG = OHF`. In like manner, the :math:`\angle OGE = OFH`. Hence the :math:`\triangle\text{s}` :math:`OEG`, :math:`OHF` are equiangular, and the rectangle :math:`OE \cdot OF =` the rectangle :math:`OG \cdot OH`.
 
 *Cor. 1.*—The rectangle contained by the :math:`\perp\text{s}` on one pair of opposite sides is equal to the rectangle contained by the :math:`\perp\text{s}` on the other pair of opposite sides. This may be proved directly, or it follows at once from the theorem in the text.
 
@@ -164,7 +166,7 @@ the diagonals of an inscribed quadrilateral, the rectangle contained by the perp
 
    The feet :math:`D`, :math:`E`, :math:`F` of the three perpendiculars let fall on the sides of a triangle :math:`ABC`, from any point :math:`P` in the circumference of the circumscribed circle, are collinear.
 
-**Dem.**—Join :math:`PA`, :math:`PB`, :math:`DF`, :math:`EF`. As in the Demonstrations of the two last Propositions, we see that the quadrilaterals :math:`PBDF`, :math:`PFAE` are inscribed in :math:`\odot\text{s}`; :math:`\therefore` the :math:`\angle\text{s}` :math:`PBD`, :math:`PFD` are :math:`=` two right :math:`\angle\text{s}` (xxii.), and :math:`\angle\text{s}` :math:`PBD`, :math:`PAC`, are :math:`=` two right :math:`\angle\text{s}` (xxii.); :math:`\therefore \angle PFD = PAC`; and since :math:`PFAE` is a quadrilateral in a circle, the :math:`\angle EAP = EFP`; :math:`\therefore PFD + PFE = PAC + PAE =` two right :math:`\angle\text{s}`. Hence the points :math:`D`, :math:`F`, :math:`E`, are collinear.
+**Dem.**—Join :math:`PA`, :math:`PB`, :math:`DF`, :math:`EF`. As in the Demonstrations of the two last Propositions, we see that the quadrilaterals :math:`PBDF`, :math:`PFAE` are inscribed in :math:`\odot\text{s}`; :math:`\therefore` the :math:`\angle\text{s}` :math:`PBD`, :math:`PFD` are :math:`=` two right :math:`\angle\text{s}` :just:`(xxii.) <euclid:iii.22>`, and :math:`\angle\text{s}` :math:`PBD`, :math:`PAC`, are :math:`=` two right :math:`\angle\text{s}` :just:`(xxii.) <euclid:iii.22>`; :math:`\therefore \angle PFD = PAC`; and since :math:`PFAE` is a quadrilateral in a circle, the :math:`\angle EAP = EFP`; :math:`\therefore PFD + PFE = PAC + PAE =` two right :math:`\angle\text{s}`. Hence the points :math:`D`, :math:`F`, :math:`E`, are collinear.
 
 .. picture:: ../0061.g1.svg
    :alt: Triangle ABC inscribed in a circle with point P on the circumference and collinear perpendicular feet D, F, E (Prop. 12, Simson's Pedal Line)
@@ -183,7 +185,7 @@ the diagonals of an inscribed quadrilateral, the rectangle contained by the perp
 
 Let :math:`AD`, :math:`CF` intersect in :math:`O`; produce :math:`CF` to meet the :math:`\odot` in :math:`G`; then :math:`OF = FG`.
 
-**Dem.**—The :math:`\angle AOF = COD` (I. xv.) and :math:`AFO = CDO`, each being right; :math:`\therefore FAO = OCD`; but :math:`OCD = GAF` (xxi.); :math:`\therefore FAO = FAG`, and :math:`AFO = AFG`, each being right, and :math:`AF` common. Hence :math:`OF = FG`.
+**Dem.**—The :math:`\angle AOF = COD` :just:`(I. xv.) <euclid:i.15>` and :math:`AFO = CDO`, each being right; :math:`\therefore FAO = OCD`; but :math:`OCD = GAF` :just:`(xxi.) <euclid:iii.21>`; :math:`\therefore FAO = FAG`, and :math:`AFO = AFG`, each being right, and :math:`AF` common. Hence :math:`OF = FG`.
 
 .. rubric:: Prop. 14.
 
@@ -264,13 +266,13 @@ This Proposition admits of another demonstration, as follows:—Through the poin
 .. picture:: ../0067.g1.svg
    :alt: Circle ABC with diameter AB produced to D on perpendicular line PD and secant ACP (Prop. 20, circle-to-line inversion)
 
-**Dem.**—Since :math:`AB` is the diameter of the :math:`\odot`, the :math:`\angle ACB` is right (xxxi.); :math:`\therefore BCP` is right, and :math:`BDP` is right; :math:`\therefore` the figure :math:`BDPC` is a quadrilateral inscribed in a :math:`\odot`, and, consequently, the rectangle :math:`AP \cdot AC =` rectangle :math:`AB \cdot AD =` constant.
+**Dem.**—Since :math:`AB` is the diameter of the :math:`\odot`, the :math:`\angle ACB` is right :just:`(xxxi.) <euclid:iii.31>`; :math:`\therefore BCP` is right, and :math:`BDP` is right; :math:`\therefore` the figure :math:`BDPC` is a quadrilateral inscribed in a :math:`\odot`, and, consequently, the rectangle :math:`AP \cdot AC =` rectangle :math:`AB \cdot AD =` constant.
 
 *Cor. 1.*—This Prop. holds true when the line :math:`PD` cuts the :math:`\odot`, as in the diagram: the value of the constant will, in this case, be :math:`= AE^2`. Hence we have the following:—
 
 *Cor. 2.*—If :math:`A` be the middle point of the arc :math:`EF`, :math:`AC` any chord cutting the line :math:`EF` in :math:`P`; then :math:`AP \cdot AC = AE^2`.
 
-On account of its importance, we shall give an independent proof of this Prop. Thus: join :math:`EC`, and suppose a :math:`\odot` described about the :math:`\triangle EPC`; then the :math:`\angle FEA = ECA`, because they stand on equal arcs :math:`AF`, :math:`AE`. Hence :math:`AE` touches the :math:`\odot EPC` (xxxii.); :math:`\therefore` the rectangle :math:`AP \cdot AC = AE^2`.
+On account of its importance, we shall give an independent proof of this Prop. Thus: join :math:`EC`, and suppose a :math:`\odot` described about the :math:`\triangle EPC`; then the :math:`\angle FEA = ECA`, because they stand on equal arcs :math:`AF`, :math:`AE`. Hence :math:`AE` touches the :math:`\odot EPC` :just:`(xxxii.) <euclid:iii.32>`; :math:`\therefore` the rectangle :math:`AP \cdot AC = AE^2`.
 
 *Cor. 3.*—If :math:`A` be a fixed point (see two last figs.), :math:`PD` a fixed line, and if any variable point :math:`P` in :math:`PD` be joined to :math:`A`, and a point :math:`C` taken on :math:`AP`, so that the rectangle :math:`AP \cdot AC =` constant—say :math:`R^2`—then, by the converse of this Prop., the locus of the point :math:`C` is a :math:`\odot`.
 
@@ -299,9 +301,9 @@ We shall give more on the subject of inversion in our addition to Book VI.
 
    To describe a circle having its centre at a given point, and cutting a given circle orthogonally (at right angles).
 
-Let :math:`A` be the given point, :math:`BED` the given :math:`\odot`. From :math:`A` draw :math:`AB`, touching the :math:`\odot BED` (xvii.) at :math:`B`; and from :math:`A` as centre, and :math:`AB` as radius, describe the :math:`\odot BFD`: this :math:`\odot` will cut :math:`BED` orthogonally.
+Let :math:`A` be the given point, :math:`BED` the given :math:`\odot`. From :math:`A` draw :math:`AB`, touching the :math:`\odot BED` :just:`(xvii.) <euclid:iii.17>` at :math:`B`; and from :math:`A` as centre, and :math:`AB` as radius, describe the :math:`\odot BFD`: this :math:`\odot` will cut :math:`BED` orthogonally.
 
-**Dem.**—Let :math:`C` be the centre of :math:`BED`. Join :math:`CB`; then, because :math:`AB` is a tangent to the circle :math:`BED`, :math:`CB` is at right :math:`\angle\text{s}` to :math:`AB` (xviii.); :math:`\therefore CB` touches the :math:`\odot BDF`. Now, since :math:`AB`, :math:`CB` are tangents to the :math:`\odot\text{s}` :math:`BDE`, :math:`BDF`, these lines coincide with the :math:`\odot\text{s}` for an indefinitely short distance (a tangent to a :math:`\odot` has two consecutive points common with the :math:`\odot`); and, since the lines intersect at right :math:`\angle\text{s}`, the :math:`\odot\text{s}` cut at right :math:`\angle\text{s}`; that is, orthogonally.
+**Dem.**—Let :math:`C` be the centre of :math:`BED`. Join :math:`CB`; then, because :math:`AB` is a tangent to the circle :math:`BED`, :math:`CB` is at right :math:`\angle\text{s}` to :math:`AB` :just:`(xviii.) <euclid:iii.18>`; :math:`\therefore CB` touches the :math:`\odot BDF`. Now, since :math:`AB`, :math:`CB` are tangents to the :math:`\odot\text{s}` :math:`BDE`, :math:`BDF`, these lines coincide with the :math:`\odot\text{s}` for an indefinitely short distance (a tangent to a :math:`\odot` has two consecutive points common with the :math:`\odot`); and, since the lines intersect at right :math:`\angle\text{s}`, the :math:`\odot\text{s}` cut at right :math:`\angle\text{s}`; that is, orthogonally.
 
 *Cor. 1.*—The :math:`\odot\text{s}` cut also orthogonally at :math:`D`.
 
@@ -444,12 +446,12 @@ The older geometers devoted much time to the solution of problems which required
 
    (2). Given the vertical angle of a triangle, and the segments into which the line bisecting it divides the base: construct it.
 
-**Analysis.**—Let :math:`ABC` be the :math:`\triangle`, :math:`CD` the line bisecting the vertical :math:`\angle`. Then :math:`AD`, :math:`DB`, and the :math:`\angle ACB` are given. Now, since :math:`AD`, :math:`DB` are given, :math:`AB` is given; and since :math:`AB` and the :math:`\angle ACB` are given, the :math:`\odot ACB` is given (xxxiii.); and since :math:`CD` bisects the :math:`\angle ACB`, we have arc :math:`AE = EB`; :math:`\therefore E` is a given point, and :math:`D` is a given point. Hence the line :math:`ED` is given in position, and therefore the point :math:`C` is given.
+**Analysis.**—Let :math:`ABC` be the :math:`\triangle`, :math:`CD` the line bisecting the vertical :math:`\angle`. Then :math:`AD`, :math:`DB`, and the :math:`\angle ACB` are given. Now, since :math:`AD`, :math:`DB` are given, :math:`AB` is given; and since :math:`AB` and the :math:`\angle ACB` are given, the :math:`\odot ACB` is given :just:`(xxxiii.) <euclid:iii.33>`; and since :math:`CD` bisects the :math:`\angle ACB`, we have arc :math:`AE = EB`; :math:`\therefore E` is a given point, and :math:`D` is a given point. Hence the line :math:`ED` is given in position, and therefore the point :math:`C` is given.
 
 .. enunciation::
 
    (3). Given the base, the vertical angle, and the rectangle of the sides, construct the triangle.
 
-**Analysis.**—Let :math:`ABC` be the :math:`\triangle`; let fall the :math:`\perp CD`; draw the diameter :math:`CE`; join :math:`AE`. Now the :math:`\angle CEA = CBA` (xxi.), and :math:`CAE` is right, being in a semicircle (xxxi.); :math:`\therefore = \angle CDB`. Hence the :math:`\triangle\text{s}` :math:`CAE`, :math:`CDB` are equiangular; :math:`\therefore` rectangle :math:`AC \cdot CB =` rectangle :math:`CE \cdot CD` (9); but rectangle :math:`AC \cdot CB` is given; :math:`\therefore` rectangle :math:`CE \cdot CD` is given; and since the base and vertical :math:`\angle` are given, the :math:`\odot ACB` is given; :math:`\therefore` the diameter :math:`CE` is given; :math:`\therefore CD` is given; and therefore the line drawn through :math:`C \parallel` to :math:`AB` is given in position. Hence the point :math:`C` is given.
+**Analysis.**—Let :math:`ABC` be the :math:`\triangle`; let fall the :math:`\perp CD`; draw the diameter :math:`CE`; join :math:`AE`. Now the :math:`\angle CEA = CBA` :just:`(xxi.) <euclid:iii.21>`, and :math:`CAE` is right, being in a semicircle :just:`(xxxi.) <euclid:iii.31>`; :math:`\therefore = \angle CDB`. Hence the :math:`\triangle\text{s}` :math:`CAE`, :math:`CDB` are equiangular; :math:`\therefore` rectangle :math:`AC \cdot CB =` rectangle :math:`CE \cdot CD` (9); but rectangle :math:`AC \cdot CB` is given; :math:`\therefore` rectangle :math:`CE \cdot CD` is given; and since the base and vertical :math:`\angle` are given, the :math:`\odot ACB` is given; :math:`\therefore` the diameter :math:`CE` is given; :math:`\therefore CD` is given; and therefore the line drawn through :math:`C \parallel` to :math:`AB` is given in position. Hence the point :math:`C` is given.
 
 The method of construction is obvious.

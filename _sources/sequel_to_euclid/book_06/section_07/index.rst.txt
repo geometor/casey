@@ -1,5 +1,7 @@
 :title: Book VI, Section VII: Theory of Poles and Polars, and Reciprocation (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Self-conjugate triangles, polar duality and reciprocation with respect to an auxiliary circle, Brianchon's theorem dualized from Pascal's hexagon, and Salmon's theorem.
+:card_image: sequel_to_euclid/book_06/0167.g1.svg
 :layout: book
 :canonical_id: Book VI, Section VII
 :order: 7

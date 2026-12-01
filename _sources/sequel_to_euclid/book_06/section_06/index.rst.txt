@@ -1,5 +1,7 @@
 :title: Book VI, Section VI: Theory of Anharmonic Section (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Chasles's cross-ratio invariant on lines and circles, Pascal's mystic hexagram, Pappus's hexagon theorem, Desargues's perspective theorem, involution, and homographic division.
+:card_image: sequel_to_euclid/book_06/0156.g1.svg
 :layout: book
 :canonical_id: Book VI, Section VI
 :order: 6

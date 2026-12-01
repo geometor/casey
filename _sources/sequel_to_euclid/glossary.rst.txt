@@ -64,7 +64,7 @@ Casey's Theorem (Generalized Ptolemy Theorem)
 
 * **Terminology / Origin**: English
 * **Algebraic / Synthetic Form**: ``t₁₂·t₃₄ + t₁₄·t₂₃ = t₁₃·t₂₄``
-* **Definition**: John Casey's 1866 theorem (Book VI, Sec. IV, Prop. 10, pp. 103–104): four circles 1, 2, 3, 4 are tangent to a fifth circle (or straight line) iff their pairwise common tangents satisfy 12·34 ± 14·23 ± 13·24 = 0. Reduces to Ptolemy's Theorem (Euclid VI.D) when all four radii vanish.
+* **Definition**: John Casey's 1866 theorem (Book VI, Sec. IV, Prop. 10, pp. 103–104): four circles 1, 2, 3, 4 are tangent to a fifth circle (or straight line) iff their pairwise common tangents satisfy 12·34 ± 14·23 ± 13·24 = 0. Reduces to Ptolemy's Theorem (:ref:`Euclid VI.D <euclid:vi.16.commentary.prop_d>`) when all four radii vanish.
 
 .. _term-centre-of-mean-position:
 
@@ -235,7 +235,7 @@ Power of a Point
 
 * **Terminology / Origin**: English / German (Potenz eines Punktes)
 * **Algebraic / Synthetic Form**: ``|PO|² - r² = PA · PB``
-* **Definition**: Jakob Steiner's invariant PA·PB = PO² - r² for any secant PAB through P meeting circle (O, r) at A, B (Euclid III.35–36; Casey Book III, Props. 20–24, pp. 41–44).
+* **Definition**: Jakob Steiner's invariant PA·PB = PO² - r² for any secant PAB through P meeting circle (O, r) at A, B (:ref:`Euclid III.35 <euclid:iii.35>`, :ref:`III.36 <euclid:iii.36>`; Casey Book III, Props. 20–24, pp. 41–44).
 
 .. _term-radical-axis:
 

@@ -1,5 +1,6 @@
 :title: Book I, Section II: Exercises (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Forty-six graded Book I exercises covering angle-bisector concurrencies (incentre and excentres), Pappus's area generalization of Euclid I.47, Fagnano's orthic perimeter problem, and mean-centre projections.
 :layout: book
 :canonical_id: Book I, Section II
 :order: 2
@@ -56,15 +57,15 @@ Book I, Section II: Exercises
 
 15. From two points on opposite sides of a given line it is required to draw two lines to a point in the line, so that their difference will be a maximum.
 
-16. State the converse of Prop. xvii.
+16. State the converse of :ref:`Prop. xvii. <euclid:i.17>`
 
-17. Give a direct proof of Prop. xix.
+17. Give a direct proof of :ref:`Prop. xix. <euclid:i.19>`
 
 18. Given the lengths of the bisectors of the three sides of a :math:`\triangle`: construct it.
 
 19. If from any point :math:`\perp`\ s be drawn to the three sides of a :math:`\triangle`, prove that the sum of the squares of three alternate segments of the sides :math:`=` the sum of squares of the three remaining segments.
 
-20. Prove the following theorem, and infer from it Prop. xlvii.: If :math:`CQ`, :math:`CP` be :math:`\square`\ s described on the sides :math:`CA`, :math:`CB` of a :math:`\triangle`, and if the sides :math:`\parallel` to :math:`CA`, :math:`CB` be produced to meet in :math:`R`, and :math:`RC` joined, a :math:`\square` described on :math:`AB` with sides :math:`=` and :math:`\parallel` to :math:`RC` shall be :math:`=` to the sum of the :math:`\square`\ s :math:`CQ`, :math:`CP`.
+20. Prove the following theorem, and infer from it :ref:`Prop. xlvii. <euclid:i.47>`: If :math:`CQ`, :math:`CP` be :math:`\square`\ s described on the sides :math:`CA`, :math:`CB` of a :math:`\triangle`, and if the sides :math:`\parallel` to :math:`CA`, :math:`CB` be produced to meet in :math:`R`, and :math:`RC` joined, a :math:`\square` described on :math:`AB` with sides :math:`=` and :math:`\parallel` to :math:`RC` shall be :math:`=` to the sum of the :math:`\square`\ s :math:`CQ`, :math:`CP`.
 
 21. If a square be inscribed in a :math:`\triangle`, the rectangle under its side and the sum of base and altitude :math:`=` twice the area of the :math:`\triangle`.
 

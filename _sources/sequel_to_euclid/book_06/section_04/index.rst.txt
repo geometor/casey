@@ -1,5 +1,7 @@
 :title: Book VI, Section IV: Theory of Inversion (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Circular inversion of lines and circles, angle and tangent-ratio invariance, Pappus's arbelos chain, Casey's Generalized Ptolemy Theorem, Feuerbach's theorem, and Hart's circle.
+:card_image: sequel_to_euclid/book_06/0130.g1.svg
 :layout: book
 :canonical_id: Book VI, Section IV
 :order: 4
@@ -38,7 +40,7 @@ We have already given in Book III., Section I., Prop. 20, the inversion of a rig
 .. picture:: ../0121.g1.svg
    :alt: Circle Y with centre C and external centre of inversion O; secant OQPR meeting circle Y at P and R, and segment QD parallel to RC meeting OC at D.
 
-**Dem.**—We have proved the first case in Book III.; the second is proved as follows:—Let :math:`Y` be the :math:`\odot` to be inverted, :math:`O` the centre of inversion; take any point :math:`P` in :math:`Y`; join :math:`OP`, and make :math:`OP \cdot OQ =` constant (square of radius of inversion); then :math:`Q` is the inverse of :math:`P`: it is required to find the locus of :math:`Q`. Let :math:`OP` produced, if necessary, meet the :math:`\odot Y` again at :math:`R`; then the rectangle :math:`OP \cdot OR =` square of tangent from :math:`O` (III. xxxvi.), and :math:`\therefore =` constant, and :math:`OP \cdot OQ` is constant (hyp.); :math:`\therefore` the ratio of :math:`OP \cdot OR : OP \cdot OQ` is constant: hence the ratio of :math:`OR : OQ` is constant. Let :math:`C` be the centre of :math:`Y`; join :math:`OC, CR`, and draw :math:`QD \parallel` to :math:`CR`. Now :math:`OR : OQ :: CR : QD`; :math:`\therefore` the ratio of :math:`CR : QD` is constant, and :math:`CR` is constant; :math:`\therefore QD` is constant. In like manner :math:`OD` is constant; :math:`\therefore D` is a given point; :math:`\therefore` the locus of :math:`Q` is a :math:`\odot`, whose centre is the given point :math:`D`, and whose radius is :math:`DQ`.
+**Dem.**—We have proved the first case in Book III.; the second is proved as follows:—Let :math:`Y` be the :math:`\odot` to be inverted, :math:`O` the centre of inversion; take any point :math:`P` in :math:`Y`; join :math:`OP`, and make :math:`OP \cdot OQ =` constant (square of radius of inversion); then :math:`Q` is the inverse of :math:`P`: it is required to find the locus of :math:`Q`. Let :math:`OP` produced, if necessary, meet the :math:`\odot Y` again at :math:`R`; then the rectangle :math:`OP \cdot OR =` square of tangent from :math:`O` :just:`(III. xxxvi.) <euclid:iii.36>`, and :math:`\therefore =` constant, and :math:`OP \cdot OQ` is constant (hyp.); :math:`\therefore` the ratio of :math:`OP \cdot OR : OP \cdot OQ` is constant: hence the ratio of :math:`OR : OQ` is constant. Let :math:`C` be the centre of :math:`Y`; join :math:`OC, CR`, and draw :math:`QD \parallel` to :math:`CR`. Now :math:`OR : OQ :: CR : QD`; :math:`\therefore` the ratio of :math:`CR : QD` is constant, and :math:`CR` is constant; :math:`\therefore QD` is constant. In like manner :math:`OD` is constant; :math:`\therefore D` is a given point; :math:`\therefore` the locus of :math:`Q` is a :math:`\odot`, whose centre is the given point :math:`D`, and whose radius is :math:`DQ`.
 
 .. rubric:: Cor. 1.
 

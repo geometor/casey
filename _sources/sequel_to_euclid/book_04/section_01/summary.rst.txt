@@ -17,7 +17,7 @@ Book IV, Section I Summary: Additional Propositions
 1. Architectural Overview
 -------------------------
 
-Section I extends Euclid's Book IV into the modern geometry of triangles and regular polygons:
+Section I extends :ref:`Euclid's Book IV <euclid:book-iv>` into the modern geometry of triangles and regular polygons:
 
 * **Inscribed & Escribed Contact Segments and Radii Relations (Prop. 1):** Contact segments :math:`s-a, s-b, s-c`; area relations :math:`\Delta = rs = r'(s-a) = \sqrt{s(s-a)(s-b)(s-c)} = \sqrt{r\,r'\,r''\,r'''}`.
 * **Metric Properties of Regular Polygons (Props. 2–4):**

@@ -33,7 +33,7 @@ Incentre & Excentres Concurrency (Ex. 8–9)
 
 * **Given:** Arbitrary triangle :math:`\triangle ABC` with internal angle bisectors and external angle bisectors.
 * **Construct:** Let the internal bisectors of :math:`\angle A` and :math:`\angle B` meet at :math:`I`. Drop perpendiculars :math:`I P_a, I P_b, I P_c` to :math:`BC, CA, AB`.
-* **Demonstrate:** By Euclid ``I.26``, triangles :math:`\triangle I P_c A \cong \triangle I P_b A` and :math:`\triangle I P_c B \cong \triangle I P_a B`; hence :math:`I P_a = I P_b = I P_c`. The right triangles :math:`\triangle I P_a C` and :math:`\triangle I P_b C` share hypotenuse :math:`IC` and have equal legs; therefore :math:`\angle I C P_a = \angle I C P_b`, so :math:`IC` bisects :math:`\angle C`. For excentres, taking one internal and two external bisectors yields equal distances to the three sides outside the triangle.
+* **Demonstrate:** By :ref:`Euclid I.26 <euclid:i.26>`, triangles :math:`\triangle I P_c A \cong \triangle I P_b A` and :math:`\triangle I P_c B \cong \triangle I P_a B`; hence :math:`I P_a = I P_b = I P_c`. The right triangles :math:`\triangle I P_a C` and :math:`\triangle I P_b C` share hypotenuse :math:`IC` and have equal legs; therefore :math:`\angle I C P_a = \angle I C P_b`, so :math:`IC` bisects :math:`\angle C`. For excentres, taking one internal and two external bisectors yields equal distances to the three sides outside the triangle.
 * **Invariants:**
   - Inradius :math:`r = \Delta / s`; exradii :math:`r_a = \Delta / (s - a)`, etc.
   - On canonical Heronian :math:`(15, 13, 14)`: Incentre :math:`I = (6, 4), r = 4`.
