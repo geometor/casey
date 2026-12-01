@@ -1,0 +1,10 @@
+:folio: 0201
+:page: 175
+:unit: supplementary_chapter/section_02
+
+Folio 0201 Notes
+================
+
+- Visually verified conclusion of Cor. 2 of Prop. 3, Definition of double point / centre of similitude :math:`O`, Prop. 4 (construction of the double point of two directly similar polygons), and the opening of the Observation for consecutive sides :math:`BA, AC` of a triangle (continuing onto folio 0202).
+- Scan contains two unvectorized diagrams (the two circles :math:`AA'C, BB'C` meeting at :math:`O`, and the circumcircle of :math:`ABC` with tangent segments :math:`BOA, AOC` and chords :math:`AD, BE`); no ``0201.g*.svg`` files exist yet in ``folios/``.
+- Omitted running header (``TWO FIGURES DIRECTLY SIMILAR. 175``) and Google watermark.

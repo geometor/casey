@@ -1,0 +1,10 @@
+:folio: 0036
+:page: 10
+:unit: book_01/section_01
+
+Folio 0036 Notes
+================
+
+- Completes Prop. 12 (Cor. 3–4, Euler line collinearity), proves Prop. 13 (equal parallel intercepts across triangles between parallels, with Cor. 1–2), and states the enunciation of Prop. 14 (*To inscribe a square in a triangle.*, proof on folio 0037, p. 11).
+- Scan contains two unextracted woodcut diagrams: Prop. 13 (``A, B, C, D, E, F, G, H, K``, with the ``B`` lightly worn) and Prop. 14 (inscribed and escribed squares on ``ABC``, labeled ``A, B, C, D, E, F, G, H, I, J, K, L, F', G', H', I', J'``); no ``0036.json`` / SVG assets exist yet.
+- Running header ``10  A SEQUEL TO EUCLID.`` omitted per protocol.

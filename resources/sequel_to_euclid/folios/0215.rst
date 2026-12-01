@@ -1,0 +1,37 @@
+:folio: 0215
+:page: 189
+:unit: supplementary_chapter/section_04
+:kind: body
+:language: en
+
+Folio 0215 (p. 189)
+===================
+
+16. The locus of the inverse of either Brocard point with respect to a Tucker circle is a right line.
+
+17. If the middle points of the lines :math:`AH, BH, CH` be :math:`A'', B'', C''`, respectively, and the middle points of the sides :math:`BC, CA, AB` be :math:`A''', B''', C'''`; then the Simson's line of any of these six points, with respect to the triangle :math:`A'B'C'`, passes through the centres of two of Taylor's circles.
+
+18. If the orthocentres of the triangles :math:`AB'C', HB'C'` be :math:`P, Q`, respectively, the lines :math:`A'P, A'Q` are bisected by the centres of two of Taylor's circles.
+
+19. The Simson's lines of any vertex of the triangle :math:`A'B'C'`, with respect to the four triangles :math:`A''B''C''`, :math:`B''C''A'''`, :math:`C''A''B'''`, :math:`A'''B'''C'''` pass respectively through the centres of Taylor's circles.
+
+20. Prove that the intercept which the loci in Ex. 16 make on any side of the triangle subtends a right angle at either Brocard point.
+
+SECTION IV.
+-----------
+
+*General Theory of a System of Three Similar Figures.*
+
+**Notation.**—Let :math:`F_1, F_2, F_3` be three figures directly similar; :math:`a_1, a_2, a_3` three corresponding lengths; :math:`a_1` the constant angle of intersection of two corresponding lines of :math:`F_2` and :math:`F_3`; :math:`\alpha_2, \alpha_3` the angles of two corresponding lines of :math:`F_3` and :math:`F_1`, of :math:`F_1` and :math:`F_2`, respectively; :math:`S_1` the double point of :math:`F_2` and :math:`F_3`; :math:`S_2` that of :math:`F_3` and :math:`F_1`; :math:`S_3` that of :math:`F_1` and :math:`F_2`. We shall denote also by :math:`(O, AB)` the distance from the point :math:`O` to the line :math:`AB`.
+
+.. rubric:: Def. 1.
+
+.. enunciation::
+
+   The triangle formed by the three double points :math:`S_1, S_2, S_3` is called the triangle of similitude of :math:`F_1, F_2, F_3`; and its circumcircle their circle of similitude.
+
+.. rubric:: Prop. 1.
+
+.. enunciation::
+
+   In every system of three figures directly similar, the triangle formed by three homologous lines is in perspective with the triangle of similitude, and the locus of the centre of perspective is their circle of similitude.

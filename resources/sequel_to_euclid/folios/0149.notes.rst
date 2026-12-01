@@ -1,0 +1,11 @@
+:folio: 0149
+:page: 123
+:unit: book_06/section_05
+
+Folio 0149 Notes
+================
+
+- Visually verified conclusion of Prop. 10 Cor. 2, Cor. 3 (limiting cases of Apollonius's problem where one or two circles open into lines), and an alternative analysis via radical axes :math:`AR, BR` and Prop. 7 distance ratios.
+- Mathematical invariants verified: :math:`O'''C : O'''A` and :math:`O'''C : O'''B` are given ratios, fixing the line :math:`O'''R`, the ratio :math:`O'''R : O'''C = O''D : O''C`, the point :math:`D`, and the contact point :math:`C` on :math:`Z`.
+- Preserved original print quirks verbatim: ``radical axis`` (singular for pairs :math:`XY, YZ`) and ``has a given ratio O'''B`` (omitted ``to``).
+- Diagram note: scan displays an inset figure of circles :math:`X(O), Y(O'), Z(O'')`, tangent circle :math:`W(O''')`, radical axes meeting at :math:`R`, perpendiculars :math:`O'''A, O'''B`, and parallel :math:`O''D \parallel O'''R`; no calibrated ``0149.g1.svg`` exists yet in ``folios/``, so no ``.. picture::`` directive was inserted.

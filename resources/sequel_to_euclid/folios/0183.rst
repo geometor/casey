@@ -1,0 +1,36 @@
+:folio: 0183
+:page: 157
+:unit: book_06/section_08
+:kind: body
+:language: en
+
+Folio 0183 (p. 157)
+===================
+
+**76.** Given three rays :math:`A`, :math:`B`, :math:`C`, find three other rays :math:`X`, :math:`Y`, :math:`Z` through the same vertex :math:`O`, so that the anharmonic ratios of the pencils :math:`(O . ABXY)`, :math:`(O . BCYZ)`, :math:`(O . CAZX)`, may be given.
+
+**77.** If a :math:`\triangle` similar to that formed by the centres of three given :math:`\odot\text{s}` slide with its three vertices on their circumferences, the vertices divide the :math:`\odot\text{s}` homographically.
+
+**78.** Find the locus of the centre of a :math:`\odot`, being given that the polar of a given point :math:`A` passes through a given point :math:`B`, and the polar of another given point :math:`C` passes through a given point :math:`D`.
+
+**79.** If a :math:`\triangle` be self-conjugate with respect to a given :math:`\odot`, the :math:`\odot` described about the :math:`\triangle` is orthogonal to another given circle.
+
+**80.** The :math:`\odot\text{s}` self-conjugate to the :math:`\triangle\text{s}` formed by four lines are coaxal.
+
+**81.** The pencil formed by lines :math:`\parallel` to the sides and diagonals of a quadrilateral is involution.
+
+**82.** If four :math:`\odot\text{s}` be co-orthogonal, that is, have a common orthogonal :math:`\odot`, their radical axes form a pencil in involution.
+
+**83.** In a given :math:`\odot` to inscribe a :math:`\triangle` whose sides shall divide in a given anharmonic ratio given arcs of the circle.
+
+**84.** When four :math:`\odot\text{s}` have a common point of intersection, their six radical axes form a pencil in involution.
+
+**85.** The pencil formed by drawing tangents from any point in their radical axis to two :math:`\odot\text{s}`, and drawing two lines to their centres of similitude, is in involution.
+
+[*]_ **86.** If a pair of the opposite :math:`\angle\text{s}` of a quadrilateral be equal to a right :math:`\angle`, then the sum of the squares of the rectangles contained by the opposite sides is equal to the square of the rectangle contained by the diagonals.
+
+**87.** Prove that the problem 17, page 38, "To inscribe in a given :math:`\triangle` :math:`DEF`, a :math:`\triangle` given in species whose area shall be a minimum," admits of two solutions; and also that the point :math:`O'` in the second solution, which corresponds to :math:`O` in the first, is the inverse of :math:`O` with respect to the circle which circumscribes the :math:`\triangle` :math:`DEF`.
+
+**88.** The line joining the intersection of the :math:`\perp\text{s}` of a :math:`\triangle` to the centre of a circumscribed :math:`\odot` is :math:`\perp` to the axis of perspective of the given :math:`\triangle`, and the :math:`\triangle` formed by joining the feet of the :math:`\perp\text{s}`.
+
+.. [*] This Theorem is due to Bellavitis. See his *Méthode des Equipollences*.

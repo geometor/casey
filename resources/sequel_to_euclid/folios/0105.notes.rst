@@ -1,0 +1,10 @@
+:folio: 0105
+:page: 79
+:unit: book_06/section_01
+
+Folio 0105 Notes
+================
+
+- Visually verified Problems (1) and (2) under Prop. 15: constructing a rectangle of given area through four given points (via :math:`EI \cdot JH = EG \cdot HK` and the semicircle on ``HF``), and constructing a triangle from its base, altitude, and sum of sides (via Book IV, Prop. 8: :math:`DH \cdot EG = \left(\frac{a+b}{2}\right)^2` and :math:`DG \cdot GE = GB^2`).
+- Two printed diagrams appear on this folio: Problem (1) (rectangle ``ABCD`` through ``E, F, G, H`` with auxiliary parallels ``EI, HJ`` and perpendiculars ``HO, JK``) and Problem (2) (triangle ``ABC`` with circumcircle, vertical diameter ``DE`` cutting ``AB`` at ``G``, altitude ``CP``, and parallel ``CH``); neither has a calibrated ``.g*.svg`` in ``folios/``.
+- Verbatim phrasing such as ``is = to the \perp`` and the shift from ``EG`` to ``GE`` in Problem (2) are preserved faithfully.

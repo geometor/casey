@@ -1,0 +1,10 @@
+:folio: 0244
+:page: 218
+:unit: supplementary_chapter/section_06
+
+Folio 0244 Notes
+================
+
+- Visually verified conclusion of Prop. 11 Cor. 1 proof, Cor. 2 with Demonstration, Cor. 3, Prop. 12 (referencing Prop. 2, p. 196), the Definition of *Brocard Points*, *Invariable Points*, and *Double Points*, and the opening of Prop. 12 Cor. 1 (continuing onto folio ``0245``).
+- Preserved verbatim the printed cross-reference ``of Cor. 2`` in Prop. 11 Cor. 2 and printed small-caps terms (*Brocard Points*, *Invariable Points*, *Double Points*) in title case within the Definition.
+- No geometric diagrams appear on this folio; omitted running header (``218 A SEQUEL TO EUCLID.``) and Google watermark. No Errata entries apply to p. 218.

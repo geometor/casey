@@ -1,0 +1,11 @@
+:folio: 0124
+:page: 98
+:unit: book_06/section_04
+
+Folio 0124 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 98): Corollaries 1–6 to Prop. 4 (orthogonal circles of self-inversion, concurrency of :math:`AA', BB', CC', DD'` for orthogonal circle :math:`A'B'C'D'`, and inverting three circles to collinear centres) and opening of Prop. 5 (inverting any two circles into two equal circles, breaking at "Hence if a point be found," onto folio 0125).
+- Verified key radius-scaling invariants: :math:`r : \rho :: T^2 : R^2` and :math:`r' : \rho' :: T'^2 : R^2`, yielding :math:`r : r' :: T^2 : T'^2` when :math:`\rho = \rho'`.
+- Scan contains an unextracted marginal diagram for Prop. 5 showing inversion centre :math:`O`, original circles :math:`X, Y` (radii :math:`r, r'`), inverse circles :math:`V, W` (radii :math:`\rho, \rho'`), and tangent/central rays from :math:`O` (no ``0124.g1.svg`` present in ``folios/``).
+- Omitted running header ("98 A SEQUEL TO EUCLID.").

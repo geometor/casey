@@ -1,0 +1,10 @@
+:folio: 0259
+:page: 233
+:unit: supplementary_chapter/section_08
+
+Folio 0259 Notes
+================
+
+- Visually verified the completion of Miscellaneous Exercise 15 and Exercises 16–20, including the full demonstration of Ex. 16 and the definition of Brocard's first and second quadrilaterals for a harmonic quadrilateral.
+- Ex. 17 establishes that the triangle of centres of the three Neuberg circles of :math:`ABC` is in perspective with :math:`ABC`; Ex. 18–20 address co-symmedian inscribed triangles, harmonic hexagons, and double points on the Brocard circle of a harmonic quadrilateral.
+- The final sentence (``This nomenclature may evidently be extended,``) terminates at the foot of p. 233 and continues onto folio ``0260`` (or opens the next note/exercise; preserved verbatim with trailing comma). No diagrams on this folio.

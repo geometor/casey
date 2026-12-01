@@ -1,0 +1,32 @@
+:folio: 0133
+:page: 107
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0133 (p. 107)
+===================
+
+showing that the four circles are all touched by a circle having the circle 4 on one side, and the other three circles on the other. This proof of Dr. Hart’s extension of Feuerbach’s theorem was published by me in the *Proceedings of the Royal Irish Academy* in the year 1866.
+
+.. rubric:: Prop. 12.
+
+.. enunciation::
+
+   *If two circles* :math:`X, Y` *be so related that a triangle may be inscribed in* :math:`X` *and described about* :math:`Y`, *the inverse of* :math:`X` *with respect to* :math:`Y` *is the “Nine-points Circle” of the triangle formed by joining the points of contact on* :math:`Y`.
+
+**Dem.**—Let :math:`ABC` be the :math:`\triangle` inscribed in :math:`X` and described about :math:`Y`; and :math:`A'B'C'` the :math:`\triangle` formed by joining the points of contact on :math:`Y`.
+
+Let :math:`O, O'` be the centres of :math:`X` and :math:`Y`. Join :math:`O'A`, intersecting :math:`B'C'` in :math:`D`; then, evidently, :math:`D` is the inverse of the point :math:`A` with respect to :math:`Y`, and :math:`D` is the middle point of :math:`B'C'`. In like manner, the inverses of the points :math:`B` and :math:`C` are the middle points :math:`C'A'` and :math:`A'B'`; :math:`\therefore` the inverse of the :math:`\odot X`, which passes through the points :math:`A, B, C` with respect to :math:`Y`, is the :math:`\odot` which passes through the middle points of :math:`B'C', C'A', A'B'`, that is the “Nine-points Circle” of the triangle :math:`A'B'C'`.
+
+.. rubric:: Cor. 1.
+
+If two :math:`\odot\text{s}` :math:`X, Y` be so related that a :math:`\triangle` inscribed in :math:`X` may be described about :math:`Y`, the :math:`\odot` inscribed in the :math:`\triangle`, formed by joining the points on :math:`Y`, touches a fixed circle, namely, the inverse of :math:`X` with respect to :math:`Y`.
+
+.. rubric:: Cor. 2.
+
+In the same case, if tangents be drawn to :math:`X` at the points :math:`A, B, C`, forming a new :math:`\triangle A''B''C''`, the :math:`\odot` described about :math:`A''B''C''` touches a fixed circle.
+
+.. rubric:: Cor. 3.
+
+Join :math:`OO'`, and produce to meet the :math:`\odot X` in the points :math:`E` and :math:`F`, and let it meet the inverse of :math:`X` with respect to :math:`Y` in the points :math:`P` and :math:`Q`; then :math:`PQ` is the diameter of the “Nine-points Circle” of the :math:`\triangle`

@@ -1,0 +1,11 @@
+:folio: 0132
+:page: 106
+:unit: book_06/section_04
+
+Folio 0132 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 106): completion of Casey's 1861 inversion proof of **Feuerbach's Theorem** (joining "colli-nearity" from folio 0131), Corollary (circle on diameter :math:`FR` cuts :math:`O, O'` orthogonally), and opening of Prop. 11 (**Dr. Hart's Extension of Feuerbach's Theorem** to circular triangles, continuing onto folio 0133).
+- Verified key algebraic invariants: in Feuerbach's proof, :math:`FM = \frac{1}{2}(AB - AC)`, :math:`FM^2 = FR \cdot FI = FK \cdot FN`, and :math:`GT^2 = FN \cdot NK + GN^2 = GF^2` so inversion in :math:`(G, GF)` preserves :math:`O` while mapping :math:`BC` to :math:`\Sigma`; in Hart's Theorem, eliminating :math:`\overline{12'} \cdot \overline{34}` and :math:`\overline{23'} \cdot \overline{14} - \overline{13'} \cdot \overline{24}` from the three Casey relations yields :math:`\overline{14'} \cdot \overline{23} + \overline{34'} \cdot \overline{12} = \overline{24'} \cdot \overline{13}`.
+- Documented two minor 1888 typesetting slips: the text reads "as in Prop. 11" (referring to Prop. 10, preserved verbatim) and the final line of the display omits the printed overbars above ``23`` and ``13`` (restored semantically as :math:`\overline{23}`, :math:`\overline{13}`).
+- No diagrams appear on this folio; omitted running header ("106 A SEQUEL TO EUCLID.").

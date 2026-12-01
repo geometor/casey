@@ -1,0 +1,32 @@
+:folio: 0177
+:page: 151
+:unit: book_06/section_08
+:kind: body
+:language: en
+
+Folio 0177 (p. 151)
+===================
+
+**31.** If a variable line meet four fixed lines in points whose anharmonic ratio is constant, it cuts these four lines homographically.
+
+**32.** Given the :math:`\perp` :math:`CD` to the diameter :math:`AB` of a semicircle, it is required to draw through :math:`A` a chord, cutting :math:`CD` in :math:`E` and the semicircle in :math:`F`, such that the ratio of :math:`CE : EF` may be given.
+
+**33.** Draw in the last construction the line :math:`AEF` so that the quadrilateral :math:`CEFB` may be a maximum.
+
+**34.** The :math:`\odot` described through the centres of the three escribed :math:`\odot\text{s}` of a plane :math:`\triangle`, and the circumscribed :math:`\odot` of the same :math:`\triangle`, will have the centre of the inscribed :math:`\odot` of the :math:`\triangle` for one of their centres of similitude.
+
+**35.** The :math:`\odot\text{s}` on the diagonals of a complete quadrilateral cut orthogonally the :math:`\odot` described about the :math:`\triangle` formed by the three diagonals.
+
+**36.** When the three :math:`\perp\text{s}` from the vertices of one :math:`\triangle` on the sides of another are concurrent, the three corresponding :math:`\perp\text{s}` from the vertices of the latter, on the sides of the former, are concurrent.
+
+**37.** If a :math:`\odot` be inscribed in a quadrant of a :math:`\odot`; and a second :math:`\odot` be described touching the :math:`\odot`, the quadrant, and radius of quadrant; and a :math:`\perp` be let fall from the centre of the second :math:`\odot` on the line passing through the centres of the first :math:`\odot` and of the quadrant; then the :math:`\triangle` whose angular points are the foot of the :math:`\perp`, the centre of the quadrant, and the centre of the second :math:`\odot`, has its sides in arithmetical progression.
+
+**38.** In the last Proposition, the :math:`\perp\text{s}` let fall from the centre of the second :math:`\odot` on the radii of the quadrants are in the ratio of :math:`1 : 7`.
+
+**39.** When three :math:`\odot\text{s}` of a coaxal system touch the three sides of a :math:`\triangle` at three points, which are either collinear or concurrently connectant with the opposite vertices, their three centres form, with those of the three :math:`\odot\text{s}` of the system which pass through the vertices of the :math:`\triangle`, a system of six points in involution.
+
+**40.** If two :math:`\odot\text{s}` be so placed that a quadrilateral may be inscribed in one and circumscribed to the other, the diagonals of the quadrilateral intersect in one of the limiting points.
+
+**41.** If from a fixed point :math:`\perp\text{s}` be let fall on two conjugate rays of a pencil in involution, the feet of the :math:`\perp\text{s}` are collinear with a fixed point.
+
+**42.** MIQUEL'S THEOREM.—If the five sides of any pentagon :math:`ABCDE` be produced, forming five :math:`\triangle\text{s}` external to the pentagon,

@@ -1,0 +1,20 @@
+:folio: 0173
+:page: 147
+:unit: book_06/section_07
+:kind: body
+:language: en
+
+Folio 0173 (p. 147)
+===================
+
+the points of contact be :math:`G`, :math:`H`, :math:`I`, :math:`J`, :math:`K`, :math:`L`. Now since :math:`A` is the pole of :math:`GH`, and :math:`D` the pole of :math:`JK`, the line :math:`AD` is the polar of the point of intersection of the opposite sides :math:`GH` and :math:`JK` of the inscribed hexagon. In like manner, :math:`BE` is the polar of the point of intersection of the lines :math:`HI`, :math:`KL`, and :math:`CF` the polar of the point of intersection of :math:`IJ` and :math:`LG`; but the intersections of the three pairs of opposite sides of the inscribed hexagon, viz., :math:`GH`, :math:`JK`; :math:`HI`, :math:`KL`; :math:`IJ`, :math:`LG`, are, by Pascal's Theorem, collinear; therefore their three polars :math:`AD`, :math:`BE`, :math:`CF`, are concurrent.
+
+.. rubric:: (7)
+
+.. enunciation::
+
+   If two lines be divided homographically, two lines joining homologous points can be drawn, each of which passes through a given point.
+
+For, if :math:`AA'` (see fig., Prop. 3) pass through a given point :math:`P`, join :math:`EP`, and let fall a :math:`\perp` :math:`EG` on :math:`AA'`; then (*Cor.* 2, Prop. 3) the locus of the point :math:`G` is a :math:`\odot`; and since :math:`EGP` is a right angle, the :math:`\odot` described on :math:`EP` as diameter passes through :math:`G`; hence :math:`G` is the point of intersection of two given :math:`\odot\text{s}`; and since two :math:`\odot\text{s}` intersect in two points, we see that two lines joining homographic points can be formed, each passing through :math:`P`. Now, if we reciprocate the whole diagram with respect to a circle whose centre is :math:`P`, the reciprocals of the points :math:`A`, :math:`A'` will be parallel lines. Hence we have the following theorem in a system of two homographic pencils of rays :—*There exist two pairs of homologous rays which are parallel to each other.*
+
+*Cor.*—There are two directions in which transversals can be drawn, intersecting two homographic pencils of rays so as to be divided proportionally, namely, parallel to the pairs of homologous rays which are parallel.

@@ -1,0 +1,35 @@
+:folio: 0117
+:page: 91
+:unit: book_06/section_03
+:kind: body
+:language: en
+
+Folio 0117 (p. 91)
+==================
+
+.. rubric:: Cor.
+
+Any transversal :math:`A'B'C'D'` cutting a harmonic pencil is cut harmonically.
+
+For, through :math:`C'` draw :math:`G'H' \parallel` to :math:`GH`; then, by Prop. 3, Section I., :math:`G'C' : C'H' :: GC : CH`; :math:`\therefore G'C' = C'H'`. Hence :math:`A'B'C'D'` is cut harmonically.
+
+.. rubric:: Prop. 7.
+
+.. enunciation::
+
+   *The line joining the intersection of two opposite sides of a quadrilateral with the intersection of its diagonals forms, with the third diagonal, a pair of rays, which are harmonic conjugates with these sides.*
+
+Let :math:`ABCD` be the quadrilateral whose two sides :math:`AD, BC` meet in :math:`F`; then the line :math:`FO`, and the third diagonal :math:`FE`, form a pair of conjugate rays with :math:`FA` and :math:`FB`.
+
+.. picture:: 0117.g1.svg
+   :alt: Complete quadrilateral ABCD with opposite sides AD and BC meeting at F, sides AB and DC meeting at E, diagonals AC and BD meeting at O, and line OH parallel to AD meeting BC at G and third diagonal FE at H.
+
+**Dem.**—Through :math:`O` draw :math:`OH \parallel` to :math:`AD`; meet :math:`BC` in :math:`G`, and the third diagonal in :math:`H`. Then :math:`OG = GH` (Prop. 8, Section I.). Hence the pencil :math:`(F\,.\,AOBE)` is harmonic. In like manner the pencil :math:`(E\,.\,AODF)` is harmonic.
+
+.. rubric:: Prop. 8.
+
+.. enunciation::
+
+   *If four collinear points form a harmonic system, their four polars with respect to any circle form a harmonic pencil.*
+
+Let :math:`A, C, B, D` be the four points, :math:`P` the pole of their line of collinearity with respect to the :math:`\odot X`; let

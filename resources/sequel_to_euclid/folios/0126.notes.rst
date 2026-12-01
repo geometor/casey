@@ -1,0 +1,11 @@
+:folio: 0126
+:page: 100
+:unit: book_06/section_04
+
+Folio 0126 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 100): completion of Prop. 7 (general inscribed-polygon side-over-perpendicular sum equals zero) with Cor. 1–2 (for a triangle, :math:`\frac{a}{\alpha} + \frac{b}{\beta} + \frac{c}{\gamma} = 0`), and opening of Prop. 8 (anharmonic/cross-ratio invariance under inversion of four collinear points :math:`A, B, C, D` to concyclic :math:`A', B', C', D'`, breaking at ":math:`\alpha, \beta,`" onto folio 0127).
+- Verified key algebraic invariants: :math:`\frac{a}{\alpha} + \frac{b}{\beta} + \frac{c}{\gamma} = 0` (the 1888 Greek :math:`\alpha` glyph in the first denominator closely resembles italic *a*, confirmed as :math:`\alpha` from the preceding clause) and :math:`\frac{AC \cdot BD}{AB \cdot CD} = \frac{A'C' \cdot B'D'}{A'B' \cdot C'D'}`.
+- Scan contains an unextracted central diagram for Prop. 8 showing collinear points :math:`A, B, C, D`, inversion centre :math:`O`, rays :math:`OA'A, OB'B, OC'C, OD'D`, and the inverse circle through :math:`O, A', B', C', D'` with inscribed quadrilateral chords and diagonals (no ``0126.g1.svg`` present in ``folios/``).
+- Omitted running header ("100 A SEQUEL TO EUCLID.").

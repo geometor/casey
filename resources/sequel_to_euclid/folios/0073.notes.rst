@@ -1,0 +1,10 @@
+:folio: 0073
+:page: 47
+:unit: book_03/section_01
+
+Folio 0073 Notes
+================
+
+- Visually verified conclusion and Corollaries 1–2 of Prop. 28 (chord of contact as polar), followed by Prop. 29 (introduction to triangle-construction problems, Specimen (1) with analysis and construction, and Specimen (2) enunciation whose analysis continues on p. 48).
+- One printed geometric diagram appears at Prop. 29(1) showing base AB, circular arc segment containing half the vertical angle at D, extended side ACD with CD = CB, and triangle ABC; no ``.g*.svg`` exists in ``folios/`` yet.
+- Typographic note: Specimen (1) omits a comma after ``triangle`` in the 1888 print (``base of a triangle the vertical angle``); preserved verbatim.

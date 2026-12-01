@@ -1,0 +1,23 @@
+:folio: 0216
+:page: 190
+:unit: supplementary_chapter/section_04
+:kind: body
+:language: en
+
+Folio 0216 (p. 190)
+===================
+
+**Dem.**—Let :math:`d_1, d_2, d_3` be three homologous lines forming the triangle :math:`D_1 D_2 D_3`; we have, by hypothesis,
+
+.. math::
+
+   \frac{(S_1, d_2)}{(S_1, d_3)} = \frac{a_2}{a_3}; \quad
+   \frac{(S_2, d_3)}{(S_2, d_1)} = \frac{a_3}{a_1}; \quad
+   \frac{(S_3, d_1)}{(S_3, d_2)} = \frac{a_1}{a_2}.
+
+Hence it follows that the lines :math:`S_1 D_1, S_2 D_2, S_3 D_3` co-intersect in a point :math:`K`, whose distances from the lines :math:`d_1, d_2, d_3` are proportional to :math:`a_1, a_2, a_3`. The triangle :math:`D_1 D_2 D_3` being given in species, its angles are the supplements of :math:`\alpha_1, \alpha_2, \alpha_3`.
+
+.. picture:: 0216.g1.svg
+   :alt: Circle of similitude through S1, S2, S3, K, P1, P2, P3, N with homologous lines d1, d2, d3 forming triangle D1D2D3 and associated points B1, B2, B3, C1, C2, C3, S1', S2', S3', E.
+
+Hence the angles :math:`D_1 K D_2, D_2 K D_3, D_3 K D_1`, are constants; that is, the angles :math:`S_1 K S_2, S_2 K S_3, S_3 K S_1` are constants. Hence the point :math:`K` moves on three circles passing through :math:`S_1` and :math:`S_2`, :math:`S_2` and :math:`S_3`, :math:`S_3` and :math:`S_1`; that is, it moves on the circumcircle of the triangle :math:`S_1 S_2 S_3`.

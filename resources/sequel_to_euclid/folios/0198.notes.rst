@@ -1,0 +1,10 @@
+:folio: 0198
+:page: 172
+:unit: supplementary_chapter/section_01
+
+Folio 0198 Notes
+================
+
+- Visually verified conclusion of Prop. 7 and its Corollary, Definition of the Brocard angle :math:`\omega`, Prop. 8 (:math:`\cot \omega = \cot A + \cot B + \cot C`) with demonstration and Corollary, and Exercise 1 on the area of triangle :math:`K_a K_b K_c`.
+- Verified verbatim formula in Exercise 1 (:math:`\frac{12\Delta^3}{(a^2 + b^2 + c^2)^2}`) directly from the scan (which mathematically gives the area of the pedal triangle of :math:`K`).
+- No diagrams on this folio; omitted running header (``172 A SEQUEL TO EUCLID.``) and Google watermark.

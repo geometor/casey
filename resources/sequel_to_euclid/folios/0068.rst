@@ -1,0 +1,37 @@
+:folio: 0068
+:page: 42
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0068 (p. 42)
+==================
+
+.. rubric:: Prop. 21.
+
+.. enunciation::
+
+   If from the centre of a circle a perpendicular be let fall on any line :math:`GD`, and from :math:`D`, the foot of the perpendicular, and from any other point :math:`G` in :math:`GD` two tangents :math:`DE`, :math:`GF` be drawn to the circle, then :math:`GF^2 = GD^2 + DE^2`.
+
+**Dem.**—Let :math:`C` be the centre of the :math:`\odot`. Join :math:`CG`, :math:`CE`, :math:`CF`. Then
+
+.. math::
+
+   \begin{aligned}
+   GF^2 &= GC^2 - CF^2 = GD^2 + DC^2 - CF^2 \\
+        &= GD^2 + DE^2 + EC^2 - CF^2 = GD^2 + DE^2.
+   \end{aligned}
+
+.. rubric:: Prop. 22.
+
+.. enunciation::
+
+   To describe a circle having its centre at a given point, and cutting a given circle orthogonally (at right angles).
+
+Let :math:`A` be the given point, :math:`BED` the given :math:`\odot`. From :math:`A` draw :math:`AB`, touching the :math:`\odot BED` (xvii.) at :math:`B`; and from :math:`A` as centre, and :math:`AB` as radius, describe the :math:`\odot BFD`: this :math:`\odot` will cut :math:`BED` orthogonally.
+
+**Dem.**—Let :math:`C` be the centre of :math:`BED`. Join :math:`CB`; then, because :math:`AB` is a tangent to the circle :math:`BED`, :math:`CB` is at right :math:`\angle\text{s}` to :math:`AB` (xviii.); :math:`\therefore CB` touches the :math:`\odot BDF`. Now, since :math:`AB`, :math:`CB` are tangents to the :math:`\odot\text{s}` :math:`BDE`, :math:`BDF`, these lines coincide with the :math:`\odot\text{s}` for an indefinitely short distance (a tangent to a :math:`\odot` has two consecutive points common with the :math:`\odot`); and, since the lines intersect at right :math:`\angle\text{s}`, the :math:`\odot\text{s}` cut at right :math:`\angle\text{s}`; that is, orthogonally.
+
+*Cor. 1.*—The :math:`\odot\text{s}` cut also orthogonally at :math:`D`.
+
+*Cor. 2.*—When two :math:`\odot\text{s}` cut orthogonally, the square of the distance between their centres is equal to the sum of the squares of their radii.

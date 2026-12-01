@@ -1,0 +1,10 @@
+:folio: 0265
+:page: 239
+:unit: supplementary_chapter/section_08
+
+Folio 0265 Notes
+================
+
+- Visually verified completion of Exercises 46–51 (items 3°–6°), Exercises 52–55 (harmonic quadrilateral symmedian points and involution, items 1°–4°), and Exercises 56–59 (Tarry's theorem on the circle of similitude, co-symmedian odd harmonic polygons, and M'Cay's theorem on similar isosceles triangles on the sides of :math:`ABC`).
+- Preserved verbatim several 1888 print misprints: ``persctive`` at line 1 (continuing ``per-`` from folio ``0264``), ``symmedan`` in Ex. 52–55, ``E, E''`` appearing twice in Ex. 52–55 item 3°, and ``BEA'`` (for :math:`BCA'`) in Ex. 58.
+- Preserved cross-page hyphenated ending ``col-`` in Ex. 59 (continuing onto folio ``0266``). No diagrams on this folio.

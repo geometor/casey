@@ -1,0 +1,55 @@
+:folio: 0153
+:page: 127
+:unit: book_06/section_06
+:kind: body
+:language: en
+
+Folio 0153 (p. 127)
+===================
+
+*segments in the three couples are respectively* :math:`AB, BC, CA`,
+*exactly corresponding to the sides of a triangle* :math:`ABC`, *taken in
+order. Now, if we take the rectangles formed by these three pairs of
+segments, the six quotients obtained by dividing each rectangle by the two
+remaining ones are called the six anharmonic ratios of the four points*
+:math:`A, B, C, D`. *Thus these six functions are*
+
+.. math::
+
+   \frac{AB \cdot CD}{BC \cdot AD}, \quad
+   \frac{BC \cdot AD}{CA \cdot BD}, \quad
+   \frac{CA \cdot BD}{AB \cdot CD};
+
+*and their reciprocals*
+
+.. math::
+
+   \frac{BC \cdot AD}{AB \cdot CD}, \quad
+   \frac{CA \cdot BD}{BC \cdot AD}, \quad
+   \frac{AB \cdot CD}{CA \cdot BD}.
+
+*It is usual to call any one of these six functions the anharmonic ratio
+of the four points* :math:`A, B, C, D`.
+
+.. rubric:: Prop. 1.
+
+.. enunciation::
+
+   *If* :math:`(O\,.\,ABCD)` *be a pencil of four rays passing through the
+   four points* :math:`A, B, C, D`; *and if through any of these points*
+   :math:`B` *we draw a line parallel to a ray passing through any of the
+   other points, and cutting the two remaining rays in the points*
+   :math:`M, N`, *the six anharmonic ratios of* :math:`A, B, C, D` *can be
+   expressed in terms of the ratios of the segments* :math:`MB, BN, NM`.
+
+**Dem.**—From similar triangles,
+
+.. math::
+
+   \frac{MB}{OD} = \frac{AB}{AD},
+
+and
+
+.. math::
+
+   \frac{OD}{BN} = \frac{CD}{BC}.

@@ -1,0 +1,34 @@
+:folio: 0265
+:page: 239
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0265 (p. 239)
+===================
+
+persctive are collinear; and the line of collinearity bisects :math:`FG` at right angles.
+
+4°. The lines :math:`AG`, :math:`CG`, :math:`BF`, :math:`DF` are tangential to a circle concentric with the circumcircle.
+
+5°. If :math:`X`, :math:`Y`, :math:`Z`, :math:`W` be the feet of perpendiculars from :math:`E` on the sides of :math:`ABCD`, :math:`E` is the mean centre of :math:`X`, :math:`Y`, :math:`Z`, :math:`W`.
+
+6°. The sides of the quadrilateral :math:`XYZW` are tangential to a circle concentric with the circumcircle.
+
+**52–55.** If :math:`R`, :math:`R'` be the symmedan points of the triangles :math:`ABC`, :math:`ADC`; :math:`S`, :math:`S'` of the triangles :math:`BCD`, :math:`DAB`; then—
+
+1°. The quadrilaterals :math:`ABCD`, :math:`S'RSR'`, have a common harmonic triangle.
+
+2°. The four lines :math:`RS`, :math:`S'R'`, :math:`AD`, :math:`BC`, are concurrent.
+
+3°. If :math:`E'` be the pole of :math:`AC`; :math:`E''` of :math:`BD`, the three pairs of points :math:`A`, :math:`C`; :math:`S'`, :math:`S`; :math:`E`, :math:`E''`, form an involution of which :math:`E`, :math:`E''` are the double points.
+
+4°. If through :math:`E` a parallel to its polar be drawn, meeting the four concurrent lines :math:`AD`, :math:`S'R'`, :math:`RS`, :math:`BC` in the points :math:`\lambda`, :math:`\mu`, :math:`\nu`, :math:`\rho`, the four intercepts :math:`\lambda\mu`, :math:`\mu E`, :math:`E\nu`, :math:`\nu\rho` are equal; and a similar property holds for the intercepts on the parallel made by the lines :math:`AB`, :math:`S'R`, :math:`R'S`, :math:`CD`.
+
+**56.** If two triangles, formed by two triads of corresponding points of three figures, :math:`F_1`, :math:`F_2`, :math:`F_3`, directly similar, be in perspective, the locus of their centre of perspective is the circle of similitude of :math:`F_1`, :math:`F_2`, :math:`F_3`. (TARRY.)
+
+**57.** If the symmedian lines :math:`AK`, :math:`BK`, :math:`CK`, &c., of a harmonic polygon of an odd number of sides, be produced to meet the circumcircle again in the points :math:`A'`, :math:`B'`, :math:`C'`, &c., these points form the vertices of another harmonic polygon; and these two polygons are co-symmedian, and have the same Brocard angles, Brocard points, Lemoine circles, cosine circles, &c.
+
+**58.** If three similar isosceles triangles :math:`BEA'`, :math:`CAB'`, :math:`ABC'` be described on the sides of a triangle :math:`ABC`, prove that the axis of perspective of the triangles :math:`ABC`, :math:`A'B'C'` is perpendicular to the line joining their centre of perspective to the circumcentre of :math:`ABC`. (M'CAY.)
+
+**59.** In the same, if perpendiculars be let fall from :math:`A`, :math:`B`, :math:`C` on :math:`B'C'`, :math:`C'A'`, :math:`A'B'`, prove that their point of concurrence is col-

@@ -1,0 +1,10 @@
+:folio: 0041
+:page: 15
+:unit: book_01/section_01
+
+Folio 0041 Notes
+================
+
+- Completes Prop. 20 (with maximum-area quadrilateral corollary) and proves Prop. 21 (Heron's reflection minimum-path problem, with Cor. 1 on equal reflection angles and Cor. 2 on the minimum-perimeter inscribed triangle).
+- Scan contains two unextracted woodcut diagrams: Prop. 20 (``A, B, C, D, E`` with circular arc) and Prop. 21 (``A, B, C, D, L, P, Q``); no ``0041.json`` / SVG assets exist yet.
+- Running header ``BOOK I.  15`` omitted per protocol.

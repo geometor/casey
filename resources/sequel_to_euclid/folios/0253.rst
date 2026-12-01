@@ -1,0 +1,37 @@
+:folio: 0253
+:page: 227
+:unit: supplementary_chapter/section_07
+:kind: body
+:language: en
+
+Folio 0253 (p. 227)
+===================
+
+is the circle of similitude. Join :math:`\Omega A_3`. This will meet
+:math:`Z` in :math:`I_3`, which will be the invariable point corresponding
+to the next side, :math:`A_3A_4`, of the Tarry's line. Join
+:math:`\Omega'I_3`, and produce to meet the line :math:`A_3A_4`, making with
+:math:`\Omega A_3` an angle equal to :math:`\omega` in :math:`A_4`. We construct in the
+same manner :math:`A_4A_5, A_5A_6,` &c. Tarry's line, it is obvious,
+may be continued in the opposite sense, :math:`A_3A_2A_1`.
+
+.. rubric:: Cor.
+
+.. enunciation::
+
+   If one side of a Tarry's line and its Brocard
+   points be given, it may be constructed.
+
+.. rubric:: Prop 8.
+
+.. enunciation::
+
+   If the Brocard angles :math:`\omega, \omega'` of a Tarry's line
+   be equal, the points :math:`A_1, A_2 \ldots A_n` form the vertices of a
+   harmonic polygon.
+
+**Dem.**—From the invariable points :math:`I_1, I_2,` &c., let
+fall perpendiculars :math:`I_1C_1, I_2C_2,` &c., on the lines :math:`A_1A_2`,
+:math:`A_2A_3,` &c. Then, since these perpendiculars are homologous
+lines of :math:`F_1, F_2`, they meet on :math:`Z`. Let :math:`O` be their
+point of intersection. Now, since :math:`\omega = \omega'`, the triangle

@@ -1,0 +1,10 @@
+:folio: 0145
+:page: 119
+:unit: book_06/section_05
+
+Folio 0145 Notes
+================
+
+- Visually verified completion of Prop. 7 demonstration (with displayed proportions) and Prop. 8 with demonstration and Corollaries 1–3.
+- Scan contains an unextracted marginal diagram beside Prop. 8 depicting circles :math:`O, O'`, chord :math:`CF` tangent at :math:`K`, and limiting points :math:`E, G` (no ``0145.g1.svg`` present in ``folios/``).
+- Preserved verbatim citation "Prop. I. (3)" and Euclid citation "(VI. iii)".

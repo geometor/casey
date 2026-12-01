@@ -1,0 +1,34 @@
+:folio: 0029
+:page: 3
+:unit: book_01/section_01
+:kind: body
+:language: en
+
+Folio 0029 (p. 3)
+=================
+
+(xxxiv.), because the figures :math:`ADFE`, :math:`CEDF`, :math:`BFED`, are :math:`\square`\ s.
+
+*Cor.* 2.—If through the points :math:`D`, :math:`E`, any two :math:`\parallel`\ s be drawn meeting the base :math:`BC` in two points :math:`M`, :math:`N`, the :math:`\square DENM` is :math:`= \frac{1}{2} \triangle ABC`. For :math:`DENM = \square DEFB` (xxxv.).
+
+**Def.**—*When three or more lines pass through the same point they are said to be concurrent.*
+
+.. rubric:: Prop. 4.
+
+.. enunciation::
+
+   The bisectors of the three sides of a triangle are concurrent.
+
+Let :math:`BE`, :math:`CD`, the bisectors of :math:`AC`, :math:`AB`, intersect in :math:`O`; the Prop. will be proved by showing that :math:`AO` produced bisects :math:`BC`. Through :math:`B` draw :math:`BG \parallel` to :math:`CD`, meeting :math:`AO` produced in :math:`G`; join :math:`CG`. Then, because :math:`DO` bisects :math:`AB`, and is :math:`\parallel` to :math:`BG`, it bisects :math:`AG` (2) in :math:`O`. Again, because :math:`OE` bisects the sides :math:`AG`, :math:`AC`, of the :math:`\triangle AGC`, it is :math:`\parallel` to :math:`GC` (3). Hence the figure :math:`OBGC` is a :math:`\square`, and the diagonals bisect each other (1); :math:`\therefore BC` is bisected in :math:`F`.
+
+*Cor.*—The bisectors of the sides of a :math:`\triangle` divide each other in the ratio of :math:`2 : 1`.
+
+Because :math:`AO = OG` and :math:`OG = 2OF`, :math:`AO = 2OF`.
+
+.. rubric:: Prop. 5.
+
+.. enunciation::
+
+   The middle points :math:`E`, :math:`F`, :math:`G`, :math:`H` of the sides :math:`AC`, :math:`BC`, :math:`AD`, :math:`BD` of two triangles :math:`ABC`, :math:`ABD`, on the same base :math:`AB`, are the angular points of a parallelogram, whose area is equal to half sum or half difference of the areas of the triangles, according as they are on opposite sides, or on the same side of the common base.
+
+**Dem.** 1. Let the :math:`\triangle`\ s be on opposite sides. The

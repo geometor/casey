@@ -1,0 +1,11 @@
+:folio: 0129
+:page: 103
+:unit: book_06/section_04
+
+Folio 0129 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 103): completion of Prop. 9 (via Book III, Sec. I, Prop. 8), Cor. 1 proving Pappus's Arbelos chain theorem (with footnote citing Pappus and Steiner's *Gesammelte Werke*, Band I, Seite 47), and enunciation + opening proof of Prop. 10 (**Casey's Theorem**, breaking at "touch the line at the" onto folio 0130).
+- Verified key mathematical invariants: Pappus chain perpendicular height :math:`h_n = n d_n` from :math:`t_{m,m+n}^2 = n^2 d_m d_{m+n}`; Casey's Theorem :math:`\overline{12} \cdot \overline{34} + \overline{14} \cdot \overline{23} = \overline{13} \cdot \overline{24}`; and Euler's collinear four-point identity :math:`AB \cdot CD + BC \cdot AD = AC \cdot BD` (Book II, Sec. I, Prop. 7).
+- Scan contains an unextracted diagram beside Cor. 1 showing the Arbelos formed by outer semicircle on :math:`AB`, touching inner semicircles :math:`A` and :math:`B`, and tangent chain circles :math:`C_1, C_2, C_3` (no ``0129.g1.svg`` present in ``folios/``).
+- Omitted running header ("BOOK VI. 103").

@@ -1,0 +1,10 @@
+:folio: 0023
+:page: xix
+:unit: front_matter
+
+Folio 0023 Notes
+================
+
+- Concluding page of the Table of Contents (p. xix), completing Supplementary Chapter Section VI (pp. 211–220) and covering Section VII (*General Theory of Associated Figures*, pp. 223–228) along with *Miscellaneous Exercises* (p. 230) and *Longchamps' circle* (p. 247).
+- Preserves singular ``harmonic polygon,`` on p. 220 and ditto marks (``„``) under ``Harmonic polygons,``.
+- Running header ``CONTENTS.  xix`` omitted per protocol.

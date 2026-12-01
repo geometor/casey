@@ -1,0 +1,10 @@
+:folio: 0099
+:page: 73
+:unit: book_06/section_01
+
+Folio 0099 Notes
+================
+
+- Visually verified the proof and circle-locus corollary of Prop. 9 (spiral similarity preserving lines and circles), together with the enunciation and first part of the demonstration of Prop. 10 (incentre-vertex ratio :math:`AO^2 : AB \cdot AC :: s - a : s`, establishing :math:`O'A \cdot OA = AB \cdot AC`).
+- Two printed diagrams appear on this folio: Prop. 9 (triangle ``ABC`` with fixed vertex ``A``, line ``BD``, altitude ``AD``, and reference triangle ``ADE``) and Prop. 10 (triangle ``ABC`` with incentre ``O``, excentre ``O'``, and perpendiculars ``OD``, ``O'E`` on ``AB``); neither has a calibrated ``.g*.svg`` in ``folios/``.
+- The final line breaks immediately after ``Hence`` to continue on folio 0100 (p. 74).

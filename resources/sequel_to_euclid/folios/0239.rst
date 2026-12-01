@@ -1,0 +1,43 @@
+:folio: 0239
+:page: 213
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0239 (p. 213)
+===================
+
+:math:`P`; and :math:`\alpha', \beta', \gamma',` &c., the perpendiculars from :math:`K`.
+Then [Book VI., Sect. IV., Prop. 7] :math:`a/\alpha + b/\beta + c/\gamma +`
+&c., :math:`= 0`; but since :math:`K` is the symmedian point, :math:`\alpha', \beta'`,
+:math:`\gamma'`, &c., are proportional to :math:`a, b, c,` &c. Hence :math:`\alpha'/\alpha +`
+:math:`\beta'/\beta + \gamma'/\gamma`, &c., :math:`= 0`. Now, :math:`\alpha'/\alpha = R_1K/R_1P = 1 -`
+:math:`KP/R_1P`, with similar values for :math:`\beta'/\beta`, &c. Hence,
+
+.. math::
+
+   n - KP/R_1P - KP/R_2P \ldots - KP/R_nP = 0;
+
+therefore
+
+.. math::
+
+   1/R_1P + 1/R_2P \ldots 1/R_nP = n/KP.
+
+.. rubric:: Prop. 9.
+
+.. enunciation::
+
+   If through the symmedian point of a harmonic
+   polygon a parallel be drawn to the tangent at any
+   of its vertices, the intercept on the parallel between the
+   symmedian point and the point where it meets either of the
+   sides of the polygon passing through that vertex is constant.
+
+**Dem.**—Let :math:`AB` be a side of the harmonic polygon,
+:math:`AT` the tangent, :math:`KU` the parallel. Produce :math:`AK` to meet
+the circle in :math:`A'`. Join :math:`A'B`, and let :math:`KX` be the perpendicular
+from :math:`K` on :math:`AB`; then :math:`KX \div KU = \sin AUK`
+:math:`= \sin UAT = \sin AA'B = \tfrac{1}{2}AB \div R`. Hence :math:`KU \div R`
+:math:`= KX \div \tfrac{1}{2}AB = \tan \omega` (if :math:`\omega` be the Brocard angle of the
+polygon). Hence :math:`KU = R \tan \omega`.

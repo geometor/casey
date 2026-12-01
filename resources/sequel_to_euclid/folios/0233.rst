@@ -1,0 +1,40 @@
+:folio: 0233
+:page: 207
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0233 (p. 207)
+===================
+
+.. rubric:: Cor. 5.
+
+.. enunciation::
+
+   A harmonic quadrilateral is the figure whose vertices are four harmonic
+   points on a circle [Book VI., Sect. III., Prop. 9, *Cor.* 2]. Hence, the
+   rectangle contained by one pair of opposite sides is equal to the rectangle
+   contained by the other pair.]
+
+.. rubric:: Cor. 6.
+
+.. enunciation::
+
+   If :math:`1, 2, 3 \ldots 2n` be the vertices of a harmonic polygon of an
+   even number of sides, the polygon formed by the alternate vertices
+   :math:`1, 3, 5 \ldots 2n - 1` is a harmonic polygon, and so is the polygon
+   formed by the vertices :math:`2, 4, 6, \ldots 2n`, and these three polygons
+   have a common symmedian point.
+
+.. rubric:: Prop. 2.
+
+.. enunciation::
+
+   To invert a harmonic polygon into a regular polygon.
+
+**Sol.**—Let :math:`AB` be a side of the harmonic polygon, :math:`Z` its
+circumcircle, :math:`O` the circumcentre, and :math:`K` the symmedian point.
+Upon :math:`OK` as diameter describe a circle :math:`OKX`; and let
+:math:`S, S'` be the limiting points of :math:`Z` and :math:`OKX`; join
+:math:`SA, SB`, and produce, if necessary, to meet :math:`Z` again in
+:math:`A', B'`. Then :math:`A'B'` is the side of a regular polygon.

@@ -1,0 +1,10 @@
+:folio: 0187
+:page: 161
+:unit: book_06/section_08
+
+Folio 0187 Notes
+================
+
+- Visually verified Book VI, Section VIII (p. 161): conclusion of the analysis from Ex. 116 (continued from folio 0186), followed by Miscellaneous Exercises 117–122 and the opening line of the demonstration of Ex. 122 (continued on folio 0188).
+- No printed geometric diagram appears on this folio; no ``.g*.svg`` asset is expected. Printer's gathering signature ``M`` appears in the lower margin and is omitted from the body text.
+- Preserved Casey's exact ordering of rectangle factors (:math:`AE \cdot AH` then :math:`AH \cdot AE`), italic enunciation of Ex. 122, and the spelling ``coaxal``.

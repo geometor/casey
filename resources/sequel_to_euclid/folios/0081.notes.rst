@@ -1,0 +1,10 @@
+:folio: 0081
+:page: 55
+:unit: book_04/section_01
+
+Folio 0081 Notes
+================
+
+- Visually verified Book IV, Prop. 1 Corollaries 5–7 (Heron's area formula, inradius/exradii product formula, and right-triangle formulas) and Prop. 2 (Viviani's theorem generalized to regular n-gons; concludes on p. 56).
+- One printed geometric diagram appears at Prop. 2 showing regular pentagon ABCDE with interior point P joined to all five vertices; no ``.g*.svg`` exists in ``folios/`` yet.
+- Typographic note: primed exradii ``r', r'', r'''`` and subscripted perpendiculars ``p_1, p_2, p_3, p_4, p_5`` are encoded in Sphinx math.

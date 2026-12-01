@@ -1,0 +1,11 @@
+:folio: 0137
+:page: 111
+:unit: book_06/section_04
+
+Folio 0137 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 111): completion of Prop. 15 with its Observation (identifying which of the four mutually orthogonal circles is imaginary for acute vs. obtuse triangles) and opening of Prop. 16 (four successive inversions in four mutually orthogonal circles yield the identity transformation, breaking at "are concyclic;" onto folio 0138).
+- Verified key invariants: squared radii :math:`AB \cdot AF, BA \cdot BF, -CO \cdot OF, CF \cdot CO`; similar triangles :math:`\triangle AFP \sim \triangle AP'B` and :math:`\triangle AFP \sim \triangle BP''F` giving :math:`AF \cdot FB = PF \cdot FP'' = CF \cdot OF`; and :math:`\triangle P''FO \sim \triangle CFP` establishing concyclicity of :math:`C, P'', F, P'''`.
+- Scan contains an unextracted marginal diagram for Prop. 16 showing triangle :math:`ABC`, altitude :math:`CF` through orthocentre :math:`O`, and successive inverse points :math:`P, P', P'', P'''` (no ``0137.g1.svg`` present in ``folios/``).
+- Omitted running header ("BOOK VI. 111").

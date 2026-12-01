@@ -1,0 +1,68 @@
+:folio: 0081
+:page: 55
+:unit: book_04/section_01
+:kind: body
+:language: en
+
+Folio 0081 (p. 55)
+==================
+
+*Cor. 5.*—If we denote the area of the :math:`\triangle ABC` by :math:`N`, we shall have
+
+.. math::
+
+   N = \sqrt{s(s - a)(s - b)(s - c)}.
+
+For, by equations :math:`(\alpha)` and :math:`(\beta)`, we have
+
+.. math::
+
+   rs = N,\quad \text{and}\quad r'(s - a) = N.
+
+Therefore, multiplying and substituting from :math:`(\gamma)`, we get
+
+.. math::
+
+   \begin{aligned}
+   & N^2 = s(s - a)(s - b)(s - c); \\
+   \text{therefore}\qquad & N = \sqrt{s(s - a)(s - b)(s - c)}.
+   \end{aligned}
+
+*Cor. 6.*—:math:`N = \sqrt{r \cdot r' \cdot r'' \cdot r'''}`;
+
+where :math:`r''`, :math:`r'''` denote the radii of the escribed circles, which touch the sides :math:`b`, :math:`c`, externally.
+
+*Cor. 7.*—If the :math:`\triangle ABC` be right-angled, having the angle :math:`C` right,
+
+.. math::
+
+   r = s - c;\quad r' = s - b;\quad r'' = s - a;\quad r''' = s.
+
+.. rubric:: Prop. 2.
+
+.. enunciation::
+
+   If from any point perpendiculars be let fall on the sides of a regular polygon of :math:`n` sides, their sum is equal to :math:`n` times the radius of the inscribed circle.
+
+**Dem.**—Let the given polygon be, say a pentagon :math:`ABCDE`, and :math:`P` the given point, and the :math:`\perp\text{s}` from :math:`P` on the sides :math:`AB`, :math:`BC`, &c., be denoted by :math:`p_1`, :math:`p_2`, :math:`p_3`, &c., and let the common length of the sides of the polygon be :math:`s`; then
+
+.. math::
+
+   \begin{aligned}
+   2\triangle APB &= s p_1; \\
+   2\triangle BPC &= s p_2; \\
+   2\triangle CPD &= s p_3; \\
+   \text{\&c.,}\quad & \text{\&c.;}
+   \end{aligned}
+
+therefore, by addition, twice the pentagon
+
+.. math::
+
+   = s(p_1 + p_2 + p_3 + p_4 + p_5).
+
+Again, if we suppose :math:`O` to be the centre of the inscribed circle, and :math:`R` its radius, we get, evidently,
+
+.. math::
+
+   2\triangle AOB = Rs;

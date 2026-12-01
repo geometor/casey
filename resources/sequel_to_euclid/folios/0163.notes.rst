@@ -1,0 +1,10 @@
+:folio: 0163
+:page: 137
+:unit: book_06/section_06
+
+Folio 0163 Notes
+================
+
+- Visually verified completion of Prop. 10 (concyclic double points found by intersecting Pascal's line :math:`PQ` with the circle, with Cor. relating circle and line via inversion) and Prop. 11 applications (1) (segment :math:`AA'` between lines :math:`L, L'` subtending angles :math:`\Omega, \Omega'` at :math:`P, P'`) and (2) (Castillon–Poncelet polygon-inscription problem, continuing on p. 138).
+- Mathematical invariants verified: cyclic double points satisfy :math:`(A\,.\,PDBF) = (D\,.\,PAEC)` at intersections :math:`P, Q` of the Pascal line with the circle; rotating constant angles :math:`\Omega, \Omega'` about :math:`P, P'` induces homographic divisions :math:`A', A''` on :math:`L'`.
+- Typographic & diagram notes: Prop. 10 cites ``(see fig., Prop. 5)`` (referring to Prop. 4 Pascal's figure on p. 130); Prop. 11 (1) prints ``APA', APA''`` verbatim (slip for :math:`APA', AP'A''`, as shown in the inset figure of :math:`L, L', A, A', A'', P, P'`). No calibrated ``0163.g1.svg`` exists yet in ``folios/``.

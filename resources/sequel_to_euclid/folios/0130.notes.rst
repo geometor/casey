@@ -1,0 +1,11 @@
+:folio: 0130
+:page: 104
+:unit: book_06/section_04
+
+Folio 0130 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 104): completion of Prop. 10 (**Casey's Theorem**, with footnote citing Casey's 1866 *Proceedings of the Royal Irish Academy* paper extending Ptolemy's Theorem), Cor. 1 (harmonic tangency :math:`\overline{12} \cdot \overline{34} = \overline{23} \cdot \overline{14}`), and Cor. 2 (immediate proof of **Feuerbach's Theorem** for the Nine-points Circle), breaking at cross-page hyphenated "pub-" onto folio 0131.
+- Verified exact formulas and indices directly from scan, including :math:`\overline{23} \cdot \overline{41}` over :math:`\sqrt{d'd''} \cdot \sqrt{d'''d}` in the inverted identity and the telescoping cancellation :math:`(b^2 - c^2) + (c^2 - a^2) + (a^2 - b^2) = 0` via Book IV, Sec. I, Prop. 1.
+- Linked calibrated editorial SVG ``0130.g1.svg`` illustrating Prop. 10, Cor. 2 (Feuerbach tangency at :math:`X(11)`); the 1888 printed page scan itself contains no woodcut diagram.
+- Omitted running header ("104 A SEQUEL TO EUCLID.").

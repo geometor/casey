@@ -1,0 +1,11 @@
+:folio: 0125
+:page: 99
+:unit: book_06/section_04
+
+Folio 0125 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 99): completion of Prop. 5 (coaxal locus of inversion centres equalising two circles) with Corollaries 1–4 (including Apollonius's problem via equalisation of three circles in Cor. 1–2), Prop. 6 (similar triangles :math:`\triangle AOB \sim \triangle B'OA'` giving :math:`AB : A'B' :: p : p'`), and opening of Prop. 7 (Chasles signed collinear identity divided by perpendicular :math:`p` prior to inversion, breaking at "denoting the" onto folio 0126).
+- Verified key algebraic invariants: :math:`OA \cdot OA' = OB \cdot OB' \implies OA : OB :: OB' : OA'`; signed collinear sum :math:`\frac{AB}{p} + \frac{BC}{p} + \frac{CD}{p} \ldots + \frac{LA}{p} = 0` (typeset with two dots ``. .`` in the original scan).
+- No diagrams appear on this folio.
+- Omitted running header ("BOOK VI. 99") and bottom sheet signature mark ("H 2").

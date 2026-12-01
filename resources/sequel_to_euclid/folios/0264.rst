@@ -1,0 +1,22 @@
+:folio: 0264
+:page: 238
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0264 (p. 238)
+===================
+
+triangle is the polar of the centroid of the first, with respect to the Brocard circle.
+
+**44.** Brocard's first triangle is triply in perspective with the triangle :math:`ABC`.
+
+**45.** The centroid of the triangle, formed by the three centres of perspective of Ex. 44, coincides with the centroid of :math:`ABC`.
+
+**46–51.** In the adjoining fig., :math:`ABCD` is a harmonic quadrilateral, :math:`E` its symmedian point, :math:`M`, :math:`N`, :math:`P`, :math:`Q` its invariable points, &c.—
+
+1°. :math:`\frac{PQ}{AC} = \frac{NP}{BD} = \frac{OE}{2R}`.
+
+2°. :math:`NQ`, :math:`GF`, :math:`MP` are parallel.
+
+3°. The pairs of triangles :math:`MNP`, :math:`FHG`; :math:`MQP`, :math:`GHF`; :math:`NMQ`, :math:`FIG`; :math:`NPQ`, :math:`GIF` are in perspective. The four centres of per-

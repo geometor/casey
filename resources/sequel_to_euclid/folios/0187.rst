@@ -1,0 +1,44 @@
+:folio: 0187
+:page: 161
+:unit: book_06/section_08
+:kind: body
+:language: en
+
+Folio 0187 (p. 161)
+===================
+
+therefore
+
+.. math::
+
+   BC^2 + AD^2 - AB^2 - CD^2 = 2BD \cdot FG = 2AE \cdot AH.
+
+Hence, since the four lines :math:`AB`, :math:`BC`, :math:`CD`, :math:`DA` are given in magnitude, the rectangle :math:`AE \cdot AH` is given. Now, if we suppose the line :math:`AD` to be given in position, since :math:`DE` is equal to :math:`AB`, which is given in magnitude, the locus of the point :math:`E` is a circle, and since the rectangle :math:`AH \cdot AE` is given, the locus of the point :math:`H` is a circle, namely, the inverse of the locus of :math:`E`.
+
+Again, since the lines :math:`AE`, :math:`AC` are equal, respectively, to the diagonals of the quadrilateral, and include an angle equal to that between the diagonals, the area of the triangle :math:`ACE` is equal to the area of the quadrilateral. Hence the area of the triangle :math:`ACE` is given. Therefore the rectangle :math:`AE \cdot CH` is given. And it has been proved that the rectangle :math:`AE \cdot AH` is given; therefore the ratio :math:`AH : CH` is given. Hence the triangle :math:`ACH` is given in species. And since the point :math:`A` is fixed, and :math:`H` moves on a given circle, :math:`C` moves on a given circle. And since :math:`D` is fixed, and :math:`DC` given in magnitude, the locus of the point :math:`C` is another circle. Hence :math:`C` is a given point.
+
+.. rubric:: Exercise 117
+
+Prove from the foregoing analysis that the area is a maximum when the four points :math:`A`, :math:`B`, :math:`C`, :math:`D` are concyclic.
+
+.. rubric:: Exercise 118
+
+In the same case prove that the angle between the diagonals is a maximum when the points are concyclic.
+
+.. rubric:: Exercise 119
+
+The difference of the squares of the two interior diagonals of a cyclic quadrilateral is to twice their rectangle as the distance between their middle points is to the third diagonal.
+
+.. rubric:: Exercise 120
+
+Inscribe in a given circle a quadrilateral whose three diagonals are given. [Make use of Ex. 119.]
+
+.. rubric:: Exercise 121
+
+Given the two diagonals and all the angles of a quadrilateral; construct it.
+
+.. rubric:: Exercise 122
+
+*If* :math:`L` *be one of the limiting points of two circles,* :math:`O`, :math:`O'`, *and* :math:`LA`, :math:`LB` *two radii vectors at right angles to each other, and terminating in these circles, the locus of the intersection of tangents at* :math:`A` *and* :math:`B` *is a circle coaxal with* :math:`O`, :math:`O'`.
+
+**Dem.**—Join :math:`AB`, intersecting the circles again in :math:`G` and :math:`H`, and let fall the perpendiculars :math:`OC`, :math:`O'D`, :math:`LE`.

@@ -1,0 +1,46 @@
+:folio: 0048
+:page: 22
+:unit: book_02/section_01
+:kind: body
+:language: en
+
+Folio 0048 (p. 22)
+==================
+
+**Dem.**—Let fall the :math:`\perp` EC.
+
+.. math::
+
+   \begin{aligned}
+   AC^2 &= AD^2 + DC^2 + 2AD \cdot DE; & \text{(xii.)} \\
+   BC^2 &= BD^2 + DC^2 - 2DB \cdot DE. & \text{(xiii.)}
+   \end{aligned}
+
+Hence, by addition, since :math:`AD = DB`,
+
+.. math::
+
+   AC^2 + BC^2 = 2AD^2 + 2DC^2.
+
+This is a simple case of a very general Prop., which we shall prove, on the properties of the centre of mean position for any system of points and any system of multiples. The Props. ix. and x. of the Second Book are particular cases of this Prop., viz., when the point C is in the line AB or the line AB produced.
+
+*Cor.*—If the base of a :math:`\triangle` be given, both in magnitude and position, and the sum of the squares of the sides in magnitude, the locus of the vertex is a :math:`\odot`.
+
+**Prop. 3.**—*The sum of the squares of the diagonals of a parallelogram is equal to the sum of the squares of its four sides.*
+
+**Dem.**—Let ABCD be the :math:`\Box`. Draw :math:`CE \parallel` to BD; produce AD to meet CE.
+
+Now, :math:`AD = BC` (xxxiv.), and :math:`DE = BC`; :math:`\therefore AD = DE`; hence (2) :math:`AC^2 + CE^2 = 2AD^2 + 2DC^2`; but :math:`CE^2 = BD^2`; :math:`\therefore AC^2 + BD^2 = 2AD^2 + 2DC^2 =` sum of squares of the four sides of the parallelogram.
+
+**Prop. 4.**—*The sum of the squares of the four sides of a quadrilateral is equal to the sum of the squares of its diagonals plus four times the square of the line joining the middle points of the diagonals.*
+
+**Dem.**—Let ABCD be the quadrilateral, E, F the middle points of the diagonals.
+
+.. math::
+
+   \begin{aligned}
+   \text{Now, in the } \triangle ABD,\quad & AB^2 + AD^2 = 2AF^2 + 2FB^2, & \text{(2)} \\
+   \text{and in the } \triangle BCD,\quad & BC^2 + CD^2 = 2CF^2 + 2FB^2; & \text{(2)} \\
+   \text{therefore}\quad & AB^2 + BC^2 + CD^2 + DA^2 = 2(AF^2 + CF^2) + 4FB^2 \\
+   & \phantom{AB^2 + BC^2 + CD^2 + DA^2} = 4AE^2 + 4EF^2 + 4FB^2 = AC^2 + BD^2 + 4EF^2.
+   \end{aligned}

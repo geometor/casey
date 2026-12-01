@@ -1,0 +1,10 @@
+:folio: 0058
+:page: 32
+:unit: book_03/section_01
+
+Folio 0058 Notes
+================
+
+- Visually verified conclusion and demonstration of Prop. 7 (direct and transverse common tangents), complete Prop. 8 (bitangent length squared = AC·BD), Corollaries 1–3 (including Archimedes's arbelos twin-circle lemma in Cor. 3), and opening of Cor. 4.
+- One printed diagram appears at Prop. 8 Cor. 3 showing semicircle ACB on diameter AB, inner semicircle on PB, perpendicular ordinate PE, and inscribed circle CQD with diameter QR; no ``.g*.svg`` exists in ``folios/`` yet.
+- Typographic note: page ends mid-word with hyphenated ``ordi-`` (continues as ``nate`` on folio 0059, p. 33); preserved faithfully.

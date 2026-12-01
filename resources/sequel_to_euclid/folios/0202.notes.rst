@@ -1,0 +1,10 @@
+:folio: 0202
+:page: 176
+:unit: supplementary_chapter/section_02
+
+Folio 0202 Notes
+================
+
+- Visually verified conclusion of the Observation on Prop. 4, Cor. 1–6 (with Cor. 1 demonstration), and Prop. 5 (centre of similitude of :math:`ABC` and an equiangular inscribed triangle—Brocard points) with opening of its demonstration (continuing onto folio 0203).
+- Noted verbatim print in Cor. 1 ("*AO is bisected in D*", whereas the proof establishes :math:`DO = OA`, i.e., :math:`AD` is bisected in :math:`O`) and in the opening line ("touching AC, BC, respectively, in the point A").
+- No diagrams on this folio; omitted running header (``176 A SEQUEL TO EUCLID.``) and Google watermark.

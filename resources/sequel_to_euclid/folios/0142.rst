@@ -1,0 +1,26 @@
+:folio: 0142
+:page: 116
+:unit: book_06/section_05
+:kind: body
+:language: en
+
+Folio 0142 (p. 116)
+===================
+
+This is Prop. 26, Book III., Section I. The following are important deductions:—
+
+*Cor.* 1.—The circle described on the line joining a point :math:`A` to any point :math:`B` in its polar, with respect to a given circle, cuts that circle orthogonally.
+
+*Cor.* 2.—The intersection of the :math:`\perp\text{s}` of the :math:`\triangle` formed by a pair of conjugate points :math:`A, B`, with respect to a given circle and its centre :math:`O`, is the pole of the line :math:`AB`.
+
+*Cor.* 3.—The polars of any point :math:`A` with respect to a coaxal system are concurrent. For, through :math:`A` and through the limiting points describe a :math:`\odot`: this (*Cor.* 4, Prop. 2) will cut all the :math:`\odot\text{s}` orthogonally, and the polars of :math:`A` with respect to all the :math:`\odot\text{s}` of the system will pass through the point diametrically opposite to :math:`A` on this orthogonal :math:`\odot`; hence they are concurrent.
+
+*Cor.* 4.—If the polars of a variable point with respect to three given :math:`\odot\text{s}` be concurrent, the locus of the point is the :math:`\odot` which cuts the three given :math:`\odot\text{s}` orthogonally.
+
+**Prop. 4.**—*If* :math:`X_1, X_2, X_3`, *&c., be a system of coaxal circles, and if* :math:`Y` *be any other circle, then the radical axes of the pairs of circles* :math:`X_1, Y; X_2, Y; X_3, Y`, *&c., are concurrent.*
+
+**Dem.**—The two first meet on the radical axis of :math:`X_1, X_2`; the second and third on the radical axis of :math:`X_2, X_3`; but this, by hypothesis, is the radical axis of :math:`X_1, X_2`; hence the Proposition is evident.
+
+**Prop. 5.**—*If two circles cut two other circles orthogonally, the radical axis of either pair is the line joining the centres of the other pair.*
+
+**Dem.**—Let :math:`X, Y` be one pair cutting :math:`W, V`, the other pair, orthogonally; then, since :math:`X` cuts :math:`W` and :math:`V` orthogonally, the tangents drawn from the centre of :math:`X` to :math:`W`

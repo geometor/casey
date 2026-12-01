@@ -1,0 +1,33 @@
+:folio: 0099
+:page: 73
+:unit: book_06/section_01
+:kind: body
+:language: en
+
+Folio 0099 (p. 73)
+==================
+
+Let :math:`ABC` be the :math:`\triangle` which is given in species; let the point :math:`A` be fixed; the point :math:`B` move along a given line :math:`BD`: it is required to find the locus of :math:`C`.
+
+From :math:`A` let fall the :math:`\perp AD` on :math:`BD`; on :math:`AD` describe a :math:`\triangle ADE` equiangular to the :math:`\triangle ABC`; then the :math:`\triangle ADE` is given in position; :math:`\therefore E` is a given point. Join :math:`EC`. Now, since the :math:`\triangle\text{s}` :math:`ADE, ABC` are equiangular, we have
+
+.. math::
+
+   \begin{aligned}
+   & AD : AE :: AB : AC; \\
+   \text{therefore} \qquad & AD : AB :: AE : AC:
+   \end{aligned}
+
+and the angle :math:`DAB` is evidently :math:`= EAC`. Hence the :math:`\triangle\text{s}` :math:`DAB, EAC` are equiangular; :math:`\therefore` the angle :math:`ADB = AEC`. Hence the angle :math:`AEC` is right, and the line :math:`EC` is given in position; :math:`\therefore` the locus of :math:`C` is a right line.
+
+.. rubric:: Cor.
+
+By an obvious modification of the foregoing demonstration we can prove the following theorem:—If a :math:`\triangle` be given in species, and have one angular point given in position; then if a second angular point move along a given :math:`\odot`, the locus of the third angular point is a circle.
+
+.. rubric:: Prop. 10.
+
+.. enunciation::
+
+   *If* :math:`O` *be the centre of the inscribed circle of the triangle* :math:`ABC`, *then* :math:`AO^2 : AB \cdot AC :: s - a : s`.
+
+**Dem.**—Let :math:`O'` be the centre of the escribed :math:`\odot` touching :math:`BC` externally; let fall the :math:`\perp\text{s}` :math:`OD, O'E`. Join :math:`OB, OC, O'B, O'C`. Now, the :math:`\angle\text{s}` :math:`O'BO, O'CO` are evidently right :math:`\angle\text{s}`; :math:`\therefore OBO'C` is a quadrilateral inscribed in a circle, and :math:`\angle BO'O = BCO = ACO`; and :math:`BAO' = OAC`. Hence the triangles :math:`O'BA` and :math:`COA` are equiangular; :math:`\therefore O'A : BA :: AC : AO`; :math:`\therefore O'A \cdot OA = AB \cdot AC`. Hence

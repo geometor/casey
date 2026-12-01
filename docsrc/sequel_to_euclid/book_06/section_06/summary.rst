@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Book VI, Section VI Summary — Anharmonic Section & Projective Geometry
 :layout: book
 :canonical_id: Book VI, Section VI Summary
 :order: 6
-:folio: 0152–0166 (p. 126–140)
+:folio: 0152
+:folios: 0152, 0153, 0154, 0155, 0156, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166
 
 .. _casey-book-06-sec-06-summary:
 
@@ -11,9 +13,6 @@ Book VI, Section VI Summary: Theory of Anharmonic Section
 =========================================================
 
 .. rubric:: Mathematical Synthesis of Casey's Book VI, Section VI (pp. 126–140)
-
-.. folio:: 0152
-   :page: 126
 
 1. Cross-Ratio, Projection & Concyclic Points
 ---------------------------------------------

@@ -1,0 +1,10 @@
+:folio: 0040
+:page: 14
+:unit: book_01/section_01
+
+Folio 0040 Notes
+================
+
+- Covers Prop. 19 (minimum triangle cut off by a line through a given point, with Cor. 1–2 and proof of maximum inscribed parallelogram) and opens Prop. 20 (continuing onto folio 0041, p. 15).
+- Scan contains two unextracted woodcut diagrams: Prop. 19 (``A, B, C, D, M, P, Q, R``) and Prop. 19 Cor. 2 (``A, B, C, D, P, Q, R``); no ``0040.json`` / SVG assets exist yet.
+- Running header ``14  A SEQUEL TO EUCLID.`` omitted per protocol.

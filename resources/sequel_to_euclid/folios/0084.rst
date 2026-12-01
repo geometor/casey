@@ -1,0 +1,25 @@
+:folio: 0084
+:page: 58
+:unit: book_04/section_01
+:kind: body
+:language: en
+
+Folio 0084 (p. 58)
+==================
+
+**Dem.**—Join :math:`HK`, :math:`HG`, :math:`IK`, :math:`IG`; then, because :math:`AO` is bisected in :math:`K`, and :math:`AC` in :math:`H`, :math:`HK` is :math:`\parallel` to :math:`CO`. In like manner, :math:`HG` is :math:`\parallel` to :math:`AB`. Hence the :math:`\angle GHK` is equal to the :math:`\angle` between :math:`CO` and :math:`AB`; :math:`\therefore` it is a right :math:`\angle`; consequently, the :math:`\odot` described on :math:`GK` as diameter passes through :math:`H`. In like manner, it passes through :math:`I`; and since the :math:`\angle KDG` is right, it passes through :math:`D`; :math:`\therefore` the circle through the three points :math:`G`, :math:`H`, :math:`I`, passes through the two points :math:`D`, :math:`K`. In like manner, it may be proved that it passes through the pairs of points :math:`E`, :math:`L`; :math:`F`, :math:`M`. Hence it passes through the nine points.
+
+.. picture:: 0084.g1.svg
+   :alt: Triangle ABC with altitudes AD, BE, CF meeting at orthocentre O and Nine-Points Circle through D, E, F, G, H, I, K, L, M (Prop. 5)
+
+**Def.**—*The circle through the middle points of the sides of a triangle is called, on account of the property we have just proved, "The Nine-points Circle of the Triangle."*
+
+.. rubric:: Prop. 6.
+
+.. enunciation::
+
+   To draw the fourth common tangent to the two escribed circles of a plane triangle, which touch the base produced, without describing those circles.
+
+**Con.**—From :math:`B`, one of the extremities of the base, let fall a :math:`\perp BG` on the external bisector :math:`AI` of the vertical :math:`\angle` of the :math:`\triangle ABC`; produce :math:`BG` and :math:`AI` to meet the sides :math:`CA`, :math:`CB` of the :math:`\triangle` in the points :math:`H` and :math:`I`; then the line joining the points :math:`H` and :math:`I` is the fourth common tangent.
+
+**Dem.**—The :math:`\triangle\text{s}` :math:`BGA`, :math:`HGA` have the side :math:`AG` common, and the :math:`\angle\text{s}` adjacent to this side in the two :math:`\triangle\text{s}`

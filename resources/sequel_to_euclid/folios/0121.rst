@@ -1,0 +1,33 @@
+:folio: 0121
+:page: 95
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0121 (p. 95)
+==================
+
+.. rubric:: SECTION IV. — Theory of Inversion. [*]_
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   *If* :math:`X` *be a circle,* :math:`O` *its centre,* :math:`P` *and* :math:`Q` *two points on any radius, such that the rectangle* :math:`OP \cdot OQ =` *square of the radius, then* :math:`P` *and* :math:`Q` *are called inverse points with respect to the circle.*
+
+If one of the points, say :math:`Q`, describe any curve, a circle for instance, the other point :math:`P` will describe the inverse curve.
+
+We have already given in Book III., Section I., Prop. 20, the inversion of a right line; in Book IV., Section I., Prop. 7, one of its most important applications. This section will give a systematic account of this method of transformation, one of the most elegant in Geometry.
+
+.. rubric:: Prop. 1.
+
+.. enunciation::
+
+   *The inverse of a circle is either a line or a circle, according as the centre of inversion is on the circumference of the circle or not on the circumference.*
+
+.. picture:: 0121.g1.svg
+   :alt: Circle Y with centre C and external centre of inversion O; secant OQPR meeting circle Y at P and R, and segment QD parallel to RC meeting OC at D.
+
+**Dem.**—We have proved the first case in Book III.; the second is proved as follows:—Let :math:`Y` be the :math:`\odot` to be inverted, :math:`O` the centre of inversion; take any point :math:`P` in :math:`Y`; join :math:`OP`, and make :math:`OP \cdot OQ =` constant (square of radius of inversion); then :math:`Q` is the inverse of :math:`P`: it is required to find the locus of :math:`Q`. Let :math:`OP` produced, if necessary, meet the :math:`\odot Y` again
+
+.. [*] This method, one of the most important in the whole range of Geometry, is the joint discovery of Doctors Stubbs and Ingram, Fellows of Trinity College, Dublin (see the *Transactions* of the Dublin Philosophical Society, 1842). The next writer that employed it is Sir William Thomson, who by its aid gave geometrical proofs of some of the most difficult propositions in the Mathematical Theory of Electricity (see *Clerk Maxwell* on “Electricity,” Vol. I., Chapter xi.).

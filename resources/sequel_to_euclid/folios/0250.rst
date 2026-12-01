@@ -1,0 +1,70 @@
+:folio: 0250
+:page: 224
+:unit: supplementary_chapter/section_07
+:kind: body
+:language: en
+
+Folio 0250 (p. 224)
+===================
+
+.. rubric:: Prop. 1.
+
+.. enunciation::
+
+   The centres of similitude of an associated
+   system of figures are concyclic.
+
+**Dem.**—Let the figures be :math:`F_1, F_2, \ldots F_n`, and :math:`I_p, I_q`, any
+two invariable points, :math:`A_p, A_q` the corresponding points
+of :math:`F_p, F_q` taken on the lines :math:`XI_p, XI_q`. Hence [Sup.
+Sect. II., Prop. 4] the second intersection of the circle
+:math:`Z` with the circumcircle of the triangle :math:`XA_pA_q` is the
+centre of similitude of the figures :math:`F_p, F_q`. Hence the
+centre of similitude of each pair of figures of the associated
+system lies on :math:`Z`, that is, on the circle through
+the invariable points.
+
+.. rubric:: Def. III.
+
+.. enunciation::
+
+   The circle :math:`Z`, through the invariable points,
+   is, on account of the property just proved, called the circle
+   of similitude of the system.
+
+.. rubric:: Prop. 2.
+
+.. enunciation::
+
+   The figure formed by :math:`n` homologous points is
+   in perspective with that formed by the invariable points.
+
+This follows from Def. I.
+
+.. rubric:: Cor.
+
+.. enunciation::
+
+   Every system of :math:`n` homologous lines passing
+   through the invariable points forms a pencil of concurrent
+   lines.
+
+.. rubric:: Prop. 3.
+
+.. enunciation::
+
+   In an associated system of :math:`n` figures the
+   points of intersection of :math:`n` homologous lines are in perspective
+   with the centres of similitude of the figures.
+
+**Dem.**—Let the homologous be :math:`L_1, L_2, \ldots L_n`, and
+through the invariable points draw lines respectively
+parallel to them Then, since these parallels are corresponding
+lines of :math:`F_1, F_2, \ldots F_n`, they are concurrent.
+Let them meet in :math:`K`. Now, consider any two lines
+:math:`L_p, L_q`: the perpendiculars on them from :math:`K` are respectively
+equal to their distances from the invariable
+points :math:`I_p, I_q`, and therefore proportional to the perpendiculars
+on them from the centre of similitude :math:`S_{pq}` of
+the figures :math:`F_p, F_q`. Hence the point of intersection of
+:math:`L_p, L_q`, the point :math:`K`, and :math:`S_{pq}`, are collinear. Hence it

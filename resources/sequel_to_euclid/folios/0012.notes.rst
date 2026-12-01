@@ -1,0 +1,10 @@
+:folio: 0012
+:page: viii
+:unit: front_matter
+
+Folio 0012 Notes
+================
+
+- Unnumbered verso page (p. viii) presenting the recommended selected course for Junior Students across Books I, II, III, IV, and VI.
+- Preserves the printed ditto marks (``„ „``) standing for ``Additional Propositions,`` in the list-table; small-cap Roman numerals ``XIV.``, ``XVI.``, ``X.`` normalized to uppercase.
+- No diagrams, footnotes, or running header appear on this folio.

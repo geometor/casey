@@ -1,0 +1,45 @@
+:folio: 0213
+:page: 187
+:unit: supplementary_chapter/section_03
+:kind: body
+:language: en
+
+Folio 0213 (p. 187)
+===================
+
+:math:`\pi_1`, cuts the circle :math:`T` orthogonally, and similarly the circles whose centres :math:`B, C`, and radii :math:`\pi_2, \pi_3` cut :math:`T` orthogonally. Hence the proposition is proved.
+
+.. rubric:: Prop. 8.
+
+.. enunciation::
+
+   If :math:`\sigma` be the semiperimeter of the triangle :math:`\alpha\beta\gamma`, and :math:`\rho, \rho_1, \rho_2, \rho_3` the radii of its incircle and circumcircles; then the squares of the radii of Taylor's circle are, respectively, :math:`\rho^2 + \sigma_1^2`, :math:`\rho_1^2 + (\sigma - \alpha)^2`, :math:`\rho_2^2 + (\sigma - \beta)^2`, :math:`\rho_3^2 + (\sigma - \gamma)^2`.
+
+**Dem.**—Since the triangle :math:`A'N''C'` is right-angled at :math:`N''`, and :math:`A'C'` is bisected in :math:`\beta`, :math:`N''\beta` is equal to :math:`A'\beta`; that is [*Euc.* I. XXXIV.], equal to :math:`\alpha\gamma`. In like manner, :math:`\alpha K''` is equal to :math:`\beta\gamma`. Hence :math:`N''K'' = 2\sigma`; and since the circle :math:`T` passes through the points :math:`N'', K''`, and is concentric with the incircle of :math:`\alpha\beta\gamma`, we have the square of the radius of :math:`T = \rho^2 + \frac{1}{4}N''K''^2 = \rho^2 + \sigma^2`.
+
+Again, if :math:`M''C'` be joined, the figure :math:`C'M''B'K''` is a rectangle. Hence :math:`M''K'' = 2\alpha B' = 2\beta\gamma = 2\alpha`, but :math:`N''K'' = 2\sigma`; :math:`\therefore N''M'' = 2(\sigma - \alpha)`, and, as before, the square of the radius of :math:`T_1 = \rho_1^2 + (\sigma - \alpha)^2`. Hence the proposition is proved.
+
+.. rubric:: Cor.
+
+.. enunciation::
+
+   The sum of the squares of the radii of Taylor's circles is equal to the square of the diameter of the circumcircle.
+
+For it is easy to see that the squares of the radii of the four circles are, respectively, equal to,
+
+.. math::
+
+   \begin{aligned}
+   & 4R^2(\sin^2 A \sin^2 B \sin^2 C + \cos^2 A \cos^2 B \cos^2 C), \\
+   & 4R^2(\cos^2 A \sin^2 B \sin^2 C + \sin^2 A \cos^2 B \cos^2 C), \\
+   & 4R^2(\sin^2 A \cos^2 B \sin^2 C + \cos^2 A \sin^2 B \cos^2 C), \\
+   & 4R^2(\sin^2 A \sin^2 B \cos^2 C + \cos^2 A \cos^2 B \sin^2 C),
+   \end{aligned}
+
+and the sum of these is :math:`4R^2`.
+
+.. rubric:: Exercises.
+
+1. The chords :math:`DE, EF, FD` of Lemoine's hexagon meet the chords :math:`F'D', D'E', E'F'`, respectively in three points forming a triangle homothetic with :math:`ABC`.
+
+2. The triangle formed by the three alternate sides :math:`DF', FE', ED'`, produced, is homothetic with the orthocentric triangle, and their ratio of similitude is :math:`1 : 4\cos A \cos B \cos C`.

@@ -1,0 +1,10 @@
+:folio: 0044
+:page: 18
+:unit: book_01/section_02
+
+Folio 0044 Notes
+================
+
+- Covers Book I, Section II Exercises 11–26 (including the four sub-cases of Exercise 11, Pappus's Area Theorem generalization of Euclid I.47 in Exercise 20, and the British Flag theorem in Exercise 24).
+- No diagrams appear on this folio; lowercase Roman numerals ``xvii.``, ``xix.``, ``xlvii.`` preserved verbatim.
+- Running header ``18  A SEQUEL TO EUCLID.`` omitted per protocol.

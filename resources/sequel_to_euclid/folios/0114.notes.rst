@@ -1,0 +1,10 @@
+:folio: 0114
+:page: 88
+:unit: book_06/section_03
+
+Folio 0114 Notes
+================
+
+- Visually verified Prop. 2 Corollaries 1–2 (orthogonal pencil and inverse points), the Definition and algebraic Observation of the harmonic mean, and Prop. 3 (geometric relation :math:`OD : DE :: DE : DC` linking the arithmetic, geometric, and harmonic means of ``DA`` and ``DB``) with its opening reciprocal-progression Corollary.
+- One printed diagram appears at Prop. 3 showing circle on diameter ``AB`` (centre ``O``), perpendicular chord ``EF`` through ``C``, radius ``OE``, and tangents ``DE, DF`` meeting ``AB`` produced at ``D``; no calibrated ``.g*.svg`` exists in ``folios/``.
+- Typographic notes: the Observation literally prints the doubled article ``with the the algebraic Definition`` (preserved verbatim); in Cor. 2, the crossbar of ``A`` in ``AB`` is broken/uninked, normalized to ``AB``.

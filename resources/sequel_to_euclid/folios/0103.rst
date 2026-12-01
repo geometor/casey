@@ -1,0 +1,24 @@
+:folio: 0103
+:page: 77
+:unit: book_06/section_01
+:kind: body
+:language: en
+
+Folio 0103 (p. 77)
+==================
+
+.. rubric:: Observation.
+
+Triangles whose corresponding vertices lie on concurrent lines have received different names from geometers. Salmon and Poncelet call such triangles *homologous*. These writers call the point :math:`O` the *centre of homology*; and the line :math:`XYZ` the *axis of homology*. Townsend and Clebsch call them triangles in *perspective*; and the point :math:`O`, and the line :math:`XYZ` the *centre* and the *axis of perspective*.
+
+.. rubric:: Prop. 13.
+
+.. enunciation::
+
+   *When three triangles are two by two in perspective, and have the same axis of perspective, their three centres of perspective are collinear.*
+
+Let :math:`abc, a'b'c', a''b''c''` be the three :math:`\triangle\text{s}` whose corresponding sides are concurrent in the collinear points :math:`A, B, C`. Now let us consider the two :math:`\triangle\text{s}` :math:`aa'a''`, :math:`bb'b''`, formed by joining the corresponding vertices :math:`a, a', a''`, :math:`b, b', b''`, and we see that the lines :math:`ab, a'b', a''b''` joining corresponding vertices are concurrent, their centre of perspective being :math:`C`. Hence the intersections of their corresponding sides are collinear; but the intersections of the corresponding sides of these :math:`\triangle\text{s}` are the centres of perspective of the :math:`\triangle\text{s}` :math:`abc, a'b'c', a''b''c''`. Hence the Proposition is proved.
+
+.. rubric:: Cor.
+
+The three :math:`\triangle\text{s}` :math:`aa'a''`, :math:`bb'b''`, :math:`cc'c''` have the same axis of perspective; and their centres of perspective are the points :math:`A, B, C`. Hence the centres of perspective of this triad of :math:`\triangle\text{s}` lie on the axis of perspective of the system :math:`abc, a'b'c', a''b''c''`, and conversely.

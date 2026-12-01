@@ -1,0 +1,73 @@
+:folio: 0021
+:page: xvii
+:unit: front_matter
+:kind: front_matter
+:language: en
+
+Folio 0021 (p. xvii)
+====================
+
+.. list-table::
+   :widths: 88 12
+   :header-rows: 1
+
+   * -
+     - PAGE
+   * - Double points of a given triangle and an equiangular inscribed triangle,
+     - 176
+   * - Brocard points defined,
+     - 177
+   * - Exercises on figures directly similar,
+     - 178
+
+**SECTION III.**
+
+.. list-table::
+   :widths: 88 12
+
+   * - **Lemoine’s, Tucker’s, and Taylor’s Circles,**
+     - 179
+   * - Lemoine’s circle and hexagon,
+     - 180
+   * - „ properties of,
+     - 180
+   * - Tucker’s circles,
+     - 182
+   * - „ properties of,
+     - 183
+   * - Cosine circle,
+     - 183
+   * - Taylor’s circles,
+     - 184
+   * - „ properties of,
+     - 185
+   * - Exercises,
+     - 187
+
+**SECTION IV.**
+
+.. list-table::
+   :widths: 88 12
+
+   * - **General Theory of a System of Three similar Figures,**
+     - 189
+   * - Triangle of similitude,
+     - 189
+   * - Circle of similitude,
+     - 189
+   * - Perspective centre,
+     - 191
+   * - Concurrent lines,
+     - 191
+   * - Invariable triangle,
+     - 191
+   * - Perspective properties,
+     - 192
+   * - Director point,
+     - 192
+   * - Adjoint points,
+     - 193
+   * - Collinear corresponding points,
+     - 193
+   * - Exercises,
+     - 194

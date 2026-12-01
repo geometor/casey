@@ -1,0 +1,27 @@
+:folio: 0203
+:page: 177
+:unit: supplementary_chapter/section_02
+:kind: body
+:language: en
+
+Folio 0203 (p. 177)
+===================
+
+:math:`CED` will [III., Section I., Prop. 17] be a given point: if this be :math:`\Omega`, :math:`\Omega` will be the centre of similitude of the triangle :math:`ABC`, and an equiangular inscribed triangle, such as :math:`DFE`, whose vertex :math:`F`, corresponding to :math:`A`, is on the line :math:`AB`. In like manner, there is another point, :math:`\Omega'`, which is the centre of similitude of :math:`ABC`, and similar inscribed triangles such as :math:`E'F'D'`, having the vertex corresponding to :math:`A` on the line :math:`AC`.
+
+.. picture:: 0203.g1.svg
+   :alt: Triangle ABC with inscribed equiangular triangles DFE and D'E'F' and three circles BDF, AFE, CED concurrent at the Brocard point Omega.
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   :math:`\Omega, {}'\Omega` are called the Brocard points of the triangle :math:`ABC`.
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   The circumcircle of the triangle :math:`A\Omega B` touches :math:`BC` in :math:`B`.
+
+**Dem.**—Since :math:`\Omega` is the double point of the triangles :math:`ABC, DEF`, the triangles :math:`\Omega BD, \Omega FA` are equiangular; :math:`\therefore` the angle :math:`\Omega BD = \Omega AF`. Therefore the circle :math:`A\Omega B` touches :math:`BC` in :math:`B`. In like manner, the circumcircles of the triangles :math:`B\Omega C, C\Omega A` touch respectively :math:`CA` in :math:`C`, and :math:`AB` in :math:`A`.

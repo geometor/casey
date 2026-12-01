@@ -1,0 +1,10 @@
+:folio: 0062
+:page: 36
+:unit: book_03/section_01
+
+Folio 0062 Notes
+================
+
+- Visually verified conclusion of Prop. 13 Dem. and complete Prop. 14 (Simson's line bisects the join of P to the orthocentre O) together with its Steiner-line corollary (orthocentres X, Y, Z, W of the four triangles of a complete quadrilateral are collinear).
+- One printed geometric diagram appears at Prop. 14 showing triangle ABC in its circumcircle, point P, Simson line HLI, extended altitude CFOG, and chord PG meeting HL in K and AB in E; no ``.g*.svg`` exists in ``folios/`` yet.
+- Typographic note: initial letter ``t`` in ``then O`` (line 8 of Prop. 14 setup) is lightly broken in the scan; unambiguously ``then O``.

@@ -1,0 +1,10 @@
+:folio: 0143
+:page: 117
+:unit: book_06/section_05
+
+Folio 0143 Notes
+================
+
+- Visually verified completion of Prop. 5 and its Corollaries 1–4, plus Prop. 6, its demonstration, and the opening of Cor. 1.
+- Scan contains an unextracted marginal diagram beside the Prop. 5 proof depicting orthogonal pairs of circles :math:`X, Y` and :math:`W, V` (no ``0143.g1.svg`` present in ``folios/``).
+- Page ends mid-sentence ("The limiting points will be the centre of"), continuing onto folio 0144 (p. 118).

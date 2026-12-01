@@ -1,0 +1,71 @@
+:folio: 0252
+:page: 226
+:unit: supplementary_chapter/section_07
+:kind: body
+:language: en
+
+Folio 0252 (p. 226)
+===================
+
+associated figures is due. See *Mathesis*, Tome, VI., pp. 97, 148,
+196, from which this Section, except propositions 4 and 5, is
+taken.
+
+.. rubric:: Prop. 6.
+
+.. enunciation::
+
+   If :math:`A_1A_2 \ldots A_nA_{n+1}` be a Tarry's line,
+   :math:`I_1, I_2 \ldots I_n` the invariable points, then the angle :math:`I_1A_1A_2`
+   :math:`= I_2A_2A_3 \ldots = I_nA_nA_{n+1}`, and the angle :math:`I_1A_2A_1 = I_2A_3A_2`
+   :math:`\ldots = I_nA_{n+1}A_n`.
+
+**Dem.**—By hypothesis the triangles :math:`I_1A_1A_2, I_2A_2A_3`
+:math:`\ldots I_nA_nA_{n+1}` form an associated system. Hence they
+are equiangular, and therefore the proposition is
+proved.
+
+.. rubric:: Def. VI.
+
+.. enunciation::
+
+   The lines :math:`A_1I_1, A_2I_2 \ldots A_nI_n` being corresponding
+   lines passing the invariable points, meet on the
+   circle of similitude. In like manner, :math:`A_2I_1, A_3I_2 \ldots`
+   :math:`A_{n+1}I_n` meet on the circle of similitude. The points of concurrence
+   are called the Brocard points of the system, and
+   denoted by :math:`\Omega, \Omega'`.
+
+.. rubric:: Def. VII.
+
+.. enunciation::
+
+   The base angles of the equiangular triangles
+   :math:`I_1A_1A_2, I_2A_2A_3 \ldots` are called its Brocard angles, and
+   denoted by :math:`\omega, \omega'`, viz. :math:`I_1A_1A_2` by :math:`\omega`, and :math:`I_1A_2A_1` by :math:`\omega'`.
+
+.. rubric:: Def. VIII.
+
+.. enunciation::
+
+   The perspective centre [Def. IV.] of a
+   Tarry's line, being such that perpendiculars from it on the
+   several parts of that line are proportional to the parts, is
+   called the symmedian point of the line.
+
+.. rubric:: Prop 7.
+
+.. enunciation::
+
+   Being given two consecutive sides :math:`A_1A_2`,
+   :math:`A_2A_3` of a Tarry's line, and its Brocard angles, to construct
+   it.
+
+**Sol.**—Upon :math:`A_1A_2, A_2A_3` construct two triangles
+:math:`A_1I_1A_2, A_2I_2A_3`, having their base angles equal to :math:`\omega, \omega'`,
+respectively, viz., :math:`A_2A_1I_1 = A_3A_2I_2 = \omega`, and :math:`A_1A_2I =`
+:math:`A_2A_3I_2 = \omega'`. Then the vertices :math:`I_1, I_2` are invariable
+points. The lines :math:`A_1I_1, A_2I_2` will meet in one of the
+Brocard points :math:`\Omega` [Def. VI.], and the lines :math:`A_2I_1, A_3I_2` in
+the other Brocard point :math:`\Omega'`. Then the four points :math:`I_1`,
+:math:`I_2, \Omega, \Omega'` are concyclic, and the circle :math:`Z`, through them,

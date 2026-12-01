@@ -1,0 +1,10 @@
+:folio: 0094
+:page: 68
+:unit: book_06/section_01
+
+Folio 0094 Notes
+================
+
+- Visually verified the demonstration and corollary of Prop. 2 (Ceva's Theorem) and the complete enunciation, demonstration, and corollary of Prop. 3.
+- The scan contains an inline diagram for Prop. 3 (triangle `CAB` intersected by parallel `A'D'B'` and transversal `CD'D`); no `.g1.svg` asset currently exists in `folios/`, so no `.. picture::` directive is emitted.
+- Preserved the printed ligature *ex æquali* and symbolic shorthand for parallels (:math:`\parallel\text{s}`) and perpendiculars (:math:`\perp\text{s}`).

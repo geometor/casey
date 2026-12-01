@@ -1,0 +1,10 @@
+:folio: 0177
+:page: 151
+:unit: book_06/section_08
+
+Folio 0177 Notes
+================
+
+- Visually verified Book VI, Section VIII, Miscellaneous Exercises 31–41 and the opening clause of Ex. 42 (Miquel's Pentagram Theorem, continuing with diagram and demonstration on p. 152).
+- No printed geometric diagram appears on this folio; no ``.g*.svg`` asset is expected.
+- Typographic note: verified original wording including ``radii of the quadrants`` in Ex. 38 and ``concurrently connectant`` in Ex. 39; Ex. 42 cuts off cleanly at the comma after ``external to the pentagon,``.

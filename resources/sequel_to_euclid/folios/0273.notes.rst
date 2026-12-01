@@ -1,0 +1,10 @@
+:folio: 0273
+:page: 247
+:unit: supplementary_chapter/section_08
+
+Folio 0273 Notes
+================
+
+- Visually verified Miscellaneous Exercises 141–153 (p. 247, with Ex. 153 continuing onto folio ``0274``), covering Neuberg's continued triangle relations (Ex. 141–144), coaxality (Ex. 145), and Longchamps' Circle :math:`L` with its radical axis :math:`\lambda` (Ex. 146–153).
+- Preserved 1888 print readings: ``32 ABC`` (for :math:`32 \Delta ABC`) in Ex. 141–144 item 2°, unaccented *Journal de Mathematiques Speciales* and the printed year ``1866`` (for 1886) in the Longchamps note, ``connexion``, and ``symmetrique`` (Ex. 146).
+- No diagrams on this folio.

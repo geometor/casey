@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Book VI, Section IV Summary — Theory of Inversion
 :layout: book
 :canonical_id: Book VI, Section IV Summary
 :order: 4
-:folio: 0121–0138 (p. 95–112)
+:folio: 0121
+:folios: 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0129, 0130, 0131, 0132, 0133, 0134, 0135, 0136, 0137, 0138
 
 .. _casey-book-06-sec-04-summary:
 .. _sequel-unit-4-summary:
@@ -12,9 +14,6 @@ Book VI, Section IV Summary: Theory of Inversion
 ================================================
 
 .. rubric:: Mathematical Synthesis of Casey's Book VI, Section IV (pp. 95–112)
-
-.. folio:: 0121
-   :page: 95
 
 1. Crown Jewels of Casey's Theory of Inversion
 ----------------------------------------------

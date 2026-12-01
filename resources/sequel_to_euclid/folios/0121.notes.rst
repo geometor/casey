@@ -1,0 +1,11 @@
+:folio: 0121
+:page: 95
+:unit: book_06/section_04
+
+Folio 0121 Notes
+================
+
+- Visually verified opening of Book VI, Section IV (*Theory of Inversion*, p. 95): Definition of inverse points (:math:`OP \cdot OQ = r^2`), historical footnote attributing inversion jointly to Doctors Stubbs and Ingram (TCD, 1842) and noting Sir William Thomson's applications in electricity (cited via Clerk Maxwell, *Electricity*, Vol. I, Ch. xi), and Prop. 1 (inverse of a circle is a line or a circle, proof breaking at "again" onto folio 0122).
+- Verified cross-references to Book III, Sec. I, Prop. 20 (inversion of a right line) and Book IV, Sec. I, Prop. 7.
+- Linked calibrated vector diagram ``0121.g1.svg`` for Prop. 1 (circle :math:`Y`, centre :math:`C`, inversion centre :math:`O`, secant :math:`OQPR`, and parallel :math:`QD`); scan also contains an unextracted first diagram beside the Definition showing circle :math:`X`, centre :math:`O`, and radial inverse points :math:`P, Q`.
+- Omitted running header ("BOOK VI 95").

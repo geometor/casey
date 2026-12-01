@@ -1,0 +1,10 @@
+:folio: 0075
+:page: 49
+:unit: book_03/section_02
+
+Folio 0075 Notes
+================
+
+- Visually verified opening of Book III, Section II (*Exercises*), Nos. 1–15 (including Fermat/Torricelli concurrency in Ex. 6–7, Napoleon's equilateral triangle theorems in Ex. 8–9, and Archimedes's perpendicular-chords theorem in Ex. 11).
+- No diagrams appear on this folio.
+- Typographic notes: Exercise 11 prints ``equal`` (plural verb); gathering signature ``E`` appears centered at the bottom margin.

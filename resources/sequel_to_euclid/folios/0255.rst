@@ -1,0 +1,58 @@
+:folio: 0255
+:page: 229
+:unit: supplementary_chapter/section_07
+:kind: body
+:language: en
+
+Folio 0255 (p. 229)
+===================
+
+7. In three directly similar figures there exists an infinite
+number of triads of corresponding circles which have the same
+radical axis.
+
+8. In the same case four systems of three homologous circles
+can be described to touch a given line.
+
+9. Through any point can be described three homologous circles
+of the system.
+
+10. Eight systems of three homologous circles can be described
+to touch a given circle.
+
+11. Every cyclic polygon which has a Brocard point is a harmonic
+polygon.
+
+12. Every polygonal line which has a symmedian point and a
+Brocard point, or which has two Brocard points, is a Tarry's line.
+
+13. In every system of three similar figures, :math:`F_1, F_2, F_3`, there
+exists an infinite number of three homologous segments, :math:`AA'`,
+:math:`BB', CC'`, whose extremities are concyclic, and the locus of the
+centre of the circle :math:`X` through their extremities is the circle of
+similitude of :math:`F_1, F_2, F_3`.
+
+14. The Brianchon's point of the hexagon, formed by the
+tangent to :math:`X` at the points :math:`A, B, C, A', B', C'` is the symmedian of
+the segments.
+
+15. The projections of the centre :math:`O` of the circle :math:`X` on the
+diagonals of Brianchon's hexagon are the double points of the
+figures :math:`F_1, F_2, F_3`.
+
+16. If :math:`K` be the symmedian point of the segments, and :math:`O` the
+centre of :math:`X`; and if perpendiculars from :math:`K` on the radii :math:`OA`,
+:math:`OA'` meet the segment :math:`AA'` in the points :math:`(a, a')`; and if :math:`(b, b')`,
+:math:`(c, c')` be similarly determined on :math:`BB', CC'`, the six points are concyclic.
+
+17. The symmedian point of the three segments, :math:`aa', bb', cc'`, is
+the centre of :math:`X`.
+
+18. If the lines :math:`KA, KA'` be divided in a given ratio, and through
+the points of division lines be drawn respectively perpendicular
+to :math:`OA, OA'`, meeting :math:`AA'` in the points :math:`(\alpha, \alpha')`, the points :math:`(\alpha, \alpha')`,
+and the points similarly determined on :math:`BB', CC'`, are concyclic.
+
+19. If :math:`A, A'` be opposite vertices of a cyclic hexagon; :math:`P` the
+pole of the chord :math:`AA'`; :math:`L, L'` the points of intersection of the radii
+:math:`OA, OA'` with the Pascal's line of the hexagon; :math:`\alpha, \alpha'` the projec-

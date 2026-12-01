@@ -1,0 +1,11 @@
+:folio: 0119
+:page: 93
+:unit: book_06/section_03
+
+Folio 0119 Notes
+================
+
+- Visually verified Book VI, Section III (p. 93): completion of Cor. 2 to Prop. 9 (harmonic inscribed quadrilateral product equality), Prop. 10 (straightedge construction of the polar :math:`PQ` of :math:`O` from two secants :math:`OAB, ODC`), Cor. 1–2 establishing the self-polar triangle :math:`OPQ`, and opening of the Definition of self-conjugate triangles (breaking at "Again, if we" onto folio 0120).
+- Verified key invariants: harmonic pencil :math:`(P\,.\,OAEB)` by Prop. 7 yields harmonic conjugates :math:`O, E` wrt :math:`A, B`, placing :math:`E` and :math:`F` on the polar of :math:`O` (Prop. 4); reciprocity yields :math:`OQ` polar of :math:`P` and :math:`OP` polar of :math:`Q` (Book III, Sec. I, Prop. 16, Cor. 1).
+- Scan contains an unextracted central diagram for Prop. 10 showing circle, secants :math:`OAB` and :math:`ODC`, direct/transverse intersections :math:`P` and :math:`Q`, harmonic points :math:`E, F` on :math:`PQ`, and auxiliary point :math:`K` (no ``0119.g1.svg`` present in ``folios/``).
+- Omitted running header ("BOOK VI. 93").

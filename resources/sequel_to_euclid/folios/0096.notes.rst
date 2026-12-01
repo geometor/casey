@@ -1,0 +1,10 @@
+:folio: 0096
+:page: 70
+:unit: book_06/section_01
+
+Folio 0096 Notes
+================
+
+- Visually verified the setting-out, demonstration, and area corollary (:math:`\Delta = \frac{abc}{4R}`) of Prop. 5, together with the enunciation and opening notation of Prop. 6 (odd/even perpendicular-product theorem for cyclic even-gons).
+- Two printed diagrams appear on this folio: Prop. 5 (cyclic triangle ``ABC`` with altitude ``AD`` and circumdiameter ``AE``) and Prop. 6 (cyclic hexagon ``ABCDEF`` with circumference point ``O``); neither has a calibrated ``.g*.svg`` asset in ``folios/``.
+- The final sentence breaks mid-clause after ``and let the lengths of`` to continue on folio 0097 (p. 71).

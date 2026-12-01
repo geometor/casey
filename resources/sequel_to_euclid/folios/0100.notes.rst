@@ -1,0 +1,10 @@
+:folio: 0100
+:page: 74
+:unit: book_06/section_01
+
+Folio 0100 Notes
+================
+
+- Visually verified the conclusion of Prop. 10 with Corollaries 1–2 (exact incentre identity :math:`\sum OA^2/(bc) = 1` and excentre counterpart :math:`O'B^2/(ca) + O'C^2/(ab) - O'A^2/(bc) = -1`) and the enunciation and first half of the demonstration of Prop. 11 (Euler's formula :math:`\frac{r}{R+\delta} + \frac{r}{R-\delta} = 1`, establishing :math:`DP = DB`).
+- One printed diagram appears at Prop. 11 showing triangle ``ABC``, circumcircle (centre ``O``, diameter ``DOE``), incircle (centre ``P``, contact ``F`` on ``BC``), and chords ``CPD, EB, DB, PB, OP, PF``; no calibrated ``.g*.svg`` exists in ``folios/``.
+- Typographic note: Euclid III.21 is cited with an Arabic numeral ``(III., 21)`` in Prop. 11 Dem.; preserved verbatim.

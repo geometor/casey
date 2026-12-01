@@ -1,0 +1,39 @@
+:folio: 0070
+:page: 44
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0070 (p. 44)
+==================
+
+.. rubric:: Prop. 24.
+
+.. enunciation::
+
+   The difference between the squares of the tangents, from any point :math:`P` to two circles, is equal to twice the rectangle contained by the perpendicular from :math:`P` on the radical axis and the distance between the centres of the circles.
+
+**Dem.**—Let :math:`C`, :math:`C'`, be the centres, :math:`O` the middle point of :math:`CC'`, :math:`DE` the radical axis. Let fall the :math:`\perp\text{s}` :math:`PE`, :math:`PG`. Now,
+
+.. math::
+
+   \begin{aligned}
+   CP^2 - C'P^2 &= 2CC' \cdot OG & \text{(II., 6)} \\
+   CF^2 - C'F'^2 &= CD^2 - C'D^2,
+   \end{aligned}
+
+because :math:`DE` is the radical axis
+
+.. math::
+
+   = 2CC' \cdot OD.
+
+Hence, by subtraction,
+
+.. math::
+
+   PF^2 - PF'^2 = 2CC' \cdot DG = 2CC' \cdot EP.
+
+This is the fundamental Prop. in the theory of coaxal circles. For more on this subject, see Book VI., Section v.
+
+**Def.**—*If on any radius of a circle two points be taken, one internally and the other externally, so that the rectangle contained by their distances from the centre is equal to the square of the radius; then a line drawn perpendicular to the radius through either point is called the polar of the other point, which is called, in relation to this perpendicular, its pole. Thus, let* :math:`O` *be the centre, and let* :math:`OA \cdot OP = \text{radius}^2`; *then, if* :math:`AX`, :math:`PY` *be perpendiculars to the line* :math:`OP`, :math:`PY` *is called the polar of* :math:`A`, *and* :math:`A` *the pole of* :math:`PY`. *Similarly,* :math:`AX` *is the polar of* :math:`P`, *and* :math:`P` *the pole of* :math:`AX`.

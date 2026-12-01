@@ -1,0 +1,22 @@
+:folio: 0031
+:page: 5
+:unit: book_01/section_01
+:kind: body
+:language: en
+
+Folio 0031 (p. 5)
+=================
+
+.. enunciation::
+
+   meet in :math:`P`, and if :math:`G`, :math:`H` be the middle points of the diagonals :math:`AC`, :math:`BD`, the triangle :math:`PGH = \frac{1}{4}` the quadrilateral :math:`ABCD`.
+
+**Dem.**—Bisect the sides :math:`BC`, :math:`AD` in :math:`Q` and :math:`R`; join :math:`QH`, :math:`QG`, :math:`QP`, :math:`RH`, :math:`RG`. Now, since :math:`QG` is :math:`\parallel` to :math:`AB` (3), if produced it will bisect :math:`PC`; then, since :math:`CP`, joining the vertices of the :math:`\triangle`\ s :math:`CGQ`, :math:`PGQ` on the same base :math:`GQ`, but on opposite sides, is bisected by :math:`GQ` produced, the :math:`\triangle PGQ = CGQ` (Prop. 6, *Cor.*) :math:`= \frac{1}{4} ABC`.
+
+In like manner :math:`PHQ = \frac{1}{4} BCD`. Again, the :math:`\square GQHR = \frac{1}{2} (ABD - ABC)` (5); :math:`\therefore \triangle QGH = \frac{1}{4} ABD - \frac{1}{4} ABC`: hence, :math:`\triangle PGH = \frac{1}{4} (ABC + BCD + ABD - ABC) = \frac{1}{4}` quadrilateral :math:`ABCD`.
+
+*Cor.*—The middle points of the three diagonals of a complete quadrilateral are collinear (*i.e.* in the same right line). For, let :math:`AD` and :math:`BC` meet in :math:`S`, then :math:`SP` will be the third diagonal; join :math:`S` and :math:`P` to the middle points :math:`G`, :math:`H` of the diagonals :math:`AC`, :math:`BD`; then the :math:`\triangle`\ s :math:`SGH`, :math:`PGH`, being each :math:`= \frac{1}{4}` quadrilateral :math:`ABCD`, are :math:`=` to one another; :math:`\therefore GH` produced bisects :math:`SP` (6).
+
+**Def.**—*If a variable point moves according to any law, the path which it describes is termed its locus.*
+
+Thus, if a point :math:`P` moves so as to be always at the same distance from a fixed point :math:`O`, the locus of :math:`P` is a :math:`\odot`, whose centre is :math:`O` and radius :math:`= OP`. Or, again, if

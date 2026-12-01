@@ -1,0 +1,68 @@
+:folio: 0222
+:page: 196
+:unit: supplementary_chapter/section_05
+:kind: body
+:language: en
+
+Folio 0222 (p. 196)
+===================
+
+to :math:`ACB`. In like manner, the other angles of these triangles are equal;
+and since they have different aspects, they are inversely similar.
+
+.. rubric:: Cor.
+
+.. enunciation::
+
+   The three lines :math:`A'K, B'K, C'K`, produced, coincide with Lemoine's
+   parallels. For since the angle :math:`O'AK` is right, :math:`A'K` is
+   parallel to :math:`BC`.
+
+.. rubric:: Prop. 2.
+
+.. enunciation::
+
+   The three lines :math:`A'B, B'C, C'A` are concurrent, and meet on the
+   Brocard circle, in one of the Brocard points.
+
+**Dem.**—Produce :math:`BA', CB'` to meet in :math:`\Omega`. Then since the
+perpendiculars from :math:`K`, on the sides of :math:`ABC`, are proportional
+to the sides, and these perpendiculars are equal, respectively, to
+:math:`A'X, B'Y, C'Z`, the triangles :math:`BA'X, CB'Y, A'CZ` are equiangular;
+:math:`\therefore` the angle :math:`BA'X` is equal to :math:`CB'Y`, or
+[*Euc.* I. XV.] equal to :math:`\Omega B'O`. Hence the points
+:math:`A', \Omega, B', O` are concyclic, and :math:`\therefore BA', CB'` meet
+on the Brocard circle. In like manner, :math:`BA', AC'` meet on the Brocard
+circle. Hence the lines :math:`A'B, B'C, C'A` are concurrent, and evidently
+(Section II., Prop. 5) the point of concurrence is a Brocard point. In the
+same manner it may be proved that the three lines :math:`AB', BC', C'A` meet
+on the Brocard circle in the other Brocard point.
+
+.. rubric:: Prop. 3.
+
+.. enunciation::
+
+   The lines :math:`AA', BB', CC'` are concurrent.
+
+**Dem.**—Since Lemoine's circle, which passes through :math:`F'` and :math:`E`,
+and Brocard's circle, which passes through :math:`A'` and :math:`K`, are
+concentric, the intercept :math:`F'A'` is equal to :math:`KE`. Hence the lines
+:math:`AA', AK` are isotomic conjugates with respect to the angle :math:`A`.
+In like manner, :math:`BB', BK` are isotomic conjugates with respect to the
+angle :math:`B`, and :math:`CC'` and :math:`CK` with respect to :math:`C`.
+Therefore the three lines :math:`AA', BB', CC'`, are concurrent: their point
+of concurrence is the isotomic conjugate of :math:`K` with respect to the
+triangle :math:`ABC`.
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   The Brocard points are on the Brocard circle.
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   The sides of the triangle :math:`FDE` are parallel to the lines
+   :math:`A\Omega, B\Omega, C\Omega`, respectively.

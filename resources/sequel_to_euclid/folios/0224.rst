@@ -1,0 +1,24 @@
+:folio: 0224
+:page: 198
+:unit: supplementary_chapter/section_05
+:kind: body
+:language: en
+
+Folio 0224 (p. 198)
+===================
+
+tively equal to those into which :math:`A''A` divides the angle :math:`BAC`.
+Hence :math:`A''a` is a symmedian line of :math:`bac`, and similarly
+:math:`B''b, C''c` are symmedian lines of the same triangle.
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   The symmedian point of the triangle :math:`bac` is on the Brocard circle of
+   :math:`BAC`.
+
+**Dem.**—Because the triangle :math:`bac` is formed by three homologous lines,
+and :math:`A''B''C''` is the triangle of similitude, and [Section IV., Prop. 1]
+these are in perspective; therefore their centre of perspective, :math:`K'`,
+is a point on the circle of similitude, that is, on the Brocard circle.

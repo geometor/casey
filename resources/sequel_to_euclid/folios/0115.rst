@@ -1,0 +1,30 @@
+:folio: 0115
+:page: 89
+:unit: book_06/section_03
+:kind: body
+:language: en
+
+Folio 0115 (p. 89)
+==================
+
+Hence the reciprocals of lines in arithmetical progression are in harmonical progression.
+
+.. rubric:: Prop. 4.
+
+.. enunciation::
+
+   *Any line cutting a circle, and passing through a fixed point, is cut harmonically by the circle, the point, and the polar of the point.*
+
+Let :math:`D` be the point, :math:`EF` its polar, :math:`DGH` a line cutting the :math:`\odot` in the points :math:`G` and :math:`H`, and the polar of :math:`D` in the point :math:`J`; then the points :math:`J, D` will be harmonic conjugates to :math:`H` and :math:`G`.
+
+**Dem.**—Let :math:`O` be the centre of the :math:`\odot`; from :math:`O` let fall the :math:`\perp OK` on :math:`HD`; then, since :math:`K` and :math:`C` are right :math:`\angle\text{s}`, :math:`OKJC` is a quadrilateral in a :math:`\odot`; :math:`\therefore OD \cdot DC = KD \cdot DJ`; but :math:`OD \cdot DC = DE^2`; :math:`\therefore KD \cdot DJ = DE^2`. Hence :math:`KD : DE :: DE : DJ`; and since :math:`KD, DE` are respectively the arithmetic mean and the geometric mean between :math:`DG` and :math:`DH`, :math:`DJ` (Prop. 3.) will be the harmonic mean between :math:`DG` and :math:`DH`.
+
+The following is the proof usually given of this Proposition:—Join :math:`OH, OG, CH, CG`. Now :math:`OD \cdot DC = DE^2 = DH \cdot DG`; :math:`\therefore` the quadrilateral :math:`HOCG` is inscribed in a :math:`\odot`; :math:`\therefore` the angle :math:`OCH = OGH`; and :math:`DCG = OHD`; but :math:`OGH = OHD`; :math:`\therefore OCH = DCG`. Hence :math:`HCJ = GCJ`; hence :math:`CJ` and :math:`CD` are the internal and external bisectors of the vertical angle :math:`GCH` of the triangle :math:`GCH`; therefore the points :math:`J` and :math:`D` are harmonic conjugates to the points :math:`H` and :math:`G`. Q. E. D.
+
+.. rubric:: Cor. 1.
+
+If through a fixed point :math:`D` any line be drawn cutting the :math:`\odot` in the points :math:`G` and :math:`H`, and if :math:`DJ` be a harmonic mean between :math:`DG` and :math:`DH`, the locus of :math:`J` is the polar of :math:`D`.
+
+.. rubric:: Cor. 2.
+
+In the same case, if :math:`DK` be the arithmetic mean between :math:`DG` and :math:`DH`, the locus of :math:`K` is a :math:`\odot`, namely, the :math:`\odot` described on :math:`OD` as diameter, for the :math:`\angle OKD` is right,

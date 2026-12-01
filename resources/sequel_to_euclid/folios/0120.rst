@@ -1,0 +1,36 @@
+:folio: 0120
+:page: 94
+:unit: book_06/section_03
+:kind: body
+:language: en
+
+Folio 0120 (p. 94)
+==================
+
+.. enunciation::
+
+   *consider the four points* :math:`A, B, C, D`, *they are joined by three pairs of lines, which intersect in the three points* :math:`O, P, Q` *respectively; then, on account of the harmonic properties of the quadrilateral* :math:`ABCD` *and the triangle* :math:`OPQ`, *I propose to call* :math:`OPQ` *the harmonic triangle of the quadrilateral.*
+
+.. rubric:: Prop. 11.
+
+.. enunciation::
+
+   *If a quadrilateral be inscribed in a circle, and at its angular points four tangents be drawn, the six points of intersection of these four tangents lie in pairs on the sides of the harmonic triangle of the inscribed quadrilateral.*
+
+**Dem.**—Let the tangents at :math:`A` and :math:`B` meet in :math:`K` (see fig., last Prop.); then the polar of the point :math:`K` passes through :math:`O`. Hence the polar of :math:`O` passes through :math:`K`; therefore the point :math:`K` lies on :math:`PQ`. In like manner, the tangents at :math:`C` and :math:`D` meet on :math:`PQ`. Hence the Proposition is proved.
+
+.. rubric:: Cor. 1.
+
+Let the tangents at :math:`B` and :math:`C` meet in :math:`L`, at :math:`C` and :math:`D` in :math:`M`, at :math:`A` and :math:`D` in :math:`N`; then the quadrilateral :math:`KLMN` will have the lines :math:`KM` (:math:`PQ`) and :math:`LN` (:math:`OQ`) as diagonals; therefore the point :math:`Q` is the intersection of its diagonals. Hence we have the following theorem:—
+
+.. enunciation::
+
+   *If a quadrilateral be inscribed in a circle, and tangents be drawn at its angular points, forming a circumscribed quadrilateral, the diagonals of the two quadrilaterals are concurrent, and form a harmonic pencil.*
+
+.. rubric:: Cor. 2.
+
+The tangents at the points :math:`B` and :math:`D` meet on :math:`OP`, and so do the tangents at the points :math:`A` and :math:`C`. Hence the line :math:`OP` is the third diagonal of the quadrilateral :math:`KLMN`; and the extremities of the third diagonal are the poles of the lines :math:`BD, AC`. Now, since the lines :math:`BD, AC` are harmonic conjugates to the lines :math:`QP, QO`, the poles of these four lines form a harmonic system of points. Hence we have the following theorem:—
+
+.. enunciation::
+
+   *If tangents be drawn at the angular points of an inscribed quadrilateral, forming a circumscribed quadrilateral, the third diagonals of these two quadrilaterals are coincident, and the extremities of one are harmonic conjugates to the extremities of the other.*

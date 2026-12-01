@@ -1,0 +1,10 @@
+:folio: 0260
+:page: 234
+:unit: supplementary_chapter/section_08
+
+Folio 0260 Notes
+================
+
+- Visually verified Miscellaneous Exercises 21–28, including the full demonstration of Ex. 27 (circular locus and coaxal systems of three directly similar figures).
+- Covers harmonic quadrilaterals and Brocard's second quadrilateral (Ex. 21–24, including Neuberg's angle theorem in Ex. 23), harmonic polygons of :math:`n` sides and symmedian chords (Ex. 25, 26, 28, with the metric identity :math:`4XK \cdot KX' \sin^2 \frac{\pi}{n} = YK \cdot KY'`).
+- Note: Ex. 26 prints ``symedian`` (single ``m``) in the final line vs. ``symmedian`` two lines earlier; preserved verbatim. Also note that folio ``0259`` ended with a trailing comma before Ex. 21 starts cleanly at the top of p. 234. No diagrams on this folio.

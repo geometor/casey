@@ -1,0 +1,31 @@
+:folio: 0057
+:page: 31
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0057 (p. 31)
+==================
+
+Now, :math:`EF \cdot FG = DF \cdot FH` (xxxv.), and :math:`PF^2 = DF^2`. Hence, by addition, making use of II. v., and II. iii., :math:`EP^2 = DF \cdot DH =` twice rectangle contained by the radii.
+
+**Prop. 6.**—*If a circle PGD touch a circle ABC in D and a chord AB in P, and if EF be perpendicular to AB at its middle point, and at the side opposite to that of the circle PGD, the rectangle contained by EF and the diameter of the circle PGD is equal to the rectangle* :math:`AP \cdot PB`.
+
+**Dem.**—Let PG be at right :math:`\angle\text{s}` to AB, then PG is the diameter of the :math:`\odot` PGD. Join DG, DP, and produce them to meet the :math:`\odot` ABC in C and F; then CF is the diameter of the :math:`\odot` ABC, and is :math:`\parallel` to PG (2); :math:`\therefore` CF is :math:`\perp` to AB; hence it bisects AB in E (iii.). Through F draw :math:`FH \parallel` to AB, and produce GP to meet it in H.
+
+Now, since the :math:`\angle\text{s}` H and D are right :math:`\angle\text{s}`, a semicircle described on GF will pass through the points D and H.
+
+.. math::
+
+   \begin{aligned}
+   \text{Hence}\qquad & HP \cdot PG = FP \cdot PD = AP \cdot PB; \qquad \text{(xxxv.)} \\
+   \text{but}\qquad & HP = EF;\quad \therefore\ EF \cdot PG = AP \cdot PB.
+   \end{aligned}
+
+This Prop. and its Demonstration will hold true when the :math:`\odot\text{s}` are external to each other.
+
+*Cor.* If AB be the diameter of the :math:`\odot` ABC, this Prop. reduces to the last.
+
+**Prop. 7.**—*To draw a common tangent to two circles.*
+
+Let P be the centre of the greater :math:`\odot`, Q the centre of the less, with P as centre, and a radius :math:`=` to the difference of the radii of the two :math:`\odot\text{s}`: describe the :math:`\odot` IGH; from Q draw a tangent to this :math:`\odot`, touching it at H.

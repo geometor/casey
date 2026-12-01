@@ -1,0 +1,10 @@
+:folio: 0206
+:page: 180
+:unit: supplementary_chapter/section_03
+
+Folio 0206 Notes
+================
+
+- Visually verified completion of Prop. 1 demonstration, historical remarks on Lemoine (1873), Tucker (1883), and Casey's harmonic polygons (1886), Definition of Lemoine's circle and Lemoine's hexagon, Cor. 1, and Prop. 1 Cor. 2 with opening of its demonstration (continuing onto folio 0207).
+- Noted two minor 1888 typographic quirks transcribed verbatim: the final point in the six-point list of paragraph 2 prints ``F`` (for ``F'``), and Cor. 1 typesets the double colon ``::`` between the second and third terms (``AF : FF' :: F'B : b^2 : c^2 : a^2``, etc.) instead of before ``b^2``.
+- No diagrams on this folio; omitted running header (``180 A SEQUEL TO EUCLID.``) and Google watermark.

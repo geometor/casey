@@ -1,0 +1,10 @@
+:folio: 0032
+:page: 6
+:unit: book_01/section_01
+
+Folio 0032 Notes
+================
+
+- Completes the introductory example of a locus, proves Prop. 8 (linear locus for constant sum of triangle areas on two fixed bases) with signed-area note and Cor. 1–2, and opens Cor. 3 (continuing onto folio 0033, p. 7).
+- Scan includes one unextracted woodcut diagram for Prop. 8 (points ``O, A, B, C, D, E, F, P, R, S, T, V`` with dotted locus line ``TRPSV``); no ``0032.json`` / SVG exists yet.
+- Verified primed notation :math:`OF' = nCD` in Cor. 2; tiny ink blemish over ``th`` in ``this`` (note line 1) does not obscure the word. Running header ``6  A SEQUEL TO EUCLID.`` omitted.

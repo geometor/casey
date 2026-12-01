@@ -1,0 +1,58 @@
+:folio: 0273
+:page: 247
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0273 (p. 247)
+===================
+
+.. rubric:: Exercises 141–144
+
+In the same case, if the perpendiculars produced through the vertices meet the circles again in :math:`A''`, :math:`B''`, :math:`C''`, prove that—
+
+1°. :math:`\Delta A'B'C' + \Delta A''B''C'' = 8 \Delta ABC`.
+
+2°. Sum of squares of sides of :math:`A'B'C'`, :math:`A''B''C''` :math:`= 32 ABC \cot \omega`.
+
+3°. Sum of the cotangents of their Brocard angles :math:`= 2 \cot \omega / (4 - \cot^2 \omega)`. (*Ibid.*)
+
+.. rubric:: Exercise 145
+
+Prove that the circle in Ex. 60 is coaxal with the nine-point circle and the Brocard circle.
+
+.. rubric:: Longchamps' Circle, 146–158
+
+The circle which cuts orthogonally the three circles of Ex. 137 has been studied by M. Longchamps, in a paper in the *Journal de Mathematiques Speciales* for 1866. The properties which he proves both of a special nature, and also in connexion with recent geometry, are so interesting that we think it right to give some account of them here. The demonstrations are in all cases very simple, and form an excellent exercise for the student. We shall denote Longchamps' circle by the letter :math:`L`, and the radical axis of it and the circumcircle by :math:`\lambda`. It will be easily seen that the circle is real only in the case of obtuse-angled triangles.
+
+.. rubric:: Exercise 146
+
+The centre of :math:`L` is the symmetrique of the orthocentre of :math:`ABC`, with respect to its circumcentre.
+
+.. rubric:: Exercise 147
+
+The radius of :math:`L` is equal to the diameter of the polar circle of :math:`ABC`.
+
+.. rubric:: Exercise 148
+
+The circle :math:`L` is orthogonal to the circles whose centres are the middle points of the sides of :math:`ABC`, and whose radii are the corresponding medians.
+
+.. rubric:: Exercise 149
+
+If :math:`I`, :math:`I'` be two isotomic points on any side :math:`BC` of the triangle, the circle whose centre is :math:`I` and radius :math:`AI'` belongs to a coaxal system.
+
+.. rubric:: Exercise 150
+
+The line :math:`\lambda` is the polar of the centroid of the triangle :math:`ABC` with respect to :math:`L`.
+
+.. rubric:: Exercise 151
+
+:math:`\lambda` is the isotomic conjugate of the Lemoine line of the triangle :math:`ABC`, with respect to its sides.
+
+.. rubric:: Exercise 152
+
+:math:`\lambda` is parallel to the line which joins the isotomic conjugates of the Brocard points of :math:`ABC`.
+
+.. rubric:: Exercise 153
+
+The trilinear pole of :math:`\lambda`, with respect to the triangle :math:`ABC`,

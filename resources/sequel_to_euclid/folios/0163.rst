@@ -1,0 +1,46 @@
+:folio: 0163
+:page: 137
+:unit: book_06/section_06
+:kind: body
+:language: en
+
+Folio 0163 (p. 137)
+===================
+
+If the three pairs of points be on a circle, the points of intersection of
+Pascal's line with the circle will be the double points required.
+For (see fig., Prop. 5), let :math:`D, B, F; A, E, C`, be the two triads
+of points, and let the Pascal's line intersect the circle in the points
+:math:`P` and :math:`Q`; then it is evident that the pencil
+:math:`(A\,.\,PDBF) = (D\,.\,PAEC)`.
+
+.. rubric:: Cor.
+
+If we invert the circle into a line, or *vice versâ*, the solution of
+either of the Problems we have given here will give the solution of the
+other.
+
+.. rubric:: Prop. 11.
+
+*We shall conclude this Section with the solution of a few Problems by
+means of the double points of homographic division.*
+
+*(1). Being given two right lines* :math:`L, L'`, *it is required to place
+between them a line* :math:`AA'`, *which will subtend given angles*
+:math:`\Omega, \Omega'` *at two given points* :math:`P, P'`.
+
+**Solution.**—Let us take arbitrarily any point :math:`A` on :math:`L`.
+Join :math:`PA, P'A`, and make the :math:`\angle\text{s}`
+:math:`APA', APA''`, respectively equal to the two given
+:math:`\angle\text{s}` :math:`\Omega, \Omega'`; then, when the point
+:math:`A` moves along the line :math:`L`, the points :math:`A', A''` will
+form two homographic divisions on the line :math:`L'`.
+The two double points of these divisions will give two solutions of the
+required Problem.
+
+*(2). Being given a polygon of any number of sides, and as many points
+taken arbitrarily, it is required to inscribe in the polygon another
+polygon whose sides will pass through the given points.*
+
+We shall solve this problem for the special case of a triangle; but it
+will be seen that the solution is perfectly general,

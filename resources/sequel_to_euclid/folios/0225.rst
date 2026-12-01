@@ -1,0 +1,63 @@
+:folio: 0225
+:page: 199
+:unit: supplementary_chapter/section_05
+:kind: body
+:language: en
+
+Folio 0225 (p. 199)
+===================
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   The vertices :math:`A', B', C'` of Brocard's first triangle are the
+   invariable points of the three figures directly similar, described on the
+   sides of :math:`BAC`.
+
+For the angle :math:`KA'K'` is equal to :math:`KA''K'`, and that is evidently
+equal to :math:`CLc` from the properties of the similitude of :math:`BAC, bac`;
+but :math:`A'K` is parallel to :math:`LC`. Hence :math:`A'K'` is parallel to
+:math:`bc`. In like manner, :math:`B'K', C'K'` are parallel to :math:`ac, ab`,
+respectively. Hence :math:`A'K', B'K', C'K'`, form a system of three
+corresponding lines, and :math:`A', B', C'` are the invariable points.
+
+.. rubric:: Cor. 3.
+
+.. enunciation::
+
+   The centre of similitude of the triangles :math:`bac, BAC` is a point on
+   the Brocard circle.
+
+For since the figures :math:`K'bac, KBAC` are similar, and :math:`K'a, KA` are
+corresponding lines of these figures intersecting in :math:`A''`, the centre of
+similitude [Section II., Prop. 4] is the point of intersection of the
+circumcircles of the triangles :math:`A''aA, A''KK'`; but one of these is the
+Brocard circle. Hence, &c.
+
+.. rubric:: Cor. 4.
+
+.. enunciation::
+
+   In like manner, it may be shown that the centre of similitude of two
+   figures, whose sides are two triads of corresponding lines of any three
+   figures directly similar, is a point on the circle of similitude of the
+   three figures.
+
+.. rubric:: Cor. 5.
+
+.. enunciation::
+
+   If three corresponding lines be concurrent, the locus of their point of
+   concurrence is the Brocard Circle.
+
+This theorem, due to M. Brocard, is a particular case of the theorem Section
+IV., Prop. 2, or of Cor. 1, due to M'Cay, or of either of my theorems,
+Cors. 3, 4.
+
+.. rubric:: 2°. The Nine-points Circle.
+
+6. Let :math:`ABC` be a triangle, whose altitudes are :math:`AA', BB', CC'`;
+the triangles :math:`AB'C', A'BC', A'B'C` are inversely similar to :math:`ABC`.
+Then if we consider these triangles as portions of three figures, directly
+similar,

@@ -1,0 +1,64 @@
+:folio: 0125
+:page: 99
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0125 (p. 99)
+==================
+
+such that the tangents drawn from it to the two :math:`\odot\text{s}` :math:`X, Y` will be in the ratio of the square roots of their radii, and if :math:`X, Y`, be inverted from that point, their inverses will be equal. It will be seen, in the next Section, that the locus of :math:`O` is a circle coaxal with :math:`X` and :math:`Y`.
+
+.. rubric:: Cor. 1.
+
+Any three circles can be inverted into three equal circles.
+
+.. rubric:: Cor. 2.
+
+Hence can be inferred a method of describing a circle to touch any three circles.
+
+.. rubric:: Cor. 3.
+
+If any two circles be the inverses of two others, then any circle touching three out of the four circles will also touch the fourth.
+
+.. rubric:: Cor. 4.
+
+If any two points be the inverses of two other points, the four points are concyclic.
+
+.. rubric:: Prop. 6.
+
+.. enunciation::
+
+   *If* :math:`A` *and* :math:`B` *be any two points,* :math:`O` *a centre of inversion; and if the inverses of* :math:`A, B` *be the points* :math:`A', B'`, *and* :math:`p, p'`, *the perpendiculars from* :math:`O` *on the lines* :math:`AB, A'B'`; *then* :math:`AB : A'B' :: p : p'`.
+
+**Dem.**—Since :math:`O` is the centre of inversion, we have
+
+.. math::
+
+   OA \cdot OA' = OB \cdot OB';
+
+therefore
+
+.. math::
+
+   OA : OB :: OB' : OA'.
+
+And the angle :math:`O` is common to the two :math:`\triangle\text{s}` :math:`AOB, A'OB'`; :math:`\therefore` the :math:`\triangle\text{s}` are equiangular. Hence the Proposition is proved.
+
+.. rubric:: Prop. 7.
+
+.. enunciation::
+
+   *If* :math:`A, B, C \ldots L` *be any number of collinear points, we have*
+
+   .. math::
+
+      AB + BC + CD \ldots + LA = 0.
+
+(Since :math:`LA` is measured backwards, it is regarded as negative.) Now, let :math:`p` be the :math:`\perp` from any point :math:`O` on the line :math:`AL`; and, dividing by :math:`p`, we have
+
+.. math::
+
+   \frac{AB}{p} + \frac{BC}{p} + \frac{CD}{p} \ldots + \frac{LA}{p} = 0.
+
+Let the whole be inverted from :math:`O`; and, denoting the

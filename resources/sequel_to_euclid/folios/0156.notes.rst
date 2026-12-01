@@ -1,0 +1,10 @@
+:folio: 0156
+:page: 130
+:unit: book_06/section_06
+
+Folio 0156 Notes
+================
+
+- Visually verified completion of Prop. 4 (*Pascal's Theorem*) with its anharmonic pencil demonstration, Cor. 1 (counting :math:`\frac{5!}{2} = 60` distinct hexagons on six concyclic points), Cor. 2, and opening of Cor. 3 (Pappus's hexagon degeneration on two lines, continuing on p. 131).
+- Embedded calibrated diagrams ``0156.g1.svg`` (inscribed hexagon :math:`ABCDEFA`, Pascal line :math:`PLNMQ`, auxiliary segment :math:`EN`) and ``0156.g2.svg`` (two lines :math:`DBF`, :math:`AEC` meeting at :math:`R` with collinear intersections :math:`L, N, M`), placed at clean sentence boundaries so no clause is split mid-sentence.
+- Typographic note: Prop. 4 Dem. omits the opening parenthesis in ``= C . FBDE)`` (restored as :math:`(C\,.\,FBDE)` for balanced notation).

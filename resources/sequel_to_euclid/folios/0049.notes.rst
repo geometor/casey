@@ -1,0 +1,10 @@
+:folio: 0049
+:page: 23
+:unit: book_02/section_01
+
+Folio 0049 Notes
+================
+
+- Visually verified Prop. 5 (sum of squares of medians) with centroid corollary, Prop. 6 (difference of squares of two sides), and Prop. 7 (Euler's four-point collinear identity, scholium continuing onto p. 24).
+- One small inline diagram appears at Prop. 7 showing four collinear points A, B, C, D in order on a line segment; no ``.g*.svg`` exists in ``folios/`` yet.
+- Typographic note: in the second displayed line of Prop. 5 Cor., the exponent of ``AB²`` is misprinted or broken to resemble ``AB³`` in the 1888 scan; transcribed mathematically as ``AB^2``.

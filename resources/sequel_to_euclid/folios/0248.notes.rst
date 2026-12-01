@@ -1,0 +1,10 @@
+:folio: 0248
+:page: 222
+:unit: supplementary_chapter/section_06
+
+Folio 0248 Notes
+================
+
+- Visually verified Section VI Exercises 11–18 (with proof sketch under Ex. 15 and displayed identity in Ex. 17) and the opening of Casey's historical note on Tucker (1885), Neuberg (*Mathesis*, 1885), Casey's RIA Paper (1886), and M. Brocard's French remark (continuing onto folio ``0249``).
+- Noted minor 1888 typographic details: missing period after ``18`` in Ex. 18 (normalized to ``18.`` for RST enumerated-list structure), ``F`` vs. ``F_1`` across Exx. 12–14 preserved verbatim, and ``parait`` without circumflex in the Brocard quotation preserved verbatim.
+- No geometric diagrams appear on this folio; omitted running header (``222 A SEQUEL TO EUCLID.``) and Google watermark. No Errata entries apply to p. 222.

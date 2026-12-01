@@ -1,0 +1,10 @@
+:folio: 0104
+:page: 78
+:unit: book_06/section_01
+
+Folio 0104 Notes
+================
+
+- Visually verified Prop. 14 (projective dual of Prop. 13: three triangles with a common centre of homology ``O`` have concurrent axes of homology), its dual-system Corollary, and the introductory preamble line under ``Prop. 15.``.
+- One printed diagram appears in Prop. 14 showing rays ``Oaa'a''``, ``Obb'b''``, ``Occ'c''`` through the common centre ``O`` and the pairwise perspective axes meeting at ``O'`` (with auxiliary intersection labels ``m, m', n, n', p, p'``); no calibrated ``.g*.svg`` exists in ``folios/``.
+- Typographic note: the 1888 print literally reads ``Hence the line joining their corresponding vertices are concurrent`` (singular ``line`` for ``lines``); preserved verbatim.

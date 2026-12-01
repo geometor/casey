@@ -1,0 +1,10 @@
+:folio: 0045
+:page: 19
+:unit: book_01/section_02
+
+Folio 0045 Notes
+================
+
+- Covers Book I, Section II Exercises 27–41 (including the orthic minimum-perimeter triangle in Exercise 31, collinear mean-centre identities in Exercises 33–34, and the trisection of a parallelogram diagonal in Exercise 39).
+- No diagrams appear on this folio; displayed equations in Exercises 32, 33, and 34 encoded with indented ``.. math::`` blocks.
+- Printer's signature ``C 2`` at the foot of the page and running header ``BOOK I.  19`` omitted per protocol.

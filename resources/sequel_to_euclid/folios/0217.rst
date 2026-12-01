@@ -1,0 +1,62 @@
+:folio: 0217
+:page: 191
+:unit: supplementary_chapter/section_04
+:kind: body
+:language: en
+
+Folio 0217 (p. 191)
+===================
+
+.. rubric:: Def. 2.
+
+.. enunciation::
+
+   The point :math:`K` is called the perspective centre of the triangle :math:`D_1 D_2 D_3`.
+
+.. rubric:: Prop. 2.
+
+.. enunciation::
+
+   In every system of three similar figures there is an infinite number of triads of concurrent homologous lines. These lines turn round three fixed points :math:`P_1, P_2, P_3` of the circle of similitude, and their point of concurrence is on the same circle.
+
+**Dem.**—Let :math:`K` be the perspective centre of a triangle :math:`D_1 D_2 D_3` formed by three homologous lines. Through :math:`K` draw three parallels, :math:`KP_1, KP_2, KP_3` to the sides of :math:`D_1 D_2 D_3`. These are three homologous lines.
+
+For
+
+.. math::
+
+   \frac{(S_1, KP_2)}{(S_1, KP_3)} = \frac{(S_1, d_2)}{(S_1, d_3)} = \frac{a_2}{a_3}, \text{ \&c.}
+
+The point :math:`P_1` is fixed; for the angle :math:`S_1 K P_1` is equal to the inclination :math:`KD_1` to :math:`D_2 D_3`, which is constant. Hence the arc :math:`SP_1` and, therefore, the point :math:`P_1` is given Similarly the points :math:`P_2, P_3` are fixed.
+
+.. rubric:: Def. 3.
+
+.. enunciation::
+
+   The points :math:`P_1, P_2, P_3` are called the invariable points, and the triangle :math:`P_1 P_2 P_3` the invariable triangle.
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   The invariable triangle is inversely similar to the triangle formed by three homologous lines.
+
+For the angle :math:`P_2 P_3 P_1 = P_2 K P_1 =` angle :math:`D_1 D_3 D_2`, and similarly for the other angles.
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   The invariable points form a system of three corresponding points.
+
+For the angle
+
+.. math::
+
+   P_2 S_1 P_3 = \alpha_1, \text{ and } \frac{S_1 P_2}{S_1 P_3} = \frac{(S_1, KP_2)}{(S_1, KP_3)} = \frac{a_2}{a_3}.
+
+.. rubric:: Cor. 3.
+
+.. enunciation::
+
+   The lines of connexion of the invariable points :math:`P_1, P_2, P_3`, to any point whatever (:math:`K`) of the circle of similitude, are three corresponding lines of the figures :math:`F_1, F_2, F_3`.

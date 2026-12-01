@@ -1,0 +1,19 @@
+:folio: 0148
+:page: 122
+:unit: book_06/section_05
+:kind: body
+:language: en
+
+Folio 0148 (p. 122)
+===================
+
+radical axis of the :math:`\odot\text{s}` :math:`ABC, A'B'C'`; but since :math:`PA = PA'`, being tangents to :math:`X`, the point :math:`P` is on this radical axis. Hence :math:`P` is the point of intersection of two given lines, namely, the axis of similitude of :math:`X, Y, Z`, and the chord common to :math:`X` and the orthogonal :math:`\odot` :math:`DEF`; :math:`\therefore P` is a given point; hence :math:`A, A'`, the points of contact of the tangents from :math:`P` to :math:`X`, are given.
+
+.. picture:: 0148.g1.svg
+   :alt: Gergonne construction of circles ABC and A'B'C' tangent to three given circles X, Y, Z via their orthogonal circle DD'EE'FF' and point P on the axis of similitude
+
+Similarly, the points :math:`B, B'; C, C'` are given points. And we have the following construction, viz. : *Describe the orthogonal circle of* :math:`X, Y, Z`, *and draw the three chords of intersection of this circle with* :math:`X, Y, Z` *respectively; and from the points where these chords meet the axis of similitude of* :math:`X, Y, Z` *draw pairs of tangents to* :math:`X, Y, Z`; *then the two circles described through these six points of contact will be tangential to* :math:`X, Y, Z`.
+
+*Cor.* 1.—Since there are four axes of similitude of :math:`X, Y, Z`, we shall have eight circles tangential to :math:`X, Y, Z`.
+
+*Cor.* 2.—If we suppose one of the circles to reduce to a point, we have the problem : “*To describe a circle touching two given circles, and passing through a given point.*” And if two of the circles reduce to points, we have the problem : “*To describe a circle touching a given circle, and passing through two given points.*”

@@ -1,0 +1,10 @@
+:folio: 0034
+:page: 8
+:unit: book_01/section_01
+
+Folio 0034 Notes
+================
+
+- Completes Prop. 10 and its orthocentre concurrence corollary, proves Prop. 11 (feet of perpendiculars from base vertices onto angle bisectors) with Cor. 1–5, and begins Cor. 6 (continuing onto folio 0035, p. 9).
+- Scan includes one unextracted woodcut diagram for Prop. 11 (labeled ``A, B, D, E, F, G, H, I``; top vertex ``C`` is unlabeled in the woodcut); no ``0034.json`` / SVG exists yet.
+- Displayed equations in Prop. 10 Cor. encoded in a ``.. math::`` block; tightly set ``ABDis=1/2`` in Cor. 2 cleanly separated as ``:math:`\angle ABD` is :math:`= \frac{1}{2}```. Running header omitted.

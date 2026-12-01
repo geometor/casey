@@ -1,0 +1,42 @@
+:folio: 0097
+:page: 71
+:unit: book_06/section_01
+:kind: body
+:language: en
+
+Folio 0097 (p. 71)
+==================
+
+the six lines :math:`OA, OB \ldots OF` be denoted by :math:`l, m, n, p, q, r`; then we have :math:`D\alpha = lm`; :math:`D\gamma = np`; :math:`D\epsilon = qr`;
+
+.. math::
+
+   \begin{aligned}
+   \text{therefore} \qquad & D^3 \alpha\gamma\epsilon = lmnpqr. \\
+   \text{In like manner,} \qquad & D^3 \beta\delta\phi = lmnpqr; \\
+   \text{therefore} \qquad & \alpha\gamma\epsilon = \beta\delta\phi. \qquad \text{(Q.E.D.)}
+   \end{aligned}
+
+.. rubric:: Cor. 1.
+
+The six points :math:`A, B, C, D, E, F` may be taken in any order of sequence, and the Proposition will hold; or, in other words, if we draw all the diagonals of the hexagon, and take any three lines, such as :math:`AC, BD, EF`, which terminate in the six points :math:`A, B, C, D, E, F`, then the continuous product of the :math:`\perp\text{s}` on them will be equal to the continuous product of the :math:`\perp\text{s}` on any other three lines also terminating in the six points.
+
+.. rubric:: Cor. 2.
+
+When the figure inscribed in the circle contains only four sides, this Proposition is the theorem proved (III., 11.)
+
+.. rubric:: Cor. 3.
+
+If we suppose two of the angular points to become infinitely near; then the line joining these points, if produced, will become a tangent to the circle, and we shall in this way have a theorem that will be true for a polygon of an odd number of sides.
+
+.. rubric:: Cor. 4.
+
+If perpendiculars be let fall from any point in the circumference of a circle on the sides of an inscribed triangle, their continued product is equal to the continued product of the perpendiculars from the same point on the tangents to the circle at the angular points.
+
+.. rubric:: Prop. 7.
+
+.. enunciation::
+
+   *Given, in magnitude and position, the base* :math:`BC` *of a triangle and the ratio* :math:`BA : AC` *of the sides, it is required to find the locus of its vertex* :math:`A`.
+
+Bisect the internal and the external vertical angles by the lines :math:`AD, AE`. Now, :math:`BA : AC :: BD : DC` (III.); but the ratio :math:`BA : AC` is given (Hyp.); therefore the

@@ -1,0 +1,22 @@
+:folio: 0092
+:page: 66
+:unit: book_04/section_02
+:kind: body
+:language: en
+
+Folio 0092 (p. 66)
+==================
+
+29. If from any point in the circumference of a :math:`\odot` :math:`\perp\text{s}` be let fall on the sides of a circumscribed regular polygon, the sum of their squares is equal to :math:`\frac{3}{2} n` times the square of the radius.
+
+30. The internal and external bisectors of the :math:`\angle\text{s}` of the :math:`\triangle`, formed by joining the middle points of the sides of another :math:`\triangle`, are the six radical axes of the inscribed and escribed :math:`\odot\text{s}` of the latter.
+
+31. The :math:`\odot` described about a :math:`\triangle` touches the sixteen circles inscribed and escribed to the four :math:`\triangle\text{s}` formed by joining the centres of the inscribed and escribed circles of the original triangle.
+
+32. If :math:`O`, :math:`O'` have the same meaning as in question 16, then
+
+    .. math::
+
+       AO \cdot AO' = AB \cdot AC.
+
+34. Given the base and the vertical :math:`\angle` of a :math:`\triangle`, find the locus of the centre of a :math:`\odot` passing through the centre of the inscribed circle, and the centres of any two escribed circles.

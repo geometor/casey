@@ -1,0 +1,10 @@
+:folio: 0025
+:page: [errata 2]
+:unit: front_matter
+
+Folio 0025 Notes
+================
+
+- Second unnumbered Errata slip/leaf (recto preceding blank folio 0026 and Book I), listing six corrections for the Supplementary Chapter (pp. 168, 187, 209, 216, 248).
+- Mathematical expressions (:math:`\delta^2 R^2`, :math:`\delta^2 / R^2`, :math:`A_2 A_{n-2}`, :math:`2 : 1`) encoded with Sphinx ``:math:`` roles.
+- Italicized editorial directives (*for*, *read*, *after*, *supply*) and ditto marks (``„``) preserved faithfully.

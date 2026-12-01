@@ -1,0 +1,10 @@
+:folio: 0015
+:page: xi
+:unit: front_matter
+
+Folio 0015 Notes
+================
+
+- Continuation of the Table of Contents (p. xi), completing Book III (pp. 39–48) and covering all of Book IV (Sections I–II, pp. 53–64).
+- Three omission asterisks in Book IV, Section I (pp. 56, 57, 62) escaped as ``\*``.
+- Running header ``CONTENTS.  xi`` omitted per protocol.

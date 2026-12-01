@@ -1,8 +1,10 @@
-:title: Supplementary Chapter, Section II: Two Figures Directly Similar & Brocard Points (1888 English)
+:title: Supplementary Chapter, Section II: Two Figures Directly Similar (1888 English)
+:tracks: English: index | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Supplementary Chapter, Section II
 :order: 2
-:folio: 0199–0204 (p. 173–178)
+:folio: 0199
+:folios: 0199, 0200, 0201, 0202, 0203, 0204, 0205
 
 .. _casey-supp-sec-02:
 .. _casey-supp-sec-02-en:
@@ -10,74 +12,124 @@
 .. _unit-6-brocard-points:
 .. _supp-sec-02-brocard-points:
 
-Supplementary Chapter, Section II: Two Figures Directly Similar & Brocard Points
-================================================================================
+Supplementary Chapter, Section II: Two Figures Directly Similar
+===============================================================
 
-.. rubric:: John Casey — *Supplementary Chapter on the Recent Elementary Geometry of the Triangle* (5th ed., 1888, pp. 173–178)
+.. rubric:: *A Sequel to the First Six Books of the Elements of Euclid* (5th ed., 1888, pp. 173–179)
 
-.. contents:: In This Section
-   :local:
-   :depth: 2
-   :backlinks: none
+*Two Figures Directly Similar.*
 
-----
+**Defin.**—*Being given a system of points* :math:`A, B, C, D, \ldots` *If upon the line joining them to a fixed point* :math:`O` *points* :math:`A', B', C'`, *&c.,* :math:`\ldots` *be determined by the conditions* :math:`\frac{OA'}{OA} = \frac{OB'}{OB} = \frac{OC'}{OC} = \text{\&c.,} \ldots = k`, *the two systems of points* :math:`A, B, C`, *&c., and* :math:`A', B', C'`, *&c., are said to be homothetic, and* :math:`O` *is called their homothetic centre.*
 
-.. folio:: 0199
-   :page: 173
+**Prop. 1.**—1°. *The figure homothetic to a right line is a parallel right line.*
 
-SECTION II.
------------
+2°. *The figure homothetic to a circle is a circle.*
 
-THEORY OF TWO FIGURES DIRECTLY SIMILAR.
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+**Dem.**—1°. This follows at once from the definition and *Euc.*, VI. II.
 
-**Theorem of the Double (Self-Corresponding) Point (Props. 1–2, ff. ``0199–0201``).** Given any two directly similar plane figures :math:`F` and :math:`F'` (not merely homothetic or congruent by pure translation), there exists a unique **Double Point** :math:`O`—the Centre of Spiral Similarity—about which a rotation through a fixed angle combined with a constant homothecy carries :math:`F` onto :math:`F'`.
+2°. It is evident from Book VI., Section II., Prop. 1, *Cor.* 4.
 
-.. folio:: 0201
-   :page: 175
+**Prop. 2.**—*In two homothetic figures—*1°. *Two homologous lines are in the constant ratio* :math:`k`. 2°. *Two corresponding triangles are similar.*
 
-Every pair of homologous lines :math:`AB, A'B'` intersect at a point :math:`I` such that the circles described about :math:`\triangle OAA'` and :math:`\triangle OBB'` pass through :math:`I`, identifying :math:`O` geometrically as the second intersection of two circles (Prop. 2).
+These are evident.
 
-----
+**Prop. 3.**—*Being given two homothetic systems, viz.,* :math:`ABC, \ldots A'B'C' \ldots` *If one of them,* :math:`A'B'C', \ldots` *be turned round the homothetic centre* :math:`O`, *through a constant angle* :math:`\alpha`, *into a new position* :math:`A''B''C''; \ldots` *then—*1°. *Any two homologous lines* (:math:`AB, A''B''`) *are inclined at an angle* :math:`\alpha` *to each other.* 2°. *The triangles* :math:`OAA'', OBB''`, *&c., are similar to each other.*
 
-.. folio:: 0202
-   :page: 176
+**Dem.**—By hypothesis, the angle :math:`OAB = OA'B' = OA''B''`, and the angle :math:`OZA'' = OZQ` [*Euc.* I. XV.]. Hence [*Euc.* I. XXXII.] the angle :math:`A''OZ = ZQA`. Hence :math:`ZQA = \alpha`.
+
+Again, the triangles :math:`OAB, OA'B'` are equiangular. Therefore :math:`OAB` and :math:`OA''B''` are equiangular. Hence :math:`OA : OB :: OA'' : OB''`; :math:`\therefore OA : OA'' :: OB : OB''`, and the angle :math:`AOA'' = BOB''`. Therefore [*Euc.* VI. VI.] the triangles :math:`AOA'', BOB''` are similar.
+
+**Cor. 1.**—*Reciprocally.—If upon the lines drawn from a fixed point* :math:`O` *to all the angles of a polygon* :math:`ABCD`, *&c., similar triangles* :math:`OAA'', OBB'', OCC''` *be described, the polygon formed by the vertices* :math:`A'', B'', C''`, *&c., is similar to the original polygon* :math:`ABCD`.
+
+**Cor. 2.**—*If* :math:`O` *be considered as a point belonging to the* *first figure, it will be its own homologue in the second figure.*
+
+**Def.**—*The point* :math:`O` *is called a double point of the two figures; it is also called their centre of similitude.*
+
+**Prop. 4.**—*Being given two polygons directly similar, it is required to find their double point.*
+
+Let :math:`AB, A'B'` be two homologous sides of the figures; :math:`C` their point of intersection. Through the two triads of points :math:`A, A', C`; :math:`B, B', C` describe two circles intersecting again in the point :math:`O`: :math:`O` will be the point required. For it is evident that the triangles :math:`OAB, OA'B'` are similar, and that either may be turned round the point :math:`O`, so that the two bases :math:`AB, A'B'` will be parallel.
+
+Observation.—The foregoing construction must be modified when the homologous sides of the two figures are consecutive sides :math:`BA, AC` of a triangle. In this case, upon the lines :math:`BA,` :math:`AC` describe two segments :math:`BOA, AOC`, touching :math:`AC, BC`, respectively, in the point :math:`A`. Then :math:`O`, their point of intersection, will be the double point required, for it is evident that the triangles, :math:`BOA, AOC` are directly similar.
+
+**Cor. 1.**—*If* :math:`AO` *be produced to meet the circumcircle of the triangle* :math:`ABC` *in* :math:`D`, :math:`AO` *is bisected in* :math:`D`.
+
+**Dem.**—Produce :math:`BO` to meet the circle in :math:`E`. Join :math:`ED`. Now since the triangles :math:`BOA, AOC` are directly similar, the angle :math:`OAC = ABO`, and therefore :math:`= ODE`. In like manner, the angle :math:`ACO = DEO`. Now, because the angles :math:`DAC` and :math:`ADE` are equal, the arc :math:`CD = AE`. Hence :math:`DE = AC`; :math:`\therefore` chord :math:`DE = AC`; :math:`\therefore` [*Euc.* I. XXVI.] :math:`DO = OA`.
+
+**Cor. 2.**—*The distances of the double point from any two homologous points* :math:`A, A'` *are in a given ratio, because the distances are homologous lines.*
+
+**Cor. 3.**—*The perpendiculars drawn from the double point to any two homologous lines are in a given ratio.*
+
+**Cor. 4.**—*The angle subtended at the double point by the line joining two homologous points is constant.*
+
+**Cor. 5.**—*The line* :math:`AO` *passes through the symmedian point of the triangle* :math:`BAC`; *because the perpendiculars from the symmedian point on the lines* :math:`BA, AC` *are proportional to these lines, and therefore proportional to the perpendiculars from* :math:`O` *on the same lines.*
+
+**Cor. 6.**—*If* :math:`BD` *be joined, the rectangle* :math:`AB \cdot BD : AO^2 :: BC : CO`.
+
+**Prop. 5.**—*The centre of similitude of a given triangle* :math:`ABC`, *and an equiangular inscribed triangle, is one or other of two fixed points.*
+
+**Dem.**—Let :math:`DFE` be an inscribed triangle, having the angles :math:`D, F, E` equal to :math:`B, A, C`, respectively. Then the point common to the circles :math:`BDF, AFE`, :math:`CED` will [III., Section I., Prop. 17] be a given point: if this be :math:`\Omega`, :math:`\Omega` will be the centre of similitude of the triangle :math:`ABC`, and an equiangular inscribed triangle, such as :math:`DFE`, whose vertex :math:`F`, corresponding to :math:`A`, is on the line :math:`AB`. In like manner, there is another point, :math:`\Omega'`, which is the centre of similitude of :math:`ABC`, and similar inscribed triangles such as :math:`E'F'D'`, having the vertex corresponding to :math:`A` on the line :math:`AC`.
+
+.. picture:: ../0203.g1.svg
+   :alt: Triangle ABC with inscribed equiangular triangles DFE and D'E'F' and three circles BDF, AFE, CED concurrent at the Brocard point Omega.
+
+.. rubric:: Def.
 
 .. enunciation::
 
-   **Section II, Propositions 3–5 (:person:`Brocard's <brocard>` :term:`Points <brocard-points>`** :math:`\Omega, \Omega'` **& :term:`Brocard Angle <brocard-angle>`** :math:`\omega`). *In any triangle* :math:`\triangle ABC`:
+   :math:`\Omega, {}'\Omega` are called the Brocard points of the triangle :math:`ABC`.
 
-   1. *The three circles described on* :math:`AB` *tangent to* :math:`BC` *at* :math:`B`, *on* :math:`BC` *tangent to* :math:`CA` *at* :math:`C`, *and on* :math:`CA` *tangent to* :math:`AB` *at* :math:`A` *concur at a unique interior point* :math:`\Omega` (*the First Brocard Point) such that*
+.. rubric:: Cor. 1.
 
-      .. math::
+.. enunciation::
 
-         \angle \Omega AB = \angle \Omega BC = \angle \Omega CA = \omega.
+   The circumcircle of the triangle :math:`A\Omega B` touches :math:`BC` in :math:`B`.
 
-   2. *Cyclically reversing orientation, the three circles tangent at* :math:`A, B, C` *in the opposite sense concur at the Second Brocard Point* :math:`\Omega'` (*isogonal conjugate of* :math:`\Omega`) *with the* **same** *common acute angle* :math:`\angle \Omega' BA = \angle \Omega' CB = \angle \Omega' AC = \omega`.
-   3. *The Brocard Angle* :math:`\omega` *satisfies the fundamental cotangent and cosecant identities*:
+**Dem.**—Since :math:`\Omega` is the double point of the triangles :math:`ABC, DEF`, the triangles :math:`\Omega BD, \Omega FA` are equiangular; :math:`\therefore` the angle :math:`\Omega BD = \Omega AF`. Therefore the circle :math:`A\Omega B` touches :math:`BC` in :math:`B`. In like manner, the circumcircles of the triangles :math:`B\Omega C, C\Omega A` touch respectively :math:`CA` in :math:`C`, and :math:`AB` in :math:`A`.
 
-      .. math::
+.. rubric:: Cor. 2.
 
-         \cot \omega = \cot A + \cot B + \cot C = \frac{a^2 + b^2 + c^2}{4\Delta}, \qquad \csc^2 \omega = \csc^2 A + \csc^2 B + \csc^2 C,
+.. enunciation::
 
-      *with sharp upper bound* :math:`\omega \le 30^\circ` (*equality iff* :math:`\triangle ABC` *is equilateral*).
+   The three angles :math:`\Omega AB, \Omega BC, \Omega CA` are equal to one another, and each is equal to the Brocard angle of the triangle.
 
-----
+**Dem.**—The angles are equal [*Euc.* III. XXXII.]. Let their common value be :math:`\omega`. Then, since the lines :math:`A\Omega, B\Omega, C\Omega` are concurrent, we have, from Trigonometry,
 
-.. folio:: 0203
-   :page: 177
+.. math::
 
-**Construction via Spiral Similarity (f. ``0203``).**—If :math:`DFE` be an inscribed triangle directly similar to :math:`\triangle ABC` (with vertex :math:`F` corresponding to :math:`A` moving along :math:`AB`), the double point :math:`\Omega` is the unique point of concurrence of the three adjoint circles described through :math:`A, B` tangent to :math:`BC` at :math:`B`, etc.; while :math:`\Omega'` arises identically by letting the corresponding vertex :math:`F'` move along :math:`AC`.
+   \sin^3 \omega = \sin(A - \omega) \sin(B - \omega) \sin(C - \omega).
 
-.. picture:: ../0203.g1.png
-   :caption: Archival woodcut (1888, f. 0203, p. 177) — Supplementary Chapter, Sec. II: double points Ω and Ω' of two directly similar triangles and tangent circumcircle AΩB.
+Hence
 
-.. picture:: ../0203.g1.svg
-   :caption: Calibrated 5-layer .euclid-graphic SVG — Casey Supp. Ch. — Miquel Point and Brocard Circles.
+.. math::
 
-*Cor. 1.*—The circumcircle of the triangle :math:`A\Omega B` touches :math:`BC` in :math:`B`; similarly, :math:`B\Omega C` touches :math:`CA` in :math:`C` and :math:`C\Omega A` touches :math:`AB` in :math:`A`.
+   \cot \omega = \cot A + \cot B + \cot C.
 
-.. folio:: 0204
-   :page: 178
+Therefore :math:`\omega` is the Brocard angle of the triangle (Section I., Prop. 8).
 
-By cyclic symmetry, the reversed triad of circles through :math:`\Omega'` touches :math:`BC` in :math:`C`, :math:`CA` in :math:`A`, and :math:`AB` in :math:`B`, concluding Section II and preparing the simultaneous theory of three directly similar figures in Section III.
+.. rubric:: Exercises.
+
+1. Inscribe in a given triangle :math:`ABC` a rectangle similar to a given rectangle, and having one side on the side :math:`BC` of the triangle. :math:`A` is the homothetic centre of the sought rectangle, and a similar rectangle constructed on the side :math:`BC`.
+
+2. Inscribe in a given triangle a triangle whose sides will be parallel to the three given lines.
+
+3. From the fact that a triangle :math:`ABC`, and the triangle :math:`A'B'C'`, whose vertices are the middle points of the sides of :math:`ABC`, are homothetic; prove—1°, that the medians of :math:`ABC` are concurrent; 2°, that the orthocentre, the circumcentre, and the centroid of :math:`ABC` are collinear.
+
+4. Show that Proposition 9 of Book VI., Section I., and its *Cor.* are applications of the theory of figures directly similar.
+
+5. If figures directly similar be described on the perpendiculars of a triangle, prove that their double points are the feet of perpendiculars let fall from the orthocentre on the medians.
+
+6. The Brocard points are isogonal conjugates with respect to the triangle :math:`BAC`.
+
+7. The system of multiples for which :math:`\Omega` is the mean centre of :math:`A, B, C` is :math:`\frac{1}{b^2}, \frac{1}{c^2}, \frac{1}{a^2}`; and the system for :math:`\Omega'` is :math:`\frac{1}{c^2}, \frac{1}{a^2}, \frac{1}{b^2}`.
+
+8. If the line :math:`A'B'` (Fig., Prop. 4) turn round any given point in the plane, while :math:`AB` remains fixed, the locus of the double point :math:`O` is a circle.
+
+9. If through :math:`A` [second Fig., Prop. 4] a line :math:`AF` be drawn parallel to :math:`BC`, and meeting the circle :math:`AOC` again in :math:`F`; prove that :math:`BF` intersects the circle :math:`AOC` in a Brocard point.
+
+10. In the same Fig., if :math:`BC` cut the circle :math:`AOC` in :math:`G`, prove that the triangles :math:`ABC, ABG` have a common Brocard point.
+
+Calibrated Geometric Figures
+----------------------------
+
+.. picture:: ../0205.g1.svg
+   :alt: Calibrated .euclid-graphic vector diagram 0205.g1.svg

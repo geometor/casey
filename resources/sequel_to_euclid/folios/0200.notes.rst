@@ -1,0 +1,10 @@
+:folio: 0200
+:page: 174
+:unit: supplementary_chapter/section_02
+
+Folio 0200 Notes
+================
+
+- Visually verified Prop. 3 (rotation of one of two homothetic figures about :math:`O` through angle :math:`\alpha`), its demonstration, Cor. 1 (reciprocal construction), and opening of Cor. 2 (continuing onto folio 0201).
+- Scan contains an unvectorized geometric diagram inside Prop. 3 showing homothetic triangles :math:`ABC, A'B'C'`, rotated triangle :math:`A''B''C''` about centre :math:`O`, and intersection points :math:`Z, Q`; no ``0200.g1.svg`` exists yet in ``folios/``.
+- Omitted running header (``174 A SEQUEL TO EUCLID.``) and Google watermark.

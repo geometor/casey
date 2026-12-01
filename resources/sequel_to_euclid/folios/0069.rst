@@ -1,0 +1,36 @@
+:folio: 0069
+:page: 43
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0069 (p. 43)
+==================
+
+.. rubric:: Prop. 23.
+
+.. enunciation::
+
+   If in the line joining the centres of two circles a point :math:`D` be found, such that the tangents :math:`DE`, :math:`DE'` from it to the circles are equal, and if through :math:`D` a line :math:`DG` be drawn perpendicular to the line joining the centres, then the tangents from any other point :math:`G` in :math:`DG` to the circles will be equal.
+
+.. picture:: 0069.g1.svg
+   :alt: Two circles centred at C and C' with radical axis DG, tangents DE, DE', GF, GF', and Poncelet limiting points I, I' (Prop. 23)
+
+**Dem.**—Let :math:`GF`, :math:`GF'` be the tangents. Now, by hypothesis, :math:`DE^2 = DE'^2`. To each add :math:`DG^2`, and we have
+
+.. math::
+
+   \begin{aligned}
+   & GD^2 + DE^2 = GD^2 + DE'^2, \\
+   \text{or}\qquad & GF^2 = GF'^2;\quad \therefore\ GF = GF'.
+   \end{aligned}
+
+**Def.**—*The line* :math:`GD` *is called the radical axis of the two circles; and two points* :math:`I`, :math:`I'`, *taken on the line through the centres, so that* :math:`DI = DI' = DE = DE'`, *are called the limiting points.*
+
+*Cor. 1.*—Any circle whose centre is on the radical axis, and which cuts one of the given :math:`\odot\text{s}` orthogonally, will also cut the other orthogonally, and will pass through the two limiting points.
+
+*Cor. 2.*—If there be a system of three :math:`\odot\text{s}`, their radical axes taken in pairs are concurrent. For, if tangents be drawn to the :math:`\odot\text{s}` from the point of intersection of two of the radical axes, the three tangents will be equal. Hence the third radical axis passes through this point.
+
+**Def.**—*The point of concurrence of the three radical axes is called the radical centre of the circles.*
+
+*Cor. 3.*—The :math:`\odot` whose centre is the radical centre of three given :math:`\odot\text{s}`, and which cuts one of them orthogonally, cuts the other two orthogonally.

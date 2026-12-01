@@ -1,0 +1,10 @@
+:folio: 0211
+:page: 185
+:unit: supplementary_chapter/section_03
+
+Folio 0211 Notes
+================
+
+- Visually verified notation for Taylor circles :math:`T, T_1, T_2, T_3`, Prop. 5 with demonstration, and Prop. 6 (centres of :math:`T, T_1, T_2, T_3` coincide with incentre and excentres of medial triangle :math:`\alpha\beta\gamma` of the orthocentric triangle) with opening of its demonstration (continuing onto folio 0212).
+- Preserved minor 1888 print readings verbatim (``projections of A`` for :math:`A'` in Prop. 5 Dem.; ``K''N`` for :math:`K''N''` in Prop. 6 Dem.).
+- No diagrams on this folio; omitted running header (``LEMOINE'S, TUCKER'S, AND TAYLOR'S CIRCLES. 185``) and Google watermark.

@@ -1,0 +1,11 @@
+:folio: 0235
+:page: 209
+:unit: supplementary_chapter/section_06
+
+Folio 0235 Notes
+================
+
+- Visually verified Supplementary Chapter Section VI, Prop. 3 (with Demonstration and Corollaries 1–4) and Prop. 4 (enunciation and opening of Demonstration, continuing onto folio ``0236``).
+- Official 1888 Errata (folio ``0025``): p. 209, lines 3, 10, 11, *for* :math:`\delta^2 R^2` *read* :math:`\delta^2 / R^2` (manuscript solidus marks are visibly inked onto this scan copy, and the corrected form :math:`\delta^2/R^2` is transcribed).
+- Official 1888 Errata (folio ``0025``): p. 209, line 25 (Prop. 4), *after* :math:`A_2 A_{n-2}` *supply* ``&c.`` (omitted in the printed text of Prop. 4, transcribed verbatim as printed).
+- No diagrams on this folio.

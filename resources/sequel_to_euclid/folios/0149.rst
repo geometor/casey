@@ -1,0 +1,47 @@
+:folio: 0149
+:page: 123
+:unit: book_06/section_05
+:kind: body
+:language: en
+
+Folio 0149 (p. 123)
+===================
+
+The foregoing construction holds for each case, the first of which admits
+of four solutions, and the second of two.
+
+.. rubric:: Cor. 3.
+
+Similarly, we may suppose one of the circles to open out into a line, and
+we have the problem: “*To describe a circle touching a line and two given
+circles*”; and if two circles open out into lines, the problem: “*To
+describe a circle touching two given lines and a circle.*”
+The foregoing construction extends to these cases also, and like
+observations apply to the remaining cases, namely, when one of the circles
+reduces to a point, and one opens out into a line, &c.
+Since our construction embraces all cases, except where the three circles
+become three points or open out into three lines, it would appear to be
+the most general construction yet given for the solution of this
+celebrated problem.
+
+.. rubric:: Another Method—Analysis.
+
+Let :math:`O, O', O''` be the centres of the :math:`\odot\text{s}`
+:math:`X, Y, Z`, and let :math:`AR, BR` be the radical axis of the pairs
+of :math:`\odot\text{s}` :math:`XY, YZ`, respectively, and let
+:math:`O'''` be the centre of the required :math:`\odot` :math:`W`: from
+:math:`O'''` let fall the :math:`\perp\text{s}` :math:`O'''A`,
+:math:`O'''B`; join :math:`R` to :math:`C`, the point of contact of
+:math:`W` with :math:`Z`, and produce it to meet :math:`O''D` drawn
+:math:`\parallel` to :math:`O'''R`.
+Now, because :math:`W` touches the :math:`\odot\text{s}` :math:`X, Y`, its
+radius :math:`O'''C` has a given ratio to :math:`O'''A` (Prop. 7).
+Similarly, :math:`O'''C` has a given ratio :math:`O'''B`;
+:math:`\therefore O'''A` has a given ratio to :math:`O'''B`; hence the
+line :math:`O'''R` is given in position, and the ratio of
+:math:`O'''R : O'''B` is given; :math:`\therefore` the ratio of
+:math:`O'''R : O'''C` is given; hence the ratio of :math:`O''D : O''C` is
+given; :math:`\therefore D` is a given point and :math:`R` is a given
+point; :math:`\therefore` the line :math:`RD` is given in position; hence
+:math:`C` is a given point.
+Similarly, the other points of contact are given.

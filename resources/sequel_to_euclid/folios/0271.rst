@@ -1,0 +1,60 @@
+:folio: 0271
+:page: 245
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0271 (p. 245)
+===================
+
+.. rubric:: Exercise 118 (continued)
+
+Brocard circle form the vertices of a harmonic polygon, and the Brocard circle of the latter polygon is coaxal with the Brocard circle and circumcircle of the former.
+
+.. rubric:: Exercise 119
+
+If the symmedian lines :math:`AK`, :math:`BK`, :math:`CK` of a triangle meet the sides :math:`BC`, :math:`CA`, :math:`AB` in the points :math:`K_a`, :math:`K_b`, :math:`K_c`, respectively, the triangle :math:`ABC`, its reciprocal with respect to its circumcircle, and the triangle :math:`K_a K_b K_c`, have a common axis of perspective.
+
+.. rubric:: Exercise 120
+
+If :math:`DE` be the diameter of the circumcircle of :math:`ABC`, which bisects :math:`BC`, and :math:`K_a` be the intersection of the symmedian :math:`AK` with :math:`BC`, the line joining the middle point of :math:`BC` to :math:`K` meets the lines :math:`E K_a`, :math:`D K_a`, respectively, on the bisectors, internal and external, of the angle :math:`ABC`.
+
+.. rubric:: Exercise 121
+
+If a heptagon circumscribed to a circle has for points of contact the vertices of a harmonic heptagon, the seven hexagons obtained by omitting in succession a side of the original polygon have a common Brianchon point.
+
+.. rubric:: Exercise 122
+
+Prove :math:`\Sigma \sin A \cos (A + \omega) = 0`.
+
+.. rubric:: Exercise 123
+
+If :math:`O` be the circumcentre of a harmonic polygon of :math:`n` sides, :math:`L` one of the limiting points of the circumcircle and Brocard circle; then if :math:`OL = R \cot \theta`,
+
+.. math::
+
+   \cos 2\theta = \tan \omega \tan \frac{\pi}{n}.
+
+.. rubric:: Exercise 124
+
+If :math:`ABCD`, &c., be a harmonic polygon, and if a circle described through the pairs of points :math:`A`, :math:`B`; :math:`B`, :math:`C`; :math:`C`, :math:`D`, &c., touch the radical axis of the circumcircle and Brocard circle, the points of contact are in involution.
+
+.. rubric:: Exercise 125
+
+Any four given sides of a harmonic polygon meet any of the remaining sides in four points, whose anharmonic ratio is constant.
+
+.. rubric:: Exercise 126
+
+The quadrilateral formed by any four sides of a harmonic polygon is such, that the angles subtended at either of the Brocard points, by opposite sides, are supplemental.
+
+.. rubric:: Exercise 127
+
+The reciprocals of two co-symmedian triangles, with respect to their common symmedian point, are equiangular.
+
+.. rubric:: Exercise 128
+
+The reciprocals of two co-symmedian triangles, with respect to either of their common Brocard points, are two co-symmedian triangles.
+
+.. rubric:: Exercise 129
+
+The reciprocal of a harmonic polygon, with respect to either of its Brocard points, is a harmonic polygon, having the centre of reciprocation for one of its Brocard points.

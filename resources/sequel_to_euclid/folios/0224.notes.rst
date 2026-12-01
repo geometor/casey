@@ -1,0 +1,10 @@
+:folio: 0224
+:page: 198
+:unit: supplementary_chapter/section_05
+
+Folio 0224 Notes
+================
+
+- Visually verified completion of Prop. 5 demonstration (continuing ``respec-`` / ``tively`` from folio 0223), Cor. 1 (symmedian point :math:`K'` of :math:`bac` lies on the Brocard circle of :math:`BAC`), and its demonstration.
+- Scan contains an unvectorized geometric diagram of triangle :math:`ABC`, circumcircle (centre :math:`O`), Brocard circle (containing :math:`O, K, K', A'', B'', C''`), homologous triangle :math:`abc`, symmedian chord :math:`AT`, and intersections :math:`L, M, N, S`; no ``0224.g1.svg`` exists yet in ``folios/``.
+- Omitted running header (``198 A SEQUEL TO EUCLID.``) and Google watermark.

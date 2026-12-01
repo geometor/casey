@@ -1,0 +1,10 @@
+:folio: 0141
+:page: 115
+:unit: book_06/section_05
+
+Folio 0141 Notes
+================
+
+- Visually verified completion of Prop. 2, its Corollaries 1–6 (introducing limiting points and orthogonal circles), and the enunciation of Prop. 3.
+- No diagram on this page.
+- Omitted running header ("BOOK VI. 115") and bottom sheet signature mark ("I 2").

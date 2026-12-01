@@ -1,0 +1,29 @@
+:folio: 0139
+:page: 113
+:unit: book_06/section_05
+:kind: body
+:language: en
+
+Folio 0139 (p. 113)
+===================
+
+SECTION V.
+----------
+
+Coaxal Circles.
+~~~~~~~~~~~~~~~
+
+In Book III., Section I., Prop. 24, we have proved the following theorem:—
+“*If from any point* :math:`P` *tangents be drawn to two circles, the difference of their squares is equal twice the rectangle contained by the perpendicular let fall from* :math:`P` *on the radical axis and the distance between their centres.*”
+
+The following special cases of this theorem are deserving of notice:—
+
+(1). Let :math:`P` be on the circumference of one of the circles, and we have—*If from any point* :math:`P` *in the circumference of one circle a tangent be drawn to another circle, the square of the tangent is equal twice the rectangle contained by the distance between their centres and the perpendicular from* :math:`P` *on the radical axis.*
+
+(2). Let the circle to which the tangent is drawn be one of the limiting points, *then the square of the line drawn from one of the limiting points to any point of a circle of a coaxal system varies as the perpendicular from that point on the radical axis.*
+
+(3). *If* :math:`X, Y, Z` *be three coaxal circles, the tangents drawn from any point of* :math:`Z` *to* :math:`X` *and* :math:`Y` *are in a given ratio.*
+
+(4). *If tangents drawn from a variable point* :math:`P` *to two given circles* :math:`X` *and* :math:`Y` *have a given ratio, the locus of* :math:`P` *is a circle coaxal with* :math:`X` *and* :math:`Y`.
+
+(5). *The circle of similitude of two given circles is coaxal with the two circles.*

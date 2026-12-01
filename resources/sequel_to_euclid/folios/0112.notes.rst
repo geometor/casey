@@ -1,0 +1,10 @@
+:folio: 0112
+:page: 86
+:unit: book_06/section_02
+
+Folio 0112 Notes
+================
+
+- Visually verified the completion of Section II: end of Prop. 4 Dem. (:math:`OR \cdot OR' = OS \cdot OS'`), Definition of the circle of similitude, and Prop. 5 (identification with the Apollonius locus of Section I, Prop. 7) with Corollaries 1–4 (equal apparent angles, coaxiality of the three circles of similitude of three circles, and collinearity of their centres).
+- No printed diagrams appear on this folio.
+- Preserved Casey's 1888 spelling ``coaxal`` and small-cap ``DEF.`` (normalized to ``Def.`` in the rubric).

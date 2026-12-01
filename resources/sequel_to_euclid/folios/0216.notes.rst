@@ -1,0 +1,10 @@
+:folio: 0216
+:page: 190
+:unit: supplementary_chapter/section_04
+
+Folio 0216 Notes
+================
+
+- Visually verified full demonstration of Section IV, Prop. 1 (perspective centre :math:`K` of homologous-line triangle :math:`D_1 D_2 D_3` and triangle of similitude :math:`S_1 S_2 S_3` moves on the circle of similitude).
+- Verified geometric diagram ``0216.g1.svg`` matching the printed figure of the circle of similitude through :math:`S_1, S_2, S_3, K, P_1, P_2, P_3, N`, homologous lines :math:`d_1, d_2, d_3`, triangle :math:`D_1 D_2 D_3`, and companion points :math:`S_1', S_2', S_3', B_1, B_2, B_3, C_1, C_2, C_3, E`.
+- Omitted running header (``190 A SEQUEL TO EUCLID.``) and Google watermark.

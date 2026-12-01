@@ -1,0 +1,10 @@
+:folio: 0252
+:page: 226
+:unit: supplementary_chapter/section_07
+
+Folio 0252 Notes
+================
+
+- Visually verified conclusion of Casey's note on Tarry (*Mathesis*, Tome VI), Prop. 6 with Demonstration, Definitions VI–VIII (*Brocard points*, *Brocard angles*, *symmedian point*), and Prop. 7 enunciation with opening of its Solution (continuing onto folio ``0253``).
+- **Errata (folio ``0024``, p. 226, line 12)**: Official 1888 Errata directs: *"for passing read passing through"* in Def. VI (*"corresponding lines passing the invariable points"*); transcribed verbatim as printed (``passing``).
+- Preserved minor 1888 typographic details verbatim: ``Tome, VI.,``, ``Prop 7.`` (without period after ``Prop``), and dropped subscript in ``A_1A_2I`` (for :math:`A_1A_2I_1`) in Prop. 7 Solution. No geometric diagrams appear on this folio; running header (``226 A SEQUEL TO EUCLID.``) and Google watermark omitted.

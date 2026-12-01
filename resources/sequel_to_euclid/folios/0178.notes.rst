@@ -1,0 +1,10 @@
+:folio: 0178
+:page: 152
+:unit: book_06/section_08
+
+Folio 0178 Notes
+================
+
+- Visually verified conclusion and full demonstration of Ex. 42 (Miquel's Pentagram Theorem) and Ex. 43 (coaxal circle locus from tangent product ratio).
+- Linked calibrated vector diagram ``0178.g1.svg`` via ``.. picture:: 0178.g1.svg`` for Miquel's five-circle pentagram figure.
+- Typographic note: verified all single- and double-primed point labels (:math:`A'`–:math:`E'`, :math:`A''`–:math:`E''`) and cyclic angle equalities in the demonstration; the letter ``r`` in ``circle`` on the final line of Ex. 43 is lightly inked in the scan.

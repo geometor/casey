@@ -1,0 +1,48 @@
+:folio: 0044
+:page: 18
+:unit: book_01/section_02
+:kind: body
+:language: en
+
+Folio 0044 (p. 18)
+==================
+
+11. Draw a right line :math:`\parallel` to the base of a :math:`\triangle`, so that
+
+    (1). Sum of lower segments of sides shall be :math:`=` to a given line.
+
+    (2). Their difference shall be :math:`=` to a given line.
+
+    (3). The :math:`\parallel` shall be :math:`=` sum of lower segments.
+
+    (4). The :math:`\parallel` shall be :math:`=` difference of lower segments.
+
+12. If two lines be respectively :math:`\perp` to two others, the :math:`\angle` between the former is :math:`=` to the :math:`\angle` between the latter.
+
+13. If two lines be respectively :math:`\parallel` to two others, the :math:`\angle` between the former is :math:`=` to the :math:`\angle` between the latter.
+
+14. The :math:`\triangle` formed by the three bisectors of the external angles of a :math:`\triangle` is such that the lines joining its vertices to the :math:`\angle`\ s of the original :math:`\triangle` will be its :math:`\perp`\ s.
+
+15. From two points on opposite sides of a given line it is required to draw two lines to a point in the line, so that their difference will be a maximum.
+
+16. State the converse of Prop. xvii.
+
+17. Give a direct proof of Prop. xix.
+
+18. Given the lengths of the bisectors of the three sides of a :math:`\triangle`: construct it.
+
+19. If from any point :math:`\perp`\ s be drawn to the three sides of a :math:`\triangle`, prove that the sum of the squares of three alternate segments of the sides :math:`=` the sum of squares of the three remaining segments.
+
+20. Prove the following theorem, and infer from it Prop. xlvii.: If :math:`CQ`, :math:`CP` be :math:`\square`\ s described on the sides :math:`CA`, :math:`CB` of a :math:`\triangle`, and if the sides :math:`\parallel` to :math:`CA`, :math:`CB` be produced to meet in :math:`R`, and :math:`RC` joined, a :math:`\square` described on :math:`AB` with sides :math:`=` and :math:`\parallel` to :math:`RC` shall be :math:`=` to the sum of the :math:`\square`\ s :math:`CQ`, :math:`CP`.
+
+21. If a square be inscribed in a :math:`\triangle`, the rectangle under its side and the sum of base and altitude :math:`=` twice the area of the :math:`\triangle`.
+
+22. If a square be escribed to a :math:`\triangle`, the rectangle under its side and the difference of the base and altitude :math:`=` twice the area of the :math:`\triangle`.
+
+23. Given the difference between the diagonal and side of a square: construct it.
+
+24. The sum of the squares of lines joining any point in the plane of a rectangle to one pair of opposite angular points :math:`=` sum of the squares of the lines drawn to the two remaining angular points.
+
+25. If two lines be given in position, the locus of a point equidistant from them is a right line.
+
+26. In the same case the locus of a point, the sum or the difference of whose distances from them is given, is a right line.

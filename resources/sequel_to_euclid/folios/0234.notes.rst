@@ -1,0 +1,10 @@
+:folio: 0234
+:page: 208
+:unit: supplementary_chapter/section_06
+
+Folio 0234 Notes
+================
+
+- Visually verified full demonstration of Section VI, Prop. 2 (inversion of a harmonic polygon into a regular polygon from limiting point :math:`S`), Cor. 1, Def. VII (centres of inversion :math:`S, S'`), Cor. 2, and the closing Observation.
+- Preserved minor 1888 print reading verbatim in line 6 (``OC'/SC`` without prime on ``SC'``).
+- No diagrams on this folio; omitted running header (``208 A SEQUEL TO EUCLID.``) and Google watermark.

@@ -1,0 +1,25 @@
+:folio: 0236
+:page: 210
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0236 (p. 210)
+===================
+
+Hence the line :math:`A_1 A_{n-1}` passes through :math:`\alpha`, the pole of :math:`A_0 A_0'`. Similarly, :math:`A_2 A_{n-2}` passes through :math:`\alpha`, &c. Hence the proposition is proved.
+
+**Cor.**—*The vertices* :math:`A_1 A_{n-1}`, :math:`A_2 A_{n-2}`, *&c., form a system of points in involution, and points* :math:`A_0`, :math:`A_0'` *are the double points. Hence the vertices of a harmonic polygon form as many systems in involution as it has symmedian lines.*
+
+**Prop. 5.**—*If a transversal through the symmedian point* :math:`K` *cuts the sides of the polygon in the points* :math:`R_1`, :math:`R_2 \ldots R_n`, *and if a point* :math:`P` *be taken on it so that* :math:`1/KR_1 + 1/KR_2 \ldots = n/KP`, *the locus of* :math:`P` *is the polar of* :math:`K` *with respect to the circumcircle.*
+
+.. picture:: 0236.g1.svg
+   :alt: Harmonic polygon inscribed in a circle with symmedian chord A_0 A_0', pole alpha, symmedian point K, and transversal R_n K alpha cutting the sides at R_1, R_2, ..., R_{n-1}, R_n
+
+**Dem.**—Let :math:`\alpha` be the pole of the symmedian chord :math:`A_0 A_0'`. Join :math:`K\alpha`. It is easy to see that :math:`\alpha` is one position of :math:`P`. For if :math:`n` be even, the sides may be distributed in pairs, so that the points :math:`K`, :math:`\alpha` are harmonic conjugates to the points in which each pair of sides may be cut by the line :math:`K\alpha`. Hence,
+
+.. math::
+
+   1/KR_1 + 1/KR_n = 2/K\alpha,
+
+   1/KR_2 + 1/KR_{n-1} = 2/K\alpha, \quad \text{\&c.}

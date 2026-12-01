@@ -1,0 +1,10 @@
+:folio: 0039
+:page: 13
+:unit: book_01/section_01
+
+Folio 0039 Notes
+================
+
+- Completes Prop. 17 (Cor., zero sum of signed perpendiculars through the mean centre), presents Prop. 18 (weighted mean centre for a system of multiples ``a, b, c, d, &c.``), and defines *constant*, *maximum*, and *minimum* geometrical magnitudes.
+- No diagrams appear on this folio; displayed weighted-sum expression encoded with ``.. math::``.
+- Running header ``BOOK I.  13`` omitted per protocol.

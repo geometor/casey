@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Book IV, Section II Summary — Exercises
 :layout: book
 :canonical_id: Book IV, Section II Summary
 :order: 2
-:folio: 0090–0092 (p. 64–66)
+:folio: 0090
+:folios: 0090, 0091, 0092
 
 .. _casey-book-04-sec-02-summary:
 
@@ -11,9 +13,6 @@ Book IV, Section II Summary: Exercises
 ======================================
 
 .. rubric:: Structural Classification & Mathematical Themes of Book IV Exercises (Ex. 1–34)
-
-.. folio:: 0090
-   :page: 64
 
 1. Architectural Overview
 -------------------------

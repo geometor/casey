@@ -1,0 +1,18 @@
+:folio: 0078
+:page: 52
+:unit: book_03/section_02
+:kind: body
+:language: en
+
+Folio 0078 (p. 52)
+==================
+
+45. If a :math:`\odot` touch a semicircle and two ordinates to its diameter, the rectangle under the remote segments of the diameter is equal to the square of the :math:`\perp` from the centre of the :math:`\odot` on the diameter of the semicircle.
+
+46. If :math:`AB` be the diameter of a semicircle, and :math:`AC`, :math:`BD` two chords intersecting in :math:`O`, the :math:`\odot` about the :math:`\triangle OCD` intersects the semicircle orthogonally.
+
+47. If the sum or difference of the tangents from a variable point to two :math:`\odot\text{s}` be equal to the part of the common tangent of the two :math:`\odot\text{s}` between the points of contact, the locus of the point is a right line.
+
+48. If pairs of common tangents be drawn to three :math:`\odot\text{s}`, and if one triad of common tangents be concurrent, the other triad will also be concurrent.
+
+49. The distance between the feet of :math:`\perp\text{s}` from any point in the circumference of a :math:`\odot` on two fixed radii is equal to the :math:`\perp` from the extremity of either of these radii on the other.

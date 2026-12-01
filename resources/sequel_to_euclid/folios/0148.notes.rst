@@ -1,0 +1,10 @@
+:folio: 0148
+:page: 122
+:unit: book_06/section_05
+
+Folio 0148 Notes
+================
+
+- Visually verified completion of Prop. 10 (Gergonne's construction of the tangent circles to three given circles) and its Corollaries 1–2.
+- Verified diagram ``0148.g1.svg`` against scan: shows circles :math:`X, Y, Z`, orthogonal circle cutting them in :math:`D, D', E, E', F, F'`, tangent circles :math:`ABC` and :math:`A'B'C'`, and point :math:`P` on the axis of similitude.
+- Placed ``.. picture:: 0148.g1.svg`` at the sentence boundary immediately preceding "Similarly, the points :math:`B, B'; C, C'`..." to keep the sentence intact.

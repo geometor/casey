@@ -1,0 +1,24 @@
+:folio: 0146
+:page: 120
+:unit: book_06/section_05
+:kind: body
+:language: en
+
+Folio 0146 (p. 120)
+===================
+
+*Cor.* 4.—If a circle be described about the triangle :math:`CEF`, its envelope will be a circle concentric with the circle whose centre is :math:`O`; that is, with the circle whose chord is :math:`CF`.
+
+(*When a line or circle moves according to any given law, the curve which it touches in all its positions is called its envelope.*)
+
+Produce :math:`EK` till it meets the circumference in :math:`D`; then because the :math:`\angle CEF` is bisected by :math:`ED`, the arc :math:`CDF` is bisected in :math:`D`; hence the line :math:`OG`, which joins the centres of the circles, passes through :math:`D` and is :math:`\perp` to :math:`CF`; :math:`\therefore O'K` is :math:`\parallel` to :math:`OD`; :math:`\therefore O'K : OD :: EO' : EO`; hence the ratio of :math:`O'K : OD` is given; but :math:`O'K` is given; therefore :math:`OD` is given, and the :math:`\odot` whose centre is :math:`O` and radius :math:`OD` is given in position, and the :math:`\odot` :math:`CEF` touches it in :math:`D`; hence the Proposition is proved.
+
+**Prop. 9.**—*If a system of coaxal circles have two real points of intersection, all lines drawn through either point are divided proportionally by the circles.*
+
+Let :math:`A, B` be the points of intersection of the coaxal system : through :math:`A` draw two lines intersecting the circles again in the two systems of points :math:`C, D, E`; :math:`C', D', E'`; then
+
+.. math::
+
+   CD : DE :: C'D' : D'E'.
+
+**Dem.**—Join the points :math:`C, D, E, C', D', E'` to :math:`B`; then the :math:`\triangle\text{s}` :math:`BCD, BC'D'` are evidently equiangular, as are

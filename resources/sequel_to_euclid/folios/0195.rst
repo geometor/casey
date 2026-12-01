@@ -1,0 +1,29 @@
+:folio: 0195
+:page: 169
+:unit: supplementary_chapter/section_01
+:kind: body
+:language: en
+
+Folio 0195 (p. 169)
+===================
+
+**Def.**—*Two points,* :math:`X, Y`, *are said to be isotomic conjugates, with respect to a triangle* :math:`ABC`, *when the pairs of lines* :math:`AX, AY`; :math:`BX, BY`; :math:`CX, CY` *are isotomic conjugates, with respect to the sides* :math:`BC, CA, AB` *respectively.*
+
+Exercises.
+----------
+
+1. If the multiples for which the point :math:`X` is the mean centre of the points :math:`A, B, C` be :math:`\alpha, \beta, \gamma`; prove that :math:`\frac{1}{\alpha}, \frac{1}{\beta}, \frac{1}{\gamma}` are the multiples for which the isotomic conjugate of :math:`X` is the mean centre of the points :math:`A, B, C`.
+
+2. If a right line meet the sides of a triangle in the points :math:`A', B', C'`; prove that the triads of points in which the isogonal and the isotomic conjugates of :math:`AA', BB', CC'`, with respect to the angles :math:`A, B, C`, meet the sides of the triangle, are each collinear.
+
+**Def.**—*Lines* :math:`BC, B'C'` *are said to be antiparallel, with respect to the angle* :math:`A`, *when the angle* :math:`ABC` *is equal to* :math:`AC'B'`.
+
+There are three systems of antiparallels with respect to a triangle :math:`ABC`.
+
+1°.—Antiparallels to :math:`BC` with respect to the opposite angle :math:`A`.
+
+2°. „ :math:`CA` „ :math:`B`.
+
+3°. „ :math:`AB` „ :math:`C`.
+
+**Prop. 4.**—*The antiparallels to the sides of a triangle are parallel to the tangents to its circumcircle at the angular points.*

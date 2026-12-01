@@ -1,0 +1,11 @@
+:folio: 0118
+:page: 92
+:unit: book_06/section_03
+
+Folio 0118 Notes
+================
+
+- Visually verified Book VI, Section III (p. 92): completion of Prop. 8 (harmonic pencil of polars via concyclic feet :math:`A', C', B', D'` on circle of diameter :math:`OP`), Definition of a harmonic system of points on a circle, Prop. 9 (tangents :math:`QA, QB` and secant :math:`QCD` yield harmonic points :math:`A, C, B, D`), Cor. 1, and opening of Cor. 2 (continuing onto folio 0119).
+- Verified key invariants: equality of ray angles between :math:`(O\,.\,ABCD)` and :math:`(P\,.\,A'B'C'D')` by Euclid III. 21; harmonic equivalence of pencils :math:`(P\,.\,ACBD)` and :math:`(A\,.\,QCED)` using polar :math:`AB` cutting :math:`QCD` at :math:`E`.
+- Scan contains one unextracted marginal diagram for Prop. 9 showing circle with external point :math:`Q`, tangents :math:`QA, QB`, secant :math:`QCD` meeting chord :math:`AB` at :math:`E`, and circumferential point :math:`P` joined to :math:`A, C, B, D` (no ``0118.g1.svg`` present in ``folios/``).
+- Omitted running header ("92 A SEQUEL TO EUCLID.").

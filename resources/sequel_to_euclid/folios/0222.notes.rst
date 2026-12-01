@@ -1,0 +1,10 @@
+:folio: 0222
+:page: 196
+:unit: supplementary_chapter/section_05
+
+Folio 0222 Notes
+================
+
+- Visually verified completion of Prop. 1 demonstration and its Corollary, Prop. 2 (concurrence of :math:`A'B, B'C, C'A` at a Brocard point on the Brocard circle) with demonstration, Prop. 3 (concurrence of :math:`AA', BB', CC'` at the isotomic conjugate of :math:`K`) with demonstration, and Cor. 1–2.
+- Preserved minor 1888 print readings verbatim: ``O'AK`` (for :math:`OA'K`) in Prop. 1 Cor.; ``A'CZ`` (for :math:`AC'Z`) and final ``C'A`` (for :math:`CA'`) in Prop. 2 Dem.
+- No diagrams on this folio; omitted running header (``196 A SEQUEL TO EUCLID.``) and Google watermark.

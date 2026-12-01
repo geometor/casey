@@ -1,0 +1,10 @@
+:folio: 0155
+:page: 129
+:unit: book_06/section_06
+
+Folio 0155 Notes
+================
+
+- Visually verified Prop. 2 Cor. 4 (concyclic pencil invariance), Cor. 5 (the Butterfly Theorem proved via equal cross-ratios :math:`(A, G, O, B) = (A, O, H, B)` with :math:`AO = OB`), Definition of cyclic anharmonic ratio, Prop. 3 (expression via chords via inversion Prop. 9, Sec. IV) with Corollaries 1–2, and opening enunciation of Prop. 4 (*Pascal's Theorem*, continuing on p. 130).
+- Mathematical invariant verified: for four concyclic points :math:`A', B', C', D'`, the cross-ratio equals :math:`A'C' \cdot B'D' : A'B' \cdot C'D'`, invariant under any vertex on the circle.
+- Typographic notes: Cor. 5 Dem. omits the closing parenthesis in ``(F . ADCB ;`` (restored as :math:`(F\,.\,ADCB)` for balanced math notation); gathering signature ``K`` appears at the foot of the page. No diagram on this folio.

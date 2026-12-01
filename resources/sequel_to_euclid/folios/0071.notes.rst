@@ -1,0 +1,10 @@
+:folio: 0071
+:page: 45
+:unit: book_03/section_01
+
+Folio 0071 Notes
+================
+
+- Visually verified complete Prop. 25 (La Hire's pole-polar reciprocity theorem) with its duality corollary, Definition of conjugate points and conjugate lines, and enunciation plus setup of Prop. 26 (diameter endpoints of an orthogonal circle are conjugate; Dem. continues on p. 46).
+- Both printed diagrams on this folio are calibrated as SVGs matching ``0071.json``: Prop. 25 wired via ``0071.g1.svg`` and Prop. 26 wired via ``0071.g2.svg``.
+- Typographic note: ``conjugate`` is set upright for emphasis within the italicized Definition; preserved with reversed italics.

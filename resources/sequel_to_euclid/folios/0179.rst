@@ -1,0 +1,40 @@
+:folio: 0179
+:page: 153
+:unit: book_06/section_08
+:kind: body
+:language: en
+
+Folio 0179 (p. 153)
+===================
+
+**44.** Through the vertices of any :math:`\triangle` are drawn any three parallel lines, and through each vertex a line is drawn, making the same :math:`\angle` with one of the adjacent sides which the parallel makes with the other; these three lines are concurrent. Required the locus of the point in which they meet.
+
+**45.** If from any point in a given line two tangents be drawn to a given :math:`\odot`, :math:`X`, and if a :math:`\odot`, :math:`Y`, be described touching :math:`X` and the two tangents, the envelope of the polar of the centre of :math:`Y` with respect to :math:`X` is a circle.
+
+**46.** The extremities of a variable chord :math:`XY` of a given :math:`\odot` are joined to the extremities of a fixed chord :math:`AB`; then, if :math:`m\,AX \cdot AY + n\,BX \cdot BY` be given, the envelope of :math:`XY` is a circle.
+
+**47.** If :math:`A`, :math:`A'` be conjugate points of a system in involution, and if :math:`AQ`, :math:`A'Q` be :math:`\perp` to the lines joining :math:`A`, :math:`A'` to any fixed point :math:`P`, it is required to find the locus of :math:`Q`.
+
+**48.** If :math:`a`, :math:`a'`, :math:`b`, :math:`b'`, :math:`c`, :math:`c'`, be three pairs of conjugate points of a system in involution; then,
+
+.. math::
+
+   \begin{aligned}
+   \text{(1).} \qquad & ab' \cdot bc' \cdot ca' = -\,a'b \cdot b'c \cdot c'a. \\
+   \text{(2).} \qquad & ab' \cdot bc \cdot c'a' = -\,a'b \cdot b'c' \cdot ca. \\
+   \text{(3).} \qquad & \frac{ab \cdot ab'}{ac \cdot ac'} = \frac{a'b \cdot a'b'}{a'c \cdot a'c'}.
+   \end{aligned}
+
+**49.** Construct a right-angled :math:`\triangle`, being given the sum of the base and hypotenuse, and the sum of the base and perpendicular.
+
+**50.** Given the perimeter of a right-angled :math:`\triangle` whose sides are in arithmetical progression : construct it.
+
+**51.** Given a point in the side of a :math:`\triangle`; inscribe in it another :math:`\triangle` similar to a given :math:`\triangle`, and having one :math:`\angle` at the given point.
+
+**52.** Given a point :math:`D` in the base :math:`AB` produced of a given :math:`\triangle` :math:`ABC`; draw a line :math:`EF` through :math:`D` cutting the sides so that the area of the :math:`\triangle` :math:`EFC` may be given.
+
+**53.** Construct a :math:`\triangle` whose three :math:`\angle\text{s}` shall be on given :math:`\odot\text{s}`, and whose sides shall pass through three of their centres of similitude.
+
+**54.** From a given point :math:`O` three lines :math:`OA`, :math:`OB`, :math:`OC` are drawn to a given line :math:`ABC`; prove that if the radii of the :math:`\odot\text{s}` inscribed in :math:`OAB`, :math:`OBC` are given, the radius of the :math:`\odot` inscribed in :math:`OAC` will be determined.
+
+**55.** Equal portions :math:`OA`, :math:`OB` are taken on the sides of a given right :math:`\angle AOB`, the point :math:`A` is joined to a fixed point :math:`C`, and a :math:`\perp` let fall on :math:`AC` from :math:`B` : the locus of the foot of this :math:`\perp` is a circle.

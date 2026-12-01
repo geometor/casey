@@ -1,0 +1,11 @@
+:folio: 0135
+:page: 109
+:unit: book_06/section_04
+
+Folio 0135 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 109): completion of Prop. 13 (proving the pole :math:`E` of right-angle-subtending chord :math:`AB` is the inverse of :math:`I` wrt :math:`X`, hence traces circle :math:`Y`) and enunciation + first half of proof of Prop. 14 (**Fuss's bicentric quadrilateral theorem**, continuing onto folio 0136).
+- Verified key algebraic invariants: :math:`OI^2 + IP^2 = r^2` (Book II, Prop. 2, Cor.) and :math:`OI \cdot OE = r^2` in Prop. 13; :math:`ON^2 + OR^2 = r^2` and :math:`ON = \frac{r^2}{R + \delta}` establishing :math:`\frac{1}{(R + \delta)^2} + \frac{1}{(R - \delta)^2} = \frac{1}{r^2}` in Prop. 14.
+- No diagram on this folio (proof refers back to "(see last fig.)" on folio 0134).
+- Omitted running header ("BOOK VI. 109").

@@ -1,0 +1,10 @@
+:folio: 0237
+:page: 211
+:unit: supplementary_chapter/section_06
+
+Folio 0237 Notes
+================
+
+- Visually verified completion of Prop. 5 Demonstration (odd :math:`n` case and reference to Ex. 62, p. 155), Cor. 1 (Salmon's *Higher Curves* citation and French nomenclature *Lemoine point and line*), Cor. 2, and Prop. 6 with its full Demonstration.
+- No geometric diagrams appear on this folio; running header (``THEORY OF HARMONIC POLYGONS. 211``) and Google watermark omitted.
+- Noted closely set 1888 italic Greek :math:`\alpha` in Prop. 6 enunciation (:math:`\alpha/a`) and Demonstration (:math:`\alpha/\alpha'`), which in the scan visually resembles italic ``a``; transcribed mathematically as :math:`\alpha`. No Errata entries apply to p. 211.

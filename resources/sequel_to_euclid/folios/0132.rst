@@ -1,0 +1,38 @@
+:folio: 0132
+:page: 106
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0132 (p. 106)
+===================
+
+nearity evidently is :math:`\perp` to :math:`AD` and it bisects :math:`PD` (see Prop. 14, Section I., Book III.). Hence :math:`FG` is the line of collinearity, and :math:`FG` is :math:`\perp` to :math:`AD`. Let :math:`M` be the point of contact of :math:`O` with :math:`BC`; join :math:`GM`, and let fall the :math:`\perp HS`. Now, since :math:`FM` is a tangent to :math:`O`, if from :math:`N` we draw another tangent to :math:`O`, we have :math:`FM^2 = FN^2 +` square of tangent from :math:`N` (Prop. 21, Section I., Book III.); but :math:`FM = \frac{1}{2}(AB - AC)`. Hence :math:`FM^2 = FR \cdot FI` (Prop. 8, *Cor.* 5, Section I., Book IV.) :math:`= FK \cdot FN`; :math:`\therefore` square of tangent from :math:`N = FN \cdot NK`. Again, let :math:`GT` be the tangent from :math:`G` to :math:`O`; then :math:`GT^2 =` square of tangent from :math:`N + GN^2 = FN \cdot NK + GN^2 = GF^2`. Hence the :math:`\odot` whose centre is :math:`G` and radius :math:`GF` will cut the circle :math:`O` orthogonally; and :math:`\therefore` that :math:`\odot` will invert the circle :math:`O` into itself, and the same :math:`\odot` will invert the line :math:`BC` into :math:`\Sigma`; and since :math:`BC` touches :math:`O`, their inverses will touch (Prop. 2). Hence :math:`\Sigma` touches :math:`O`, and it is evident that :math:`S` is the point of contact.
+
+In like manner, if :math:`M'` be the point of contact of :math:`O'` with :math:`BC`, and if we join :math:`GM'`, and let fall the :math:`\perp HS'` on :math:`GM'`, :math:`S'` will be the point of contact of :math:`\Sigma` with :math:`O'`.
+
+.. rubric:: Cor.
+
+The circle on :math:`FR` as diameter cuts the circles :math:`O, O'` orthogonally.
+
+.. rubric:: Prop. 11.—Dr. Hart’s Extension of Feuerbach’s Theorem.
+
+.. enunciation::
+
+   *If the three sides of a plane triangle be replaced by three circles, then the circles touching these, which correspond to the inscribed and escribed circles of a plane triangle, are all touched by another circle.*
+
+**Dem.**—Let the direct common tangents be denoted, as in Prop. 11, by :math:`\overline{12}`, &c., and the transverse by :math:`\overline{12'}`, &c., and supposing the signs to correspond to a :math:`\triangle` whose sides are in order of magnitude :math:`a, b, c`; then we have, because the side :math:`a` is touched by the :math:`\odot 1` on one side, and by the :math:`\odot\text{s}` :math:`2, 3, 4` on the other side,
+
+.. math::
+
+   \begin{aligned}
+   \overline{12'} \cdot \overline{34} + \overline{14'} \cdot \overline{23} &= \overline{13'} \cdot \overline{24}; \\
+   \overline{12'} \cdot \overline{34} + \overline{24'} \cdot \overline{13} &= \overline{23'} \cdot \overline{14}; \\
+   \overline{13'} \cdot \overline{24} + \overline{34'} \cdot \overline{12} &= \overline{23'} \cdot \overline{14}.
+   \end{aligned}
+
+Hence
+
+.. math::
+
+   \overline{14'} \cdot \overline{23} + \overline{34'} \cdot \overline{12} = \overline{24'} \cdot \overline{13};

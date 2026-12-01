@@ -1,0 +1,10 @@
+:folio: 0101
+:page: 75
+:unit: book_06/section_01
+
+Folio 0101 Notes
+================
+
+- Visually verified the completion of Prop. 11 (Euler's formula :math:`2Rr = R^2 - \delta^2`) with Corollaries 1–3 (escribed analogues :math:`\frac{r'}{R-\delta'} + \frac{r'}{R+\delta'} = -1` and tangent-power identity :math:`2Rr' = O'T'^2`), plus the enunciation of Prop. 12 (Desargues' Theorem).
+- One printed diagram appears alongside Cor. 3 and Prop. 12 illustrating Desargues' configuration: perspective triangles ``ABC`` and ``A'B'C'`` from centre ``O``, side intersections ``X, Y, Z`` on the perspective axis, and auxiliary points ``P, Q, R, P', Q', R'``; no calibrated ``.g*.svg`` exists in ``folios/``.
+- Typographic notes: Prop. 11 Dem. cites ``(II., I.)`` (small-cap Roman ``I.``, referring to Book II, Prop. 1 of the *Sequel*); in Cor. 3, the roles of ``O`` and ``P`` appear reversed relative to Prop. 11 Dem. (consistent with ``O`` as incentre in Prop. 10 and ``O', O'', O'''`` as excentres), preserved verbatim.

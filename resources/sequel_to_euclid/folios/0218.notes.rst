@@ -1,0 +1,10 @@
+:folio: 0218
+:page: 192
+:unit: supplementary_chapter/section_04
+
+Folio 0218 Notes
+================
+
+- Visually verified completion of Prop. 2 Cor. 3, Prop. 3 (perspective with invariable triangle) with demonstration, Prop. 4 (perspective of invariable triangle and triangle of similitude) with demonstration, Def. 4 (director point), and opening hypotheses of Prop. 5 (continuing onto folio 0219).
+- No diagrams on this folio.
+- Omitted running header (``192 A SEQUEL TO EUCLID.``) and Google watermark.

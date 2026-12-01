@@ -1,0 +1,65 @@
+:folio: 0095
+:page: 69
+:unit: book_06/section_01
+:kind: body
+:language: en
+
+Folio 0095 (p. 69)
+==================
+
+.. rubric:: Prop. 4.
+
+.. enunciation::
+
+   *If the sides of a triangle* :math:`ABC` *be cut by any transversal, in the points* :math:`A'`, :math:`B'`, :math:`C'`; *then the product of the three ratios*
+
+   .. math::
+
+      \frac{AB'}{B'C}, \quad \frac{BC'}{C'A}, \quad \frac{CA'}{A'B}
+
+   *is equal to unity.*
+
+.. picture:: 0095.g1.svg
+   :alt: Triangle ABC cut by transversal C'B'A' with perpendiculars p', p'', p''' dropped from A, B, C onto the transversal.
+
+**Dem.**—From the points :math:`A`, :math:`B`, :math:`C` let fall the :math:`\perp\text{s}` :math:`p'`, :math:`p''`, :math:`p'''` on the transversal; then, by similar :math:`\triangle\text{s}` the three ratios are respectively
+
+.. math::
+
+   = \frac{p'}{p'''}, \quad \frac{p''}{p'}, \quad \frac{p'''}{p''},
+
+and the product of these is evidently equal unity. Hence the proposition is proved.
+
+.. rubric:: Observation.
+
+If we introduce the signs plus and minus, in this Proposition, it is evident that one of the three ratios must be negative. And when the transversal cuts all the sides of the triangle externally, all three will be negative. Hence their product will, in all cases, be equal to negative unity.
+
+.. rubric:: Cor. 1.
+
+If :math:`A'`, :math:`B'`, :math:`C'` be three points on the sides of a triangle, either all external, or two internal and one external, such that the product of the three ratios
+
+.. math::
+
+   \frac{AB'}{B'C}, \quad \frac{BC'}{C'A}, \quad \frac{CA'}{A'B}
+
+is equal to negative unity, then the three points are collinear.
+
+.. rubric:: Cor. 2.
+
+The three external bisectors of the angles of a triangle meet the sides in three points, which are collinear.
+
+For, let the meeting points be :math:`A'`, :math:`B'`, :math:`C'`, and we have the ratios
+
+.. math::
+
+   \frac{BA'}{A'C}, \quad \frac{CB'}{B'A}, \quad \frac{AC'}{C'B}
+   = \text{to the ratios }
+   \frac{BA}{AC}, \quad \frac{CB}{BA}, \quad \frac{AC}{CB},
+
+respectively; and, therefore, their produce is unity.
+
+.. rubric:: Prop. 5.
+
+.. enunciation::
+
+   *In any triangle, the rectangle contained by two sides is equal to the rectangle contained by the perpendicular on the third side and the diameter of the circumscribed circle.*

@@ -1,0 +1,70 @@
+:folio: 0237
+:page: 211
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0237 (p. 211)
+===================
+
+If :math:`n` be odd, the intercept made by one of the sides
+on :math:`K\alpha` is equal to :math:`K\alpha`. Hence, in each case, the sum
+of the reciprocals of the intercepts made by all the sides
+on :math:`K\alpha` is equal to :math:`n/K\alpha`. Therefore :math:`\alpha` is a point on the
+locus of :math:`P`. Similarly, the pole of each symmedian
+line is a point on the locus. Hence the locus passes
+through the poles of all the symmedian lines; and since
+it must be a right line [Ex. 62, page 155], it is the
+right line through these points. Hence the proposition
+is proved.
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   The point :math:`K` and its polar, with respect to the
+   circumcircle, are harmonic pole and polar with respect to
+   the polygon.
+
+(See Salmon's *Higher Curves*, Third Edition, p. 115.)
+
+The harmonic pole and polar are called by French
+geometers *The Lemoine point and line of the polygon*.
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   If a harmonic polygon be reciprocated with
+   respect to its Lemoine point, the pole of its Lemoine line
+   is the mean centre of the vertices of the reciprocal polygon.
+
+This follows from Prop. 5 by reciprocation.
+
+.. rubric:: Prop. 6.
+
+.. enunciation::
+
+   If the lengths of the sides of a harmonic polygon
+   be :math:`a, b, c,` &c., and the perpendiculars on them from
+   any point :math:`P` in the Lemoine line be :math:`\alpha, \beta, \gamma,` &c., then the
+   sum :math:`\alpha/a + \beta/b + \gamma/c + \text{\&c.}, = 0`.
+
+**Dem.**—Let :math:`KP` intersect the sides in the points :math:`R_1`,
+:math:`R_2`, &c. Then we have
+
+.. math::
+
+   (1/KR_1 - 1/KP) + (1/KR_2 - 1/KP) + \ldots (1/KR_n - 1/KP) = 0.
+
+Hence
+
+.. math::
+
+   PR_1/KR_1 + PR_2/KR_2 + \ldots PR_n/KR_n = 0.
+
+Now, if the perpendiculars from :math:`K` on the sides
+of the polygon be :math:`\alpha', \beta', \gamma',` &c., :math:`PR_1/KR_1 = \alpha/\alpha'`,
+:math:`PR_2/KR_2 = \beta/\beta'`, &c. Hence :math:`\alpha/\alpha' + \beta/\beta' + \gamma/\gamma'`, &c.,
+:math:`= 0`; but :math:`\alpha', \beta', \gamma'`, &c., are proportional to :math:`a, b, c,` &c.
+Hence the proposition is proved.

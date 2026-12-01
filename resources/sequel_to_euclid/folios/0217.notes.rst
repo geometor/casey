@@ -1,0 +1,10 @@
+:folio: 0217
+:page: 191
+:unit: supplementary_chapter/section_04
+
+Folio 0217 Notes
+================
+
+- Visually verified Def. 2 (perspective centre :math:`K`), Prop. 2 (invariable points :math:`P_1, P_2, P_3` on the circle of similitude) with demonstration, Def. 3 (invariable points and invariable triangle :math:`P_1 P_2 P_3`), and Cor. 1–3.
+- Preserved minor 1888 print quirks verbatim in Prop. 2 Dem. (``arc SP_1`` without subscript on :math:`S_1`, and omitted period after ``given``).
+- No diagrams on this folio; omitted running header (``A SYSTEM OF THREE SIMILAR FIGURES. 191``) and Google watermark.

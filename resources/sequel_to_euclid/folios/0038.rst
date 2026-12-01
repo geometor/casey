@@ -1,0 +1,41 @@
+:folio: 0038
+:page: 12
+:unit: book_01/section_01
+:kind: body
+:language: en
+
+Folio 0038 (p. 12)
+==================
+
+.. rubric:: Prop. 16.
+
+.. enunciation::
+
+   If a line :math:`AB` be divided into :math:`(m + n)` equal parts, and suppose :math:`AC` contains :math:`m` of these parts, and :math:`CB` contains :math:`n` of them. Then, if from the points :math:`A`, :math:`C`, :math:`B` perpendiculars :math:`AD`, :math:`CF`, :math:`BE` be let fall on any line, then :math:`mBE + nAD = (m + n)CF`.
+
+.. picture:: 0038.g1.svg
+   :alt: Casey Book I Prop. 16 — Centre of Mean Position & Weighted Perpendiculars
+
+**Dem.**—Draw :math:`BH \parallel` to :math:`ED`, and through the points of division of :math:`AB` imagine lines drawn :math:`\parallel` to :math:`BH`; these lines will divide :math:`AH` into :math:`m + n` equal parts, and :math:`CG` into :math:`n` equal parts; :math:`\therefore n` times :math:`AH = (m + n)` times :math:`CG`; and since :math:`DH` and :math:`BE` are each :math:`= GF`, we have :math:`n` times :math:`HD + m` times :math:`BE = (m + n)` times :math:`GF`. Hence, by addition, :math:`n` times :math:`AD + m` times :math:`BE = (m + n)` times :math:`CF`.
+
+**Def.**—*The centre of mean position of any number of points* :math:`A`, :math:`B`, :math:`C`, :math:`D`, *&c., is a point which may be found as follows:—Bisect the line joining any two points* :math:`AB` *in* :math:`G`, *join* :math:`G` *to a third point* :math:`C`, *and divide* :math:`GC` *in* :math:`H`, *so that* :math:`GH = \frac{1}{3} GC`; *join* :math:`H` *to a fourth point* :math:`D`, *and divide* :math:`HD` *in* :math:`K`, *so that* :math:`HK = \frac{1}{4} HD`, *and so on: the last point found will be the centre of mean position of the system of points.*
+
+.. rubric:: Prop. 17.
+
+.. enunciation::
+
+   If there be any system of points :math:`A`, :math:`B`, :math:`C`, :math:`D`, whose number is :math:`n`, and if perpendiculars be let fall from these points on any line :math:`L`, the sum of the perpendiculars from all the points on :math:`L` is equal :math:`n` times the perpendicular from the centre of mean position.
+
+**Dem.**—Let the :math:`\perp`\ s be denoted by :math:`AL`, :math:`BL`, :math:`CL`, &c. Then, since :math:`AB` is bisected in :math:`G`, we have (16)
+
+.. math::
+
+   AL + BL = 2GL;
+
+and since :math:`GC` is divided into :math:`(1 + 2)` equal parts in :math:`H`, so that :math:`HG` contains one part and :math:`HC` two parts; then :math:`2GL + CL = 3HL`;
+
+.. math::
+
+   \therefore AL + BL + CL = 3HL, \text{ \&c., \&c.}
+
+Hence the Proposition is proved,

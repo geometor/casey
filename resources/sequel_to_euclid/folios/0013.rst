@@ -1,0 +1,64 @@
+:folio: 0013
+:page: ix
+:unit: front_matter
+:kind: front_matter
+:language: en
+
+Folio 0013 (p. ix)
+==================
+
+CONTENTS.
+---------
+
+The articles marked with asterisks may be omitted on a first reading.
+
+**BOOK I.**
+
+**SECTION I.**
+
+.. list-table::
+   :widths: 88 12
+   :header-rows: 1
+
+   * -
+     - PAGE
+   * - Bisecting points of sides of triangles and quadrilaterals,
+     - 2
+   * - Middle points of diagonals of quadrilaterals,
+     - 5
+   * - Loci of vertices of triangles—given bases and sum of areas,
+     - 6
+   * - Concurrence of perpendiculars of triangles,
+     - 8
+   * - Perpendiculars from extremities of base on bisector of vertical angle of a triangle,
+     - 8
+   * - Perpendiculars at middle points of sides of a triangle,
+     - 9
+   * - Inscribed and escribed squares to a triangle,
+     - 10
+   * - \*Centre of mean position,
+     - 12
+   * - Maxima and minima,
+     - 13
+   * - Deducibles from Euclid, fig., Prop. XLVII.,
+     - 16
+
+**SECTION II.**
+
+.. list-table::
+   :widths: 88 12
+
+   * - Exercises,
+     - 17
+
+**BOOK II.**
+
+**SECTION I.**
+
+.. list-table::
+   :widths: 88 12
+
+   * - Rectangle contained by segments of base of an isosceles triangle,
+     - 21
+   * - Sums of squares of sides of triangles and quadrilaterals,
+     - 22

@@ -1,0 +1,11 @@
+:folio: 0053
+:page: 27
+:unit: book_02/section_02
+
+Folio 0053 Notes
+================
+
+- Visually verified conclusion and Corollaries 1–2 of Prop. 11, complete Prop. 12 with its AM-GM/sum-of-squares corollary, and the opening of Book II, Section II (*Exercises*, Nos. 1–5).
+- No diagrams appear on this folio.
+- Structural note: this folio spans the boundary between Section I (conclusion of Props. 11–12) and Section II (Exercises 1–5), assigned to ``book_02/section_02`` in ``structure_map.json``.
+- Typographic note: Prop. 11 Cor. 1 omits "is given" in the original 1888 print; preserved verbatim.

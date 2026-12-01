@@ -1,0 +1,26 @@
+:folio: 0046
+:page: 20
+:unit: book_01/section_02
+:kind: body
+:language: en
+
+Folio 0046 (p. 20)
+==================
+
+42. If :math:`AB`, :math:`CD` be opposite sides of a :math:`\square`, :math:`P` any point in its plane; then :math:`\triangle PBC =` sum or difference of the :math:`\triangle`\ s :math:`CDP`, :math:`ACP`, according as :math:`P` is outside or between the lines :math:`AC` and :math:`BD`.
+
+43. If equilateral :math:`\triangle`\ s be described on the sides of a right-angled :math:`\triangle` whose hypotenuse is given in magnitude and position, the locus of the middle point of the line joining their vertices is a :math:`\odot`.
+
+44. If :math:`CD` be a :math:`\perp` on the base :math:`AB` of a right-angled :math:`\triangle ABC`, and if :math:`E`, :math:`F` be the centres of the :math:`\odot`\ s inscribed in the :math:`\triangle`\ s :math:`ACD`, :math:`BCD`, and if :math:`EG`, :math:`FH` be lines through :math:`E` and :math:`F \parallel` to :math:`CD`, meeting :math:`AC`, :math:`BC` in :math:`G`, :math:`H`; then :math:`CG = CH`.
+
+45. If :math:`A`, :math:`B`, :math:`C`, :math:`D`, &c., be any system of collinear points, :math:`O` their mean centre for the system of multiples :math:`a`, :math:`b`, :math:`c`, :math:`d`, &c.; then, if :math:`P` be any other point in the line,
+
+    .. math::
+
+       (a + b + c + d + \text{\&c.})\, OP = a \cdot AP + b \cdot BP + c \cdot CP + d \cdot DP + \text{\&c.}
+
+46. If :math:`O`, :math:`O'` be the mean centres of the two systems of points :math:`A`, :math:`B`, :math:`C`, :math:`D`, &c., :math:`A'`, :math:`B'`, :math:`C'`, :math:`D'`, &c., on the same line :math:`L`, for a common system of multiples :math:`a`, :math:`b`, :math:`c`, :math:`d`, &c.; then
+
+    .. math::
+
+       (a + b + c + d + \text{\&c.})\, OO' = a \cdot AA' + b \cdot BB' + c \cdot CC' + d \cdot OO' + \text{\&c.}

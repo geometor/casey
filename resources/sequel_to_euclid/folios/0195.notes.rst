@@ -1,0 +1,10 @@
+:folio: 0195
+:page: 169
+:unit: supplementary_chapter/section_01
+
+Folio 0195 Notes
+================
+
+- Visually verified Definition of isotomic conjugate points, Exercises 1–2 (mean centre multiples and collinearity of isogonal/isotomic cevians), Definition of antiparallels, enumeration of the three antiparallel systems, and statement of Prop. 4.
+- Scan contains an unvectorized diagram inside the definition of antiparallels (triangle :math:`ABC` with antiparallel segment :math:`B'C'`); no ``0195.g1.svg`` exists yet in ``folios/``.
+- Omitted running header (``THEORY OF ISOGONAL AND ISOTOMIC POINTS. 169``) and Google watermark.

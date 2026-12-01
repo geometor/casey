@@ -1,0 +1,38 @@
+:folio: 0168
+:page: 142
+:unit: book_06/section_07
+:kind: body
+:language: en
+
+Folio 0168 (p. 142)
+===================
+
+:math:`A, E, D` is equal to the anharmonic ratio of the pencil
+:math:`(C\,.\,ABA'B')`.
+Again, the points :math:`B, A, E, D` are the intersections of the line
+:math:`AB` with the pencil :math:`(C\,.\,ABA'B')`; therefore the pencil
+:math:`(C\,.\,ABA'B') = (C'\,.\,ABA'B')`.
+
+We have proved the second part of our Proposition, and the first follows
+from it by the theorem of this Article.
+
+*(2). If two triangles be such that the sides of one are the polars of the
+vertices of the other, they are in perspective.*
+
+**Dem.**—Let the three sides of the :math:`\triangle ABC` be the polars of
+the corresponding vertices of the :math:`\triangle A'B'C'`, and let the
+corresponding sides meet in the points :math:`X, Y, Z` respectively.
+Now, since :math:`AB` is the polar of :math:`C'`, and :math:`B'C'` the
+polar of :math:`A`, the point :math:`D` is the pole of :math:`AC'`
+(*Cor.*, Prop. 25, Section I., Book III.).
+In like manner the point :math:`X` is the pole of :math:`AA'`, and the
+points :math:`B', C'` are, by hypothesis, the poles of the lines
+:math:`AC, AB`.
+Hence the anharmonic ratio of the points :math:`B', C', D, X =` the pencil
+:math:`(A\,.\,YZC'A') =` the pencil :math:`(Z\,.\,YAC'A')`.
+Again, the anharmonic ratio :math:`B'C'DX =` the pencil
+:math:`(Z\,.\,A'C'AX) = (Z\,.\,XAC'A')`.
+Hence :math:`(Z\,.\,YAC'A') = (Z\,.\,XAC'A')`; :math:`\therefore` the
+lines :math:`XZ, ZY` form one right line; therefore the intersection of
+corresponding sides of the triangles are collinear.
+Hence they are in perspective.

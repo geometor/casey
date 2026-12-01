@@ -1,0 +1,10 @@
+:folio: 0016
+:page: xii
+:unit: front_matter
+
+Folio 0016 Notes
+================
+
+- Continuation of the Table of Contents (p. xii), covering Book VI, Section I (pp. 67–78) and opening Section II (*Centres of Similitude*, pp. 82–86).
+- On the penultimate line of Section I (``*Properties of centres and axes of perspective of two triangles,``), the right edge of the digit ``6`` in ``76`` is lightly clipped in the scan, but the unbroken left curve confirms ``76``.
+- Omission asterisks escaped as ``\*``; bold lead-in ``Centres of Similitude,`` preserved.

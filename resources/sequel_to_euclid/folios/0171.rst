@@ -1,0 +1,28 @@
+:folio: 0171
+:page: 145
+:unit: book_06/section_07
+:kind: body
+:language: en
+
+Folio 0171 (p. 145)
+===================
+
+Hence it is evident that, from theorems which hold for :math:`A`, we can get other theorems which are true for :math:`B`. This method, which is called reciprocation, is due to Poncelet, and is one of the most important known to Geometers.
+
+We give a few Theorems proved by this method:—
+
+.. rubric:: (1)
+
+.. enunciation::
+
+   Any two fixed tangents to a circle are cut homographically by any variable tangent.
+
+**Dem.**—Let :math:`AT`, :math:`BT` be the two fixed tangents touching the circle at the fixed points :math:`A` and :math:`B`, and :math:`CD` a variable tangent touching at :math:`P`. Join :math:`AP`, :math:`BP`. Now :math:`AP` is the polar of :math:`C`, and :math:`BP` the polar of :math:`D`; and if the point :math:`P` take four different positions, the point :math:`C` will take four different positions, and so will the point :math:`D`; and the anharmonic ratio of the four positions of :math:`C` equal the anharmonic ratio of the pencil from :math:`A` to the four positions of :math:`P` (Prop. 1). Similarly the anharmonic ratio of the four positions of :math:`D` equal the anharmonic ratio of the pencil from :math:`B` to the four positions of :math:`P`; but the pencil from :math:`A` equal the pencil from :math:`B`; therefore the anharmonic ratio of the four positions of :math:`C` equal the anharmonic ratio of the four positions of :math:`D`.
+
+.. rubric:: (2)
+
+.. enunciation::
+
+   Any four fixed tangents to a circle are cut by any fifth variable tangent in four points whose anharmonic ratio is constant.
+
+**Dem.**—The lines joining the point of contact of the variable tangent to the points of contact of the fixed tangents are the polars of the points of intersection of the variable tangent with the fixed tangents; but the anharmonic ratio of the pencil of four lines from a variable point to four fixed points on a circle is constant; hence the anharmonic ratio of their four poles—that is, of the four points in which the variable tangent cuts the fixed tangent—is constant.

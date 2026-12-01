@@ -1,0 +1,71 @@
+:folio: 0155
+:page: 129
+:unit: book_06/section_06
+:kind: body
+:language: en
+
+Folio 0155 (p. 129)
+===================
+
+.. rubric:: Cor. 4.
+
+If :math:`A, B, C, D` be four points in the circumference of a circle, and
+:math:`E` and :math:`F` any two other points also in the circumference,
+then the pencil :math:`(E\,.\,ABCD) = (F\,.\,ABCD)`.
+This is evident, since the pencils have equal angles.
+
+.. rubric:: Cor. 5.
+
+If through the middle point :math:`O` of any chord :math:`AB` of a circle
+two other chords :math:`CE` and :math:`DF` be drawn, and if the lines
+:math:`ED` and :math:`CF` joining their extremities intersect :math:`AB`
+in :math:`G` and :math:`H`, then :math:`OG = OH`.
+
+**Dem.**—The pencil :math:`(E\,.\,ADCB) = (F\,.\,ADCB)`; therefore the
+anharmonic ratio of the points :math:`A, G, O, B =` the anharmonic ratio
+of the points :math:`A, O, H, B`; and since :math:`AO = OB`,
+:math:`OG = OH`.
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   *The anharmonic ratio of the cyclic pencil* :math:`(E\,.\,ABCD)` *is
+   called the anharmonic ratio of the four cyclic points*
+   :math:`A, B, C, D`.
+
+.. rubric:: Prop. 3.
+
+.. enunciation::
+
+   *The anharmonic ratio of four concyclic points can be expressed in
+   terms of the chords joining these four points.*
+
+**Dem.** (see fig., Prop. 9, Section IV.)—The anharmonic ratio of the
+pencil :math:`(O\,.\,ABCD)` is :math:`AC \cdot BD : AB \cdot CD`; and
+this, by Prop. 9, Section IV. :math:`= A'C' \cdot B'D' : A'B' \cdot C'D'`;
+but the pencil :math:`(O\,.\,ABCD) =` the pencil :math:`(O\,.\,A'B'C'D') =`
+the anharmonic ratio of the points :math:`A', B', C', D'`.
+Hence the Proposition is proved.
+
+.. rubric:: Cor. 1.
+
+The six functions formed, as in Def. 1, with the six chords joining the
+four concyclic points :math:`A', B', C', D'`, are the six anharmonic
+ratios of these points.
+
+.. rubric:: Cor. 2.
+
+If two triangles :math:`CAB, C'A'B'` be inscribed in a circle, any two
+sides, viz., one from each triangle, are divided equianharmonically by the
+four remaining sides.
+For, let the sides be :math:`AB, A'B'`; then the pencils
+:math:`(C\,.\,A'BAB')`, :math:`(C'\,.\,A'BAB')` are equal (*Cor.* 4,
+Prop. 2).
+
+.. rubric:: Prop. 4.—Pascal's Theorem.
+
+.. enunciation::
+
+   *If a hexagon be inscribed in a circle, the intersections of opposite
+   sides*

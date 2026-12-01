@@ -1,0 +1,42 @@
+:folio: 0126
+:page: 100
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0126 (p. 100)
+===================
+
+inverses of the points :math:`A, B, C \ldots L` by :math:`A', B', C' \ldots L'`, we have from the last Article the following general theorem:—
+
+.. enunciation::
+
+   *If a polygon* :math:`A'B'C' \ldots L'` *of any number of sides be inscribed in a circle, and if from any point in its circumference perpendiculars be let fall on the sides of the polygon; then the sum of the quotients obtained by dividing the length of each side by its perpendicular is zero.*
+
+.. rubric:: Cor. 1.
+
+Since one of the :math:`\perp\text{s}` must fall externally on its side of the polygon, while the other :math:`\perp\text{s}` fall internally, this :math:`\perp` must have a contrary sign to the remainder. Hence the Proposition may be stated thus:—
+
+.. enunciation::
+
+   *The length of the side on which the perpendicular falls externally, divided by its perpendicular, is equal to the sum of the quotients arising by dividing each of the remaining sides by its perpendicular.*
+
+.. rubric:: Cor. 2.
+
+Let there be only three sides, and let the :math:`\perp\text{s}` be :math:`\alpha, \beta, \gamma`; then, if :math:`a, b, c` denote the lengths of the sides, &c.,
+
+.. math::
+
+   \frac{a}{\alpha} + \frac{b}{\beta} + \frac{c}{\gamma} = 0.
+
+.. rubric:: Prop. 8.
+
+.. enunciation::
+
+   *If* :math:`A, B, C, D` *be four collinear points,* :math:`A', B', C', D'` *the four points inverse to them; then*
+
+   .. math::
+
+      \frac{AC \cdot BD}{AB \cdot CD} = \frac{A'C' \cdot B'D'}{A'B' \cdot C'D'}.
+
+**Dem.**—Let :math:`O` be the centre of inversion, and :math:`p` the :math:`\perp` from :math:`O` on the line :math:`ABCD`; and let the :math:`\perp\text{s}` from :math:`O` on the lines :math:`A'B', A'C', B'D', C'D'` be denoted by :math:`\alpha, \beta,`

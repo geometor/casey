@@ -1,0 +1,54 @@
+:folio: 0272
+:page: 246
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0272 (p. 246)
+===================
+
+.. rubric:: Exercise 130
+
+If two circles, :math:`W`, :math:`W'`, coaxal with the circumcircle and Brocard circle of a harmonic polygon, be inverse to each other, with respect to the circumcircle; then the inverses of the circumcircle and the circle :math:`W`, with respect to any point in the circumference of :math:`W'`, are respectively the circumcircle and Brocard circle of another harmonic polygon whose vertices are the inverses of the vertices of the former polygon.
+
+.. rubric:: Exercise 131
+
+If :math:`R'` be the radius of the cosine circle of a harmonic polygon of :math:`n` sides; :math:`\Delta`, :math:`\delta`, the diameters of its Lemoine circle and Brocard circle, respectively; then
+
+.. math::
+
+   \Delta^2 - \delta^2 = R'^2 \sec^2 \frac{\pi}{n}.
+
+.. rubric:: Exercise 132
+
+If the vertices of a harmonic polygon of :math:`n` sides be inverted from any arbitrary point into the vertices of another harmonic polygon, the inverses of the centres of inversion of the former will be the centres of inversion of the latter.
+
+.. rubric:: Exercise 133
+
+The mean centre of the vertices of a cyclic quadrilateral is a point in the circumference of the nine-point circle of the harmonic triangle of the quadrilateral. (RUSSELL.)
+
+.. rubric:: Exercise 134
+
+Prove that in the plane of any triangle there exist two points whose pedal triangles with respect to the given triangle are equilaterals.
+
+.. rubric:: Exercise 135
+
+Prove that the loci of the centres of the circumcircles of the figures :math:`F_2`, :math:`F_3`, Ex. 13, page 222, are circles.
+
+.. rubric:: Exercise 136
+
+If :math:`A'`, :math:`B'`, :math:`C'` be the points where Malfatti's circles touch each other, prove that the triangles :math:`ABC`, :math:`A'B'C'` are in perspective.
+
+.. rubric:: Exercise 137
+
+Prove the following construction for Steiner's point :math:`R` (Ex. 80). With the vertices :math:`A`, :math:`B`, :math:`C` of the triangle as centres, and with radii equal to the opposite sides, respectively, describe circles. These, it is easy to see, will intersect, two by two, on the circumcircle in points :math:`A_1`, :math:`B_1`, :math:`C_1`. Then the line joining the intersection of :math:`BC` and :math:`B_1 C_1` to :math:`A`, will meet the semicircle in the point required.
+
+.. rubric:: Exercises 138–140
+
+If the perpendiculars of the triangle :math:`ABC`, produced if necessary, meet the circles of Ex. 137 in the points :math:`A'`, :math:`B'`, :math:`C'`, prove—
+
+1°. Area of :math:`\Delta A'B'C' = 4 \cot \omega \cdot \Delta ABC`.
+
+2°. Sum of squares of :math:`A'B'`, :math:`B'C'`, :math:`C'A'` :math:`= 8 \Delta ABC (2 \cot \omega - 3)`.
+
+3°. If :math:`\omega'` be the Brocard angle of :math:`A'B'C'`, :math:`\cot \omega' = (2 \cot \omega - 3) / (2 - \cot \omega)`. (NEUBERG.)

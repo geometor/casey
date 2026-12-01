@@ -1,0 +1,10 @@
+:folio: 0070
+:page: 44
+:unit: book_03/section_01
+
+Folio 0070 Notes
+================
+
+- Visually verified complete Prop. 24 (fundamental coaxal-circle theorem: difference of squared tangents equals 2·CC'·EP) with pointer to Book VI, Section v., and the Definition of pole and polar.
+- Two printed geometric diagrams appear on this folio: Prop. 24 (circles C, C', midpoint O, radical axis DE, point P, tangents PF, PF', perpendiculars PE, PG) and the Pole/Polar Definition (circle O, points A, P on radius produced, polars AX, PY); neither has a calibrated ``.g*.svg`` in ``folios/`` yet.
+- Typographic note: the final sentence of the Pole/Polar Definition ends with a comma-like mark after ``AX`` on the 1888 scan; transcribed as a full stop.

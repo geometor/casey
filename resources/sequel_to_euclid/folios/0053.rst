@@ -1,0 +1,52 @@
+:folio: 0053
+:page: 27
+:unit: book_02/section_02
+:kind: body
+:language: en
+
+Folio 0053 (p. 27)
+==================
+
+we get
+
+.. math::
+
+   \begin{aligned}
+   & a \cdot AP^2 + b \cdot BP^2 + c \cdot CP^2 + d \cdot DP^2,\ \text{\&c.}, \\
+   &\qquad = a \cdot AO^2 + b \cdot BO^2 + c \cdot CO^2 + d \cdot DO^2 + \text{\&c.}, \\
+   &\qquad + (a + b + c + d,\ \text{\&c.})\, OP^2.
+   \end{aligned}
+
+This Proposition evidently includes the last.
+
+*Cor. 1.*—The locus of a point, the sum of the squares of whose distances from any number of given points, multiplied respectively by any system of constants :math:`a, b, c, d`, is a circle, whose centre is the centre of mean position of the given points for the system of multiples :math:`a, b, c, d`.
+
+*Cor. 2.*—The sum of the squares for any system of multiples will be a minimum when the lines are drawn to the centre of mean position.
+
+**Prop. 12.**—*From the Propositions* vi. *and* ix. *it follows that, if a line is divided into any two parts, the rectangle of the parts is a maximum, and the sum of their squares is a minimum, when the parts are equal.*
+
+*Cor.*—If a line be divided into any number of parts, the continued product of all the parts is a maximum, and the sum of their squares is a minimum when they are all equal. For if we make any two of the parts unequal, we diminish the continued product, and we increase the sum of the squares.
+
+SECTION II.
+-----------
+
+Exercises.
+~~~~~~~~~~
+
+1. The second and third Propositions of the Second Book are special cases of the First.
+
+2. Prove the fourth Proposition by the second and third.
+
+3. Prove the sixth by the fifth, and the tenth by the ninth.
+
+4. If the :math:`\angle C` of a :math:`\triangle ACB` be :math:`\frac{1}{3}` of two right :math:`\angle\text{s}`, prove
+
+   .. math::
+
+      AB^2 = AC^2 + CB^2 - AC \cdot CB.
+
+5. If C be :math:`\frac{2}{3}` of two right :math:`\angle\text{s}`, prove
+
+   .. math::
+
+      AB^2 = AC^2 + CB^2 + AC \cdot CB.

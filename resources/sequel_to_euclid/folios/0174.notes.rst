@@ -1,0 +1,10 @@
+:folio: 0174
+:page: 148
+:unit: book_06/section_08
+
+Folio 0174 Notes
+================
+
+- Visually verified closing Theorem (8) of Book VI, Section VII (reciprocation of Prop. 3 regarding polars of :math:`E` and :math:`F`), followed by the opening of Book VI, Section VIII (*Miscellaneous Exercises*) containing Exercises 1–8 (with sub-parts (1)–(3) under Ex. 7).
+- No printed geometric diagram appears on this folio; no ``.g*.svg`` asset is expected.
+- Structure note: ``structure_map.json`` assigns folio ``0174`` to ``book_06/section_08`` where Section VIII begins; Theorem (8) at the top of the page completes Section VII above the printed horizontal rule.

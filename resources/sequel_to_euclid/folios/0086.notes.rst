@@ -1,0 +1,10 @@
+:folio: 0086
+:page: 60
+:unit: book_04/section_01
+
+Folio 0086 Notes
+================
+
+- Visually verified Prop. 6 Cor. 2 (concyclicity of LMKI) and Prop. 7 (Nine-Points Circle as the inverse of the fourth common tangent of two escribed circles) with Cor. 1 and opening of Cor. 2 (Feuerbach's Theorem; concludes on p. 61).
+- No diagrams appear on this folio (refers back to the figure of Prop. 6 on p. 59).
+- Typographic note: ``Cor. 2`` breaks mid-sentence after ``fourth common`` to continue on folio 0087 (p. 61).

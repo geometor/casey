@@ -1,0 +1,25 @@
+:folio: 0257
+:page: 231
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0257 (p. 231)
+===================
+
+.. rubric:: Miscellaneous Exercises.
+
+**1.** If from the symmedian point of any triangle perpendiculars be drawn to its sides, the lines joining their feet are at right angles to the medians.
+
+**2.** If :math:`ACB` be any triangle, :math:`CL` a perpendicular on :math:`AB`; prove that :math:`AC` and :math:`BL` are divided proportionally by the antiparallel to :math:`BC` through the symmedian point.
+
+**3.** The middle point of any side of a triangle, and the middle point of the corresponding perpendicular, are collinear with the symmedian point.
+
+**4.** If :math:`K` be the symmedian point, and :math:`G` the centroid of the triangle :math:`ABC`; then—1°, the diameters of the circumcircles of the triangles :math:`AKB`, :math:`BKC`, :math:`CKA`, are inversely proportional to the medians; 2°, the diameters of the circumcircles of the triangles :math:`AGB`, :math:`BGC`, :math:`CGA` are inversely proportional to :math:`AK`, :math:`BK`, :math:`CK`.
+
+**5.** *If the base* :math:`BC` *of a triangle and its Brocard angle be given, the locus of its vertex is a circle.* (NEUBERG.)
+
+.. picture:: 0257.g1.svg
+   :alt: Triangle ABC with base BC, midpoint I, altitude AL, symmedian point K on line FE parallel to BC cutting AL at M, parallel QR through N on AL, and Neuberg circle centred at O on the perpendicular bisector OI passing through A (Ex. 5)
+
+Let :math:`K` be its symmedian point. Through :math:`K` draw :math:`FE` parallel to :math:`BC`, cutting the perpendicular :math:`AL` in :math:`M`. Make :math:`MN` equal to

@@ -1,0 +1,24 @@
+:folio: 0066
+:page: 40
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0066 (p. 40)
+==================
+
+it is plain the motions of :math:`B` and :math:`A` would be the same as if the :math:`\triangle AKB` got an infinitely small turn round the point :math:`K`, which remains fixed: on this account the point :math:`K` is called the centre of instantaneous rotation for the line :math:`AB`.
+
+This Proposition admits of another demonstration, as follows:—Through the points :math:`A`, :math:`B` draw the lines :math:`AM`, :math:`BM \parallel` to :math:`BC`, :math:`AC`; then :math:`ME` is evidently :math:`\perp` to :math:`AB`; let fall the :math:`\perp MN` on :math:`FG`; join :math:`AG`, :math:`MG`; then the :math:`\triangle FMG` is plainly greater than :math:`\triangle AGM`; but :math:`\triangle AGM = \triangle ABM`; :math:`\therefore \triangle FGM` is greater than :math:`\triangle ABM`, and its :math:`\perp MN` is less than :math:`ME`, the :math:`\perp` of :math:`\triangle AMB`; hence the base :math:`FG` is greater than the base :math:`AB`.
+
+.. rubric:: Prop. 19.
+
+.. enunciation::
+
+   If :math:`OC`, :math:`OD` be any two lines, :math:`AB` any arc of a circle, or of any other curve concave to :math:`O`; then, of all the tangents which can be drawn to :math:`AB`, that whose intercept is bisected at the point of contact cuts off the minimum triangle.
+
+**Dem.**—Let :math:`CD` be bisected at :math:`P`, and let :math:`EF` be any other tangent. Then through :math:`P` draw :math:`GH \parallel` to :math:`EF`; then, since :math:`CD` is bisected in :math:`P`, the :math:`\triangle` cut off by :math:`CD` is less than the :math:`\triangle` cut off by :math:`GH` (I. 19); but the :math:`\triangle` cut off by :math:`GH` is less than the :math:`\triangle` cut off by :math:`EF`. Hence the :math:`\triangle` cut off by :math:`CD` is less than the :math:`\triangle` cut off by :math:`EF`.
+
+*Cor. 1.*—Of all triangles described about a given circle, the equilateral triangle is a minimum.
+
+*Cor. 2.*—Of all polygons having a given number of sides described about a given :math:`\odot`, the regular polygon is a minimum.

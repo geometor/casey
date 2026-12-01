@@ -1,0 +1,10 @@
+:folio: 0055
+:page: 29
+:unit: book_03/section_01
+
+Folio 0055 Notes
+================
+
+- Visually verified opening of Book Third, Section I (*Additional Propositions*), containing Prop. 1 (equality of tangents from an external point) and Prop. 2 (parallel chords of two touching circles; corollary continues on p. 30).
+- Two printed diagrams appear on this folio: Prop. 1 (circle O with tangents PA, PB) and Prop. 2 (internally touching circles at P with common tangent PE and secants PAB, PCD); neither has a calibrated ``.g*.svg`` in ``folios/`` yet.
+- Typographic note: page 29 is unprinted on the book-opening page; the second displayed equation of Prop. 1 Dem. omits the superscript ``2`` on ``BP`` in the 1888 scan (``OP² = OB² + BP ;``), normalized mathematically to ``BP^2``.

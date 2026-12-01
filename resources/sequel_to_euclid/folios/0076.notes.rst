@@ -1,0 +1,10 @@
+:folio: 0076
+:page: 50
+:unit: book_03/section_02
+
+Folio 0076 Notes
+================
+
+- Visually verified Book III, Section II Exercises Nos. 16–30 (including orthic-triangle angle bisectors in Ex. 21, Brocard/third-diagonal orthogonal circle in Ex. 18–19, Van Schooten's theorem in Ex. 20, and isoperimetric cyclic polygons in Ex. 22–24).
+- No diagrams appear on this folio.
+- Typographic notes: Exercise 21 prints singular ``the ⊥ of a △`` (omitting ``s``); Exercise 26 prints ``in the points PP'`` without a comma before ``P, P'``; both preserved verbatim.

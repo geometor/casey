@@ -1,0 +1,43 @@
+:folio: 0027
+:page: 1
+:unit: book_01/section_01
+:kind: body
+:language: en
+
+Folio 0027 (p. 1)
+=================
+
+BOOK FIRST.
+-----------
+
+.. rubric:: SECTION I.
+
+.. rubric:: Additional Propositions.
+
+In the following pages the Propositions of the text of Euclid will be referred to by Roman numerals enclosed in brackets, and those of the work itself by the Arabic. The number of the book will be given only when different from that under which the reference occurs.
+
+For the purpose of saving space, the following symbols will be employed:—
+
+.. list-table::
+   :widths: 35 45 20
+
+   * - Circle
+     - will be denoted by
+     - :math:`\odot`
+   * - Triangle
+     - „
+     - :math:`\triangle`
+   * - Parallelogram
+     - „
+     - :math:`\square`
+   * - Parallel
+     - „
+     - :math:`\parallel`
+   * - Angle
+     - „
+     - :math:`\angle`
+   * - Perpendicular
+     - „
+     - :math:`\perp`
+
+In addition to the foregoing, we shall employ the usual symbols of Algebra, and other contractions whose meanings will be so obvious as not to require explanation.

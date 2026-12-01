@@ -1,0 +1,22 @@
+:folio: 0064
+:page: 38
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0064 (p. 38)
+==================
+
+:math:`AOB`, :math:`BOC`, :math:`COA =` four right :math:`\angle\text{s}`; :math:`\therefore` the :math:`\angle COA = AFB + BDC`: to each add the :math:`\angle CEA`, and we have the :math:`\angle COA + CEA =` sum of the three :math:`\angle\text{s}` of the :math:`\triangle DEF`, that is :math:`=` two right :math:`\angle\text{s}`; :math:`\therefore` the quadrilateral :math:`AECO` is inscribed in a :math:`\odot`. Hence the three :math:`\odot\text{s}` pass through a common point, which is a given point.
+
+Again, since the area of the :math:`\triangle DEF` is a maximum, each of its sides is a maximum. Hence (15) we have to draw through the point :math:`A` a line :math:`\parallel` to the line joining the centres of the :math:`\odot\text{s}` :math:`ABF`, :math:`CEA`; that is, a line :math:`\perp` to :math:`AO`, and join its extremities :math:`E`, :math:`F` to the points :math:`C`, :math:`B`, respectively.
+
+*Cor.*—If instead of the maximum :math:`\triangle` we require to describe a :math:`\triangle` whose sides will be equal to three given lines, the method of solving the question can be inferred from the corollary to the last Proposition.
+
+.. rubric:: Prop. 17.
+
+.. enunciation::
+
+   To describe in a given triangle :math:`DEF` (see last fig.) a triangle given in species whose area shall be a minimum.
+
+**Analysis.**—Let :math:`ABC` be the inscribed :math:`\triangle`; describe :math:`\odot\text{s}` about the three :math:`\triangle\text{s}` :math:`ABF`, :math:`BCD`, :math:`CAE`; then these :math:`\odot\text{s}` will have a common point: let it be :math:`O`. We prove this to be a given point as follows: The :math:`\angle FOE` exceeds the :math:`\angle FDE` by the sum of the :math:`\angle\text{s}` :math:`DFO`, :math:`DEO`; that is, by the sum of the :math:`\angle\text{s}` :math:`BAO`, :math:`CAO`. Hence the :math:`\angle FOE = FDE + BAC`; :math:`\therefore` the :math:`\angle FOE` is given. In like manner, the :math:`\angle EOD` is given. Hence the point :math:`O` will be the point of intersection of two given :math:`\odot\text{s}`, and is :math:`\therefore` given; and, since :math:`E` and :math:`F` are given points, the :math:`\angle OFE` is given; :math:`\therefore` the :math:`\angle OBA` is given. In like manner, the :math:`\angle OAB` is given; :math:`\therefore \triangle OAB` is given

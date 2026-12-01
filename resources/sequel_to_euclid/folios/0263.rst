@@ -1,0 +1,28 @@
+:folio: 0263
+:page: 237
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0263 (p. 237)
+===================
+
+is equal to that of :math:`ABC`, passes through the points :math:`A`, :math:`F`, :math:`D`. Hence it coincides with the locus of :math:`A`.
+
+**36.** If :math:`C'`, :math:`A'`, :math:`B'` be three corresponding points of figures directly similar, described on the sides of the triangle :math:`ABC`, and if two of the lines :math:`AA'`, :math:`BB'`, :math:`CC'` be parallel, the three are parallel.
+
+**37.** If :math:`ABC`, :math:`A'B'C'` be two co-symmedian triangles, then :math:`\cot A + \cot A' = \cot B + \cot B' = \cot C + \cot C' = \frac{2}{3} \cot \omega`. (TUCKER.)
+
+**38.** If :math:`\Omega` be a Brocard point of the triangle :math:`ABC`, and :math:`\rho_1`, :math:`\rho_2`, :math:`\rho_3` the circumradii of the triangles :math:`A\Omega B`, :math:`B\Omega C`, :math:`C\Omega A`; then :math:`\rho_1 \rho_2 \rho_3 = R^3`. (TUCKER.)
+
+**39.** If :math:`\Omega` be a Brocard point of a harmonic polygon of :math:`n` sides, :math:`\rho_1`, :math:`\rho_2`, :math:`\rho_3`, &c., the circumradii of the triangles :math:`A\Omega B`, :math:`B\Omega C`, :math:`C\Omega D`, &c.; then :math:`\rho_1 \rho_2 \rho_3 \ldots \rho_n = 2^n \cos^n \frac{\pi}{2n} R^n`.
+
+**40.** If the line joining two corresponding points of directly similar figures, :math:`F_1`, :math:`F_2`, :math:`F_3`, described on the sides of the triangle :math:`ABC`, pass through the centroid, the three corresponding points are collinear, and the locus of each is a circle.
+
+**Dem.**—Let :math:`D_1`, :math:`D_2`, collinear with the centroid :math:`G`, be corresponding points of :math:`F_1`, :math:`F_2`, and let :math:`AN`, :math:`BM`, :math:`CL` be the medians intersecting in :math:`G`. Join :math:`ND_1`, :math:`MD_2`, and produce to meet parallels to :math:`D_1 D_2` drawn through :math:`A`, :math:`B` in the points :math:`A'`, :math:`B'`. Now, from the construction :math:`NA' = 3ND_1`, and :math:`MB' = 3MD`; and since :math:`D_1`, :math:`D_2` are corresponding points of :math:`F_1`, :math:`F_2`; :math:`A'`, :math:`B'` are corresponding points; and :math:`AA'`, :math:`BB'` being each parallel to :math:`D_1 D_2`, are parallel to one another. Again, let :math:`D_3` be the point of :math:`F_3` which corresponds to :math:`D_1`, :math:`D_2`; and :math:`C'` that which corresponds to :math:`A'`, :math:`B'`; then the lines :math:`AA'`, :math:`BB'`, :math:`CC'` are parallel; and since :math:`LD_3 = \frac{1}{3}LC'`, and :math:`LG = \frac{1}{3}LC`; :math:`D_3 G` is parallel to :math:`CC'`. Hence :math:`D_1`, :math:`D_2`, :math:`D_3` are collinear; and since the loci of :math:`A'`, :math:`B'`, :math:`C'` are circles, the loci of :math:`D_1`, :math:`D_2`, :math:`D_3` are circles. These are called M'CAY's circles. It is evident that each of them passes through two double points, and through the centroid.
+
+**41.** The polar of the symmedian point of a triangle, with respect to Lemoine's first circle, is the radical axis of that circle and the circumcircle.
+
+**42.** The centre of perspective of the triangles :math:`ABC`, :math:`pqr` (Section III., Prop. 2, *Cor.* 2) is the pole of the line :math:`\Omega\Omega'`, with respect to the Brocard circle.
+
+**43.** The axis of perspective of Brocard's first and second

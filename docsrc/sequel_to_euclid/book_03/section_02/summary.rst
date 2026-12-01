@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Book III — Section II: Summary
 :layout: book
 :canonical_id: Book III, Section II Summary
 :order: 2
-:folio: 0075–0078 (p. 49–52)
+:folio: 0075
+:folios: 0075, 0076, 0077, 0078
 
 .. _casey-book-03-sec-02-summary:
 
@@ -11,9 +13,6 @@ Book III — Section II: Summary
 ==============================
 
 .. rubric:: Structured Decomposition of Book III Exercises (Exercises 1–49, pp. 49–52)
-
-.. folio:: 0075
-   :page: 49
 
 Overview of Geometric Themes
 ----------------------------

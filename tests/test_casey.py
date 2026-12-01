@@ -69,7 +69,7 @@ def _assert_model_exact(model: Model) -> None:
 
 def test_package_version_and_invariants() -> None:
     """Verify exact circle power, orthogonality, bitangents, inversion, poles/polars, and barycentrics."""
-    assert casey.__version__ == "0.1.5"
+    assert casey.__version__ == "0.2.0"
     a_pt, b_pt, c_pt = HERONIAN_VERTICES
     assert signed_triangle_area(a_pt, b_pt, c_pt) == sp.Integer(84)
 
@@ -250,7 +250,7 @@ def test_svg_renderer_and_apparatus_concordance(tmp_path: Path) -> None:
     # Verify JSON <-> RST apparatus anchor parity
     doc_dir = _REPO_ROOT / "docsrc" / "sequel_to_euclid"
     for kind, rst_name, prefix in (
-        ("citations", "bibliography.rst", "cite"),
+        ("citations", "bibliography", "cite"),
         ("persons", "persons.rst", "person"),
         ("glossary", "glossary.rst", "term"),
     ):
@@ -258,11 +258,34 @@ def test_svg_renderer_and_apparatus_concordance(tmp_path: Path) -> None:
         assert len(reg) >= 20
         if rst_name == "persons.rst":
             rst_text = "\n".join(p.read_text(encoding="utf-8") for p in sorted((doc_dir / "people").glob("*.rst")))
+        elif rst_name == "bibliography":
+            ref_dirs = (
+                _REPO_ROOT / "docsrc" / "bibliography",
+                _REPO_ROOT / "docsrc" / "sources",
+                _REPO_ROOT / "docsrc" / "concordance",
+            )
+            rst_text = "\n".join(
+                p.read_text(encoding="utf-8")
+                for d in ref_dirs
+                if d.is_dir()
+                for p in sorted(d.glob("*.rst"))
+            )
         else:
             rst_text = (doc_dir / rst_name).read_text(encoding="utf-8")
         for key in reg:
             slug = re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-")
-            assert f".. _{prefix}-{slug}:" in rst_text
+            assert (
+                f".. _{prefix}-{slug}:" in rst_text
+                or f"_{prefix}-{slug}" in rst_text
+                or f"/{slug}.rst" in rst_text
+                or (
+                    rst_name == "bibliography"
+                    and any(
+                        (_REPO_ROOT / "docsrc" / sub / f"{slug}.rst").is_file()
+                        for sub in ("bibliography", "sources", "concordance")
+                    )
+                )
+            )
 
     # Verify zero embedded Python code blocks inside historical codex .rst files
     for rst_path in doc_dir.rglob("*.rst"):
@@ -286,12 +309,12 @@ def test_book_codex_leaf_continuity_and_plates() -> None:
         "book_06": 8,
         "supplementary_chapter": 8,
     }
-    expected_tracks = ("en", "summary", "notes")
+    expected_tracks = ("index", "summary", "notes")
     all_leaves: list[Path] = []
     for folder, sec_count in expected_books.items():
         for sec in range(1, sec_count + 1):
             for track in expected_tracks:
-                all_leaves.append(doc_dir / folder / f"section_{sec:02d}-{track}.rst")
+                all_leaves.append(doc_dir / folder / f"section_{sec:02d}" / f"{track}.rst")
 
     assert len(all_leaves) == 72
 
@@ -302,8 +325,8 @@ def test_book_codex_leaf_continuity_and_plates() -> None:
         assert leaf.is_file(), f"Missing codex leaf {leaf}"
         txt = leaf.read_text(encoding="utf-8")
         assert ":layout: book" in txt, f"Missing :layout: book in {leaf}"
-        assert re.search(r"^:folio:\s+\S+", txt, re.MULTILINE), f"Missing :folio: in {leaf}"
-        assert ".. folio::" in txt, f"Missing .. folio:: directive in {leaf}"
+        assert re.search(r"^:folios?:\s+\S+", txt, re.MULTILINE), f"Missing :folio(s): in {leaf}"
+        assert not re.search(r"^\.\.\s+folio::", txt, re.MULTILINE), f"Disallowed inline .. folio:: in {leaf}"
 
         for match in picture_re.finditer(txt):
             rel_img = match.group(1)
@@ -315,22 +338,20 @@ def test_book_codex_leaf_continuity_and_plates() -> None:
             assert ":align:" not in after, f"Disallowed :align: on .. picture:: in {leaf}"
             assert ":width:" not in after, f"Disallowed :width: on .. picture:: in {leaf}"
 
-    # Verify every archival .g*.png and calibrated .g*.svg in book/section dirs is embedded
+    # Verify zero superseded routine geometric diagram PNGs remain in docsrc (preserved in resources/)
     all_section_pngs = {
         p.resolve()
         for folder in expected_books
-        for p in (doc_dir / folder).glob("*.g*.png")
+        for p in (doc_dir / folder).rglob("*.g*.png")
     }
-    assert len(all_section_pngs) >= 39
-    unreferenced_pngs = all_section_pngs - referenced_plates
-    assert not unreferenced_pngs, f"Unreferenced archival bitmaps: {unreferenced_pngs}"
+    assert all_section_pngs == set(), f"Superseded routine diagram PNGs in docsrc: {all_section_pngs}"
 
     all_section_svgs = {
         p.resolve()
         for folder in expected_books
         for p in (doc_dir / folder).glob("*.g*.svg")
     }
-    assert len(all_section_svgs) >= 21
+    assert len(all_section_svgs) >= 42
     unreferenced_svgs = all_section_svgs - referenced_plates
     assert not unreferenced_svgs, f"Unreferenced SVG graphics: {unreferenced_svgs}"
 

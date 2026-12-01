@@ -1,0 +1,10 @@
+:folio: 0251
+:page: 225
+:unit: supplementary_chapter/section_07
+
+Folio 0251 Notes
+================
+
+- Visually verified conclusion of Prop. 3 Demonstration, Def. IV (*perspective centre*), Prop. 4 with Demonstration, Prop. 5 with Demonstration, Def. V (*Tarry's Line* and *Tarry's Polygon*), and the opening of Casey's biographical note on M. Gaston Tarry (continuing onto folio ``0252``).
+- Preserved verbatim minor 1888 quirks: :math:`n(n + 1)/2` printed twice in the conclusion of Prop. 3 Demonstration (mathematically :math:`n(n - 1)/2`), and ``six centres of perspective`` in Prop. 5 Demonstration.
+- No geometric diagrams appear on this folio; omitted running header (``GENERAL THEORY OF ASSOCIATED FIGURES. 225``) and Google watermark. No Errata entries apply to p. 225.

@@ -1,0 +1,10 @@
+:folio: 0042
+:page: 16
+:unit: book_01/section_01
+
+Folio 0042 Notes
+================
+
+- Completes Prop. 21 (Cor. 3), proves Prop. 22 (minimum perimeter of isosceles triangle / equilateral polygon, with Cor.), and opens Prop. 23 (deducibles from Euclid I.47, parts (1), (2), and start of (3), continuing onto folio 0043, p. 17).
+- Scan includes one unextracted woodcut diagram of the Euclid I.47 squares configuration (labeled ``A, B, C, D, E, F, G, H, K, L, N, O, Q, R``); no ``0042.json`` / SVG exists yet.
+- Preserves British spelling ``connexion`` and lowercase Roman numeral ``xlvii.``; running header ``16  A SEQUEL TO EUCLID.`` omitted.

@@ -1,0 +1,22 @@
+:folio: 0062
+:page: 36
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0062 (p. 36)
+==================
+
+each being right; :math:`\therefore FAO = OCD`; but :math:`OCD = GAF` (xxi.); :math:`\therefore FAO = FAG`, and :math:`AFO = AFG`, each being right, and :math:`AF` common. Hence :math:`OF = FG`.
+
+.. rubric:: Prop. 14.
+
+.. enunciation::
+
+   The line joining any point :math:`P`, in the circumference of a circle, to the point of intersection of the perpendiculars of an inscribed triangle, is bisected by the line of collinearity of the feet of the perpendiculars from :math:`P` on the sides of the triangle.
+
+Let :math:`P` be the point; :math:`PH`, :math:`PL` two of the :math:`\perp\text{s}` from :math:`P` on the sides; thus :math:`HL` is the line of collinearity of the feet of the :math:`\perp\text{s}` from :math:`P` on the sides of the :math:`\triangle`. Let :math:`CF` be the :math:`\perp` from :math:`C` on :math:`AB`; produce :math:`CF` to :math:`G`, and make :math:`OF = FG`; then :math:`O` is the point of intersection of the :math:`\perp\text{s}` of the :math:`\triangle`. Join :math:`OP`, intersecting :math:`HL` in :math:`I`: it is required to prove that :math:`OP` is bisected in :math:`I`.
+
+**Dem.**—Join :math:`AP`, :math:`PG`, and let :math:`PG` intersect :math:`HL` in :math:`K`, and :math:`AB` in :math:`E`. Join :math:`OE`. Now, since :math:`APLH` is a quadrilateral in a :math:`\odot`, the :math:`\angle PHK = PAC = PGC = HPK`; :math:`\therefore PK = KH`. Hence :math:`KH = KE`, and :math:`PK = KE`. Again, since :math:`OF = FG`, and :math:`FE` common, :math:`\angle GEF = OEF`; but :math:`GEF = KEH = KHE`; :math:`\therefore \angle OEF = KHE`; :math:`\therefore OE` is :math:`\parallel` to :math:`KH`; and since :math:`EP` is bisected in :math:`K`, :math:`OP` is bisected in :math:`I`.
+
+*Cor.*—If :math:`X`, :math:`Y`, :math:`Z`, :math:`W` be the points of intersection of the :math:`\perp\text{s}` of the four :math:`\triangle\text{s}` :math:`AFE`, :math:`CDE`, :math:`ABC`, :math:`DBF` (see fig., *Cor. 2*, Prop. 12), then :math:`X`, :math:`Y`, :math:`Z`, :math:`W` are collinear. For let :math:`L` denote the line of collinearity of the feet of the :math:`\perp\text{s}` from :math:`P` on the sides of the four :math:`\triangle\text{s}`. Join :math:`PX`, :math:`PY`, :math:`PZ`, :math:`PW`. Then, since :math:`L` joins the points of bisection of the sides of the :math:`\triangle PXY`, the line :math:`XY` is :math:`\parallel` to :math:`L`. Similarly, :math:`YZ`, :math:`ZW` are each :math:`\parallel` to :math:`L`. Hence :math:`XY`, :math:`YZ`, :math:`ZW` form one continuous line.

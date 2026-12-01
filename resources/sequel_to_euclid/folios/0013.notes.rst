@@ -1,0 +1,10 @@
+:folio: 0013
+:page: ix
+:unit: front_matter
+
+Folio 0013 Notes
+================
+
+- Opening page of the Table of Contents (unnumbered recto p. ix), covering Book I (Sections I–II) and the beginning of Book II (Section I, pp. 21–22).
+- The top bar of ``T`` in ``The articles marked with asterisks may be omitted on a first reading.`` is lightly clipped in the scan.
+- Leading omission asterisk on ``*Centre of mean position,`` escaped as ``\*`` for clean Docutils parsing; dot leaders omitted in favor of a two-column list-table.

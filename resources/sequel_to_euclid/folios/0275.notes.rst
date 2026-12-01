@@ -1,0 +1,10 @@
+:folio: 0275
+:page: 249
+:unit: index
+
+Folio 0275 Notes
+================
+
+- Visually verified the opening Index page (unnumbered p. 249, two-column layout covering entries from *Adjoint points* through *Circle — coaxal*, with a centered decorative rule beneath ``INDEX.``).
+- Verified all old-style numerals at high magnification; preserved minor 1888 punctuation details verbatim (missing final period after ``Brocard's — first triangle, 191``, missing comma after ``Longchamps' 247.``, and raised period after ``110.``).
+- Structured the two columns as alphabetical bullet lists under ``.. rubric::`` headings using em-dashes (``—``) for printed ditto rules; no diagrams on this folio.

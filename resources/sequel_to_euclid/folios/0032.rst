@@ -1,0 +1,26 @@
+:folio: 0032
+:page: 6
+:unit: book_01/section_01
+:kind: body
+:language: en
+
+Folio 0032 (p. 6)
+=================
+
+:math:`A` and :math:`B` be two fixed points, and if a variable point :math:`P` moves so that the area of the :math:`\triangle ABP` retains the same value during the motion, the locus of :math:`P` will be a right line :math:`\parallel` to :math:`AB`.
+
+.. rubric:: Prop. 8.
+
+.. enunciation::
+
+   If :math:`AB`, :math:`CD` be two lines given in position and magnitude, and if a point :math:`P` moves so that the sum of the areas of the triangles :math:`ABP`, :math:`CDP` is given, the locus of :math:`P` is a right line.
+
+**Dem.**—Let :math:`AB`, :math:`CD` intersect in :math:`O`; then cut off :math:`OE = AB`, and :math:`OF = CD`; join :math:`OP`, :math:`EP`, :math:`EF`, :math:`FP`; then :math:`\triangle APB = OPE`, and :math:`CPD = OPF`; hence the sum of the areas of the :math:`\triangle`\ s :math:`OEP`, :math:`OFP` is given; :math:`\therefore` the area of the quadrilateral :math:`OEPF` is given; but the :math:`\triangle OEF` is evidently given; :math:`\therefore` the area of the :math:`\triangle EFP` is given, and the base :math:`EF` is given; :math:`\therefore` the locus of :math:`P` is a right line :math:`\parallel` to :math:`EF`.
+
+Let the locus in this question be the dotted line in the diagram. It is evident, when the point :math:`P` coincides with :math:`R`, the area of the :math:`\triangle CDP` vanishes; and when the point :math:`P` passes to the other side of :math:`CD`, such as to the point :math:`T`, the area of the :math:`\triangle CDP` must be regarded as negative. Similar remarks hold for the :math:`\triangle APB` and the line :math:`AB`. This is an instance of the principle (see 5, note) that the area of a :math:`\triangle` passes from positive to negative as compared with any given :math:`\triangle` in its own plane, when (in the course of any continuous change) its *vertex crosses its base.*
+
+*Cor.* 1.—If :math:`m` and :math:`n` be any two multiples, and if we make :math:`OE = mAB` and :math:`OF = nCD`, we shall in a similar way have the locus of the point :math:`P` when :math:`m` times :math:`\triangle ABP + n` times :math:`CDP` is given; viz., it will be a right line :math:`\parallel` to :math:`EF`.
+
+*Cor.* 2.—If the line :math:`CD` be produced through :math:`O`, and if we take in the line produced, :math:`OF' = nCD`, we shall get the locus of :math:`P` when :math:`m` times :math:`\triangle ABP - n` times :math:`CDP` is given.
+
+*Cor.* 3.—If three lines, or in general any number of

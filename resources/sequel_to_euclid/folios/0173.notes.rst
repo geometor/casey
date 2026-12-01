@@ -1,0 +1,10 @@
+:folio: 0173
+:page: 147
+:unit: book_06/section_07
+
+Folio 0173 Notes
+================
+
+- Visually verified conclusion of Brianchon's Theorem (via Pascal's Theorem on the inscribed contact hexagon :math:`GHIJKL`) and Theorem (7) with its reciprocation proof and Corollary, concluding Book VI, Section VII.
+- One printed geometric diagram appears at top right: circumscribed hexagon :math:`ABCDEF`, inscribed contact hexagon :math:`GHIJKL`, circle, and concurrent diagonals :math:`AD`, :math:`BE`, :math:`CF`; no calibrated ``0173.g1.svg`` exists in ``folios/`` yet.
+- Typographic note: the proof of (7) cites ``(Cor. 2, Prop. 3)`` verbatim (referring in substance to *Cor.* 3 on p. 144); the hyphen in ``transver-sals`` at the right margin of *Cor.* is lightly inked/clipped.

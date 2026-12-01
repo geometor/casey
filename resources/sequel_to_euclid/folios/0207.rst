@@ -1,0 +1,58 @@
+:folio: 0207
+:page: 181
+:unit: supplementary_chapter/section_03
+:kind: body
+:language: en
+
+Folio 0207 (p. 181)
+===================
+
+Hence
+
+.. math::
+
+   DD' = \frac{a^2 x}{2\Delta} = \frac{a^3}{a^2 + b^2 + c^2}.
+
+In like manner,
+
+.. math::
+
+   EE' = \frac{b^3}{a^2 + b^2 + c^2}, \quad FF' = \frac{c^3}{a^2 + b^2 + c^2}.
+
+On account of this property, Mr. Tucker called the Lemoine circle "The Triplicate Ratio" circle.
+
+.. rubric:: Cor. 3.
+
+.. enunciation::
+
+   The six triangles into which the Lemoine hexagon is divided by lines from :math:`K` to its angular points are each similar to the triangle :math:`ABC`.
+
+.. rubric:: Cor. 4.
+
+.. enunciation::
+
+   If lines drawn from the angles of a triangle :math:`ABC`, through a Brocard point, meet the circumcircle again in :math:`A', B', C'`, the figure :math:`AB'CA'BC'` is a Lemoine hexagon.
+
+.. rubric:: Prop. 2.
+
+.. enunciation::
+
+   The radical axis of Lemoine's circle and the circumcircle is the Pascal's line of the Lemoine hexagon.
+
+**Dem.**—Let :math:`FE` produced meet :math:`BC` in :math:`X`. Then since :math:`FE'` is antiparallel to :math:`BC`, the points :math:`BFE'C` are concyclic. Hence the rectangle :math:`BX \cdot CX = FX \cdot E'X`. Therefore the radical axis of the Lemoine circle and the circumcircle passes through :math:`X`. Hence the proposition is proved.
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   The polar of the symmedian point, with respect to the Lemoine circle, is the Pascal's line of the Lemoine hexagon.
+
+For since :math:`DFE'D'` is a quadrilateral inscribed in the Lemoine circle, the polar of :math:`K` passes through :math:`X`. In like manner, it passes through each pair of intersections of opposite sides.
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   If the chords :math:`DE, D'E'` intersect in :math:`p`, :math:`EF, E'F'` in :math:`q`, and :math:`FD, F'D'` in :math:`r`, the triangle :math:`pqr` is in perspective with :math:`ABC`.
+
+**Dem.**—Join :math:`Aq, Cp`, and let them meet in :math:`T`; then denoting the perpendiculars from :math:`T` on the sides of :math:`ABC` by :math:`\alpha, \beta, \gamma`, respectively, we have :math:`\alpha : \beta ::` perpendicular from :math:`p` on :math:`BC` : perpendicular from :math:`p` on

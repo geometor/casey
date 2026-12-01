@@ -1,0 +1,11 @@
+:folio: 0117
+:page: 91
+:unit: book_06/section_03
+
+Folio 0117 Notes
+================
+
+- Visually verified Book VI, Section III (p. 91): Corollary to Prop. 6 (harmonic section of any transversal of a harmonic pencil), Prop. 7 (harmonic property of the complete quadrilateral), and the opening of Prop. 8 (polars of four harmonic collinear points form a harmonic pencil, breaking mid-sentence at "let" onto folio 0118).
+- Verified key invariants: :math:`G'C' = C'H'` via Prop. 3, Sec. I; :math:`OG = GH` via Prop. 8, Sec. I yielding harmonic pencils :math:`(F\,.\,AOBE)` and :math:`(E\,.\,AODF)`.
+- Linked calibrated vector diagram ``0117.g1.svg`` for Prop. 7; scan also contains an unextracted second diagram under Prop. 8 showing circle :math:`X` (centre :math:`O`), collinear harmonic points :math:`A, C, B, D`, pole :math:`P`, and the circle on diameter :math:`OP` through :math:`A', C', B', D'` (no ``0117.g2.svg`` present in ``folios/``).
+- Preserved Casey's exact wording (including "; meet :math:`BC` in :math:`G`") and omitted running header ("BOOK VI. 91").

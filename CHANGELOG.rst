@@ -2,6 +2,14 @@
 Changelog
 =========
 
+0.2.0 (2026-12-01)
+------------------
+
+- **added**: Complete 276-folio auditable archival layer under ``resources/sequel_to_euclid/``: canonical ``structure_map.json`` (270 visually verified content folios + 6 blank/Google-boilerplate leaves), ``resources/folio_reviews.json``, and direct 1-folio-per-turn multimodal scan-vision transcriptions (``<NNNN>.rst`` + ``<NNNN>.notes.rst``) across Preface, Contents, Books I–IV, Book VI, and the Supplementary Chapter on Recent Geometry of the Triangle.
+- **added**: Deterministic ``geometor.casey.assemble`` pipeline (wired to ``publish assemble``) and ``tests/test_assemble.py`` compiling all 24 Book Codex units with verified mid-page section splits, synthetic heading stripping, unique footnote lifting, and auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables in every ``notes.rst``.
+- **added**: Complete ``summary.rst`` coverage across all Book Codex containers and section units.
+- **changed**: Synced all 42 calibrated ``.euclid-graphic`` SVGs and 39 archival crops into ``resources/sequel_to_euclid/folios/``, pruned superseded routine diagram PNGs from ``docsrc/`` (switching the hero card to ``0205.g1.svg``), removed 48 duplicate root scans and 827 Google watermark fragments (``extracted_text/``, ``extracted_graphics/``), and migrated all inline ``.. folio::`` directives to footer-only ``:folios:`` frontmatter (``nav.book-footer-folios``).
+
 0.1.5 (2026-11-15)
 ------------------
 

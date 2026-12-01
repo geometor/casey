@@ -1,0 +1,10 @@
+:folio: 0088
+:page: 62
+:unit: book_04/section_01
+
+Folio 0088 Notes
+================
+
+- Visually verified conclusion of Prop. 8(1), complete parts (2)–(5) (half-sum and half-difference segment/rectangle identities on the circumcircle perpendicular diameter), and enunciation plus opening Dem. of Prop. 9 (incentre as barycentre with weights a, b, c; concludes on p. 63).
+- One printed geometric diagram appears at Prop. 9 showing triangle ABC (sides a, b), incentre O, angle bisector COLM, and perpendiculars AL, BM on CO produced; no ``.g*.svg`` exists in ``folios/`` yet.
+- Typographic note: Prop. 8(3) uses primed foot ``G'``; Prop. 9 Dem. breaks mid-clause at ``∠ ACL = BCM;`` to continue on p. 63.

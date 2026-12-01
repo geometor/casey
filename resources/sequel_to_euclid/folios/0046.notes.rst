@@ -1,0 +1,10 @@
+:folio: 0046
+:page: 20
+:unit: book_01/section_02
+
+Folio 0046 Notes
+================
+
+- Concluding page of Book I, Section II (*Exercises*), covering Exercises 42–46.
+- Authentic 1888 typographical error preserved verbatim in Exercise 46: the final explicit term of the displayed equation prints ``d . OO'`` where ``d . DD'`` is mathematically intended.
+- No diagrams appear on this folio; displayed weighted mean-centre identities in Exercises 45–46 encoded in ``.. math::`` blocks. Running header ``20  A SEQUEL TO EUCLID.`` omitted.

@@ -1,0 +1,10 @@
+:folio: 0231
+:page: 205
+:unit: supplementary_chapter/section_06
+
+Folio 0231 Notes
+================
+
+- Visually verified opening of Section VI (*Theory of Harmonic Polygons*): Defs. I–VI (harmonic polygon, symmedian point :math:`K`, symmedian lines, co-symmedian figures, Brocard circle on :math:`OK`, Brocard angle :math:`\omega`), and Prop. 1 (inversion of a regular polygon produces a harmonic polygon) with opening of its demonstration (continuing onto folio 0232).
+- No diagrams on this folio.
+- Omitted running header (``THEORY OF HARMONIC POLYGONS. 205``) and Google watermark.

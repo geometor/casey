@@ -1,0 +1,10 @@
+:folio: 0175
+:page: 149
+:unit: book_06/section_08
+
+Folio 0175 Notes
+================
+
+- Visually verified Book VI, Section VIII, Miscellaneous Exercises 9–20, including the two displayed harmonic-bisector identities in Ex. 17.
+- No printed geometric diagram appears on this folio; no ``.g*.svg`` asset is expected.
+- Typographic notes: Ex. 16 drops the final ``l`` of ``quadrilatera`` (printed verbatim); Ex. 18 lacks a terminal period in the print; Ex. 10 cites ``Prop. 3, Cor. 2, Section VII.`` verbatim; Ex. 12 fraction verified visually and mathematically as :math:`\frac{1}{8}`\ th.

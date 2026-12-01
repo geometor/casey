@@ -1,0 +1,10 @@
+:folio: 0043
+:page: 17
+:unit: book_01/section_02
+
+Folio 0043 Notes
+================
+
+- Completes Book I, Section I, Prop. 23 (conclusion of part (3) and statements (4)–(5)) and opens Section II (*Exercises*), covering Exercises 1–10.
+- No diagrams appear on this folio; displayed equations for Prop. 23 (3) encoded in ``.. math::`` blocks (light ink smudge on the exponent of ``AC^2`` verified geometrically).
+- Printer's signature ``C`` at the foot of the page and running header ``BOOK I.  17`` omitted per protocol.

@@ -1,0 +1,10 @@
+:folio: 0221
+:page: 195
+:unit: supplementary_chapter/section_05
+
+Folio 0221 Notes
+================
+
+- Visually verified historical attribution note on H. Brocard (1876–1883), Neuberg, M'Cay, and Tucker, followed by Section V, Prop. 1 (Brocard's first triangle is inversely similar to :math:`ABC`) and the opening of its demonstration (continuing onto folio 0222).
+- Verified geometric diagram ``0221.g1.svg`` matching the printed figure of :math:`ABC`, circumcentre :math:`O`, symmedian point :math:`K`, Brocard circle with :math:`A', B', C', \Omega, \Omega'`, Lemoine points :math:`D, D', E, E', F, F'`, and side midpoints :math:`X, Y, Z`.
+- Omitted running header (``THEORY OF FIGURES DIRECTLY SIMILAR. 195``) and Google watermark.

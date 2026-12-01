@@ -1,0 +1,9 @@
+:folio: 0008
+:page: iv
+:unit: front_matter
+
+Folio 0008 Notes
+================
+
+- Imprint / printer's colophon on the verso of the title page: Dublin, Printed at the University Press, by Ponsonby and Weldrick.
+- No diagrams, footnotes, or page numbers appear on this leaf.

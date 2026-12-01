@@ -1,0 +1,10 @@
+:folio: 0215
+:page: 189
+:unit: supplementary_chapter/section_04
+
+Folio 0215 Notes
+================
+
+- Visually verified Exercises 16–20 concluding Section III, followed by Section IV (*General Theory of a System of Three Similar Figures*): Notation, Def. 1 (triangle and circle of similitude), and statement of Prop. 1.
+- Noted minor 1888 print font slip in Notation where italic ``a_1`` is printed for the angle :math:`\alpha_1` (parallel to :math:`\alpha_2, \alpha_3` in the same sentence); transcribed verbatim.
+- No diagrams on this folio; omitted running header (``A SYSTEM OF THREE SIMILAR FIGURES. 189``) and Google watermark.

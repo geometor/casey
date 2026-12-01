@@ -1,0 +1,28 @@
+:folio: 0063
+:page: 37
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0063 (p. 37)
+==================
+
+.. rubric:: Prop. 15.
+
+.. enunciation::
+
+   Through one of the points of intersection of two given circles to draw a line, the sum of whose segments intercepted by the circles shall be a maximum.
+
+**Analysis.**—Let the :math:`\odot\text{s}` intersect in the points :math:`P`, :math:`R`, and let :math:`APB` be any line through :math:`P`. From :math:`O`, :math:`O'`, the centres of the :math:`\odot\text{s}`, let fall the :math:`\perp\text{s}` :math:`OC`, :math:`O'D`, and draw :math:`O'E \parallel` to :math:`AB`. Now, it is evident that :math:`AB = 2CD = 2O'E`; and that the semicircle described on :math:`OO'` as diameter will pass through :math:`E`. Hence it follows that if :math:`AB` is a maximum, the chord :math:`O'E` will coincide with :math:`OO'`. Therefore :math:`AB` must be :math:`\parallel` to the line joining the centres of the :math:`\odot\text{s}`.
+
+*Cor. 1.*—If it were required to draw through :math:`P` a line such that the sum of the segments :math:`AP`, :math:`PB` may be equal to a given line, we have only to describe a :math:`\odot` from :math:`O'` as centre, with a line equal half the given line as radius; and the place where this :math:`\odot` intersects the :math:`\odot` on :math:`OO'` as diameter will determine the point :math:`E`; and then through :math:`P` draw a :math:`\parallel` to :math:`O'E`.
+
+**Def.**—*A triangle is said to be given in species when its angles are given.*
+
+.. rubric:: Prop. 16.
+
+.. enunciation::
+
+   To describe a triangle of given species whose sides shall pass through three given points, and whose area shall be a maximum.
+
+**Analysis.**—Let :math:`A`, :math:`B`, :math:`C` be the given points, :math:`DEF` the required :math:`\triangle`; then, since the triangle :math:`DEF` is given in species, the :math:`\angle\text{s}` :math:`D`, :math:`E`, :math:`F` are given, and the lines :math:`AB`, :math:`BC`, :math:`CA` are given by hypothesis; :math:`\therefore` the :math:`\odot\text{s}` about the :math:`\triangle\text{s}` :math:`ABF`, :math:`BCD`, :math:`CAE` are given. These three :math:`\odot\text{s}` will intersect in a common point. For, let the two first intersect in :math:`O`. Join :math:`AO`, :math:`BO`, :math:`CO`; then :math:`\angle AFB + AOB =` two right :math:`\angle\text{s}`; and :math:`BDC + BOC =` two right :math:`\angle\text{s}`; :math:`\therefore` the :math:`\angle\text{s}` :math:`AFB`, :math:`BDC`, :math:`AOB`, :math:`COB =` four right :math:`\angle\text{s}`, and the :math:`\angle\text{s}`

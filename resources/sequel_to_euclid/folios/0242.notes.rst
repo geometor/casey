@@ -1,0 +1,10 @@
+:folio: 0242
+:page: 216
+:unit: supplementary_chapter/section_06
+
+Folio 0242 Notes
+================
+
+- Visually verified continuation of Prop. 10 Cor. 2, covering items :math:`1^\circ` (Cosine Circle), :math:`2^\circ` (Lemoine Circle), :math:`3^\circ`, :math:`4^\circ`, :math:`5^\circ` (Taylor's Circle reduction), and :math:`6^\circ` (Tucker's circle as a Taylor's circle of a co-Brocardal triangle).
+- **Errata (folio ``0025``, p. 216, line 6)**: Official 1888 Errata directs: *"for radius read diameter"* in item :math:`2^\circ` (*"its radius is equal to* :math:`R \sec \omega`*"*). A reader's manuscript correction ``diameter`` is visibly pencilled above the crossed-through printed word ``radius`` on the scan; transcribed verbatim as printed (``radius``).
+- Preserved verbatim phrasing in item :math:`3^\circ` (*"and the radius is equal* :math:`R \sin \omega \operatorname{cosec}(\omega + \pi/4)`*"*, omitting *"to"*). No geometric diagrams appear on this folio; running header (``216 A SEQUEL TO EUCLID.``) and Google watermark omitted.

@@ -1,0 +1,10 @@
+:folio: 0066
+:page: 40
+:unit: book_03/section_01
+
+Folio 0066 Notes
+================
+
+- Visually verified conclusion of the instantaneous-rotation scholium and alternative demonstration of Prop. 18, followed by complete Prop. 19 (tangent bisected at contact cuts off minimum triangle) and Corollaries 1–2 (minimum circumscribed equilateral triangle and regular polygon).
+- One printed geometric diagram appears at Prop. 19 showing angle COD, concave arc AB, tangent CD at P, second tangent EF at Q, and parallel GH through P; no ``.g*.svg`` exists in ``folios/`` yet.
+- Typographic note: the second demonstration of Prop. 18 shifts lettering from ``FMG`` to ``FGM`` and ``ABM`` to ``AMB`` across lines; preserved verbatim.

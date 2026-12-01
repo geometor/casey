@@ -1,0 +1,10 @@
+:folio: 0176
+:page: 150
+:unit: book_06/section_08
+
+Folio 0176 Notes
+================
+
+- Visually verified Book VI, Section VIII, Miscellaneous Exercises 21–30, including the full demonstration of Ex. 22 (square :math:`CDFE` formed by the circle :math:`GDH` tangent to the Euclid I. 1 intersecting circles :math:`O, O'` and their line of centres).
+- One printed geometric diagram appears alongside Ex. 22: two equal intersecting circles with centres :math:`O, O'` on diameter line :math:`AD'DOCO'B`, radical axis :math:`EE'`, tangent circle :math:`GDH` (centre :math:`O''`, diameter :math:`DF`), and square :math:`CDFE`; no calibrated ``0176.g1.svg`` exists in ``folios/`` yet.
+- Typographic note: verified primed labels :math:`O'`, :math:`O''`, :math:`D'`, :math:`EE'`, and original circle naming variation ``GDH`` / ``GHD`` within Ex. 22.

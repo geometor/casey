@@ -1,0 +1,10 @@
+:folio: 0170
+:page: 144
+:unit: book_06/section_07
+
+Folio 0170 Notes
+================
+
+- Visually verified conclusion of the demonstration of Book VI, Section VII, Prop. 3 (constant angles :math:`\angle AEA'` and :math:`\angle AFA'`), Corollaries 1–4 on homographic divisions and poles/inverses, and the complete enunciation of Prop. 4 defining polar reciprocation with respect to an arbitrary circle :math:`X`.
+- No printed geometric diagram appears on this folio; no ``.g*.svg`` asset is expected.
+- Typographic note: verified primed labels :math:`A'`, :math:`O'`, angle equality :math:`\angle OAE = A'EO'`, and italicized enunciation of Prop. 4 ending cleanly at the foot of p. 144.

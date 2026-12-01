@@ -1,0 +1,18 @@
+:folio: 0262
+:page: 236
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0262 (p. 236)
+===================
+
+**34.** :math:`A'`, :math:`C'` are corresponding points of figures :math:`F_2`, :math:`F_1` directly similar described on the sides :math:`BC`, :math:`AB` of a given triangle: if :math:`AA'`, :math:`CC'` be parallel, the loci of the points :math:`A`, :math:`C` are circles.
+
+**Dem.**—Let :math:`S` be the double point of the figures, and :math:`D` the point of :math:`F_2`, which corresponds to :math:`C` in :math:`F_1`. Join :math:`DA'`, and produce :math:`CC'` to meet it in :math:`E`. Now, since :math:`S` is the double point of the figures :math:`ABCC'`, :math:`BCDA'`, the triangles :math:`SCC'`, :math:`SDA'` are equiangular; therefore the angle :math:`SCC'` is equal to :math:`SDA'`. Hence the points :math:`S`, :math:`D`, :math:`E`, :math:`C`, are concyclic; therefore the angle :math:`DEC` is equal to the supplement of :math:`DSC`; that is, equal to :math:`ABC`; therefore :math:`DA'A` is equal to :math:`ABC`, and is given. Hence the locus of :math:`A'` is a circle.
+
+**35.** The Brocard angles of the triangles :math:`ABC`, :math:`BCA'` are equal.
+
+**Dem.**—Let the circle about the triangle :math:`DA'A` cut :math:`AB` in :math:`F`.
+
+Join :math:`DF`, :math:`CF`; then the angle :math:`DFB` is equal to :math:`DA'A` [*Euc.* III., XXII.]; therefore it is equal to :math:`BCD`. Hence the triangles :math:`BCA`, :math:`BCF`, :math:`BCD` are equiangular. Hence the circle which is the locus of the vertex when the base :math:`BC` is given, and the Brocard angle

@@ -1,0 +1,10 @@
+:folio: 0037
+:page: 11
+:unit: book_01/section_01
+
+Folio 0037 Notes
+================
+
+- Completes Prop. 14 (construction, proof, and escribed-square corollary with primed points ``F', G', H', I', J'``) and proves Prop. 15 (*To divide a given line AB into any number of equal parts.*), closing with the opening of a theorem-form remark continuing onto folio 0038 (p. 12).
+- Scan includes one unextracted woodcut diagram for Prop. 15 (points ``A, B, C, D, E, F, G, H, I, K, L, M``); no ``0037.json`` / SVG exists yet.
+- Verbatim vertex-order variation preserved in Prop. 14 (``GIJH`` in Con., ``IGHJ`` in Dem.); running header ``BOOK I.  11`` omitted.

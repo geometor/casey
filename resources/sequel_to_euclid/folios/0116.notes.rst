@@ -1,0 +1,10 @@
+:folio: 0116
+:page: 90
+:unit: book_06/section_03
+
+Folio 0116 Notes
+================
+
+- Visually verified Prop. 5 (harmonic division of any transversal through the base midpoint ``D`` by the sides and vertex parallel ``CE``: :math:`EF : FD :: EG : GD`), the Definitions of a harmonic pencil ``(C . FDGE)``, vertex, rays, and conjugate rays, and Prop. 6 (bisection of a line ``GCH`` parallel to the fourth ray ``OD``: :math:`GC = CH`).
+- Two printed diagrams appear on this folio: Prop. 5 (triangle ``ABC``, midpoint ``D``, median ``CD``, parallel ``CE``, and transversal ``FDGE``) and Prop. 6 (harmonic pencil ``(O . ABCD)`` with parallels ``GCH`` and ``G'C'H'`` to ``OD`` and second transversal ``A'C'B'D'``); neither has a calibrated ``.g*.svg`` in ``folios/``.
+- Typographic note: ``DEFS.`` is set in small capitals in the 1888 scan; the final punctuation after ``OD : GC`` before capitalized ``Hence`` is lightly smudged (normalized to a period).

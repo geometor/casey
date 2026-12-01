@@ -1,0 +1,10 @@
+:folio: 0152
+:page: 126
+:unit: book_06/section_05
+
+Folio 0152 Notes
+================
+
+- Shared boundary folio concluding Book VI, Section V (Dr. Hart's Lemma and proof of Poncelet's Theorem) and opening Section VI (*Theory of Anharmonic Section*) with the start of the initial Definition (continuing on p. 127).
+- Mathematical invariant verified: Dr. Hart's Lemma pairs the opposite tangency of chords :math:`AB, A'B'` and sides :math:`AA', BB'` to coaxal circles with collinearity of the four contact points :math:`D, D', E, E'`, establishing Poncelet's closure for triangles :math:`ABC, A'B'C'`.
+- Typographic notes: preserved three minor 1888 print slips verbatim—``the sides A, A'`` (for :math:`AA', BB'`), ``A'E : A'D`` (missing prime on :math:`D'`), and ``BE : BD`` (missing prime on :math:`E'`). No diagram appears on this folio (references Prop. 11 figure on p. 124).

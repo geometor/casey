@@ -1,0 +1,37 @@
+:folio: 0096
+:page: 70
+:unit: book_06/section_01
+:kind: body
+:language: en
+
+Folio 0096 (p. 70)
+==================
+
+Let :math:`ABC` be the :math:`\triangle`, :math:`AD` the :math:`\perp`, :math:`AE` the diameter of the :math:`\odot`; then :math:`AB \cdot AC = AE \cdot AD`.
+
+**Dem.**—Since :math:`AE` is the diameter, the :math:`\angle ABE` is right, and :math:`ADC` is right; :math:`\therefore ABE = ADC`; and :math:`AEB = ACD` (III., xxi.); therefore the :math:`\triangle\text{s}` :math:`ABE` and :math:`ADC` are equiangular; and :math:`AB : AE :: AD : AC` (iv.). Hence :math:`AB \cdot AC = AE \cdot AD`.
+
+.. rubric:: Cor.
+
+If :math:`a, b, c` denote the three sides of a triangle, and :math:`R` the radius of the circumscribed circle, then the area of the triangle :math:`= \frac{abc}{4R}`.
+
+For, let :math:`AD` be denoted by :math:`p`, we have (5)
+
+.. math::
+
+   \begin{aligned}
+   & 2pR = bc; \\
+   \text{therefore} \qquad & 2apR = abc, \\
+   & \frac{ap}{2} = \frac{abc}{4R}; \\
+   \text{that is, area of triangle} \qquad & = \frac{abc}{4R}.
+   \end{aligned}
+
+.. rubric:: Prop. 6.
+
+.. enunciation::
+
+   *If a figure of any even number of sides be inscribed in a circle, the continued product of the perpendiculars let fall from any point in the circumference on the odd sides is equal to the continued product of the perpendiculars on the even sides.*
+
+We shall prove this Proposition for the case of a hexagon, and then it will be evident that the proof is general.
+
+Let :math:`ABCDEF` be the hexagon, :math:`O` the point, and let the :math:`\perp\text{s}` from :math:`O` on the lines :math:`AB, BC \ldots FA`, be denoted by :math:`\alpha, \beta, \gamma, \delta, \epsilon, \phi`; let :math:`D` denote the diameter of the :math:`\odot`, and let the lengths of

@@ -1,0 +1,10 @@
+:folio: 0020
+:page: xvi
+:unit: front_matter
+
+Folio 0020 Notes
+================
+
+- Continuation of the Table of Contents (p. xvi), covering Book VI, Section VIII (*Miscellaneous Exercises*, p. 148, with Casey's descriptive note citing Miquel, Malfatti, Bellavitis, and Weill) and opening the *Supplementary Chapter* (Section I, pp. 165–173; Section II, pp. 173–176).
+- Printed ditto marks (``„``) preserved faithfully under ``Isogonal conjugates``, ``Isotomic conjugates``, ``Symmedian point of a triangle,``, and ``Homothetic figures,``.
+- Running header ``xvi  CONTENTS.`` omitted per protocol.

@@ -1,0 +1,42 @@
+:folio: 0175
+:page: 149
+:unit: book_06/section_08
+:kind: body
+:language: en
+
+Folio 0175 (p. 149)
+===================
+
+**9.** The :math:`\perp` from the right angle on the hypotenuse of a right-angled :math:`\triangle` is a harmonic mean between the segments of the hypotenuse made by the point of contact of the inscribed circle.
+
+**10.** If a line be cut harmonically by two :math:`\odot\text{s}`, the locus of the foot of the :math:`\perp`, let fall on it from either centre, is a :math:`\odot`, and it cuts any two positions of itself homographically (see Prop. 3, *Cor.* 2, Section VII.).
+
+**11.** Through a given point to draw a line, cutting the sides of a given :math:`\triangle` in three points, such that the anharmonic ratio of the system, consisting of the given point and the points of section, may be given.
+
+**12.** If squares be described on the sides of a :math:`\triangle` and their centres joined, the area of the :math:`\triangle` so formed exceeds the area of the given triangle by :math:`\frac{1}{8}`\ th part of the sum of the squares.
+
+**13.** The locus of the centre of a :math:`\odot` bisecting the circumferences of two fixed :math:`\odot\text{s}` is a right line.
+
+**14.** Divide a given semicircle into two parts by a :math:`\perp` to the diameter, so that the diameters of the :math:`\odot\text{s}` described in them may be in a given ratio.
+
+**15.** The side of the square inscribed in a :math:`\triangle` is half the harmonic mean between the base and perpendicular.
+
+**16.** The :math:`\odot\text{s}` described on the three diagonals of a quadrilatera are coaxal.
+
+**17.** If :math:`X`, :math:`X'` be the points where the bisectors of the :math:`\angle A` of a :math:`\triangle` and of its supplement meet the side :math:`BC`, and if :math:`Y`, :math:`Y'`; :math:`Z`, :math:`Z'`, be points similarly determined on the sides :math:`CA`, :math:`AB`; then
+
+.. math::
+
+   \frac{1}{XX'} + \frac{1}{YY'} + \frac{1}{ZZ'} = 0\,;
+
+and
+
+.. math::
+
+   \frac{a^2}{XX'} + \frac{b^2}{YY'} + \frac{c^2}{ZZ'} = 0.
+
+**18.** Prove Ptolemy's Theorem, and its converse, by inversion
+
+**19.** A line of given length slides between two fixed lines : find the locus of the intersection of the :math:`\perp\text{s}` to the fixed lines from the extremities of the sliding line, and of the :math:`\perp\text{s}` on the fixed lines from the extremities of the sliding line.
+
+**20.** If from a variable point :math:`P` :math:`\perp\text{s}` be drawn to three sides of a :math:`\triangle`; then, if the area of the :math:`\triangle` formed by joining the feet of these :math:`\perp\text{s}` be given, the locus of :math:`P` is a circle.

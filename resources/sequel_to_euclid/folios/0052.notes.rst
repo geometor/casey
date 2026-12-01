@@ -1,0 +1,10 @@
+:folio: 0052
+:page: 26
+:unit: book_02/section_01
+
+Folio 0052 Notes
+================
+
+- Visually verified conclusion and centroid corollary of Prop. 10, plus Prop. 11 (weighted centre of mean position with Townsend's *Modern Geometry* orthogonal-projection proof, concluding at top of p. 27).
+- No diagrams appear on this folio.
+- Typographic note: primed projection feet ``A', B', C', D'`` and weighted products ``a \cdot AP^2`` are encoded cleanly in Sphinx math; the final sentence breaks mid-clause after ``(see I., 18),`` to continue on folio 0053 (p. 27).

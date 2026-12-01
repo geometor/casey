@@ -1,0 +1,26 @@
+:folio: 0041
+:page: 15
+:unit: book_01/section_01
+:kind: body
+:language: en
+
+Folio 0041 (p. 15)
+==================
+
+evident the Prop. will be proved by showing that the :math:`\triangle BAC` is greater than :math:`BAD`. Let fall the :math:`\perp DE`; then (xix.) :math:`AD` is greater than :math:`DE`; :math:`\therefore AC` is greater than :math:`DE`; and since the base :math:`AB` is common, the :math:`\triangle ABC` is greater than :math:`ABD`.
+
+*Cor.*—If the diagonals of a quadrilateral be given in magnitude, the area is a maximum when they are at right angles to each other.
+
+.. rubric:: Prop. 21.
+
+.. enunciation::
+
+   Given two points, :math:`A`, :math:`B`: it is required to find a point :math:`P` in a given line :math:`L`, so that :math:`AP + PB` may be a minimum.
+
+**Con.**—From :math:`B` let fall the :math:`\perp BC` on :math:`L`; produce :math:`BC` to :math:`D`, and make :math:`CD = CB`; join :math:`AD`, cutting :math:`L` in :math:`P`; then :math:`P` is the point required.
+
+**Dem.**—Join :math:`PB`, and take any other point :math:`Q` in :math:`L`; join :math:`AQ`, :math:`QB`, :math:`QD`. Now, since :math:`BC = CD` and :math:`CP` common, and the :math:`\angle`\ s at :math:`C` right :math:`\angle`\ s, we have :math:`BP = PD`. In like manner :math:`BQ = QD`; to these equals add respectively :math:`AP` and :math:`AQ`, and we have :math:`AD = AP + PB`, and :math:`AQ + QD = AQ + QB`; but :math:`AQ + QD` is greater than :math:`AD`; :math:`\therefore AQ + QB` is greater than :math:`AP + PB`.
+
+*Cor.* 1.—The lines :math:`AP`, :math:`PB`, whose sum is a minimum, make equal angles with the line :math:`L`.
+
+*Cor.* 2.—The perimeter of a variable :math:`\triangle`, inscribed in a fixed :math:`\triangle`, is a minimum when the sides of the former make equal :math:`\angle`\ s with the sides of the latter. For, suppose one side of the inscribed :math:`\triangle` to remain fixed while the two remaining sides vary, the sum of the varying sides will be a minimum when they make equal :math:`\angle`\ s with the side of the fixed triangle.

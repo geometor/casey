@@ -1,0 +1,28 @@
+:folio: 0085
+:page: 59
+:unit: book_04/section_01
+:kind: body
+:language: en
+
+Folio 0085 (p. 59)
+==================
+
+equal each to each; hence :math:`AH = AB`. Again the :math:`\triangle\text{s}` :math:`AHI`, :math:`ABI` have the sides :math:`AH`, :math:`AI` and the included :math:`\angle` in the one equal to the two sides :math:`AB`, :math:`AI` and the included :math:`\angle` in the other; :math:`\therefore` the :math:`\angle HIA = BIA`.
+
+Now, bisect the :math:`\angle ABI` by the line :math:`BO`, and it is evident, by letting fall :math:`\perp\text{s}` on the four sides of the quadrilateral :math:`ABIH` from the point :math:`O`, that the four :math:`\perp\text{s}` are equal to one another. Hence the :math:`\odot`, having :math:`O` as centre, and any of these :math:`\perp\text{s}` as radius, will be inscribed in the quadrilateral; :math:`\therefore HI` is a tangent to the escribed :math:`\odot`, which touches :math:`AB` externally. In like manner, it may be proved that :math:`HI` touches the escribed :math:`\odot`, which touches :math:`AC` externally. Hence :math:`HI` is the fourth common tangent to these two circles.
+
+*Cor. 1.*—If :math:`D` be the middle point of the base :math:`BC`, the :math:`\odot`, whose centre is :math:`D` and whose radius is :math:`DG`, is orthogonal to the two escribed :math:`\odot\text{s}` which touch :math:`BC` produced.
+
+For, let :math:`P` be the point of contact of the escribed :math:`\odot`, which touches :math:`AB` externally, then
+
+.. math::
+
+   PD = CP - CD = \frac{1}{2}(a + b + c) - \frac{1}{2}a = \frac{1}{2}(b + c);
+
+and since :math:`BH` is bisected in :math:`G`, and :math:`BC` in :math:`D`,
+
+.. math::
+
+   DG = \frac{1}{2}CH = \frac{1}{2}(AB + AC) = \frac{1}{2}(b + c);
+
+therefore the :math:`\odot`, whose centre is :math:`D` and radius :math:`DG`, will cut orthogonally the :math:`\odot` which touches at :math:`P`.

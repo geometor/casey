@@ -1,0 +1,28 @@
+:folio: 0165
+:page: 139
+:unit: book_06/section_06
+:kind: body
+:language: en
+
+Folio 0165 (p. 139)
+===================
+
+*three false positions, and finding double points, as follows:—*
+
+Let :math:`A, B, C` be the centres of the three given circles; :math:`Z`
+the required tangential circle; :math:`\alpha, \beta, \gamma` the points
+of contact: then the triangles :math:`ABC, \alpha\beta\gamma` are in
+perspective, the centre of :math:`Z` being their centre of perspective,
+and the axis of similitude of the three given circles being their axis of
+perspective.
+Let :math:`A', B', C'` be the three centres of similitude.
+Then take any three points :math:`P, P', P''` in the circle :math:`A`;
+join them to the point :math:`B'`, cutting the circle :math:`C` in the
+points :math:`Q, Q', Q''`: again, join these points to :math:`A'`, and
+let the joining lines cut the circle :math:`B` in the points
+:math:`R, R', R''`: lastly, join :math:`R, R', R''` to :math:`C'`,
+cutting the circle :math:`A` in the points :math:`\pi, \pi', \pi''`; then
+:math:`\alpha` will be such that the anharmonic ratio
+:math:`(\alpha PP'P'')` will be equal to the anharmonic ratio
+:math:`(\alpha\pi\pi'\pi'')`.
+Hence the problem is solved.

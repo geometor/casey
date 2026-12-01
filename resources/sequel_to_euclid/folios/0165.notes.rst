@@ -1,0 +1,10 @@
+:folio: 0165
+:page: 139
+:unit: book_06/section_06
+
+Folio 0165 Notes
+================
+
+- Visually verified Prop. 11 application (5): homographic double-point solution to Apollonius's problem of a circle :math:`Z` tangent to three given circles :math:`A, B, C` at :math:`\alpha, \beta, \gamma`.
+- Mathematical invariant verified: triangles :math:`ABC` and :math:`\alpha\beta\gamma` are perspective from the centre of :math:`Z` with the axis of similitude :math:`A'B'C'` as axis of perspective; projecting three trial points :math:`P, P', P''` on :math:`A` sequentially through :math:`B'`, :math:`A'`, :math:`C'` to :math:`\pi, \pi', \pi''` on :math:`A` determines :math:`\alpha` as a cyclic double point satisfying :math:`(\alpha PP'P'') = (\alpha\pi\pi'\pi'')`.
+- Diagram note: scan displays a large central construction figure with circles :math:`A, B, C`, tangent circle :math:`Z`, contact points :math:`\alpha, \beta, \gamma`, collinear centres of similitude :math:`A', B', C'`, and trial rays :math:`P/Q/R/\pi`; no calibrated ``0165.g1.svg`` exists yet in ``folios/``.

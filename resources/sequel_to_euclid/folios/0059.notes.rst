@@ -1,0 +1,10 @@
+:folio: 0059
+:page: 33
+:unit: book_03/section_01
+
+Folio 0059 Notes
+================
+
+- Visually verified conclusion of Prop. 8 Cor. 4 (Archimedes's twin circles in an arbelos), complete Prop. 9 (cross-product identity of equiangular triangles via concyclicity), complete Prop. 10 (perpendiculars to tangents and chord of contact), and opening enunciation of Prop. 11.
+- Two printed diagrams appear on this folio: Prop. 9 (circle through A, B, C, D with intersecting chords AC, BD at O) and Prop. 10 (circle with tangents CA, CB, chord AB, point O, and feet D, E, F); neither has a calibrated ``.g*.svg`` in ``folios/`` yet.
+- Typographic notes: Prop. 10 enunciation prints ``ic equal`` (slip for ``is equal``), normalized to ``is equal``; foot label ``F`` on AB is slightly double-struck; gathering signature ``D`` appears at the foot of the page.

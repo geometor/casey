@@ -1,0 +1,10 @@
+:folio: 0064
+:page: 38
+:unit: book_03/section_01
+
+Folio 0064 Notes
+================
+
+- Visually verified conclusion and corollary of Prop. 16 (Miquel concurrency of circumcircles of ABF, BCD, CAE and maximum triangle of given species), plus enunciation and opening analysis of Prop. 17 (minimum inscribed triangle of given species; concludes on p. 39).
+- One printed geometric diagram appears at Prop. 16 showing triangle DEF, inscribed triangle ABC, and the three concurrent circles ABF, BCD, CAE meeting at Miquel point O; no ``.g*.svg`` exists in ``folios/`` yet.
+- Typographic note: final line breaks mid-clause after ``∴ △ OAB is given`` to continue on p. 39.

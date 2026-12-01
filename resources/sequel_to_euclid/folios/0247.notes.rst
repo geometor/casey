@@ -1,0 +1,10 @@
+:folio: 0247
+:page: 221
+:unit: supplementary_chapter/section_06
+
+Folio 0247 Notes
+================
+
+- Visually verified conclusion of Section VI Exercise 1 and complete text of Exercises 2–10 (including the full proof of Exercise 3).
+- Preserved verbatim minor 1888 quirks: ``sides A'B'`` in Ex. 4, ``Prop. 9`` in Ex. 9 (referring to the Cosine Circle/Prop. 10 construction), and ``Ex. 5`` in Ex. 10 (mathematically referring to Ex. 6).
+- No geometric diagrams appear on this folio; omitted running header (``THEORY OF HARMONIC POLYGONS. 221``) and Google watermark. No Errata entries apply to p. 221.

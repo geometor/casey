@@ -1,0 +1,55 @@
+:folio: 0229
+:page: 203
+:unit: supplementary_chapter/section_05
+:kind: body
+:language: en
+
+Folio 0229 (p. 203)
+===================
+
+:math:`R` the circumradius, we have :math:`2r^2 = AI \cdot II'`, and
+:math:`2Rr = AI \cdot ID`. Hence :math:`r : R :: II' : DI`.
+
+Again, through :math:`I` draw :math:`IF` parallel to :math:`EA''`. Now, since
+the points :math:`I', A''`, in the triangle :math:`AB'C'`, correspond to
+:math:`I` and :math:`O` in :math:`ABC`, the angle :math:`AI'A'' = AIO`. Hence
+the angle :math:`II'F` is equal to :math:`DIO`, and the angle :math:`I'IF` is
+equal to :math:`IDO`, because each is equal to :math:`DAO`. Hence the triangles
+:math:`II'F` and :math:`DIO` are equiangular. Therefore
+:math:`II' : DI :: IF : DO`. Hence :math:`IF : DO :: r : R`. Therefore
+:math:`IF = r`. Now since :math:`EA''` and :math:`IF` are parallel, and are
+radii respectively of the nine-points circle, and incircle of :math:`ABC`, the
+line :math:`FA''` passes through their centre of similitude. *Hence the
+proposition is proved.*
+
+Similarly, *if* :math:`J'` *be the centre of any of the escribed circles of
+the triangle* :math:`AB'C'`, *the line* :math:`A''J'` *passes through the
+point of contact of the nine-points circle of* :math:`ABC` *with the
+corresponding escribed circle.*
+
+.. rubric:: Exercises.
+
+1. If :math:`A_1, B_1, C_1` be the reflexions of the angular points
+:math:`A, B, C` of the triangle :math:`ABC`, with respect to the opposite
+sides, then the triangles :math:`A_1 BC, AB_1 C, ABC_1`, being considered as
+portions of three figures directly similar,
+
+Prove that—
+
+(1°) :math:`A, B, C` are the double points.
+
+(2°) The orthocentres of :math:`A_1 BC, AB_1 C, ABC_1`, are the invariable
+points.
+
+(3°) :math:`A_1, B_1, C_1` are the adjoint points.
+
+(4°) The orthocentre of :math:`ABC` is the director point.
+
+(5°) The incentre of the triangle formed by three homologous lines is its
+perspective centre.
+
+(6°) The triangle formed by any three homologous lines is similar to the
+orthocentric triangle of :math:`ABC`.
+
+(7°) The lines joining the orthocentres of :math:`A_1 BC, AB_1 C, ABC_1` to
+their incentres are concurrent.

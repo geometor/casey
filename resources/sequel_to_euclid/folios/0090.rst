@@ -1,0 +1,44 @@
+:folio: 0090
+:page: 64
+:unit: book_04/section_02
+:kind: body
+:language: en
+
+Folio 0090 (p. 64)
+==================
+
+SECTION II.
+-----------
+
+Exercises.
+~~~~~~~~~~
+
+1. The square of the side of an equilateral :math:`\triangle` inscribed in a :math:`\odot` equal three times the square of the radius.
+
+2. The square described about a :math:`\odot` equal twice the inscribed square.
+
+3. The inscribed hexagon equal twice the inscribed equilateral triangle.
+
+4. In the construction of IV., x., if :math:`F` be the second point in which the :math:`\odot ACD` intersects the :math:`\odot BDE`, and if we join :math:`AF`, :math:`DF`, the :math:`\triangle ADF` has each of its base :math:`\angle\text{s}` double the vertical :math:`\angle`. The same property holds for the :math:`\triangle\text{s}` :math:`ACF`, :math:`BCD`.
+
+5. The square of the side of a hexagon inscribed in a :math:`\odot`, together with the square of the side of a decagon, is equal to the square of the side of a pentagon.
+
+6. Any diagonal of a pentagon is divided by a consecutive diagonal into two parts, such that the rectangle contained by the whole and one part is equal to the square of the other part.
+
+7. Divide an :math:`\angle` of an equilateral :math:`\triangle` into five equal parts.
+
+8. Inscribe a :math:`\odot` in a given sector of a circle.
+
+9. The locus of the centre of the :math:`\odot` inscribed in a :math:`\triangle`, whose base and vertical :math:`\angle` are given, is a circle.
+
+10. If tangents be drawn to a :math:`\odot` at the angular points of an inscribed regular polygon of any number of sides, they will form a circumscribed regular polygon.
+
+11. The line joining the centres of the inscribed and circumscribed :math:`\odot\text{s}` subtends at any of the angular points of a :math:`\triangle` an :math:`\angle` equal to half the difference of the remaining angles.
+
+12. Inscribe an equilateral :math:`\triangle` in a given square.
+
+13. The six lines of connexion of the centres of the inscribed and escribed :math:`\odot\text{s}` of a plane :math:`\triangle` are bisected by the circumference of the circumscribed circle.
+
+14. Describe a regular octagon in a given square.
+
+15. A regular polygon of any number of sides has one :math:`\odot` inscribed in it, and another circumscribed about it, and the two :math:`\odot\text{s}` are concentric.

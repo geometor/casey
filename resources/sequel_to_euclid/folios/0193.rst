@@ -1,0 +1,37 @@
+:folio: 0193
+:page: 167
+:unit: supplementary_chapter/section_01
+:kind: body
+:language: en
+
+Folio 0193 (p. 167)
+===================
+
+**Def.**—*The points* :math:`X, Y` *are called isogonal conjugates with respect to the triangle* :math:`ABC`.
+
+**Cor. 1.**—*If* :math:`X, Y` *be isogonal conjugates with respect to a triangle, the three rectangles contained by the distances of* :math:`X, Y` *from the sides of the triangle are equal to one another.*
+
+**Cor. 2.**—*The middle point of the line* :math:`XY` *is equally distant from the projections of the points* :math:`X, Y` *on the three sides of the triangle.*
+
+Exercises.
+----------
+
+1. The sum of the angles :math:`BXC, BYC` is :math:`180^\circ + A`.
+
+2. The line joining any two points, and the line joining their isogonal conjugates, with respect to a triangle, subtend at any vertex of the triangle angles which are either equal or supplemental.
+
+3. :math:`AM^2 : AN^2 :: BM \cdot MC : BN \cdot NC`. (Steiner.)
+
+4. If the lines :math:`AX, AY` meet the circumcircle of the triangle :math:`ABC` in :math:`M', N'`, then the rectangles :math:`AB \cdot AC`, :math:`AM \cdot AN'`, and :math:`AM' \cdot AN` are equal to one another.
+
+5. The isogonal conjugate of the point :math:`M'` is the point at infinity on the line :math:`AN'`.
+
+6. If three lines through the vertices of a triangle meet the opposite sides in collinear points, their isogonal conjugates will also meet them in collinear points.
+
+7. If upon the sides of a triangle :math:`ABC` three equilateral triangles :math:`ABC', BCA', CAB'` be described either externally or internally, the isogonal conjugate of the centre of perspective of the triangles :math:`ABC, A'B'C'`, is a point common to the three Apollonian circles of :math:`ABC`. (*See Cor.* 3, p. 86.)
+
+8. If the lines :math:`MX, QY` in fig. Prop. 1, intersect in :math:`D`, and the lines :math:`MP, NQ` in :math:`E`, the lines :math:`AD, AE` are isogonal conjugates with respect to the angle :math:`BAC`.
+
+9. If :math:`D, E` be the points where two isogonal conjugates, with respect to the angle :math:`BAC`, meet the base :math:`BC` of the triangle :math:`BAC` and if perpendiculars to :math:`AB, AC` at the points :math:`B, C` meet the perpendiculars to :math:`BC` at :math:`D, E` in the points :math:`D', E'`; :math:`D'', E''`, respectively; then :math:`BD' \cdot BE' : CD'' \cdot CE'' :: AB^4 : AC^4`.
+
+10. In the same case :math:`BD \cdot BE : CD \cdot CE :: AB^2 : AC^2`.

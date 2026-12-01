@@ -1,0 +1,10 @@
+:folio: 0164
+:page: 138
+:unit: book_06/section_06
+
+Folio 0164 Notes
+================
+
+- Visually verified Prop. 11 applications (2) (triangle inscribed in :math:`ABC` with sides through :math:`P, Q, R`), (3) (triangle :math:`ABC` with fixed angle :math:`C`, vertices :math:`A, B` on :math:`L, L'`, sides through :math:`P, Q, R`), (4) (Castillon's problem in a circle via three false positions and double points), and opening of (5) (Apollonius's problem via homographic double points, continuing on p. 139).
+- Mathematical invariants verified: successive central projections :math:`D \mapsto E \mapsto F \mapsto D'` on :math:`AC` and angle-constrained rays :math:`Rba \mapsto Pb \mapsto Qa'` on :math:`L` each induce 1D homographies whose two fixed (double) points yield the exact geometric solutions.
+- Diagram note: scan contains two inset figures—top for (2) showing :math:`\triangle ABC`, points :math:`P, Q, R`, and false-position chain :math:`D, E, F, D'`; middle for (3) showing lines :math:`L, L'`, points :math:`R, Q, P`, and :math:`a, b, a', C`; no calibrated SVGs exist yet in ``folios/``.

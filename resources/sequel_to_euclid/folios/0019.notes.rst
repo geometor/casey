@@ -1,0 +1,10 @@
+:folio: 0019
+:page: xv
+:unit: front_matter
+
+Folio 0019 Notes
+================
+
+- Continuation of the Table of Contents (p. xv), covering Book VI, Section VI (*Theory of Anharmonic Section*, pp. 126–140) and Section VII (*Theory of Poles and Polars, and Reciprocation*, pp. 141–148).
+- Outdented bold section headings preserved; running header ``CONTENTS.  xv`` omitted per protocol.
+- No omission asterisks appear on this folio.

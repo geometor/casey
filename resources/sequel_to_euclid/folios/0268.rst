@@ -1,0 +1,32 @@
+:folio: 0268
+:page: 242
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0268 (p. 242)
+===================
+
+**85.** The tangents from :math:`ABC` to the Brocard circle are proportional to :math:`a^{-1}`, :math:`b^{-1}`, :math:`c^{-1}`.
+
+**86.** If the alternate sides of Lemoine's hexagon be produced to meet, forming a second triangle, its inscribed circle is equal to the nine-points circle of the original triangle.
+
+**87.** If :math:`K` be the symmedian point of the triangle :math:`ABC`, and the angles :math:`ABK`, :math:`BCK`, :math:`CAK` be denoted by :math:`\theta_1`, :math:`\theta_2`, :math:`\theta_3`, respectively; and the angles :math:`BAK`, :math:`CBK`, :math:`ACK` by :math:`\phi_1`, :math:`\phi_2`, :math:`\phi_3`, respectively; then :math:`\cot \theta_1 + \cot \theta_2 + \cot \theta_3 = \cot \phi_1 + \cot \phi_2 + \cot \phi_3 = 3 \cot \omega`. (TUCKER.)
+
+**88.** If :math:`A_1`, :math:`B_1`, :math:`C_1` be the vertices of Brocard's first triangle, the lines :math:`BA_1`, :math:`AB_1` are divided proportionally by :math:`\Omega\Omega'`.
+
+**89.** The middle point of :math:`AB`, :math:`A_1 B_1`, :math:`\Omega\Omega'` are collinear (STOLL.)
+
+**90.** The triangle formed by the middle points of :math:`A_1`, :math:`B_1`, :math:`C_1`, is in perspective with :math:`ABC`. (*Ibid.*)
+
+**91.** If the Brocard circle of :math:`ABC` intersect :math:`BC` in the points :math:`M`, :math:`M'`, the lines :math:`AM`, :math:`AM'` are isogonal conjugates with respect to the angle :math:`BAC`.
+
+**92.** If :math:`\Omega`, :math:`\Omega'` be the Brocard points of a harmonic polygon of :math:`n` sides, :math:`\Omega\Omega' = 2R \sin \omega \sqrt{(\cos^2 \omega - \sin^2 \omega \cdot \tan^2 \frac{\pi}{n})}`.
+
+**93.** If the polars of the points :math:`B`, :math:`C`, with respect to the Brocard circle of the triangle :math:`ABC`, intersect the side :math:`BC` in the points :math:`L`, :math:`L'`, respectively; the lines :math:`AL`, :math:`AL'` are isogonal conjugates with respect to the angle :math:`BAC`.
+
+**94.** The reciprocal of any triangle with respect to a circle, whose centre is either of the Brocard points, is a similar triangle, having the centre of reciprocation for one of its Brocard points.
+
+**95.** If the angles which the sides :math:`AB`, :math:`BC`, :math:`CD \ldots KL` of a harmonic polygon subtend at any point of its circumcircle be denoted by :math:`\alpha`, :math:`\beta`, :math:`\gamma, \ldots \lambda`, the perpendiculars from the Brocard points on the sides are proportional respectively to the quantities, :math:`\sin \lambda \operatorname{cosec} A`, :math:`\sin \alpha \operatorname{cosec} B`, :math:`\sin \beta \operatorname{cosec} C, \ldots \sin K \operatorname{cosec} L`, and their reciprocals.
+
+**96.** The triangle :math:`ABC`, its reciprocal with respect to the Brocard circle, and the triangle :math:`pqr` [Section III., Prop. 2, *Cor.* 2], are, two by two, in perspective, and have a common axis of perspective.

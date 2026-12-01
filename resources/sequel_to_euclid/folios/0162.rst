@@ -1,0 +1,67 @@
+:folio: 0162
+:page: 136
+:unit: book_06/section_06
+:kind: body
+:language: en
+
+Folio 0162 (p. 136)
+===================
+
+*to the anharmonic ratio of their four corresponding points on the other,
+are said to be homographic, and the lines are said to be homographically
+divided. The points* :math:`O, O'` *are called the centres of the
+systems.*
+
+.. rubric:: Cor. 1.
+
+The point :math:`O` on :math:`OX` is the point corresponding to infinity
+on :math:`O'X'`; and the point :math:`O'` on :math:`O'X'` corresponds to
+infinity on :math:`OX`.
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   *If the line* :math:`O'X'` *be superimposed on* :math:`OX`, *but so
+   that the point* :math:`O'` *will not coincide with* :math:`O`, *the two
+   systems of points on* :math:`OX` *divide it homographically, and the
+   points of one system which coincide with their homologous points of the
+   other are called the double points of the homographic system.*
+
+.. rubric:: Prop. 10.
+
+.. enunciation::
+
+   *Given three pairs of corresponding points of a line divided
+   homographically, to find the double points.*
+
+Let :math:`A, A'; B, B'; C, C'`, be the three pairs of corresponding
+points, and :math:`O` one of the required double points; then the
+conditions of the question give us the anharmonic ratio
+
+.. math::
+
+   (OABC) = (OA'B'C');
+
+therefore
+
+.. math::
+
+   \frac{OA \cdot BC}{OB \cdot AC} = \frac{OA' \cdot B'C'}{OB' \cdot A'C'}.
+
+Hence
+
+.. math::
+
+   \frac{OA \cdot OB'}{OA' \cdot OB} = \frac{B'C' \cdot AC}{BC \cdot A'C'},
+
+equal constant, say :math:`k^2`.
+
+Now :math:`OA \cdot OB'`, :math:`OA' \cdot OB` are the squares of tangents
+drawn from :math:`O` to the circles described on the lines :math:`AB'` and
+:math:`A'B` as diameters; hence the ratio of these tangents is given; but
+if the ratio of tangents from a variable point to two fixed circles be
+given, the locus of the point is a circle coaxal with the given circles.
+Hence the point :math:`O` is given as one of the points of intersection of
+a fixed circle with :math:`OX`, and these intersections are the two double
+points of the homographic system.

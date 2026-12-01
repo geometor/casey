@@ -69,4 +69,4 @@ Scholarly Apparatus & References:
 * :doc:`Sequel to Euclid Codex </sequel_to_euclid/index>`
 * :doc:`Exact Symbolic Demonstrations </demos/index>`
 * :doc:`Biographical Register of Persons </sequel_to_euclid/people/index>`
-* :doc:`Systematic Bibliography </sequel_to_euclid/bibliography>`
+* :doc:`Systematic Bibliography </bibliography/index>`

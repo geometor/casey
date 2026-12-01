@@ -1,0 +1,72 @@
+:folio: 0246
+:page: 220
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0246 (p. 220)
+===================
+
+therefore :math:`M`, which is its inverse, is a vertex of a harmonic
+polygon; but :math:`M` is evidently the middle point of
+the symmedian chord passing through :math:`A`. Hence it is
+the centre of similitude of the two consecutive sides
+passing through :math:`A`. Hence the proposition is proved.
+
+.. rubric:: Prop. 14.
+
+.. enunciation::
+
+   If figures directly similar be described on
+   the sides of a harmonic polygon of any number of sides,
+   the symmedian lines of the harmonic polygon formed by
+   corresponding lines of these figures pass through the middle
+   points of the symmedian chords of the original figures.
+
+This is an extension of Prop. 5, page 197, and may
+be proved exactly in the same way.
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   The symmedian point of the harmonic polygon,
+   formed by corresponding lines of figures directly similar,
+   is a point on the Brocard circle of the original polygon.
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   The invariable points of the original polygon
+   are corresponding points of figures directly similar described
+   on its sides.
+
+.. rubric:: Cor. 3.
+
+.. enunciation::
+
+   The centre of similitude of the original polygon,
+   and that formed by any system of corresponding lines,
+   is a point on the Brocard circle of the original polygon.
+
+.. rubric:: Cor. 4.
+
+.. enunciation::
+
+   The centre of similitude of any two harmonic
+   polygons, whose sides respectively are two sets of corresponding
+   lines of figures directly similar, described on the
+   sides of the original polygon, is a point on the Brocard
+   circle of the original.
+
+.. rubric:: Exercises.
+
+1. If the symmedian lines through the vertices :math:`A, B, C` of a
+triangle meet its circumcircle in the points :math:`A', B', C'`, the triangles
+:math:`ABC, A'B'C'` are cosymmedian.
+
+   For since the lines :math:`AA', BB', CC'` are concurrent, the six
+   points in which they meet the circle are in involution. Hence
+   the anharmonic ratio :math:`(BACA') = (B'A'C'A)`; but the first ratio is
+   harmonic, therefore the second is harmonic. Hence :math:`A'A` is a

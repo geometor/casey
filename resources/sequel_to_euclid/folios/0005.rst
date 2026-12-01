@@ -1,0 +1,10 @@
+:folio: 0005
+:page: i
+:unit: front_matter
+:kind: front_matter
+:language: en
+
+Folio 0005 (p. i)
+=================
+
+A SEQUEL TO EUCLID.

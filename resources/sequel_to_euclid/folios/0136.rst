@@ -1,0 +1,40 @@
+:folio: 0136
+:page: 110
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0136 (p. 110)
+===================
+
+In like manner,
+
+.. math::
+
+   OR = \frac{r^2}{R - \delta};
+
+but we have proved :math:`ON^2 + OR^2 = r^2`;
+
+therefore
+
+.. math::
+
+   \frac{r^4}{(R + \delta)^2} + \frac{r^4}{(R - \delta)^2} = r^2;
+
+or
+
+.. math::
+
+   \frac{1}{(R + \delta)^2} + \frac{1}{(R - \delta)^2} = \frac{1}{r^2}.
+
+This Proposition is an important one in the Theory of Elliptic Functions (see Durége, *Theorie der Elliptischen Functionen*, p. 185). Our proof is as simple and elementary as could be desired. For another proof, by R. F. Davis, M.A., see *Educational Times* (reprint), vol. xxxii.
+
+.. rubric:: Prop. 15.
+
+.. enunciation::
+
+   *If* :math:`ABC` *be a plane triangle,* :math:`AD, BE, CF` *its perpendiculars,* :math:`O` *their point of intersection, then the four circles whose centres are* :math:`A, B, C, O`, *and the squares of whose radii are respectively equal to the rectangles* :math:`AO \cdot AD, BO \cdot BE, CO \cdot CF, OA \cdot OD`, *are mutually orthogonal.*
+
+**Dem.**—:math:`AO \cdot AD + BO \cdot BE = AF \cdot AB + BF \cdot BA = AB^2`. Hence the sum of the squares of the radii of the :math:`\odot\text{s}` whose centres are the points :math:`A, B = AB^2`; :math:`\therefore` these :math:`\odot\text{s}` cut orthogonally. Similarly the :math:`\odot\text{s}` whose centres are :math:`C` and :math:`A` cut orthogonally.
+
+Again, let us consider the fourth :math:`\odot`, whose centre is the point :math:`O`, and the square of whose radius is :math:`=` to the rectangle :math:`OA \cdot OD`. Now, since :math:`OA` and :math:`OD` are measured in opposite directions, they have contrary signs; :math:`\therefore` the rectangle :math:`OA \cdot OD` is negative, and the :math:`\odot` has a radius whose square is negative; hence it is imaginary; but, notwithstanding this, it fulfils the condition of intersecting the other :math:`\odot\text{s}` orthogonally. For :math:`AO \cdot AD + OA \cdot OD = AO \cdot AD - AO \cdot OD = AO^2`; that is, the

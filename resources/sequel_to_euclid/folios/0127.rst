@@ -1,0 +1,45 @@
+:folio: 0127
+:page: 101
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0127 (p. 101)
+===================
+
+:math:`\gamma, \delta`. Then, by Prop. 6, we have the following equalities:—
+
+.. math::
+
+   \begin{aligned}
+   AC &= \frac{A'C' \cdot p}{\beta}; \\
+   BD &= \frac{B'D' \cdot p}{\gamma}; \\
+   AB &= \frac{A'B' \cdot p}{\alpha}; \\
+   CD &= \frac{C'D' \cdot p}{\delta}.
+   \end{aligned}
+
+Hence multiplying, and remembering that the rectangle :math:`\beta\gamma` is equal to the rectangle :math:`\alpha\delta` (see Prop. 11, Section I., Book III.), we get
+
+.. math::
+
+   \frac{AC \cdot BD}{AB \cdot CD} = \frac{A'C' \cdot B'D'}{A'B' \cdot C'D'}.
+
+.. rubric:: Cor. 1.
+
+.. math::
+
+   AC \cdot BD : AB \cdot CD : AD \cdot BC :: A'C' \cdot B'D' : A'B' \cdot C'D' : A'D' \cdot B'C'.
+
+.. rubric:: Cor. 2.
+
+If the points :math:`A, B, C, D` form a harmonic system, the points :math:`A', B', C', D'` form a harmonic system. In other words, the inverse of a harmonic system of points forms a harmonic system.
+
+.. rubric:: Cor. 3.
+
+If :math:`AB = BC`; then the points :math:`A', B', C', O` form a harmonic system of points.
+
+.. rubric:: Prop. 9.
+
+.. enunciation::
+
+   *If two circles be inverted into two others, the square of the common tangent of the first pair, divided by the rectangle contained by their diameters, is equal to the square of the common tangent of the second pair, divided by the rectangle contained by their diameters,*

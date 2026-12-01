@@ -1,0 +1,10 @@
+:folio: 0047
+:page: 21
+:unit: book_02/section_01
+
+Folio 0047 Notes
+================
+
+- Visually verified opening of Book Second, Section I (*Additional Propositions*), containing Prop. 1 with its demonstration and corollary, and the enunciation of Prop. 2 (Apollonius's median theorem; proof continues on p. 22).
+- Two printed geometric diagrams appear on this folio: Prop. 1 (isosceles triangle ABC with altitude CE and cevian CD) and Prop. 2 (triangle ABC with median CD and altitude CE); neither has a calibrated ``.g*.svg`` in ``folios/`` yet.
+- Typographic note: page number 21 is unprinted on the book-opening page; closing parenthesis of ``(I. xlvii.)`` is lightly inked at the right margin.

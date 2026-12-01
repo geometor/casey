@@ -1,4 +1,5 @@
 :title: Book II: Additional Propositions & Exercises
+:tracks: Overview: index | Summary: summary
 :layout: book
 :order: 2
 
@@ -39,3 +40,9 @@ II. Exercises (Ex. 1–25)
    :doc: section_02/index
    :doc: section_02/summary
    :doc: section_02/notes
+
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+
+   summary

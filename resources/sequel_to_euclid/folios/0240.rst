@@ -1,0 +1,39 @@
+:folio: 0240
+:page: 214
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0240 (p. 214)
+===================
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   If the polygon consist of :math:`n` sides there will be
+   :math:`2n` points corresponding to :math:`U`, and these points are concyclic.
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   If :math:`\omega'` be the Brocard angle of the harmonic
+   polygon of which :math:`A'B` is a side, :math:`\tan \omega \cdot \tan \omega' = \frac{AK \cdot KA'}{R^2}`.
+
+For, draw :math:`KV` parallel to :math:`A'T`. It is easy to see
+that the triangles :math:`AKU, VKA'` are equiangular. Hence
+:math:`KU \cdot KV = AK \cdot KA'`—that is, :math:`R^2 \tan \omega \cdot \tan \omega' = AK \cdot KA'`.
+
+.. rubric:: Prop. 10.
+
+.. enunciation::
+
+   If all the symmedian lines, :math:`KA, KB,` &c.,
+   of a harmonic polygon be divided in the points :math:`A'', B''`,
+   &c., in a given ratio, and through these points parallels
+   be drawn to the tangents at the vertices, each parallel
+   meeting the two sides passing through the corresponding
+   vertex, all the points of intersection are concyclic, and,
+   taken alternately, they form the vertices of two harmonic
+   polygons.

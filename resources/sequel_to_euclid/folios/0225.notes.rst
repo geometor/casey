@@ -1,0 +1,10 @@
+:folio: 0225
+:page: 199
+:unit: supplementary_chapter/section_05
+
+Folio 0225 Notes
+================
+
+- Visually verified Prop. 5 Cor. 2–5, attribution note (Brocard, M'Cay, and Casey's Cor. 3–4), subsection heading *2°. The Nine-points Circle*, and opening of Article 6 (continuing onto folio 0226).
+- No diagrams on this folio.
+- Omitted running header (``THEORY OF FIGURES DIRECTLY SIMILAR. 199``), gathering signature ``P 2``, and Google watermark.

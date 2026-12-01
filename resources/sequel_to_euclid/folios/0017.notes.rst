@@ -1,0 +1,10 @@
+:folio: 0017
+:page: xiii
+:unit: front_matter
+
+Folio 0017 Notes
+================
+
+- Continuation of the Table of Contents (p. xiii), covering Book VI, Section III (*Theory of Harmonic Section*, pp. 87–94) and the first half of Section IV (*Theory of Inversion*, pp. 95–101).
+- Outdented bold topic headings (*Theory of Harmonic Section,* and *Theory of Inversion,*) preserved in bold.
+- Running header ``CONTENTS.  xiii`` omitted per protocol.

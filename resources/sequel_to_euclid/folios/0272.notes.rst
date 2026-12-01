@@ -1,0 +1,10 @@
+:folio: 0272
+:page: 246
+:unit: supplementary_chapter/section_08
+
+Folio 0272 Notes
+================
+
+- Visually verified Miscellaneous Exercises 130–140 (p. 246), covering coaxal inversions of harmonic polygons (Ex. 130–132), Russell's mean-centre theorem (Ex. 133), equilateral pedal triangles (Ex. 134), Malfatti's circles (Ex. 136), Steiner's point construction (Ex. 137), and Neuberg's Brocard-angle relations (Ex. 138–140).
+- Preserved the printed word ``semicircle`` in Exercise 137 (an apparent 1888 misprint for ``circumcircle``, where Steiner's point :math:`R` lies).
+- Rendered Exercise 131's Lemoine–Brocard diameter identity as a ``.. math::`` block and formatted all formulas in Exercises 138–140 with inline ``:math:``; no diagrams on this folio.

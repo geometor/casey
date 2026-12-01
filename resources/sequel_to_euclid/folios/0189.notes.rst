@@ -1,0 +1,10 @@
+:folio: 0189
+:page: 163
+:unit: book_06/section_08
+
+Folio 0189 Notes
+================
+
+- Visually verified Book VI, Section VIII (p. 163), Miscellaneous Exercises 125–134, including theorems attributed to Steiner (Ex. 128) and Hamilton (Ex. 130), Newton–Gauss / Aubert orthocentre line orthogonality (Ex. 132), and Poncelet bicentric radius identity (Ex. 134).
+- No printed geometric diagram appears on this folio; no ``.g*.svg`` asset is expected.
+- Mathematically verified mixtilinear circle relations in Ex. 125–126 (:math:`\rho \cos^2 \tfrac{1}{2}A = r`, :math:`\rho' \cos^2 \tfrac{1}{2}A = r'`) and the Euler–Fuss identity in Ex. 134 (:math:`r/\rho + \rho/R = \rho/r`), and confirmed the wording ``lines of connexion at P`` in Ex. 131 against a zoomed crop of the scan.

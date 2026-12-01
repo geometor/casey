@@ -1,0 +1,10 @@
+:folio: 0232
+:page: 206
+:unit: supplementary_chapter/section_06
+
+Folio 0232 Notes
+================
+
+- Visually verified completion of Section VI, Prop. 1 demonstration and Cor. 1–4 (re-entrant chord harmonic polygons, triangles as inverses of equilateral triangles, and harmonic quadrilaterals as inverses of squares).
+- Preserved minor 1888 print reading in Cor. 1 proof (``meet the circumcircle again in A;`` for :math:`A'`, followed by ``(ABCA')``).
+- No diagrams on this folio; omitted running header (``206 A SEQUEL TO EUCLID.``) and Google watermark.

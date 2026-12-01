@@ -1,0 +1,40 @@
+:folio: 0212
+:page: 186
+:unit: supplementary_chapter/section_03
+:kind: body
+:language: en
+
+Folio 0212 (p. 186)
+===================
+
+centre of :math:`T`. Therefore the centre of :math:`T` is the incentre of the triangle :math:`\alpha\beta\gamma`. Similarly, the excentres of :math:`\alpha\beta\gamma` are the centres of :math:`T_1, T_2, T_3`.
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   Taylor's circle :math:`T` is one of the Tucker system of the triangle :math:`ABC`.
+
+For, if we consider the triangle :math:`KK''N'` inscribed in :math:`ABC`, the angle :math:`KK''N'` is equal to :math:`KK'N'`, since the points :math:`K, K', K'', N` are concyclic; but :math:`KK'N'` is equal to :math:`C`, since :math:`K'N'` is antiparallel to :math:`AC`. Hence :math:`KK''N` is equal to :math:`C`. Again, :math:`N'KK''` is equal to :math:`N'K'K''`, which, since :math:`K'K''` is parallel to :math:`BC`, is equal to :math:`K'N'B`, and therefore equal to :math:`A`. Therefore :math:`KK''N'` is similar to :math:`ABC`. Hence its circumcircle :math:`T` is one of the Tucker system of the triangle :math:`ABC`.
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   The radical axes of the circles :math:`T, T_1, T_2, T_3` taken in pairs are the sides and the altitudes of the triangle :math:`ABC`.
+
+.. rubric:: Cor. 3.
+
+.. enunciation::
+
+   The figure formed by the centres of :math:`T, T_1, T_2, T_3` is similar to, and in perspective with, that formed by the points :math:`H, A, B, C`.
+
+For, :math:`H, A, B, C` are the incentre and the excentres of the triangle :math:`A'B'C'`, which is similar to, and in perspective with, :math:`\alpha\beta\gamma`.
+
+.. rubric:: Prop. 7.
+
+.. enunciation::
+
+   Taylor's circle :math:`T` cuts orthogonally the three escribed circles of the orthocentric triangle of :math:`ABC`, and each of the circles :math:`T_1, T_2, T_3` cuts orthogonally the inscribed and two of the escribed circles of the same triangle.
+
+**Dem.**—Let the perpendiculars from :math:`A, B, C` on the lines :math:`B'C', C'A', A'B'`, respectively, be :math:`\pi_1, \pi_2, \pi_3`, respectively; then :math:`\pi_1, \pi_2, \pi_3` are the radii of the escribed circles of :math:`A'B'C'`. Now, since the triangles :math:`AB'C', ABC` are similar, :math:`\pi_1^2 : AA'^2 :: AC'^2 : AC^2`; that is, :math:`\pi_1^2 : AN \cdot AC :: AC \cdot AK'' : AC^2`; :math:`\therefore \pi_1^2 = AN \cdot AK''`; but :math:`AN \cdot AK''` is equal to the square of the tangent from :math:`A` to :math:`T`. Hence the circle whose centre is :math:`A`, and radius

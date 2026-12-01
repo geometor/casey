@@ -1,0 +1,10 @@
+:folio: 0091
+:page: 65
+:unit: book_04/section_02
+
+Folio 0091 Notes
+================
+
+- Visually verified Book IV, Section II Exercises Nos. 16–28 (including barycentric incentre/excentre weights in Ex. 16–17, harmonic-mean radii formula in Ex. 18, classic exradii identities in Ex. 19–20, Euclid I.1 tangent-circle radius 3/8 AB in Ex. 27, and Nine-point Circle centre locus in Ex. 28).
+- No diagrams appear on this folio.
+- Typographic notes: Exercise 20 has a slight ink smudge on ``I`` of ``In``; Exercise 28 prints singular ``"Nine-point Circle."``; gathering signature ``F`` appears centered at the bottom margin.

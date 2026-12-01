@@ -1,0 +1,10 @@
+:folio: 0199
+:page: 173
+:unit: supplementary_chapter/section_01
+
+Folio 0199 Notes
+================
+
+- Shared boundary folio between ``supplementary_chapter/section_01`` (Exercises 2–4 concluding Section I) and ``supplementary_chapter/section_02`` (*Two Figures Directly Similar*): Definition of homothetic figures and homothetic centre, Prop. 1 (with demonstration), and Prop. 2.
+- Visually verified all formulas, primes, and subscripts (:math:`A'', A_a'', A_b'', A_c''`, :math:`\frac{12\Delta^3}{(b^2 + c^2 - a^2)^2}`, homothetic ratio :math:`k`).
+- No diagrams on this folio; omitted running header (``TWO FIGURES DIRECTLY SIMILAR. 173``) and Google watermark.

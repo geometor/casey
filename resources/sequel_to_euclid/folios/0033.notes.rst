@@ -1,0 +1,10 @@
+:folio: 0033
+:page: 7
+:unit: book_01/section_01
+
+Folio 0033 Notes
+================
+
+- Completes Prop. 8 (Cor. 3–4), proves Prop. 9 (dividing a line by difference of squares, with external-division note), and opens Prop. 10 (continuing onto folio 0034, p. 8).
+- Scan includes one unextracted woodcut diagram for Prop. 9 (right triangle ``ABE``, segment ``EF``, and reference line ``CD``); no ``0033.json`` / SVG exists yet.
+- Displayed Pythagorean equations in Prop. 10 encoded with a ``.. math::`` aligned block; running header ``BOOK I.  7`` omitted.

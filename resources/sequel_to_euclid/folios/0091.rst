@@ -1,0 +1,46 @@
+:folio: 0091
+:page: 65
+:unit: book_04/section_02
+:kind: body
+:language: en
+
+Folio 0091 (p. 65)
+==================
+
+16. If :math:`O`, :math:`O'`, :math:`O''`, :math:`O'''`, be the centres of the inscribed and escribed :math:`\odot\text{s}` of a plane :math:`\triangle`, then :math:`O` is the mean centre of the points :math:`O'`, :math:`O''`, :math:`O'''`, for the system of multiples :math:`(s - a)`, :math:`(s - b)`, :math:`(s - c)`.
+
+17. In the same case, :math:`O'` is the mean centre of the points :math:`O`, :math:`O''`, :math:`O'''`, for the system of multiples :math:`s`, :math:`s - b`, :math:`s - c`, and corresponding properties hold for the points :math:`O''`, :math:`O'''`.
+
+18. If :math:`r` be the radius of the :math:`\odot` inscribed in a :math:`\triangle`, and :math:`\rho_1`, :math:`\rho_2` the radii of two :math:`\odot\text{s}` touching the circumscribed :math:`\odot`, and also touching each other at the centre of the inscribed :math:`\odot`; then
+
+    .. math::
+
+       \frac{2}{r} = \frac{1}{\rho_1} + \frac{1}{\rho_2}.
+
+19. If :math:`r`, :math:`r_1`, :math:`r_2`, :math:`r_3` be the radii of the inscribed and escribed :math:`\odot\text{s}` of a plane :math:`\triangle`, and :math:`R` the radius of the circumscribed :math:`\odot`; then
+
+    .. math::
+
+       r_1 + r_2 + r_3 - r = 4R.
+
+20. In the same case,
+
+    .. math::
+
+       \frac{1}{r} = \frac{1}{r_1} + \frac{1}{r_2} + \frac{1}{r_3}.
+
+21. In a given :math:`\odot` inscribe a :math:`\triangle`, so that two of its sides may pass through given points, and that the third side may be a maximum.
+
+22. What theorem analogous to 18 holds for escribed :math:`\odot\text{s}`?
+
+23. Draw from the vertical :math:`\angle` of an obtuse-angled :math:`\triangle` a line to a point in the base, such that its square will be equal to the rectangle contained by the segments of the base.
+
+24. If the line :math:`AD`, bisecting the vertical :math:`\angle A` of the :math:`\triangle ABC`, meets the base :math:`BC` in :math:`D`, and the circumscribed :math:`\odot` in :math:`E`, then the line :math:`CE` is a tangent to the :math:`\odot` described about the :math:`\triangle ADC`.
+
+25. The sum of the squares of the :math:`\perp\text{s}` from the angular points of a regular polygon inscribed in a :math:`\odot` upon any diameter of the :math:`\odot` is equal to half :math:`n` times the square of the radius.
+
+26. Given the base and vertical :math:`\angle` of a :math:`\triangle`, find the locus of the centre of the :math:`\odot` which passes through the centres of the three escribed circles.
+
+27. If a :math:`\odot` touch the arcs :math:`AC`, :math:`BC`, and the line :math:`AB` in the construction of Euclid (I. i.), prove its radius equal to :math:`\frac{3}{8}` of :math:`AB`.
+
+28. Given the base and the vertical :math:`\angle` of a :math:`\triangle`, find the locus of the centre of its "Nine-point Circle."

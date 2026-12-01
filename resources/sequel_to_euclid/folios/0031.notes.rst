@@ -1,0 +1,10 @@
+:folio: 0031
+:page: 5
+:unit: book_01/section_01
+
+Folio 0031 Notes
+================
+
+- Completes Prop. 7 (enunciation, proof, and Gauss-Newton collinearity corollary for the midpoints of the three diagonals of a complete quadrilateral) and introduces the definition of *locus* (continuing onto folio 0032, p. 6).
+- Scan contains two unextracted woodcut diagrams: Prop. 7 (``A, B, C, D, G, H, I, P, Q, R``) and its Corollary (complete quadrilateral ``A, B, C, D, F, G, H, P, S``); no ``0031.json`` / SVG exists yet.
+- The ``e`` of ``are`` in ``are = to one another`` is lightly worn in the scan; running header ``BOOK I.  5`` omitted.

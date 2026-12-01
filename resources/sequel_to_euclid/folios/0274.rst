@@ -1,0 +1,32 @@
+:folio: 0274
+:page: 248
+:unit: supplementary_chapter/section_08
+:kind: body
+:language: en
+
+Folio 0274 (p. 248)
+===================
+
+.. rubric:: Exercise 153 (continued)
+
+is one of the centres of perspective of :math:`ABC`, and its first Brocard triangle.
+
+.. rubric:: Exercise 154
+
+:math:`L` intersects the circumcircle in isotomic points, with respect to the triangle.
+
+.. rubric:: Exercise 155
+
+The circle described with the orthocentre as centre, and radius equal to the diameter of the circumcircle, is coaxal with :math:`L` and the circumcircle.
+
+.. rubric:: Exercise 156
+
+The circle, :math:`L`, the circumcircle, and the circumcircle of the triangle :math:`A''B''C''`, formed by drawing through the vertices of :math:`ABC` parallels to its sides, are coaxal.
+
+.. rubric:: Exercise 157
+
+The centroid of :math:`ABC` is one of the centres of similitude of :math:`L` and the polar circle.
+
+.. rubric:: Exercise 158
+
+The radical axis of the circumcircle and polar circle of :math:`ABC` is parallel to :math:`\lambda`, and the centroid of :math:`ABC` divides the distance between them in the :math:`2 : 1`.

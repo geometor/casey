@@ -1,0 +1,10 @@
+:folio: 0185
+:page: 159
+:unit: book_06/section_08
+
+Folio 0185 Notes
+================
+
+- Visually verified Book VI, Section VIII, Miscellaneous Exercises 98–108, including theorems attributed to Bobillier (Ex. 99), H. Fox Talbot (Ex. 101), and Mannheim (Ex. 107), Bretschneider's quadrilateral identity (Ex. 102), and the angle-bisector product formula (Ex. 104).
+- No printed geometric diagram appears on this folio; no ``.g*.svg`` asset is expected.
+- Algebraic verification: checked Ex. 102, Ex. 103 (:math:`\alpha\beta\gamma = Ab \cdot Bc \cdot Ca`), and Ex. 104 (:math:`\alpha\beta\gamma = 8abc \cdot s \cdot \text{area} / ((a+b)(b+c)(c+a))`) both against the scan and mathematically.

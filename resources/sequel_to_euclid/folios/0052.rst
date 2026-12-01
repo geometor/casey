@@ -1,0 +1,58 @@
+:folio: 0052
+:page: 26
+:unit: book_02/section_01
+:kind: body
+:language: en
+
+Folio 0052 (p. 26)
+==================
+
+Now, if the point P coincide with O, OP vanishes, and we have
+
+.. math::
+
+   \begin{aligned}
+   & AO^2 + BO^2 + CO^2 + DO^2 = AM^2 + MB^2 \\
+   & \qquad + 2MN^2 + NC^2 + 3NO^2 + OD^2; \\
+   \text{therefore,}\quad & AP^2 + BP^2 + CP^2 + DP^2 \\
+   \text{exceeds}\quad & AO^2 + BO^2 + CO^2 + DO^2 \text{ by } 4OP^2.
+   \end{aligned}
+
+*Cor.*—If O be the point of intersection of bisectors of the sides of a :math:`\triangle`, and P any other point; then
+
+.. math::
+
+   AP^2 + BP^2 + CP^2 = AO^2 + BO^2 + CO^2 + 3OP^2:
+
+for the point of intersection of the bisectors of the sides is the centre of mean position.
+
+**Prop. 11.**—*The last Proposition may be generalized thus: if A, B, C, D, &c., be any system of points, O their centre of mean position for any system of multiples* :math:`a, b, c, d,` *&c., then*
+
+.. math::
+
+   \begin{aligned}
+   & a \cdot AP^2 + b \cdot BP^2 + c \cdot CP^2 + d \cdot DP^2,\ \text{\&c.}, \\
+   \text{exceeds}\quad & a \cdot AO^2 + b \cdot BO^2 + c \cdot CO^2 + d \cdot DO^2,\ \text{\&c.}, \\
+   \text{by}\quad & (a + b + c + d,\ \text{\&c.})\, OP^2.
+   \end{aligned}
+
+The foregoing proof may evidently be applied to this Proposition. The following is another proof from Townsend's *Modern Geometry*:—
+
+From the points A, B, C, D, &c., let fall :math:`\perp\text{s}` :math:`AA'`, :math:`BB'`, :math:`CC'`, :math:`DD'`, &c., on the line OP; then it is easy to see that O is the centre of mean position for the points :math:`A'`, :math:`B'`, :math:`C'`, :math:`D'`, and the system of multiples :math:`a, b, c, d,` &c.
+
+Now we have by Props. xii., xiii., Book II.,
+
+.. math::
+
+   \begin{aligned}
+   AP^2 &= AO^2 + OP^2 + 2A'O \cdot OP; \\
+   BP^2 &= BO^2 + OP^2 + 2B'O \cdot OP; \\
+   CP^2 &= CO^2 + OP^2 + 2C'O \cdot OP; \\
+   DP^2 &= DO^2 + OP^2 + 2D'O \cdot OP,\ \text{\&c.};
+   \end{aligned}
+
+therefore, multiplying by :math:`a, b, c, d,` and adding, and remembering that
+
+.. math::
+
+   a \cdot A'O + b \cdot B'O + c \cdot C'O + d \cdot D'O + \text{\&c.} = 0\ \text{(see I., 18)},

@@ -1,0 +1,10 @@
+:folio: 0113
+:page: 87
+:unit: book_06/section_03
+
+Folio 0113 Notes
+================
+
+- Visually verified the opening of Section III (*Theory of Harmonic Section*): Definition of harmonic conjugates with signed-ratio convention and similitude Corollary, Prop. 1 (Descartes' midpoint geometric-mean invariant :math:`OC \cdot OD = OB^2`), and Prop. 2 (orthogonality of circles on harmonic conjugate diameters ``AB`` and ``CD``).
+- Two printed diagrams appear on this folio: the linear harmonic range ``A—O—C—B—D`` in the Definition, and the two orthogonal circles on diameters ``AB`` (centre ``O``) and ``CD`` intersecting at ``P`` in Prop. 2; neither has a calibrated ``.g*.svg`` in ``folios/``.
+- Typographic note: Prop. 2 Dem. prints ``by Prop. 2`` (1888 compositor/author slip for Prop. 1); preserved verbatim.

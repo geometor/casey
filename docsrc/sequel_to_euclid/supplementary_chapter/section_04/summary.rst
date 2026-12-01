@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Supplementary Chapter, Section IV Summary — General Theory of Three Similar Figures
 :layout: book
 :canonical_id: Supplementary Chapter, Section IV Summary
 :order: 4
-:folio: 0215–0220 (p. 189–194)
+:folio: 0215
+:folios: 0215, 0216, 0217, 0218, 0219, 0220
 
 .. _casey-supp-sec-04-summary:
 
@@ -12,9 +14,6 @@ Supplementary Chapter, Section IV Summary: General Theory of Three Similar Figur
 
 .. rubric:: Mathematical Synthesis of Casey's Supplementary Chapter, Section IV (pp. 189–194)
 
-.. folio:: 0215
-   :page: 189
-
 1. The Circle of Similitude & Invariable Points
 -----------------------------------------------
 
@@ -22,9 +21,6 @@ Section IV develops **Casey and Neuberg's abstract theory of three directly simi
 
 * **Triangle & Circle of Similitude:** The three pairwise spiral-similarity double points :math:`S_1, S_2, S_3` define the circumcircle :math:`(S_1 S_2 S_3)`, known as the **Circle of Similitude** of the triad.
 * **Locus of Co-intersecting Symmedians (f. ``0216``):** For every homologous triangle :math:`\triangle D_1 D_2 D_3` bounded by three corresponding lines :math:`d_1, d_2, d_3`, the joins :math:`S_1 D_1, S_2 D_2, S_3 D_3` concur at a single point :math:`K` tracing :math:`(S_1 S_2 S_3)` whose distances to :math:`d_1, d_2, d_3` are proportional to the side lengths :math:`(a_1 : a_2 : a_3)`.
-
-.. folio:: 0216
-   :page: 190
 
 2. Structural Role in Casey's Architecture
 ------------------------------------------

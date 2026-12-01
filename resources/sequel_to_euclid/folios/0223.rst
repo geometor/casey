@@ -1,0 +1,74 @@
+:folio: 0223
+:page: 197
+:unit: supplementary_chapter/section_05
+:kind: body
+:language: en
+
+Folio 0223 (p. 197)
+===================
+
+**Dem.**—Join :math:`DF`. Then since :math:`AF = KE'`; but :math:`KE' = DC'`;
+:math:`\therefore AF = DC'`. Hence [*Euc.* I. XXXIV.] :math:`DF` is parallel
+to :math:`AC'`—that is, to :math:`A\Omega`, &c.
+
+In the same manner it may be proved that the sides of :math:`D'E'F'` are
+parallel to :math:`A\Omega', B\Omega', C\Omega'`, respectively.
+
+.. rubric:: Cor. 3.
+
+.. enunciation::
+
+   The six sides of Lemoine's hexagon, taken in order, are proportional to
+   :math:`\sin(A - \omega)`, :math:`\sin \omega`, :math:`\sin(B - \omega)`,
+   :math:`\sin \omega`, :math:`\sin(C - \omega)`, :math:`\sin \omega`.
+
+.. rubric:: Cor. 4.
+
+.. enunciation::
+
+   :math:`\Omega` and :math:`K` are the Brocard points of the triangle
+   :math:`DEF`, and :math:`\Omega'` and :math:`K` of :math:`D'E'F'`.
+
+.. rubric:: Cor. 5.
+
+.. enunciation::
+
+   The lines :math:`AA', BB', CC'` are isogonal conjugates of the lines
+   :math:`Ap, Bq, Cr` (Section II., Prop. 2, *Cor.* 2) with respect to the
+   triangle :math:`ABC`.
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   If the Brocard circle of the triangle :math:`ABC` meet its symmedian lines
+   in the points :math:`A'', B'', C''`, respectively, :math:`A''B''C''` is
+   called Brocard's second triangle.
+
+.. rubric:: Prop. 4.
+
+.. enunciation::
+
+   Brocard's second triangle is the triangle of similitude of three figures,
+   directly similar, described on the three sides of the triangle :math:`ABC`.
+
+**Dem.**—Since :math:`OK` (fig., Prop. 5) is the diameter of the Brocard
+circle, the angle :math:`OA''K` is right. Hence :math:`A''` is the middle
+point of the symmedian chord :math:`AT`, and is therefore [Section II.,
+Prop. 4, *Cors.* 1, 5] the double point of figures directly similar, described
+on the lines :math:`BA, AC`. Hence [Section IV., Def. 1] the proposition is
+proved.
+
+.. rubric:: Prop. 5.
+
+.. enunciation::
+
+   If figures directly similar be described on the sides of the triangle
+   :math:`ABC`, the symmedian lines of the triangle formed by three
+   corresponding lines pass through the vertices of Brocard's second triangle.
+
+**Dem.**—Let :math:`bac` be a triangle formed by three corresponding lines,
+then :math:`bac` is equiangular to :math:`BAC`; and since :math:`A''` is the
+double point of figures described on :math:`BA, AC`, and :math:`ba, ac` are
+corresponding lines in these figures, the line :math:`A''a` divides the angle
+:math:`bac` into parts respec-

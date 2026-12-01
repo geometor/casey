@@ -1,0 +1,10 @@
+:folio: 0204
+:page: 178
+:unit: supplementary_chapter/section_02
+
+Folio 0204 Notes
+================
+
+- Visually verified Cor. 2 of Prop. 5 (equality of angles :math:`\Omega AB, \Omega BC, \Omega CA` to the Brocard angle :math:`\omega` via Ceva's trigonometric relation) and Exercises 1–8 concluding Section II.
+- Verified barycentric multiples in Exercise 7 (:math:`\frac{1}{b^2}, \frac{1}{c^2}, \frac{1}{a^2}` for :math:`\Omega` and :math:`\frac{1}{c^2}, \frac{1}{a^2}, \frac{1}{b^2}` for :math:`\Omega'`).
+- No diagrams on this folio; omitted running header (``178 A SEQUEL TO EUCLID.``) and Google watermark.

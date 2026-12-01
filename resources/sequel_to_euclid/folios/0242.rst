@@ -1,0 +1,66 @@
+:folio: 0242
+:page: 216
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0242 (p. 216)
+===================
+
+:math:`\cos B, \cos C,` &c. *The circle in this case is that of
+Prop.* 9, *and is called the* Cosine Circle *of the polygon.*
+
+:math:`2^\circ.` If :math:`l = m`, the line :math:`OK` will be bisected in :math:`O'`, and
+the circle will be concentric with the Brocard circle.
+*This is, by analogy, called the* Lemoine Circle *of the
+polygon: its radius is equal to* :math:`R \sec \omega`, *and the intercepts
+which it makes on the sides are proportional to* :math:`\sin(A - \omega)`,
+:math:`\sin(B - \omega)`, *&c.*
+
+:math:`3^\circ.` If :math:`l = m \tan \omega`, *the intercepts are proportional to*
+:math:`\sin(A - \pi/4)`, :math:`\sin(B - \pi/4)`, *&c., and the radius is equal*
+:math:`R \sin \omega \operatorname{cosec}(\omega + \pi/4)`.
+
+:math:`4^\circ.` If :math:`l = m \tan^2 \omega`. *The centre of the circle is the
+middle point of the line* :math:`\Omega\Omega'`, *its radius is equal to* :math:`R \sin \omega`,
+*and the intercepts are proportional to* :math:`\cos(A + \omega), \cos(B + \omega)`,
+*&c. These will be the projections of* :math:`\Omega\Omega'` *on the sides of the
+polygon.*
+
+:math:`5^\circ.` If the polygon reduce to a triangle, and the ratio
+of :math:`l : m` be
+
+.. math::
+
+   -\cos A \cos B \cos C : 1 + \cos A \cos B \cos C,
+
+the intercepts are, respectively, equal to
+
+.. math::
+
+   \begin{aligned}
+   & R \sin 2A \cos(B - C), \\
+   & R \sin 2B \cos(C - A), \\
+   & R \sin 2C \cos(A - B).
+   \end{aligned}
+
+*The perpendiculars from the centre on the sides will be
+proportional to* :math:`\cos^2 A, \cos^2 B, \cos^2 C`. *This is the case of
+Taylor's Circle. The ratio* :math:`l : m` *expressed in terms of*
+:math:`\omega` *is* :math:`\sin(A - \omega) - \sin^3 A : \sin^3 A`.
+
+:math:`6^\circ.` *Any Tucker's circle of the triangle* :math:`ABC` *is a Taylor's
+circle of some other triangle having the same circumcircle
+and symmedian point.*
+
+For the Tucker's circle of the triangle :math:`ABC` being
+given, the ratio :math:`l : m` is given, and from the proportion
+:math:`\sin(A - \omega) - \sin^3 A : \sin^3 A :: l : m`, we get, putting :math:`\cot`
+:math:`A = x`, the equation
+
+.. math::
+
+   x^3 - \cot \omega \cdot x^2 + x + (1 + l/m) \operatorname{cosec} \omega - \cot \omega = 0;
+
+the three roots of which are the cotangents of the three
+angles of the required triangle.

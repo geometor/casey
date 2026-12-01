@@ -1,0 +1,18 @@
+:folio: 0201
+:page: 175
+:unit: supplementary_chapter/section_02
+:kind: body
+:language: en
+
+Folio 0201 (p. 175)
+===================
+
+*first figure, it will be its own homologue in the second figure.*
+
+**Def.**—*The point* :math:`O` *is called a double point of the two figures; it is also called their centre of similitude.*
+
+**Prop. 4.**—*Being given two polygons directly similar, it is required to find their double point.*
+
+Let :math:`AB, A'B'` be two homologous sides of the figures; :math:`C` their point of intersection. Through the two triads of points :math:`A, A', C`; :math:`B, B', C` describe two circles intersecting again in the point :math:`O`: :math:`O` will be the point required. For it is evident that the triangles :math:`OAB, OA'B'` are similar, and that either may be turned round the point :math:`O`, so that the two bases :math:`AB, A'B'` will be parallel.
+
+Observation.—The foregoing construction must be modified when the homologous sides of the two figures are consecutive sides :math:`BA, AC` of a triangle. In this case, upon the lines :math:`BA,`

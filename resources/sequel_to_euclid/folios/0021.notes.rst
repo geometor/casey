@@ -1,0 +1,10 @@
+:folio: 0021
+:page: xvii
+:unit: front_matter
+
+Folio 0021 Notes
+================
+
+- Continuation of the Table of Contents (p. xvii), completing Supplementary Chapter Section II (pp. 176–178) and covering Section III (*Lemoine's, Tucker's, and Taylor's Circles*, pp. 179–187) and Section IV (*General Theory of a System of Three similar Figures*, pp. 189–194).
+- Printer's signature mark ``b`` at the foot of the page and running header ``CONTENTS.  xvii`` omitted from body transcription.
+- Printed ditto marks (``„``) preserved faithfully.

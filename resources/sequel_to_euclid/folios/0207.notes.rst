@@ -1,0 +1,10 @@
+:folio: 0207
+:page: 181
+:unit: supplementary_chapter/section_03
+
+Folio 0207 Notes
+================
+
+- Visually verified completion of Prop. 1 Cor. 2 (Tucker's "Triplicate Ratio" circle), Cor. 3–4, Prop. 2 (radical axis of Lemoine's circle and circumcircle = Pascal's line of the Lemoine hexagon) with demonstration, Cor. 1, and Cor. 2 with opening of its demonstration (continuing onto folio 0208).
+- Noted verbatim print in Prop. 2 demonstration ("Let :math:`FE` produced meet :math:`BC` in :math:`X`", followed immediately by ":math:`FE'` is antiparallel to :math:`BC`").
+- No diagrams on this folio; omitted running header (``LEMOINE'S, TUCKER'S, AND TAYLOR'S CIRCLES. 181``), gathering signature ``O``, and Google watermark.

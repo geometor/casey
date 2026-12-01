@@ -1,0 +1,10 @@
+:folio: 0077
+:page: 51
+:unit: book_03/section_02
+
+Folio 0077 Notes
+================
+
+- Visually verified Book III, Section II Exercises Nos. 31–44 (including Regiomontanus/circle-extrema Ex. 33, parallelogram circle-secant identity Ex. 39, Castillon's problem Ex. 42, and circumradii perpendicular to orthic-triangle sides Ex. 44).
+- No diagrams appear on this folio.
+- Typographic notes: digit ``4`` in ``42.`` is slightly blotted on the scan; gathering signature ``E 2`` appears centered at the bottom margin.

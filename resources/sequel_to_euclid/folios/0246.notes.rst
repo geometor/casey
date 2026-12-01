@@ -1,0 +1,10 @@
+:folio: 0246
+:page: 220
+:unit: supplementary_chapter/section_06
+
+Folio 0246 Notes
+================
+
+- Visually verified conclusion of Prop. 13 Demonstration, Prop. 14 (referencing Prop. 5, p. 197) with Corollaries 1–4, and the opening of the Section VI Exercises (Exercise 1 and the start of its proof, continuing onto folio ``0247``).
+- Preserved verbatim ``of the original figures`` at the end of Prop. 14 enunciation.
+- No geometric diagrams appear on this folio; omitted running header (``220 A SEQUEL TO EUCLID.``) and Google watermark. No Errata entries apply to p. 220.

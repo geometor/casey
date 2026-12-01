@@ -1,0 +1,10 @@
+:folio: 0106
+:page: 80
+:unit: book_06/section_01
+
+Folio 0106 Notes
+================
+
+- Visually verified the conclusion and difference-of-sides Corollary of Problem (2), Problem (3) with its analysis (:math:`ED \cdot EC = EB^2`) and external-bisector Corollary, and the enunciation and opening analysis of Problem (4) (:math:`EF \cdot GD = \left(\frac{a-b}{2}\right)^2`, :math:`EF \cdot FD = FB^2`).
+- Two printed diagrams appear on this folio: Problem (3) (cyclic triangle ``ABC``, angle bisector ``CDE``, chord ``EB``) and Problem (4) (cyclic triangle ``ABC``, vertical diameter ``DE`` cutting ``AB`` at ``F``, horizontal ``CG``, chord ``CE``); neither has a calibrated ``.g*.svg`` in ``folios/``.
+- The page breaks mid-sentence after ``base \angle\text{s},`` to continue on folio 0107 (p. 81).

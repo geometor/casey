@@ -1,0 +1,62 @@
+:folio: 0152
+:page: 126
+:unit: book_06/section_05
+:kind: body
+:language: en
+
+Folio 0152 (p. 126)
+===================
+
+.. rubric:: Dr. Hart's Proof.
+
+This proof depends on the following Lemma (see fig., Prop. 11):—If a
+quadrilateral :math:`AA'BB'` be inscribed in a circle :math:`X`, and if
+the diagonals :math:`AB, A'B'` touch a circle :math:`Y` of a system coaxal
+with :math:`X`, then the sides :math:`A, A'` touch another circle of the
+same system, and the four points of contact :math:`D, D', E, E'` are
+collinear.
+
+This proposition is evident from the similar triangles :math:`AED, B'E'D'`,
+and the similar triangles :math:`EA'D', E'BD`; and the equality of the
+ratios :math:`AE : AD`, :math:`B'E' : B'D'`, :math:`A'E : A'D`,
+:math:`BE : BD`.
+
+The first part of this theorem also follows at once from Prop. 11.
+
+Now, to prove Poncelet's theorem:—Let :math:`ABC, A'B'C'` be two
+positions of the variable :math:`\triangle`, and let, as before,
+:math:`AB, A'B'` be tangents to one :math:`\odot` of the system,
+:math:`BC, B'C'` tangents to another :math:`\odot`; then :math:`CA, C'A'`
+shall be tangents to a third :math:`\odot` of the system.
+For, join :math:`AA', BB', CC'`.
+Then, since :math:`AB, A'B'` are tangents to a :math:`\odot` of the
+system, :math:`AA', BB'` are, by the lemma, tangents to another
+:math:`\odot` of the system; and since :math:`BC, B'C'` are tangents to a
+:math:`\odot` of the system, :math:`BB', CC'` are tangents to a
+:math:`\odot` of the system; :math:`\therefore AA', BB', CC'` are
+tangents to a :math:`\odot` of the system; and since :math:`AA', CC'`
+touch a :math:`\odot` of the system, by the lemma, :math:`AC, A'C'` touch
+a :math:`\odot` of the system; hence the Proposition is proved, and we see
+that the two proofs are substantially identical.
+
+----
+
+SECTION VI.
+-----------
+
+Theory of Anharmonic Section.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   *A system of four collinear points* :math:`A, B, C, D` *make, as is
+   known, six segments; these may be arranged in three pairs, each
+   containing the four letters—thus,*
+
+   .. math::
+
+      AB,\, CD\,;\quad BC,\, AD\,;\quad CA,\, BD.
+
+   *Where the last letter in each couple is* :math:`D`, *and the first*

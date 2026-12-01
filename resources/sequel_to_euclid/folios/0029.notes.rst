@@ -1,0 +1,10 @@
+:folio: 0029
+:page: 3
+:unit: book_01/section_01
+
+Folio 0029 Notes
+================
+
+- Completes Prop. 3 (Cor. 1–2), gives the definition of *concurrent* lines, proves Prop. 4 (concurrence of medians and 2:1 centroid ratio), and opens Prop. 5 (through the start of Dem. 1, continuing onto folio 0030, p. 4).
+- Scan contains two unextracted woodcut diagrams: Prop. 4 (``A-B-C-D-E-F-G-O``) and Prop. 5 (``A-B-C-D-E-F-G-H-M-N``); no ``0029.json`` / SVG assets exist yet.
+- Printer's signature ``B 2`` at the bottom center and running header ``BOOK I.  3`` omitted per protocol.

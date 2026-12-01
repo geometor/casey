@@ -1,0 +1,53 @@
+:folio: 0049
+:page: 23
+:unit: book_02/section_01
+:kind: body
+:language: en
+
+Folio 0049 (p. 23)
+==================
+
+**Prop. 5.**—*Three times the sum of the squares of the sides of a triangle is equal to four times the sum of the squares of the lines bisecting the sides of the triangle.*
+
+**Dem.**—Let D, E, F be the middle points of the sides.
+
+.. math::
+
+   \begin{aligned}
+   \text{Then}\qquad & AB^2 + AC^2 = 2BD^2 + 2DA^2; & \text{(2)} \\
+   \text{therefore}\qquad & 2AB^2 + 2AC^2 = 4BD^2 + 4DA^2; \\
+   \text{that is}\qquad & 2AB^2 + 2AC^2 = BC^2 + 4DA^2. \\
+   \text{Similarly}\qquad & 2BC^2 + 2BA^2 = CA^2 + 4EB^2; \\
+   \text{and}\qquad & 2CA^2 + 2CB^2 = AB^2 + 4FC^2. \\
+   \text{Hence}\qquad & 3(AB^2 + BC^2 + CA^2) = 4(AD^2 + BE^2 + CF^2).
+   \end{aligned}
+
+*Cor.* If G be the point of intersection of the bisectors of the sides, :math:`3AG = 2AD`; hence :math:`9AG^2 = 4AD^2`;
+
+.. math::
+
+   \begin{aligned}
+   \therefore\quad & 3(AB^2 + BC^2 + CA^2) = 9(AG^2 + BG^2 + CG^2); \\
+   \therefore\quad & (AB^2 + BC^2 + CA^2) = 3(AG^2 + BG^2 + CG^2).
+   \end{aligned}
+
+**Prop. 6.**—*The rectangle contained by the sum and difference of two sides of a triangle is equal to twice the rectangle contained by the base, and the intercept between the middle point of the base and the foot of the perpendicular from the vertical angle on the base* (see Fig., Prop. 2).
+
+Let CE be the :math:`\perp` and D the middle point of the base AB.
+
+.. math::
+
+   \begin{aligned}
+   \text{Then}\qquad & AC^2 = AE^2 + EC^2, \\
+   \text{and}\qquad & BC^2 = BE^2 + EC^2; \\
+   \text{therefore,}\qquad & AC^2 - BC^2 = AE^2 - EB^2; \\
+   \text{or}\qquad & (AC + BC)(AC - BC) = (AE + EB)(AE - EB). \\
+   \text{Now,}\qquad & AE + EB = AB,\text{ and } AE - EB = 2ED; \\
+   \text{therefore}\qquad & (AC + BC)(AC - BC) = 2AB \cdot ED.
+   \end{aligned}
+
+**Prop. 7.**—*If A, B, C, D be four points taken in order on a right line, then* :math:`AB \cdot CD + BC \cdot AD = AC \cdot BD`.
+
+**Dem.**—Let :math:`AB = a`, :math:`BC = b`, :math:`CD = c`; then :math:`AB \cdot CD + BC \cdot AD = ac + b(a + b + c) = (a + b)(b + c) = AC \cdot BD`.
+
+This theorem, which is due to Euler, is one of the most important in Elementary Geometry. It may be written in a more symmetrical form by making use

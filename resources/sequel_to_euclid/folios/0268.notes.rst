@@ -1,0 +1,10 @@
+:folio: 0268
+:page: 242
+:unit: supplementary_chapter/section_08
+
+Folio 0268 Notes
+================
+
+- Visually verified Miscellaneous Exercises 85–96 covering tangents to the Brocard circle, Lemoine's hexagon, Tucker's symmedian-angle cotangent identity (Ex. 87), Stoll's collinearity and perspective properties of Brocard's first triangle (Ex. 88–90), isogonal conjugates via the Brocard circle (Ex. 91, 93), the Brocard-point distance formula for a harmonic :math:`n`-gon (Ex. 92), and reciprocals with respect to Brocard points and the Brocard circle (Ex. 94–96).
+- Preserved verbatim minor 1888 print anomalies: singular ``The middle point`` and missing period before ``(STOLL.)`` in Ex. 89, ``middle points of A_1, B_1, C_1`` in Ex. 90, and capital :math:`\sin K \operatorname{cosec} L` (for :math:`\sin \kappa \operatorname{cosec} L`) in Ex. 95.
+- Page ends cleanly after Ex. 96; no diagrams on this folio.

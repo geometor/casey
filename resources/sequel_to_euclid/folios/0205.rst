@@ -1,0 +1,28 @@
+:folio: 0205
+:page: 179
+:unit: supplementary_chapter/section_03
+:kind: body
+:language: en
+
+Folio 0205 (p. 179)
+===================
+
+9. If through :math:`A` [second Fig., Prop. 4] a line :math:`AF` be drawn parallel to :math:`BC`, and meeting the circle :math:`AOC` again in :math:`F`; prove that :math:`BF` intersects the circle :math:`AOC` in a Brocard point.
+
+10. In the same Fig., if :math:`BC` cut the circle :math:`AOC` in :math:`G`, prove that the triangles :math:`ABC, ABG` have a common Brocard point.
+
+SECTION III.
+------------
+
+*Lemoine's, Tucker's, and Taylor's Circles.*
+
+.. rubric:: Prop. 1.
+
+.. enunciation::
+
+   The three parallels to the sides of a triangle through its symmedian point meet the sides in six concyclic points.
+
+.. picture:: 0205.g1.svg
+   :alt: Triangle ABC inscribed in its circumcircle (centre O) with symmedian point K, parallels DE', EF', FD' through K, and the First Lemoine circle passing through D, D', E, E', F, F'.
+
+**Dem.**—Let the parallels be :math:`DE', EF', FD'`. Join :math:`ED', DF', FE'`. Now :math:`AFKE'` is a parallelogram. :math:`AK` bisects :math:`FE'`. Hence [Section I., Prop. 5, *Cor.* 2] :math:`FE'`

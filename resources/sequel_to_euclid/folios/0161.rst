@@ -1,0 +1,56 @@
+:folio: 0161
+:page: 135
+:unit: book_06/section_06
+:kind: body
+:language: en
+
+Folio 0161 (p. 135)
+===================
+
+(2). *A right line, cutting a circle and the sides of an inscribed
+quadrilateral, is cut in involution.*
+
+**Dem.**—Join :math:`AR, AR', CR, CR'`; then the anharmonic ratio of the
+pencil :math:`(A\,.\,LRMR') = (A\,.\,DRBR') = (C\,.\,DRBR') = (C\,.\,M'RL'R') = (C\,.\,L'R'M'R)`.
+
+.. rubric:: Cor.
+
+The points :math:`N, N'` belong to the involution.
+
+(3). *If three chords of a circle be concurrent, their six points of
+intersection with the circle are in involution.*
+
+Let :math:`AA', BB', CC'` be the three chords intersecting in the point
+:math:`O`.
+Join :math:`AC, AC', AB', CB'`; then the anharmonic ratio
+:math:`(A\,.\,CA'B'C') = (B'\,.\,CBAC') = (B'\,.\,C'ABC)`.
+
+.. rubric:: Cor.
+
+The pencil formed by any six lines from the pairs of homologous points
+:math:`A, A'; B, B; C, C`, to any seventh point in the circumference is in
+involution.
+
+.. rubric:: Prop. 9.
+
+.. enunciation::
+
+   *If* :math:`O, O'` *be two fixed points on two given lines*
+   :math:`OX, O'X'`, *and if on* :math:`OX` *we take any system of points*
+   :math:`A, B, C`, *&c., and on* :math:`O'X'` *a corresponding system*
+   :math:`A', B', C'`, *&c., such that the rectangles*
+   :math:`OA \cdot O'A' = OB \cdot O'B' = OC \cdot O'C'`, *&c., equal
+   constant, say* :math:`k^2`; *then the anharmonic ratio of any four
+   points on* :math:`OX` *equal the anharmonic ratio of their four
+   corresponding points on* :math:`O'X'`.
+
+This is evident by superposition of :math:`O'X'` on :math:`OX`, so that
+the point :math:`O'` will coincide with :math:`O` (see Prop. 7); then the
+two ranges on :math:`OX` will form a system in involution.
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   *Two systems of points on two lines, such that the anharmonic ratio of
+   any four points on one line is equal*

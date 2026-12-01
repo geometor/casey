@@ -1,0 +1,11 @@
+:folio: 0133
+:page: 107
+:unit: book_06/section_04
+
+Folio 0133 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 107): completion of Prop. 11 (Dr. Hart's Extension of Feuerbach's Theorem, citing Casey's 1866 *Proceedings of the Royal Irish Academy* publication), complete Prop. 12 (the inverse of circumcircle :math:`X` wrt incircle :math:`Y` is the Nine-points Circle of the contact triangle :math:`A'B'C'`), Cor. 1–2 (Poncelet-type porism tangency to fixed circles), and opening of Cor. 3 (breaking at ":math:`\triangle`" onto folio 0134).
+- Verified key invariant: :math:`O'A` intersects :math:`B'C'` perpendicularly at midpoint :math:`D`, which is simultaneously the inverse of :math:`A` wrt :math:`Y`, mapping :math:`(A, B, C)` on :math:`X` to the three side-midpoints of :math:`\triangle A'B'C'`.
+- Scan contains an unextracted marginal diagram for Prop. 12 showing circumcircle :math:`X` (centre :math:`O`), inscribed triangle :math:`ABC`, incircle :math:`Y` (centre :math:`O'`), contact triangle :math:`A'B'C'`, midpoint :math:`D` of :math:`B'C'` on :math:`O'A`, and central line :math:`OO'` meeting :math:`X` at :math:`E, F` (no ``0133.g1.svg`` present in ``folios/``).
+- Omitted running header ("BOOK VI. 107").

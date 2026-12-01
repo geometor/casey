@@ -1,0 +1,22 @@
+:folio: 0137
+:page: 111
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0137 (p. 111)
+===================
+
+sum of the squares of the radii of the circles whose centres are at the points :math:`A, O = AO^2`. Hence these circles cut orthogonally.
+
+.. rubric:: Observation.
+
+In this Demonstration we have made the :math:`\triangle` acute-angled, and the imaginary :math:`\odot` is the one whose centre is at the intersection of the :math:`\perp\text{s}`, and the three others are real; but if the :math:`\triangle` had an obtuse angle, the imaginary :math:`\odot` would be the one whose centre is at the obtuse angle.
+
+.. rubric:: Prop. 16.
+
+.. enunciation::
+
+   *If four circles be mutually orthogonal, and if any figure be inverted with respect to each of the four circles in succession, the fourth inversion will coincide with the original figure.*
+
+**Dem.**—It will plainly be sufficient to prove this Proposition for a single point, for the general Proposition will then follow. Let the centres of the four :math:`\odot\text{s}` be the angular points :math:`A, B, C` of a :math:`\triangle`, and :math:`O` the intersection of its :math:`\perp\text{s}`: the squares of the radii will be :math:`AB \cdot AF, BA \cdot BF, -CO \cdot OF, CF \cdot CO`. Now let :math:`P` be the point we operate on, and let :math:`P'` be its inverse with respect to the :math:`\odot A`, and :math:`P''` the inverse of :math:`P'` with respect to the :math:`\odot B`. Join :math:`P''O` and :math:`CP` meeting in :math:`P'''`. Now, since :math:`P'` is the inverse of :math:`P` with respect to the :math:`\odot A`, the square of whose radius is :math:`AB \cdot AF`, we have :math:`AB \cdot AF = AP \cdot AP'`; :math:`\therefore` the :math:`\triangle AFP` is equiangular to the :math:`\triangle AP'B`; :math:`\therefore \angle AFP = AP'B`: in like manner the :math:`\angle BFP'' = AP'B`, :math:`\therefore` the :math:`\triangle\text{s}` :math:`AFP, BP''F` are equiangular, :math:`\therefore` rectangle :math:`AF \cdot FB = PF \cdot FP''`. Again, because :math:`O` is the intersection of the :math:`\perp\text{s}` of the :math:`\triangle ABC`, :math:`AF \cdot FB = CF \cdot OF`. Hence :math:`CF \cdot OF = PF \cdot FP''`, and the :math:`\angle\text{s}` :math:`CFP` and :math:`OFP''` are equal, since the :math:`\angle\text{s}` :math:`AFP` and :math:`BFP''` are equal; :math:`\therefore` the :math:`\triangle\text{s}` :math:`P''FO` and :math:`CFP` are equiangular, and the :math:`\angle\text{s}` :math:`OP''F` and :math:`PCF` are equal; hence the four points :math:`C, P'', F, P'''` are concyclic;

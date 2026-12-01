@@ -1,0 +1,52 @@
+:folio: 0169
+:page: 143
+:unit: book_06/section_07
+:kind: body
+:language: en
+
+Folio 0169 (p. 143)
+===================
+
+.. rubric:: Prop. 2.
+
+.. enunciation::
+
+   *If two variable points* :math:`A, A'`, *one on each of two lines given
+   in position, subtend an angle of constant magnitude at a given point*
+   :math:`O`, *the locus of the pole of the line* :math:`AA'` *with
+   respect to a given circle* :math:`X`, *whose centre is* :math:`O`, *is
+   a circle.*
+
+**Dem.**—Let :math:`AI, A'I` be the lines given in position, and let
+:math:`B, B', Q` be the poles of the three lines :math:`AI, A'I`, and
+:math:`AA'` with respect to :math:`X`; then the points :math:`B, B'` are
+fixed, and the lines :math:`BQ, B'Q` are the polars of the points
+:math:`A, A'`; :math:`\therefore` the lines :math:`OA, OA'` are
+respectively :math:`\perp` to the lines :math:`BQ, B'Q`; hence the
+:math:`\angle BQB'` is the supplement of the :math:`\angle AOA'`;
+therefore :math:`BQB'` is a given angle, and the points :math:`B, B'` are
+fixed; therefore the locus of the point :math:`Q` is a circle.
+
+.. rubric:: Prop. 3.
+
+.. enunciation::
+
+   *For two homographic systems of points on two lines given in position
+   there exist two points, at each of which the several pairs of
+   corresponding points subtend equal angles.*
+
+**Dem.**—Let :math:`A, A'` be two corresponding points on the lines
+:math:`AI, A'I`; and let :math:`O, O'` be the points on the lines
+:math:`AI, A'I` which correspond to the points at infinity on
+:math:`A'I, AI` respectively; then (see Prop. 10, Section IV., Book VI.)
+the rectangle :math:`OA \cdot O'A' =` constant, say :math:`k^2`.
+Join :math:`OO'`, and describe the triangle :math:`OEO'` (see Prop. 15,
+Section I., Book VI.) having the rectangle :math:`OE \cdot O'E` of its
+sides :math:`= k^2`, and having the difference of its base
+:math:`\angle\text{s}` equal difference of base :math:`\angle\text{s}` of
+the :math:`\triangle OIO'`.
+Then :math:`E`, the vertex of this :math:`\triangle`, will be one of the
+points required.
+For it is evident from the construction that
+:math:`OE \cdot O'E = OA \cdot O'A`, and that the
+:math:`\angle AOE = A'O'E`;

@@ -1,0 +1,48 @@
+:folio: 0080
+:page: 54
+:unit: book_04/section_01
+:kind: body
+:language: en
+
+Folio 0080 (p. 54)
+==================
+
+.. math::
+
+   \begin{aligned}
+   \text{that is,}\qquad & 2sr = 2\triangle ABC; \\
+   \text{therefore}\qquad & sr = \triangle ABC. & (\alpha)
+   \end{aligned}
+
+*Cor. 2.*—If the :math:`\odot` touch the side :math:`BC` externally, and the sides :math:`AB`, :math:`AC` produced; that is, if it be an escribed :math:`\odot`, and if the points of contact be denoted by :math:`D'`, :math:`E'`, :math:`F'`, it may be proved in the same manner that :math:`AE' = AF' = s`; :math:`BD' = BF' = s - c`; :math:`CD' = CE' = s - b`.
+
+These Propositions, though simple, are very important.
+
+*Cor. 3.*—If :math:`r'` denote the radius of the escribed :math:`\odot`, which touches the side :math:`BC` (:math:`a`) externally,
+
+.. math::
+
+   r'(s - a) = \triangle ABC.
+
+.. math::
+
+   \begin{aligned}
+   \textbf{Dem.}\text{—}\qquad & E'O' \cdot AC = 2\triangle AO'C; \\
+   \text{that is}\qquad & r' \cdot b = 2\triangle AO'C. \\
+   \text{In like manner}\qquad & r' \cdot c = 2\triangle AO'B, \\
+   \text{and}\qquad & r' \cdot a = 2\triangle BO'C. \\
+   \text{Hence}\qquad & r'(b + c - a) = 2\triangle ABC; \\
+   \text{that is}\qquad & r' \cdot 2(s - a) = 2\triangle ABC; \\
+   \text{therefore}\qquad & r' \cdot (s - a) = \triangle ABC. & (\beta)
+   \end{aligned}
+
+*Cor. 4.*—*The rectangle* :math:`r \cdot r' = (s - b)(s - c)`.
+
+**Dem.**—Since :math:`CO` bisects the :math:`\angle ACB`, and :math:`CO'` bisects the :math:`\angle BCE'`, :math:`CO` is at right :math:`\angle\text{s}` to :math:`CO'`; :math:`\therefore` the :math:`\angle ECO + E'CO' =` a right :math:`\angle`; and :math:`\angle ECO + COE =` one right :math:`\angle`; :math:`\therefore E'CO' = COE`. Hence the :math:`\triangle\text{s}` :math:`E'CO'`, :math:`EOC` are equiangular; and, therefore,
+
+.. math::
+
+   \begin{aligned}
+   & E'O' \cdot EO = E'C \cdot CE; & \text{(III. 9.)} \\
+   \text{that is}\qquad & r \cdot r' = (s - b)(s - c). & (\gamma)
+   \end{aligned}

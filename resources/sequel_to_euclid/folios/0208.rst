@@ -1,0 +1,46 @@
+:folio: 0208
+:page: 182
+:unit: supplementary_chapter/section_03
+:kind: body
+:language: en
+
+Folio 0208 (p. 182)
+===================
+
+:math:`CA`—that is, :math:`:: DD' : EE'`, or :math:`:: a^3 : b^3`. In like manner, :math:`\beta : \gamma :: b^3 : c^3`. Hence :math:`\alpha : \gamma :: a^3 : c^3 ::` perpendicular from :math:`r` on :math:`BC` : perpendicular from :math:`r` on :math:`AB`. Hence the line :math:`Br` passes through :math:`T`.
+
+.. rubric:: Cor. 3.
+
+.. enunciation::
+
+   The perpendiculars from the centre of perspective of :math:`ABC, pqr`, on the sides of :math:`ABC` are proportional to :math:`a^3, b^3, c^3`.
+
+.. rubric:: Cor. 4.
+
+.. enunciation::
+
+   The intersections of the antiparallel chords :math:`D'E, E'F, F'D` with Lemoine's parallels :math:`DE', EF', FD'`, respectively, are collinear, the line of collinearity being the polar of :math:`T` with respect to Lemoine's circle.
+
+**Dem.**—Let the points of intersection be :math:`P, Q, R`; then :math:`CpP` forms a self-conjugate triangle with respect to Lemoine's circle. Hence :math:`P` is the pole of :math:`Cp`. Similarly :math:`Q` is the pole of :math:`Aq`, and :math:`R` the pole of :math:`Br`; but :math:`Aq, Cp, Br` are concurrent. Hence :math:`P, Q, R` are collinear.
+
+.. rubric:: Prop. 3.
+
+.. enunciation::
+
+   If a triangle :math:`\alpha\beta\gamma` be homothetic with :math:`ABC`, the homothetic centre being the symmedian point of :math:`ABC`; and if the sides of :math:`\alpha\beta\gamma` produced, if necessary, meet those of :math:`ABC` in the points :math:`D, E'`; :math:`E, F'`; :math:`F, D'`; these six points are concyclic.
+
+**Dem.**—Let :math:`K` be the symmedian point. From the hypothesis it is evident that the lines :math:`AK, BK, CK` are the medians of :math:`FE', DF', ED'`. Hence these lines are antiparallel to the sides of the triangle :math:`ABC`, and therefore, as in Prop. 1, the six points are concyclic.
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   The circumcentre of the hexagon :math:`DD'EE'FF'` bisects the distance between the circumcentres of the triangles :math:`ABC, \alpha\beta\gamma`.
+
+.. rubric:: Cor. 2.
+
+.. enunciation::
+
+   If the triangle :math:`\alpha\beta\gamma` vary, the locus of the circumcentre of the hexagon is the line :math:`OK`.
+
+The circumcircles of the hexagon, when the triangle :math:`\alpha\beta\gamma` varies, were first studied by M. Lemoine at the Congress of Lyons, 1873. Afterwards by Neuberg

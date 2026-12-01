@@ -1,0 +1,35 @@
+:folio: 0243
+:page: 217
+:unit: supplementary_chapter/section_06
+:kind: body
+:language: en
+
+Folio 0243 (p. 217)
+===================
+
+.. rubric:: 11.
+
+.. enunciation::
+
+   If :math:`ABC \ldots, A'B'C', \ldots` be two homothetic harmonic
+   polygons of any number of sides; :math:`K` their homothetic centre;
+   and if consecutive pairs of the sides of :math:`A'B'C' \ldots` produced,
+   if necessary, intersect the corresponding pairs of
+   :math:`ABC \ldots` in the pairs of points :math:`\alpha\alpha', \beta\beta, \gamma\gamma,` &c., the
+   points :math:`\alpha\alpha, \beta\beta', \gamma\gamma',` &c., are concyclic.
+
+For, since the figure :math:`\beta B \beta' B'` is a parallelogram, :math:`BB'`
+is bisected by :math:`\beta\beta'` in :math:`B''`; and since the ratio of :math:`KB :`
+:math:`KB'` is given, the ratio of :math:`KB : KB''` is given, and :math:`\beta\beta'`,
+through :math:`B''`, is parallel to the tangent at :math:`B`. Hence, &c.
+
+.. rubric:: Cor. 1.
+
+.. enunciation::
+
+   If the harmonic polygons of Cor. 2, be quadrilaterals,
+   their circumcircles and that of the octagon
+   :math:`\alpha\alpha'\beta\beta'\gamma\gamma'\delta\delta'` are coaxal.
+
+For it is easy to see that the squares of the tangents
+from :math:`B` to the circumcircles of :math:`\alpha\alpha'\beta\beta'\gamma\gamma'\delta\delta'`, and :math:`A'B'C'D'`

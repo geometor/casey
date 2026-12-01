@@ -1,0 +1,39 @@
+:folio: 0111
+:page: 85
+:unit: book_06/section_02
+:kind: body
+:language: en
+
+Folio 0111 (p. 85)
+==================
+
+Again, let us consider the system of points :math:`A'', B'', C'`. We have, as before,
+
+.. math::
+
+   \begin{aligned}
+   \frac{AC'}{C'B} &= -\frac{a}{b}; \\
+   \frac{BA''}{A''C} &= \frac{b}{c}; \\
+   \frac{CB''}{B''A} &= \frac{c}{a}.
+   \end{aligned}
+
+Hence the product of the ratios in this case also is negative unity; and :math:`\therefore A'', B'', C'` are collinear; and the same holds for :math:`A', B'', C''`; :math:`A'', B', C''`. Hence the collinearity of centres of similitude will be one external and two internal, or three external centres of similitude.
+
+.. rubric:: Cor. 1.
+
+If a variable :math:`\odot` touch two fixed :math:`\odot\text{s}`, the line joining the points of contact passes through a fixed point, namely—a centre of similitude of the two :math:`\odot\text{s}`; for the points of contact are centres of similitude.
+
+.. rubric:: Cor. 2.
+
+If a variable :math:`\odot` touch two fixed :math:`\odot\text{s}`, the tangent drawn to it from the centre of similitude through which the chord of contact passes is constant.
+
+.. rubric:: Prop. 4.
+
+.. enunciation::
+
+   *If two circles touch two others, the radical axis of either pair passes through a centre of similitude of the other pair.*
+
+.. picture:: 0111.g1.svg
+   :alt: Circles X and Y each touching circles W and V at R, R' and S, S' respectively, with lines RR' and SS' meeting at the external centre of similitude O of X and Y.
+
+**Dem.**—Let the two :math:`\odot\text{s}` :math:`X, Y` touch the two :math:`\odot\text{s}` :math:`W, V`; let :math:`R, R'` be their points of contact with :math:`W`, and :math:`S, S'` with :math:`V`. Now, consider the three :math:`\odot\text{s}` :math:`X, W, Y`; :math:`R, R'` are internal centres of similitude. Hence the line :math:`RR'` passes through the external centre of similitude of :math:`X` and :math:`Y`.

@@ -1,0 +1,10 @@
+:folio: 0241
+:page: 215
+:unit: supplementary_chapter/section_06
+
+Folio 0241 Notes
+================
+
+- Visually verified Prop. 10 Demonstration, Cor. 1 (with its intercept derivation), and opening of Cor. 2 (item :math:`1^\circ`, continuing onto folio ``0242``).
+- Preserved minor 1888 typographic quirk verbatim in Cor. 1's third displayed formula where lowercase :math:`a` is printed in :math:`l \sin a` instead of :math:`l \sin A`.
+- No geometric diagrams appear on this folio; omitted running header (``THEORY OF HARMONIC POLYGONS. 215``), bottom gathering signature ``Q 2``, and Google watermark. No Errata entries apply to p. 215.

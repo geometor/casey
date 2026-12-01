@@ -1,0 +1,38 @@
+:folio: 0185
+:page: 159
+:unit: book_06/section_08
+:kind: body
+:language: en
+
+Folio 0185 (p. 159)
+===================
+
+**98.** If a line of constant length slide between two fixed lines, the locus of the centre of instantaneous rotation is a circle.
+
+**99.** If two sides of a :math:`\triangle` given in species and magnitude slide along two fixed :math:`\odot\text{s}`, the envelope of the third side is a circle. (BOBILLIER).
+
+**100.** If the lengths of the sides of the :math:`\triangle` in Ex. 99 be denoted by :math:`a`, :math:`b`, :math:`c`, and the radii of the three :math:`\odot\text{s}` by :math:`\alpha`, :math:`\beta`, :math:`\gamma`; then :math:`a\alpha \pm b\beta \pm c\gamma =` twice the area of the :math:`\triangle`, the sign :math:`+` or :math:`-` being used according as the :math:`\odot\text{s}` touch the sides of the :math:`\triangle` internally or externally.
+
+**101.** If five quadrilaterals be formed from five lines by omitting each in succession, the lines of collinearity of the middle points of their diagonals are concurrent. (H. FOX TALBOT.)
+
+**102.** If :math:`D`, :math:`D'` be the diagonals of a quadrilateral whose four sides are :math:`a`, :math:`b`, :math:`c`, :math:`d`, and two of whose opposite angles are :math:`\theta`, :math:`\theta'`, then
+
+.. math::
+
+   D^2 D'^2 = a^2 c^2 + b^2 d^2 - 2abcd \cos(\theta + \theta').
+
+**103.** If the sides of a :math:`\triangle` :math:`ABC`, inscribed in a :math:`\odot`, be cut by a transversal in the points :math:`a`, :math:`b`, :math:`c`. If :math:`\alpha`, :math:`\beta`, :math:`\gamma` denote the lengths of the tangents from :math:`a`, :math:`b`, :math:`c` to the :math:`\odot`, then :math:`\alpha\beta\gamma = Ab \cdot Bc \cdot Ca`.
+
+**104.** If :math:`a`, :math:`b`, :math:`c` denote the three sides of a :math:`\triangle`, and if :math:`\alpha`, :math:`\beta`, :math:`\gamma` denote the bisectors of its angles,
+
+.. math::
+
+   \alpha\beta\gamma = \frac{8\,abc \cdot s \cdot \text{area}}{(a + b)(b + c)(c + a)}.
+
+**105.** If a :math:`\triangle` :math:`ABC` circumscribed to a :math:`\odot` be also circumscribed to another :math:`\triangle` :math:`A'B'C'`, and in perspective with it, the tangents from the vertices of :math:`A'B'C'` will meet its opposite sides in three collinear points.
+
+**106.** If two sides of a triangle be given in position, and its area given in magnitude, two points can be found at each of which the base subtends an angle of constant magnitude.
+
+**107.** If two sides of a triangle and its inscribed circle be given in position, the envelope of its circumscribed circle is a circle.—MANNHEIM.
+
+**108.** If the circumference of a circle be divided into an uneven number of equal parts, and the points of division denoted by the indices :math:`0, 1, 2, 3`, &c., then if the point of the circle diametrically opposite to that whose index is zero be joined with all the points in one of its semicircles, the rectangle contained by the chords terminating in the points :math:`1, 2, 4, 8 \ldots` is equal to the power of the radius denoted by the number of chords.

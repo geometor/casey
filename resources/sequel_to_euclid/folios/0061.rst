@@ -1,0 +1,29 @@
+:folio: 0061
+:page: 35
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0061 (p. 35)
+==================
+
+:math:`PAC`, are :math:`=` two right :math:`\angle\text{s}` (xxii.); :math:`\therefore \angle PFD = PAC`; and since :math:`PFAE` is a quadrilateral in a circle, the :math:`\angle EAP = EFP`; :math:`\therefore PFD + PFE = PAC + PAE =` two right :math:`\angle\text{s}`. Hence the points :math:`D`, :math:`F`, :math:`E`, are collinear.
+
+.. picture:: 0061.g1.svg
+   :alt: Triangle ABC inscribed in a circle with point P on the circumference and collinear perpendicular feet D, F, E (Prop. 12, Simson's Pedal Line)
+
+*Cor. 1.*—If the feet of the :math:`\perp\text{s}` drawn from any point :math:`P` to the sides of the :math:`\triangle ABC` be collinear, the locus of :math:`P` is the :math:`\odot` described about the triangle.
+
+*Cor. 2.*—If four lines be given, a point can be found such, that the feet of the four :math:`\perp\text{s}` from it on the lines will be collinear. For let the four lines be :math:`AB`, :math:`AC`, :math:`DB`, :math:`DF`. These lines form four :math:`\triangle\text{s}`. Let the :math:`\odot\text{s}` described about two of the :math:`\triangle\text{s}`—say :math:`AFE`, :math:`CDE`—intersect in :math:`P`; then it is evident that the feet of the :math:`\perp\text{s}` from :math:`P` on the four lines will be collinear.
+
+*Cor. 3.*—The :math:`\odot\text{s}` described about the :math:`\triangle\text{s}` :math:`ABC`, :math:`DBF`, each passes through the point :math:`P`. This follows because the feet of the :math:`\perp\text{s}` from :math:`P` on the sides of these :math:`\triangle\text{s}` are collinear.
+
+.. rubric:: Prop. 13.
+
+.. enunciation::
+
+   If the perpendiculars of a triangle be produced to meet the circumscribed circle, the parts of the perpendiculars intercepted between their point of intersection and the circumference are bisected by the sides of the triangle.
+
+Let :math:`AD`, :math:`CF` intersect in :math:`O`; produce :math:`CF` to meet the :math:`\odot` in :math:`G`; then :math:`OF = FG`.
+
+**Dem.**—The :math:`\angle AOF = COD` (I. xv.) and :math:`AFO = CDO`,

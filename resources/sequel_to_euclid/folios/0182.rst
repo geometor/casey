@@ -1,0 +1,34 @@
+:folio: 0182
+:page: 156
+:unit: book_06/section_08
+:kind: body
+:language: en
+
+Folio 0182 (p. 156)
+===================
+
+**63.** The sum of the squares of the radii of the four :math:`\odot\text{s}`, cutting orthogonally the inscribed and escribed :math:`\odot\text{s}` of a plane :math:`\triangle`, taken three by three, is equal to the square of the diameter of the circumscribed :math:`\odot`.
+
+**64.** Describe through two given points a :math:`\odot` cutting a given arc of a given :math:`\odot` in a given anharmonic ratio.
+
+**65.** All :math:`\odot\text{s}` which cut three fixed :math:`\odot\text{s}` at equal :math:`\angle\text{s}` form a coaxal system.
+
+**66.** Being given five points and a line, find a point on the line, so that the pencil formed by joining it to the five given points shall form an involution with the line itself.
+
+**67.** If a quadrilateral be inscribed in a circle, the circle described on the third diagonal as diameter will be the circle of similitude of the circles described on the other diagonals as diameters.
+
+**68.** If :math:`ABC` be any :math:`\triangle`, :math:`B'C'` a line drawn :math:`\parallel` to the base :math:`BC`; then, if :math:`O`, :math:`O'` be the escribed :math:`\odot\text{s}` to :math:`ABC`, opposite the :math:`\angle\text{s}` :math:`B` and :math:`C` respectively, :math:`O_1` the inscribed :math:`\odot` of :math:`AB'C'`, and :math:`O'_1` the escribed :math:`\odot` opposite the :math:`\angle A`; then, besides the lines :math:`AB`, :math:`AC`, which are common tangents, :math:`O`, :math:`O'`, :math:`O_1`, :math:`O'_1`, are all touched by two other circles.
+
+**69.** When two :math:`\odot\text{s}` intersect orthogonally, the locus of the point whence four tangents can be drawn to the :math:`\odot\text{s}`, and forming a harmonic pencil, consists of two lines, viz., the polars of the centre of similitude of the two circles.
+
+**70.** If two lines be divided homographically in the two systems of points :math:`a`, :math:`b`, :math:`c`, &c., :math:`a'`, :math:`b'`, :math:`c'`, &c., then the locus of the points of intersection of :math:`ab'`, :math:`a'b`, :math:`ac'`, :math:`a'c`, :math:`ad'`, :math:`a'd`, &c., is a right line.
+
+**71.** Being given two homographic pencils, if through the point of intersection of two corresponding rays we draw two transversals, which meet the two pencils in two series of points, the lines joining corresponding points of intersection are concurrent.
+
+**72.** Inscribe a :math:`\triangle` in a :math:`\odot` having two sides passing through two given points, and the third :math:`\parallel` to a given line.
+
+**73.** If two :math:`\triangle\text{s}` be described about a :math:`\odot`, the six angular points are such that any four are subtended equianharmonically by the other two.
+
+**74.** Given four points :math:`A`, :math:`B`, :math:`C`, :math:`D` on a given line, find two other points :math:`X`, :math:`Y`, so that the anharmonic ratios :math:`(ABXY)`, :math:`(CDXY)` may be given.
+
+**75.** If two quadrilaterals have the same diagonals, the eight points of intersection of their sides are such that any four are subtended equianharmonically by the other four.

@@ -1,0 +1,21 @@
+:folio: 0131
+:page: 105
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0131 (p. 105)
+===================
+
+lished by me in the *Quarterly Journal* for February, 1861:—
+
+.. enunciation::
+
+   “*If* :math:`ABC` *be a plane triangle, the circle passing through the feet of its perpendiculars touches its inscribed and escribed circles.*”
+
+.. picture:: 0131.g1.svg
+   :alt: Circumcircle X of triangle ABC with diameter DE bisecting BC at F, orthocentre P, midpoints G and H of PD and PE forming diameter GH of nine-points circle Sigma, incentre O, and Simson-line points I, K, L, M, N, Q, R, S.
+
+**Dem.**—Let the inscribed and escribed :math:`\odot\text{s}` be denoted by :math:`O, O', O'', O'''`, the circumscribed :math:`\odot` by :math:`X`, and the :math:`\odot` through feet of :math:`\perp\text{s}` by :math:`\Sigma`. Now, if :math:`P` be the intersection of :math:`\perp\text{s}`, and if the lower segments of :math:`\perp\text{s}` be produced to meet :math:`X`, the portions intercepted between :math:`P` and :math:`X` are bisected by the sides of :math:`ABC` (Prop. 13, Section I., Book III.). Hence :math:`\Sigma` passes through the points of bisection, and therefore :math:`P` is the external centre of similitude of :math:`X` and :math:`\Sigma`.
+
+Let :math:`DE` be the diameter of :math:`X`, which bisects :math:`BC`. Join :math:`PD, PE`, and bisect them in :math:`G` and :math:`H`; then :math:`\Sigma` must pass through the points :math:`G` and :math:`H`; and since :math:`GH` is :math:`\parallel` to :math:`DE`, :math:`GH` must be the diameter of :math:`\Sigma`; and since :math:`\Sigma` passes through :math:`F`, the middle point of :math:`BC` (see Prop. 5, Section I., Book IV.), the :math:`\angle GFH` is right. Again, if from the point :math:`D` three :math:`\perp\text{s}` be let fall on the sides of :math:`ABC`, their feet are collinear, and the line of colli-

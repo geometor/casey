@@ -1,0 +1,10 @@
+:folio: 0060
+:page: 34
+:unit: book_03/section_01
+
+Folio 0060 Notes
+================
+
+- Visually verified conclusion of Prop. 11 (enunciation, Dem., and Corollaries 1–2) and opening of Prop. 12 (Simson's pedal line theorem; proof concludes on p. 35).
+- One printed geometric diagram appears at Prop. 11 (inscribed quadrilateral ABCD with point O and perpendiculars OE, OF, OG, OH), wired via ``0060.g1.svg`` matching ``0060.json``.
+- Typographic note: in Prop. 11 Dem., the 1888 scan prints ``∠s OEG, OHF are equiangular`` (compositor slip for ``△s``), normalized to ``\triangle\text{s}`` in math.

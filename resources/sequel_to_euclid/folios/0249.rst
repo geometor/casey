@@ -1,0 +1,54 @@
+:folio: 0249
+:page: 223
+:unit: supplementary_chapter/section_07
+:kind: body
+:language: en
+
+Folio 0249 (p. 223)
+===================
+
+nouvelles études de géométrie du triangle.” The following
+passage, in a note by Mr. M‘Cay in Tucker's Paper, shows the
+idea of extension had occurred to that geometer:—“I believe
+all these results would hold for a polygon in a circle, if the side
+were so related that there existed a point whose distances from
+the sides were proportional to the sides.”—*March*, 1886.
+
+Since the date of the foregoing note, which appeared in the 4th
+Edition of the “Sequel,” two Papers on the Harmonic Polygon
+have been published; one by MM. Neuberg and Tarry—Congress
+of Nancy, 1886, *Association Française pour l'avancement
+des Sciences*; the other by the Rev. T. C. Simmons—*Proceedings
+of the London Mathematical Society*, April, 1887. I am
+indebted to the former of these for the demonstration of Prop. 2,
+and to the latter for the enunciation of Prop. 7. With these
+exceptions, and Prop. 13, all that is contained in this Section is
+original.
+
+----
+
+.. rubric:: SECTION VII.
+
+.. rubric:: General Theory of Associated Figures.
+
+.. rubric:: Def. I.
+
+.. enunciation::
+
+   If any point :math:`X` in the circumference of a circle
+   :math:`Z` be joined to :math:`n` fixed points :math:`I_1, I_2, \ldots I_n`, on the same
+   circumference, and portions :math:`I_1A_1, I_2A_2 \ldots I_nA_n` be
+   taken on the joining lines in given ratios :math:`d_1, d_2 \ldots d_n`,
+   and all measured in the same direction with respect to
+   :math:`X`, a system of figures directly similar, described on
+   :math:`I_1A_1, I_2A_2 \ldots I_nA_n`, is called an associated system.
+
+.. picture:: 0249.g1.svg
+   :alt: Circle Z with point X on the circumference joined to fixed points I_p and I_q on the circle, extended to A_p and A_q with segment A_p A_q forming the basis of an associated system.
+
+.. rubric:: Def. II.
+
+.. enunciation::
+
+   The points :math:`I_1, I_2 \ldots I_n` are called the invariable
+   points of the system,

@@ -1,0 +1,78 @@
+:folio: 0154
+:page: 128
+:unit: book_06/section_06
+:kind: body
+:language: en
+
+Folio 0154 (p. 128)
+===================
+
+Hence,
+
+.. math::
+
+   \frac{MB}{BN} = \frac{AB \cdot CD}{BC \cdot AD};
+
+therefore :math:`MB : BN :: AB \cdot CD : BC \cdot AD`.
+
+*Componendo*—
+
+.. math::
+
+   MN : BN :: AB \cdot CD + BC \cdot AD : BC \cdot AD;
+
+.. math::
+
+   \therefore MN : BN :: AC \cdot BD : BC \cdot AD;
+
+.. math::
+
+   \therefore MB : BN : NM :: AB \cdot CD : BC \cdot AD : CA \cdot BD.
+
+.. rubric:: Prop. 2.
+
+.. enunciation::
+
+   *If a pencil of four rays be cut by two transversals*
+   :math:`ABCD, A'B'C'D'`, *then (see last fig.) any of the anharmonic
+   ratios of the points* :math:`A, B, C, D` *is equal to the corresponding
+   ratio for the points* :math:`A', B', C', D'`.
+
+**Dem.**—Through the points :math:`B, B'` draw :math:`MN, M'N'` parallel
+to :math:`OD`; then (Section I., Prop. 3) we have
+
+.. math::
+
+   MB : BN :: M'B' : B'N';
+
+therefore
+
+.. math::
+
+   \frac{AB \cdot CD}{BC \cdot AD} = \frac{A'B' \cdot C'D'}{B'C' \cdot A'D'}.
+
+.. rubric:: Cor. 1.
+
+We may suppose the rays of the pencil produced through the vertex, and the
+transversal to cut any of the rays produced without altering the
+anharmonic ratio.
+
+.. rubric:: Def.
+
+.. enunciation::
+
+   *The anharmonic ratio of the four points on any transversal cutting a
+   pencil being constant, it is called the anharmonic ratio of the
+   pencil.*
+
+.. rubric:: Cor. 2.
+
+If two pencils have equal anharmonic ratios and a common vertex; and if
+three rays of one pencil be the production of three rays of the other,
+then the fourth ray of one is the production of the fourth ray of the
+other.
+
+.. rubric:: Cor. 3.
+
+If two pencils have a common transversal, they are equal; that is, they
+have equal anharmonic ratios.

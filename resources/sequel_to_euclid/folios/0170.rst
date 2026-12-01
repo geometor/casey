@@ -1,0 +1,26 @@
+:folio: 0170
+:page: 144
+:unit: book_06/section_07
+:kind: body
+:language: en
+
+Folio 0170 (p. 144)
+===================
+
+:math:`\therefore` the :math:`\triangle\text{s}` :math:`AOE`, :math:`A'O'E` are equiangular; :math:`\therefore` the :math:`\angle OAE = A'EO'`; :math:`\therefore` if the points :math:`A`, :math:`A'` change position, the lines :math:`EA`, :math:`EA'` will revolve in the same direction, and through equal angles. Hence the :math:`\angle AEA'` is constant.
+
+In the same manner, another point :math:`F` can be found on the other side of :math:`OO'` such that the :math:`\angle AFA'` is constant.
+
+*Cor.* 1.—Since the line :math:`AA'` subtends a constant angle at :math:`E`, the locus of the pole of :math:`AA'` with respect to a circle whose centre is :math:`E` is a circle. Hence the properties of lines joining corresponding points on two lines divided homographically may be inferred from the properties of a system of points on a circle.
+
+*Cor.* 2.—Since when :math:`A'` goes to infinity :math:`A` coincides with :math:`O`, then :math:`OA` is one of the lines joining corresponding points. And so in like manner is :math:`O'A'`, and the poles of these lines will be points on the circle which is the locus of the pole of :math:`AA'`.
+
+*Cor.* 3.—The locus of the foot of the perpendicular from :math:`E` on the line :math:`AA'` is a circle, namely, the inverse of the circle which is the locus of the pole of :math:`AA'`.
+
+*Cor.* 4.—If two lines be divided homographically, any four lines joining corresponding points are divided equianharmonically by all the remaining lines joining corresponding points. This follows from the fact that any four points on a circle are subtended equianharmonically by all the remaining points of the circle.
+
+.. rubric:: Prop. 4.
+
+.. enunciation::
+
+   If any figure :math:`A` be given, by taking the pole of every line, and the polar of every point in it with respect to any arbitrary circle :math:`X`, we can construct a new figure :math:`B`, which is called the reciprocal of :math:`A` with respect to :math:`X`. Thus we see that to any system of collinear points or concurrent lines of :math:`A` there will correspond a system of concurrent lines or collinear points of :math:`B`; and to any pair of lines divided homographically in :math:`A` there will correspond in :math:`B` two homographic pencils of lines. Lastly, the angle which any two points of :math:`A` subtend at the centre of the reciprocating circle is equal to the angle made by their polars in :math:`B`.

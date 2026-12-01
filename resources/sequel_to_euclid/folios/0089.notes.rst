@@ -1,0 +1,10 @@
+:folio: 0089
+:page: 63
+:unit: book_04/section_01
+
+Folio 0089 Notes
+================
+
+- Visually verified conclusion of Prop. 9 Dem. (barycentric proof for the incentre) and Cor. 1 (barycentric weights of the three excentres O', O'', O'''), completing Book IV, Section I.
+- No diagrams appear on this folio.
+- Typographic note: equation label ``(a)`` is italic Latin ``a`` (distinct from Greek ``\alpha`` on p. 54); preserved faithfully.

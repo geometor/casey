@@ -1,0 +1,42 @@
+:folio: 0134
+:page: 108
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0134 (p. 108)
+===================
+
+:math:`A'B'C'`, and is :math:`\therefore =` to the radius of :math:`Y`. Now, let the radii of :math:`X` and :math:`Y` be :math:`R, r`, and let the distance :math:`OO'` between their centres be denoted by :math:`\delta`; then we have, because :math:`P` is the inverse of :math:`E`, and :math:`Q` of :math:`F`,
+
+.. math::
+
+   O'P = \frac{r^2}{R + \delta}, \quad O'Q = \frac{r^2}{R - \delta};
+
+but
+
+.. math::
+
+   O'P + O'Q = PQ = r;
+
+therefore
+
+.. math::
+
+   \frac{r^2}{R + \delta} + \frac{r^2}{R - \delta} = r.
+
+Hence
+
+.. math::
+
+   \frac{1}{R + \delta} + \frac{1}{R - \delta} = \frac{1}{r};
+
+a result already proved by a different method (see Prop. 11, Section I.).
+
+.. rubric:: Prop. 13.
+
+.. enunciation::
+
+   *If a variable chord of a circle subtend a right angle at a fixed point, the locus of its pole is a circle.*
+
+**Dem.**—Let :math:`X` be the given circle, :math:`AB` the variable

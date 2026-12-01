@@ -1,0 +1,10 @@
+:folio: 0111
+:page: 85
+:unit: book_06/section_02
+
+Folio 0111 Notes
+================
+
+- Visually verified the completion of Prop. 3 (mixed external/internal collinear triads ``A'', B'', C'``, ``A', B'', C''``, ``A'', B', C''``), Corollaries 1–2 (chord of contact and constant tangent length for a variable circle tangent to two fixed circles), and the enunciation and opening demonstration of Prop. 4.
+- Diagram ``0111.g1.svg`` (four mutually tangent circles ``X, Y`` and ``W, V`` with contacts ``R, R'``, ``S, S'`` and lines ``RR'``, ``SS'`` concurring at ``O``) verified against the scan and embedded via ``.. picture:: 0111.g1.svg``.
+- Typographic note: on line 1, the first stroke of the double prime in ``A''`` is broken/uninked in the 1888 scan (appearing as ``A '``), restored to ``A''`` in exact agreement with the equations and conclusion directly below.

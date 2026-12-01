@@ -1,0 +1,46 @@
+:folio: 0083
+:page: 57
+:unit: book_04/section_01
+:kind: body
+:language: en
+
+Folio 0083 (p. 57)
+==================
+
+**Dem.**—Let :math:`O` be the centre of the :math:`\odot`, then :math:`O` is the mean centre of the angular points; hence (II., 10) the sum of the squares of the lines drawn from :math:`P` to the angular points exceeds the sum of the squares of the lines drawn from :math:`O` by :math:`n OP^2`, that is by :math:`n R'^2`; but all the lines drawn from :math:`O` to the angular points are equal to one another, each being the radius. Hence the sum of their squares is :math:`n R^2`. Hence the Proposition is proved.
+
+*Cor. 1.*—If the point :math:`P` be in the circumference of the :math:`\odot`, we have the following theorem:—*The sum of the squares of the lines drawn from any point in the circumference of a circle to the angular points of an inscribed polygon is equal to* :math:`2nR^2`.
+
+The following is an independent proof of this theorem:—It is seen at once, if we denote the :math:`\perp\text{s}` from the angular points on the tangent at :math:`P` by :math:`p_1`, :math:`p_2`, &c., that
+
+.. math::
+
+   \begin{aligned}
+   2R \cdot p_1 &= AP^2; \\
+   2R \cdot p_2 &= BP^2; \\
+   2R \cdot p_3 &= CP^2,\ \text{\&c.}
+   \end{aligned}
+
+Hence
+
+.. math::
+
+   \begin{aligned}
+   & 2R(p_1 + p_2 + p_3 + \text{\&c.}) = AP^2 + BP^2 + CP^2,\ \text{\&c.}; \\
+   \text{or}\qquad & 2R \cdot nR = AP^2 + BP^2 + CP^2,\ \text{\&c.};
+   \end{aligned}
+
+therefore the sum of the squares of all the lines from :math:`P = 2nR^2`.
+
+*Cor. 2.*—The sum of the squares of all the lines of connexion of the angular points of a regular polygon of :math:`n` sides, inscribed in a :math:`\odot` whose radius is :math:`R`, is :math:`n^2 R^2`.
+
+This follows from supposing the point :math:`P` to coincide with each angular point in succession, and adding all the results, and taking half, because each line occurs twice.
+
+.. rubric:: Prop. 5.
+
+.. enunciation::
+
+   If :math:`O` be the point of intersection of the three perpendiculars :math:`AD`, :math:`BE`, :math:`CF` of a triangle :math:`ABC`, and if :math:`G`, :math:`H`, :math:`I` be the middle points of the sides of the triangle, and :math:`K`, :math:`L`, :math:`M` the middle points of the lines :math:`OA`, :math:`OB`, :math:`OC`; then the nine points :math:`D`, :math:`E`, :math:`F`; :math:`G`, :math:`H`, :math:`I`; :math:`K`, :math:`L`, :math:`M`, are in the circumference of a circle.
+
+.. picture:: 0083.g1.svg
+   :alt: Triangle ABC with Euler line and Nine-Points Circle through altitude feet, side midpoints, and Euler points (Prop. 5)

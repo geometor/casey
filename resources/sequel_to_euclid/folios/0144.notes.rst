@@ -1,0 +1,10 @@
+:folio: 0144
+:page: 118
+:unit: book_06/section_05
+
+Folio 0144 Notes
+================
+
+- Visually verified completion of Prop. 6 Cor. 1, Corollaries 2–6, and Prop. 7 with the opening of its independent demonstration.
+- Scan includes an unextracted marginal diagram beside Prop. 7 Dem. showing circles centred at :math:`O, O', O'', O'''`, points :math:`C, C', D`, and perpendiculars :math:`O''A, O'''B` to the radical axis :math:`EAB` (no ``0144.g1.svg`` present in ``folios/``).
+- Verified triple-prime and double-prime notation (:math:`O'''O''`, :math:`O''A, O'''B`); page ends mid-sentence ("will meet in the centre"), continuing onto folio 0145 (p. 119).

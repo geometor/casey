@@ -1,0 +1,33 @@
+:folio: 0128
+:page: 102
+:unit: book_06/section_04
+:kind: body
+:language: en
+
+Folio 0128 (p. 102)
+===================
+
+**Dem.**—Let :math:`X, Y` be the original :math:`\odot\text{s}`, :math:`X', Y'` their inverse :math:`\odot\text{s}`, :math:`ABCD` the line through the centres of :math:`X` and :math:`Y`, and let the inverse of the line :math:`ABCD` be the :math:`\odot A'B'C'D'`; then, since the line :math:`ABCD` cuts orthogonally the :math:`\odot\text{s}` :math:`X, Y`, its inverse, the :math:`\odot A'B'C'D'`, cuts orthogonally the :math:`\odot\text{s}` :math:`X', Y'`.
+
+.. picture:: 0128.g1.svg
+   :alt: Original circles X and Y cut orthogonally by their line of centres ABCD, together with inverse circles X' and Y' cut orthogonally by both their line of centres abcd and the circle through O, A', B', C', D'.
+
+Let :math:`abcd` be the line through the centres of the :math:`\odot\text{s}` :math:`X', Y'`; then :math:`abcd` cuts the :math:`\odot\text{s}` :math:`X', Y'` orthogonally; hence the :math:`\odot A'B'C'D'` is the inverse of the line :math:`abcd` with respect to a :math:`\odot` of inversion, which inverts the :math:`\odot\text{s}` :math:`X', Y'` into themselves (see Prop. 4, *Cor.* 3). Hence, by Prop. 8, each of the ratios
+
+.. math::
+
+   \frac{AC \cdot BD}{AB \cdot CD}, \quad \frac{ac \cdot bd}{ab \cdot cd}
+
+is equal to the ratio
+
+.. math::
+
+   \frac{A'C' \cdot B'D'}{A'B' \cdot C'D'};
+
+therefore
+
+.. math::
+
+   \frac{AC \cdot BD}{AB \cdot CD} = \frac{ac \cdot bd}{ab \cdot cd}.
+
+The numerators of these fractions are equal respectively

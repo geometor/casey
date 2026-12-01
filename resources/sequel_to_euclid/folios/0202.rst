@@ -1,0 +1,28 @@
+:folio: 0202
+:page: 176
+:unit: supplementary_chapter/section_02
+:kind: body
+:language: en
+
+Folio 0202 (p. 176)
+===================
+
+:math:`AC` describe two segments :math:`BOA, AOC`, touching :math:`AC, BC`, respectively, in the point :math:`A`. Then :math:`O`, their point of intersection, will be the double point required, for it is evident that the triangles, :math:`BOA, AOC` are directly similar.
+
+**Cor. 1.**—*If* :math:`AO` *be produced to meet the circumcircle of the triangle* :math:`ABC` *in* :math:`D`, :math:`AO` *is bisected in* :math:`D`.
+
+**Dem.**—Produce :math:`BO` to meet the circle in :math:`E`. Join :math:`ED`. Now since the triangles :math:`BOA, AOC` are directly similar, the angle :math:`OAC = ABO`, and therefore :math:`= ODE`. In like manner, the angle :math:`ACO = DEO`. Now, because the angles :math:`DAC` and :math:`ADE` are equal, the arc :math:`CD = AE`. Hence :math:`DE = AC`; :math:`\therefore` chord :math:`DE = AC`; :math:`\therefore` [*Euc.* I. XXVI.] :math:`DO = OA`.
+
+**Cor. 2.**—*The distances of the double point from any two homologous points* :math:`A, A'` *are in a given ratio, because the distances are homologous lines.*
+
+**Cor. 3.**—*The perpendiculars drawn from the double point to any two homologous lines are in a given ratio.*
+
+**Cor. 4.**—*The angle subtended at the double point by the line joining two homologous points is constant.*
+
+**Cor. 5.**—*The line* :math:`AO` *passes through the symmedian point of the triangle* :math:`BAC`; *because the perpendiculars from the symmedian point on the lines* :math:`BA, AC` *are proportional to these lines, and therefore proportional to the perpendiculars from* :math:`O` *on the same lines.*
+
+**Cor. 6.**—*If* :math:`BD` *be joined, the rectangle* :math:`AB \cdot BD : AO^2 :: BC : CO`.
+
+**Prop. 5.**—*The centre of similitude of a given triangle* :math:`ABC`, *and an equiangular inscribed triangle, is one or other of two fixed points.*
+
+**Dem.**—Let :math:`DFE` be an inscribed triangle, having the angles :math:`D, F, E` equal to :math:`B, A, C`, respectively. Then the point common to the circles :math:`BDF, AFE`,

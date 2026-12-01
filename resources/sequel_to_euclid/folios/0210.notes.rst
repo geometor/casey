@@ -1,0 +1,10 @@
+:folio: 0210
+:page: 184
+:unit: supplementary_chapter/section_03
+
+Folio 0210 Notes
+================
+
+- Visually verified Prop. 3 Cor. 5–6, Prop. 4 (Taylor's circle: six projections of the orthic triangle vertices on the sides of :math:`ABC` are concyclic) with its demonstration, and opening of the historical note on H. M. Taylor (continuing onto folio 0211).
+- Verified geometric diagram ``0210.g1.svg`` matching the printed figure of triangle :math:`ABC`, orthocentre :math:`H`, orthic triangle :math:`A'B'C'`, and projections :math:`K, N, K', N', K'', N''`.
+- Omitted running header (``184 A SEQUEL TO EUCLID.``) and Google watermark.

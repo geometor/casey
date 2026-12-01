@@ -1,9 +1,11 @@
+:tracks: English: index | Summary: summary | Notes: notes
 :type: summary
 :title: Book VI, Section I Summary — Theory of Concurrent Lines & Transversals
 :layout: book
 :canonical_id: Book VI, Section I Summary
 :order: 1
-:folio: 0093–0107 (p. 67–81)
+:folio: 0093
+:folios: 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100, 0101, 0102, 0103, 0104, 0105, 0106, 0107, 0108
 
 .. _casey-book-06-sec-01-summary:
 .. _sequel-unit-3-summary:
@@ -12,9 +14,6 @@ Book VI, Section I Summary: Concurrent Lines & Transversals
 ============================================================
 
 .. rubric:: Mathematical Synthesis of Casey's Book VI, Section I (pp. 67–81)
-
-.. folio:: 0093
-   :page: 67
 
 1. Architectural Overview
 -------------------------

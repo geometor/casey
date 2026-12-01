@@ -1,0 +1,10 @@
+:folio: 0074
+:page: 48
+:unit: book_03/section_02
+
+Folio 0074 Notes
+================
+
+- Visually verified conclusion of Prop. 29: Analysis of Specimen (2) (vertical angle and base segments cut by angle bisector) and complete Specimen (3) (base, vertical angle, and rectangle of sides).
+- Two printed diagrams appear on this folio: Prop. 29(2) (triangle ABC in circumcircle with angle bisector CDE) and Prop. 29(3) (triangle ABC in circumcircle with altitude CD, diameter CE, and chord AE); neither has a calibrated ``.g*.svg`` in ``folios/`` yet.
+- Structural note: this folio finishes Section I (Prop. 29 specimens (2)–(3)), though assigned to ``book_03/section_02`` in ``structure_map.json`` (Section II heading begins on folio 0075, p. 49).

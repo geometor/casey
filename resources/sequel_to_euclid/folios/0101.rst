@@ -1,0 +1,46 @@
+:folio: 0101
+:page: 75
+:unit: book_06/section_01
+:kind: body
+:language: en
+
+Folio 0101 (p. 75)
+==================
+
+Again, the :math:`\triangle\text{s}` :math:`DEB, PCF` are equiangular; because the angles :math:`DEB` and :math:`PCF` are equal, being in the same segment, and the angles :math:`DBE` and :math:`PFC` are right. Hence :math:`DE : DB :: CP : PF` (iv.); :math:`\therefore DE \cdot PF = DB \cdot PC = DP \cdot PC`.
+
+Now, since the triangle :math:`OCD` is isosceles, :math:`DP \cdot PC = OC^2 - OP^2` (II., I.);
+
+.. math::
+
+   \begin{aligned}
+   \text{therefore} \qquad & DE \cdot PF = OC^2 - OP^2; \\
+   \text{that is,} \qquad & 2Rr = R^2 - \delta^2; \\
+   \text{therefore} \qquad & \frac{r}{R - \delta} + \frac{r}{R + \delta} = 1.
+   \end{aligned}
+
+.. rubric:: Cor. 1.
+
+If :math:`r', r'', r'''` denote the radii of the escribed :math:`\odot\text{s}`, and :math:`\delta', \delta'', \delta'''` the distances of their centres from the centre of the circumscribed :math:`\odot`, we get in like manner
+
+.. math::
+
+   \frac{r'}{R - \delta'} + \frac{r'}{R + \delta'} = -1, \text{ \&c.}
+
+.. rubric:: Cor. 2.
+
+If :math:`O'T', O''T'', O'''T'''` be the tangents from the points :math:`O', O'', O'''` to the circumscribed :math:`\odot`; then
+
+.. math::
+
+   2Rr' = O'T'^2, \text{ \&c.}
+
+.. rubric:: Cor. 3.
+
+If through :math:`O` we describe a :math:`\odot`, touching the circumscribed :math:`\odot`, and touching the diameter of it, which passes through :math:`P`, this :math:`\odot` will be equal to the inscribed :math:`\odot`; and similar Propositions hold for circles passing through the points :math:`O', O'', O'''`.
+
+.. rubric:: Prop. 12.
+
+.. enunciation::
+
+   *If two triangles be such that the lines joining corresponding vertices are concurrent, then the points of intersection of the corresponding sides are collinear.*

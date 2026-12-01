@@ -1,0 +1,11 @@
+:folio: 0131
+:page: 105
+:unit: book_06/section_04
+
+Folio 0131 Notes
+================
+
+- Visually verified Book VI, Section IV (p. 105): Casey's own February 1861 *Quarterly Journal* proof of **Feuerbach's Theorem** (completing "pub-lished" from folio 0130 and breaking at cross-page hyphenated "colli-" onto folio 0132).
+- Verified key geometric invariants: orthocentre :math:`P` is the external centre of similitude of circumcircle :math:`X` and nine-points circle :math:`\Sigma` (via Book III, Sec. I, Prop. 13); midpoints :math:`G, H` of :math:`PD, PE` form diameter :math:`GH \parallel DE` of :math:`\Sigma`, and :math:`\angle GFH` is right since midpoint :math:`F` of :math:`BC` lies on :math:`\Sigma` (Book IV, Sec. I, Prop. 5).
+- Linked calibrated vector diagram ``0131.g1.svg`` depicting triangle :math:`ABC`, circumcircle :math:`X`, perpendicular diameter :math:`DE` through :math:`F`, orthocentre :math:`P`, diameter :math:`GH`, incentre :math:`O`, and auxiliary points :math:`I, K, L, M, N, Q, R, S`.
+- Omitted running header ("BOOK VI. 105").

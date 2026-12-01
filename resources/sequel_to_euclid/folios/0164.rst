@@ -1,0 +1,40 @@
+:folio: 0164
+:page: 138
+:unit: book_06/section_06
+:kind: body
+:language: en
+
+Folio 0164 (p. 138)
+===================
+
+Let :math:`ABC` be the given triangle; :math:`P, Q, R` the given points.
+Take on :math:`AC` any arbitrary point :math:`D`.
+Join :math:`PD`, intersecting :math:`AB` in :math:`E`; then join
+:math:`EQ`, intersecting :math:`BC` in :math:`F`; lastly, join :math:`FR`,
+intersecting :math:`AC` in :math:`D'`; then the two points :math:`D, D'`
+will evidently form two homographic divisions on :math:`AC`, the two
+double points of which will be vertices of two triangles satisfying the
+question.
+
+*(3). Being given three points* :math:`P, Q, R`, *and two lines*
+:math:`L, L'`, *it is required to describe a triangle* :math:`ABC` *having*
+:math:`C` *equal to a given angle, the vertices* :math:`A` *and* :math:`B`
+*on the given lines* :math:`L, L'`, *and the sides passing through the
+given points.*
+
+**Solution.**—Through the point :math:`R` draw any line meeting the two
+lines :math:`L, L'` in the points :math:`a, b`.
+Join :math:`Pb`, and from :math:`Q` draw :math:`Qa'` making the required
+angle :math:`C` with :math:`Pb`; the two points :math:`a, a'` will form
+two homographic divisions on :math:`L`, the double points of which will
+give two solutions of the required question.
+
+*(4). To inscribe in a circle a triangle whose sides shall pass through
+three given points.*
+
+This is evidently solved like the preceding, by taking three false
+positions, and finding the double points of the two homographic systems of
+points.
+
+*(5). The problem of describing a circle touching three given circles can
+be solved at once by the method of taking*

@@ -1,0 +1,10 @@
+:folio: 0212
+:page: 186
+:unit: supplementary_chapter/section_03
+
+Folio 0212 Notes
+================
+
+- Visually verified completion of Prop. 6 demonstration, Cor. 1–3 (including proof that Taylor's circle belongs to the Tucker system), and Prop. 7 (orthogonality of :math:`T, T_1, T_2, T_3` to the inscribed and escribed circles of the orthocentric triangle) with opening of its demonstration (continuing onto folio 0213).
+- Preserved verbatim 1888 print readings in Cor. 1 (``K, K', K'', N`` and ``KK''N`` missing the prime on :math:`N'`).
+- No diagrams on this folio; omitted running header (``186 A SEQUEL TO EUCLID.``) and Google watermark.

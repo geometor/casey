@@ -1,0 +1,10 @@
+:folio: 0249
+:page: 223
+:unit: supplementary_chapter/section_07
+
+Folio 0249 Notes
+================
+
+- Visually verified conclusion of Section VI's historical note (Mr. M‘Cay's March 1886 quote and Casey's note on Neuberg–Tarry 1886 and Rev. T. C. Simmons 1887), the Section VII heading (*General Theory of Associated Figures*), Def. I, and the opening of Def. II (continuing onto folio ``0250``).
+- Diagram ``0249.g1.svg`` verified against the scan: depicts circle :math:`Z` with points :math:`X, I_p, I_q` and rays :math:`X I_p A_p`, :math:`X I_q A_q` and segment :math:`A_p A_q` (note the SVG viewBox crops the lower portion of the circle and omits the label :math:`A_q` visible at the lower-right vertex on the scan; its ``<title>`` also generically reads *"Harmonic Polygon Construction"*).
+- Preserved verbatim ``if the side were so related`` (singular ``side``) in M‘Cay's quotation. Omitted running header (``GENERAL THEORY OF ASSOCIATED FIGURES. 223``) and Google watermark; no Errata entries apply to p. 223.

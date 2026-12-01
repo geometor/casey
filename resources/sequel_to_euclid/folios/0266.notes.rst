@@ -1,0 +1,10 @@
+:folio: 0266
+:page: 240
+:unit: supplementary_chapter/section_08
+
+Folio 0266 Notes
+================
+
+- Visually verified completion of Ex. 59 (M'Cay, ``*Ibid.*``), Exercises 60–66 (including Dewulf's Brocard-point circles theorem in Ex. 62 and its harmonic-polygon generalization in Ex. 63–66, relating circumradius :math:`\rho` to Lemoine's first circle radius :math:`\rho \tan \omega`), and Exercises 67–72 (items 1°–4°, continuing onto folio ``0267``).
+- Preserved verbatim the 1888 print slip in Ex. 63 (``their centres from the vertices of a harmonic polygon are similar to the original``, for *form ... similar*) and the trailing comma ``is given,`` at the end of item 4°.
+- No diagrams on this folio.

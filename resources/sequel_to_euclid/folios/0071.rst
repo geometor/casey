@@ -1,0 +1,34 @@
+:folio: 0071
+:page: 45
+:unit: book_03/section_01
+:kind: body
+:language: en
+
+Folio 0071 (p. 45)
+==================
+
+.. rubric:: Prop. 25.
+
+.. enunciation::
+
+   If :math:`A` and :math:`B` be two points, such that the polar of :math:`A` passes through :math:`B`, then the polar of :math:`B` passes through :math:`A`.
+
+.. picture:: 0071.g1.svg
+   :alt: Circle centred at C with point A, polar PBD perpendicular to CP, and perpendiculars AQ on CB and AR on CD (Prop. 25, La Hire's Reciprocity)
+
+**Dem.**—Let the polar of :math:`A` be the line :math:`PB`; then :math:`PB` is :math:`\perp` to :math:`CP` (:math:`C` being the centre). Join :math:`CB`, and let fall the :math:`\perp AQ` on :math:`CB`. Then, since the :math:`\angle\text{s}` :math:`P` and :math:`Q` are right :math:`\angle\text{s}`, the quadrilateral :math:`APBQ` is inscribed in a :math:`\odot`; :math:`\therefore CQ \cdot CB = CA \cdot CP = \text{radius}^2`; :math:`\therefore AQ` is the polar of :math:`B`.
+
+*Cor.*—In :math:`PB` take any other point :math:`D`. Join :math:`CD`, and let fall the perpendicular :math:`AR` on :math:`CD`. Then :math:`AQ`, :math:`AR` are the polars of the points :math:`B` and :math:`D`, and we see that the line :math:`BD`, which joins the points :math:`B` and :math:`D`, is the polar of the point :math:`A`; the intersection of :math:`AQ`, :math:`AR`, the polars of :math:`B` and :math:`D`. Hence we have the following important theorem:—*The line of connexion of any two points is the polar of the point of intersection of their polars; or, again: The point of intersection of any two lines is the pole of the line of connexion of their poles.*
+
+**Def.**—*Two points, such as* :math:`A` *and* :math:`B`, *which possess the property that the polar of either passes through the other, are called* conjugate *points with respect to the circle, and their polars are called* conjugate *lines.*
+
+.. rubric:: Prop. 26.
+
+.. enunciation::
+
+   If two circles cut orthogonally, the extremities of any diameter of either are conjugate points with respect to the other.
+
+.. picture:: 0071.g2.svg
+   :alt: Two orthogonal circles ABF (centred at O) and CED intersecting at A, B with diameter CD of CED and chords CE, CF, DF (Prop. 26)
+
+Let the :math:`\odot\text{s}` be :math:`ABF` and :math:`CED`, cutting orthogonally in the points :math:`A`, :math:`B`; let :math:`CD` be any diameter of the :math:`\odot CED`; :math:`C` and :math:`D` are conjugate points with respect to the :math:`\odot ABF`.

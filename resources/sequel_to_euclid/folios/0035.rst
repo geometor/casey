@@ -1,0 +1,27 @@
+:folio: 0035
+:page: 9
+:unit: book_01/section_01
+:kind: body
+:language: en
+
+Folio 0035 (p. 9)
+=================
+
+extremities of the base on the bisector of the internal vertical :math:`\angle` is a circle, whose centre is the middle point of the base, and whose radius :math:`=` half difference of the sides.
+
+*Cor.* 7.—Given the base of a :math:`\triangle` and the sum of the sides, the locus of the feet of the :math:`\perp`\ s from the extremities of the base on the bisector of the external vertical :math:`\angle` is a circle, whose centre is the middle point of the base, and whose radius :math:`=` half sum of the sides.
+
+.. rubric:: Prop. 12.
+
+.. enunciation::
+
+   The three perpendiculars to the sides of a triangle at their middle points are concurrent.
+
+**Dem.**—Let the middle points be :math:`D`, :math:`E`, :math:`F`. Draw :math:`FG`, :math:`EG \perp` to :math:`AB`, :math:`AC`, and let these :math:`\perp`\ s meet in :math:`G`; join :math:`GD`: the prop. will be proved by showing that :math:`GD` is :math:`\perp` to :math:`BC`. Join :math:`AG`, :math:`BG`, :math:`CG`. Now, in the :math:`\triangle`\ s :math:`AFG` and :math:`BFG`, since :math:`AF = FB`, and :math:`FG` common, and the :math:`\angle AFG = BFG`, :math:`AG` is :math:`= GB` (iv.). In like manner :math:`AG = GC`; hence :math:`BG = GC`. And since the :math:`\triangle`\ s :math:`BDG`, :math:`CDG` have the side :math:`BD = DC` and :math:`DG` common, and the base :math:`BG = GC`, the :math:`\angle BDG = CDG` (viii.); :math:`\therefore GD` is :math:`\perp` to :math:`BC`.
+
+.. picture:: 0035.g1.svg
+   :alt: Casey Book I Prop. 12 Cor. 1 — Concurrence of Circumcentre G, Centroid H & Orthocentre I
+
+*Cor.* 1.—If the bisectors of the sides of the :math:`\triangle` meet in :math:`H`, and :math:`GH` be joined and produced to meet any of the three :math:`\perp`\ s from the :math:`\angle`\ s on the opposite sides; for instance, the :math:`\perp` from :math:`A` to :math:`BC`, in the point :math:`I`, suppose; then :math:`GH = \frac{1}{2} HI`. For :math:`DH = \frac{1}{2} HA` (*Cor.*, Prop. 4).
+
+*Cor.* 2.—Hence the :math:`\perp`\ s of the :math:`\triangle` pass through the point :math:`I`. This is another proof that the :math:`\perp`\ s of a :math:`\triangle` are concurrent.

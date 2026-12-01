@@ -1,0 +1,11 @@
+:folio: 0169
+:page: 143
+:unit: book_06/section_07
+
+Folio 0169 Notes
+================
+
+- Visually verified Prop. 2 (polar reciprocal of a line subtending a constant angle at the centre :math:`O` of circle :math:`X` has a circular locus, i.e., envelope is a conic with focus :math:`O`) and Prop. 3 (existence of two focal points :math:`E` where homologous pairs on two homographic lines subtend equal angles; proof continues on p. 144).
+- Mathematical invariants verified: in Prop. 2, :math:`OA \perp BQ` and :math:`OA' \perp B'Q` force :math:`\angle BQB' = \pi - \angle AOA' = \text{const.}` on fixed chord :math:`BB'`; in Prop. 3, constructing :math:`\triangle OEO'` with :math:`OE \cdot O'E = k^2 = OA \cdot O'A'` and equal base-angle difference matches :math:`\angle AOE = \angle A'O'E`.
+- Typographic notes: Prop. 3 cites ``Prop. 10, Section IV., Book VI.`` (print slip for Section VI Prop. 9) and drops a prime in ``OA . O'A`` on the final line (intended as :math:`O'A'`); both preserved verbatim.
+- Diagram note: scan displays two right-hand inset figures—top for Prop. 2 (:math:`\odot X(O)`, lines :math:`AI, A'I`, poles :math:`B, B', Q`) and bottom for Prop. 3 (:math:`\triangle OIO'`, points :math:`A, A'`, and point :math:`E`); no calibrated SVGs exist yet in ``folios/``.

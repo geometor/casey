@@ -1,0 +1,49 @@
+:folio: 0109
+:page: 83
+:unit: book_06/section_02
+:kind: body
+:language: en
+
+Folio 0109 (p. 83)
+==================
+
+large circle, whose centre is at infinity in the direction perpendicular to the line, the centres of similitude of a line and a circle are the two extremities of the diameter of the circle which is perpendicular to the line.
+
+.. rubric:: Prop. 1.
+
+.. enunciation::
+
+   *The direct common tangent of two circles passes through their external centre of similitude.*
+
+.. picture:: 0109.g1.svg
+   :alt: Two circles with centres O and O', parallel radii OP and O'P' to points of contact of their direct common tangent meeting line of centres OO' produced at the external centre of similitude T.
+
+**Dem.**—Let :math:`O, O'` be the centres of the :math:`\odot\text{s}`; :math:`P, P'` the points of contact of the common tangent; and let :math:`PP'` and :math:`OO'` produced meet in :math:`T`; then, by similar :math:`\triangle\text{s}`,
+
+.. math::
+
+   OT : O'T :: OP : O'P'.
+
+Hence the line :math:`OO'` is divided externally in :math:`T` in the ratio of the radii of the circles; and therefore :math:`T` is the external centre of similitude.
+
+.. rubric:: Cor. 1.
+
+It may be proved, in like manner, that the transverse common tangent passes through the internal centre of similitude.
+
+.. rubric:: Cor. 2.
+
+The line joining the extremities of parallel radii of two :math:`\odot\text{s}` passes through their external centre of similitude, if they are turned in the same direction; and through their internal centre, if they are turned in opposite directions.
+
+.. rubric:: Cor. 3.
+
+The two radii of one :math:`\odot` drawn to its points of intersection, with any line passing through either centre of similitude, are respectively :math:`\parallel` to the two radii of the other :math:`\odot` drawn to its intersections with the same line.
+
+.. rubric:: Cor. 4.
+
+All lines passing through a centre of similitude of two :math:`\odot\text{s}` are cut in the same ratio by the :math:`\odot\text{s}`.
+
+.. rubric:: Prop. 2.
+
+.. enunciation::
+
+   *If through a centre of similitude of two circles we draw a secant cutting one of them in the points* :math:`R, R'`, *and the other in the corresponding points* :math:`S, S'`; *then*

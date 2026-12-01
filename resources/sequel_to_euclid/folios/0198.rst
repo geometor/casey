@@ -1,0 +1,51 @@
+:folio: 0198
+:page: 172
+:unit: supplementary_chapter/section_01
+:kind: body
+:language: en
+
+Folio 0198 (p. 172)
+===================
+
+minimum value when the squares which occur on the right-hand side of the identity vanish; that is, when
+
+.. math::
+
+   \frac{x}{a} = \frac{y}{b} = \frac{z}{c}.
+
+**Cor.**—:math:`K` *is the mean centre of the feet of its own perpendiculars on the sides of the triangle* :math:`ABC`.
+
+**Def.**—*If we put* :math:`\frac{x}{a} = \frac{1}{2}\tan \omega`, :math:`\omega` *is called the Brocard angle of the triangle.*
+
+**Prop. 8.**—:math:`\cot \omega = \cot A + \cot B + \cot C`.
+
+**Dem.**—From 5, *Cor.* 1, we have
+
+.. math::
+
+   \tan \omega = \frac{4\Delta}{a^2 + b^2 + c^2}.
+
+Hence
+
+.. math::
+
+   \cot \omega = \frac{a^2 + b^2 + c^2}{4\Delta} = \frac{2bc \cos A + 2ca \cos B + 2ab \cos C}{4\Delta};
+
+but
+
+.. math::
+
+   \frac{2bc \cos A}{4\Delta} = \cot A, \text{ \&c.}
+
+Hence
+
+.. math::
+
+   \cot \omega = \cot A + \cot B + \cot C.
+
+**Cor.**—*If the base and the Brocard angle of a triangle be given, the locus of the symmedian point is a right line parallel to the base.*
+
+Exercises.
+----------
+
+1. If :math:`K_a, K_b, K_c` be the points of intersection of the symmedians with the sides of the triangle :math:`ABC`, the area of the triangle :math:`K_a K_b K_c = \frac{12\Delta^3}{(a^2 + b^2 + c^2)^2}`.

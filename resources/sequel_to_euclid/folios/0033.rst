@@ -1,0 +1,42 @@
+:folio: 0033
+:page: 7
+:unit: book_01/section_01
+:kind: body
+:language: en
+
+Folio 0033 (p. 7)
+=================
+
+lines, be given in magnitude and position, and if :math:`m`, :math:`n`, :math:`p`, :math:`q`, &c., be any system of multiples, all positive, or some positive and some negative, and if the area of :math:`m` times :math:`\triangle ABP + n` times :math:`CDP + p` times :math:`GHP +` &c., be given, the locus of :math:`P` is a right line.
+
+*Cor.* 4.—If :math:`ABCD` be a quadrilateral, and if :math:`P` be a point, so that the sum of the areas of the :math:`\triangle`\ s :math:`ABP`, :math:`CDP` is half the area of the quadrilateral, the locus of :math:`P` is a right line passing through the middle points of the three diagonals of the quadrilateral.
+
+.. rubric:: Prop. 9.
+
+.. enunciation::
+
+   To divide a given line :math:`AB` into two parts, the difference of whose squares shall be equal to the square of a given line :math:`CD`.
+
+**Con.**—Draw :math:`BE` at right angles to :math:`AB`, and make it :math:`= CD`; join :math:`AE`, and make the :math:`\angle AEF = EAB`; then :math:`F` is the point required.
+
+**Dem.**—Because the :math:`\angle AEF = EAF`, the side :math:`AF = FE`; :math:`\therefore AF^2 = FE^2 = FB^2 + BE^2`; :math:`\therefore AF^2 - FB^2 = BE^2`; but :math:`BE^2 = CD^2`; :math:`\therefore AF^2 - FB^2 = CD^2`.
+
+If :math:`CD` be greater than :math:`AB`, :math:`BE` will be greater than :math:`AB`, and the :math:`\angle EAB` will be greater than the :math:`\angle AEB`; hence the line :math:`EF`, which makes with :math:`AE` the :math:`\angle AEF = \angle EAB`, will fall at the other side of :math:`EB`, and the point :math:`F` will be in the line :math:`AB` produced. The point :math:`F` is in this case a point of external division.
+
+.. rubric:: Prop. 10.
+
+.. enunciation::
+
+   Given the base of a triangle in magnitude and position, and given also the difference of the squares of its sides, to find the locus of its vertex.
+
+Let :math:`ABC` be the :math:`\triangle` whose base :math:`AB` is given; let fall the :math:`\perp CP` on :math:`AB`; then
+
+.. math::
+
+   \begin{aligned}
+   AC^2 &= AP^2 + CP^2; \qquad \text{(xlvii.)} \\
+   BC^2 &= BP^2 + CP^2; \\
+   \text{therefore} \qquad AC^2 - BC^2 &= AP^2 - BP^2;
+   \end{aligned}
+
+but :math:`AC^2 - BC^2` is given; :math:`\therefore AP^2 - BP^2` is given. Hence :math:`AB` is divided in :math:`P` into two parts, the difference of whose squares is given; :math:`\therefore P` is a given point (9), and the line :math:`CP` is given in position; and since the point :math:`C`

@@ -1,0 +1,50 @@
+:folio: 0218
+:page: 192
+:unit: supplementary_chapter/section_04
+:kind: body
+:language: en
+
+Folio 0218 (p. 192)
+===================
+
+In fact these lines pass through three homologous points, :math:`P_1, P_2, P_3`, and make with each other, two by two, angles equal to :math:`\alpha_1, \alpha_2, \alpha_3`.
+
+.. rubric:: Prop. 3.
+
+.. enunciation::
+
+   The triangle formed by any three corresponding points is in perspective with the invariable triangle, and the locus of their centre of perspective is the circle of similitude.
+
+**Dem.**—Let :math:`B_1, B_2, B_3` be three corresponding points; then :math:`P_1 B_1, P_2 B_2, P_3 B_3` are three corresponding lines; and since they pass through the invariable points they are concurrent, and their point of concurrence is on the circle of similitude. Hence the proposition is proved.
+
+.. rubric:: Prop. 4.
+
+.. enunciation::
+
+   The invariable triangle and the triangle of similitude are in perspective, and the distances of their centre of perspective from the sides of the invariable triangle are inversely proportional to :math:`a_1, a_2, a_3`.
+
+**Dem.**—We have
+
+.. math::
+
+   \frac{a_2}{a_3} = \frac{S_1 P_2}{S_1 P_3} = \frac{(S_1, P_1 P_2)}{(S_1, P_1 P_3)}; \quad
+   \frac{a_3}{a_1} = \frac{(S_2, P_2 P_3)}{(S_2, P_2 P_1)}; \quad
+   \frac{a_1}{a_2} = \frac{(S_3, P_3 P_1)}{(S_3, P_3 P_2)}.
+
+Hence the lines :math:`S_1 P_1, S_2 P_2, S_3 P_3` are concurrent.
+
+.. rubric:: Def. 4.
+
+.. enunciation::
+
+   The centre of perspective of the invariable triangle, and the triangle of similitude, is called the director point of the three similar figures :math:`F_1, F_2, F_3`.
+
+.. rubric:: Prop. 5.
+
+.. enunciation::
+
+   Let :math:`S_1'` be the point of :math:`F_1`, which is homologous to :math:`S_1`, considered in :math:`F_2` and :math:`F_3`.
+
+   Let :math:`S_2'` be the point of :math:`F_2`, which is homologous to :math:`S_2`, considered in :math:`F_3` and :math:`F_1`.
+
+   Let :math:`S_3'` be the point of :math:`F_3`, which is homologous to :math:`S_3`, considered in :math:`F_1` and :math:`F_2`.

@@ -1,0 +1,21 @@
+:folio: 0089
+:page: 63
+:unit: book_04/section_01
+:kind: body
+:language: en
+
+Folio 0089 (p. 63)
+==================
+
+and the :math:`\angle ALC = BMC`. Hence they are equiangular
+
+.. math::
+
+   \begin{aligned}
+   \text{therefore}\qquad & BC \cdot AL = AC \cdot BM; & \text{(III. 9)} \\
+   \text{or}\qquad & a \cdot AL = b \cdot BM. & (a)
+   \end{aligned}
+
+Now, if we introduce the signs :math:`+` and :math:`-`, since the :math:`\perp\text{s}` :math:`AL`, :math:`BM` fall on different sides of :math:`CL`, they must be affected with contrary signs; :math:`\therefore` the equation :math:`(a)` expresses that :math:`a` times the :math:`\perp` from :math:`A` on :math:`CO + b` times the :math:`\perp` from :math:`B` on :math:`CO = 0`; and since the :math:`\perp` from :math:`C` on :math:`CO` is evidently :math:`= 0`, we have the sum of :math:`a` times perpendicular from :math:`A`; :math:`b` times perpendicular from :math:`B`; :math:`c` times perpendicular from :math:`C`, on the line :math:`CO = 0`. Hence the line :math:`CO` passes through the centre of mean position for the system of multiples :math:`a`, :math:`b`, :math:`c`. In like manner, :math:`AO` passes through the centre of mean position. And since a point which lies on each of two lines must be their point of intersection, :math:`O` must be the centre of mean position for the system of multiples :math:`a`, :math:`b`, :math:`c`.
+
+*Cor. 1.*—If :math:`O'`, :math:`O''`, :math:`O'''` be the centres of the escribed :math:`\odot\text{s}`, :math:`O'` is the centre of mean position for the system of multiples :math:`-a, +b, +c`; :math:`O''` for the system :math:`+a, -b, +c`: and :math:`O'''` for the system :math:`+a, +b, -c`.

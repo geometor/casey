@@ -1,0 +1,10 @@
+:folio: 0072
+:page: 46
+:unit: book_03/section_01
+
+Folio 0072 Notes
+================
+
+- Visually verified demonstration of Prop. 26, complete Prop. 27 (Salmon's pole-polar perpendicular theorem), and enunciation plus opening demonstration of Prop. 28 (tangents at ends of a chord through A meet on the polar of A; concludes on p. 47).
+- Two printed geometric diagrams appear on this folio: Prop. 27 (circle C, points A, B, polars DQ and EP, perpendiculars AP, BQ, AY, BX) and Prop. 28 (circle O, chord CD through A, tangents CE, DE, intersection F of OE with CD, perpendicular EB on OA produced); neither has a calibrated ``.g*.svg`` in ``folios/`` yet.
+- Typographic note: Prop. 28 Dem. breaks mid-clause at ``and ∠ CEF`` to continue on p. 47.

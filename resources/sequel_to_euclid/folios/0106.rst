@@ -1,0 +1,38 @@
+:folio: 0106
+:page: 80
+:unit: book_06/section_01
+:kind: body
+:language: en
+
+Folio 0106 (p. 80)
+==================
+
+The method of construction derived from this analysis is evident.
+
+.. rubric:: Cor.
+
+If the base, the perpendicular, and the difference of the sides be given, a slight modification of the foregoing analysis will give the solution.
+
+.. rubric:: (3).
+
+.. enunciation::
+
+   *Given the base of a triangle, the vertical angle, and the bisector of the vertical angle, to construct the triangle.*
+
+**Analysis.**—Let :math:`ABC` be the required :math:`\triangle`, and let the base :math:`AB` be given in position; then, since :math:`AB` is given in position and magnitude, and the :math:`\angle ACB` is given in magnitude, the circumscribed :math:`\odot` is given in position. Let :math:`CD`, the bisector of the vertical :math:`\angle`, meet the circumscribed :math:`\odot` in :math:`E`, then :math:`E` is a given point. Hence :math:`EB` is given in magnitude.
+
+Now :math:`ED \cdot EC = EB^2` (III., 20, *Cor.* 2); :math:`\therefore` the rectangle :math:`ED \cdot EC` is given, and :math:`CD` is given (Hyp.). Hence :math:`ED, EC` are each given, and the :math:`\odot` described from :math:`E` as centre, with :math:`EC` as radius, is given in position. Hence the point :math:`C` is given, and the method of construction is evident.
+
+.. rubric:: Cor.
+
+From the foregoing we may infer the method of solving the Problem: Given the base, vertical angle, and external bisector of the vertical angle.
+
+.. rubric:: (4).
+
+.. enunciation::
+
+   *Given the base of a triangle, the difference of the base angles, and the difference of the sides, to construct it.*
+
+**Analysis.**—Let :math:`ABC` be the required :math:`\triangle`; then the rectangle :math:`EF \cdot GD =` the square of half the difference of the sides (IV., 8); :math:`\therefore EF \cdot GD` is given; and :math:`EF \cdot FD = FB^2` is given. Hence the ratio of :math:`EF \cdot GD : EF \cdot FD` is given. Hence the ratio of :math:`FD : GD` is given.
+
+Again, the :math:`\angle CED =` half the difference of the base :math:`\angle\text{s}`,

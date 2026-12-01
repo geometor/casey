@@ -1,0 +1,64 @@
+:folio: 0151
+:page: 125
+:unit: book_06/section_05
+:kind: body
+:language: en
+
+Folio 0151 (p. 125)
+===================
+
+the chords :math:`AB, A'B'` to be indefinitely near, we can infer from it
+a remarkable property of the motion of a particle in a vertical circle,
+and also a method of representing the amplitude of Elliptic Integrals of
+the First kind by coaxal circles.\ [*]_
+
+.. rubric:: Prop. 12.—Poncelet's Theorem.
+
+.. enunciation::
+
+   *If a variable polygon of any number of sides be inscribed in a circle
+   of a coaxal system, and if all the sides but one in every position
+   touch fixed circles of the system, that one also in every position
+   touches another fixed circle of the system.*
+
+It will be sufficient to prove this Theorem for the case of a triangle,
+because from this simple case it is easy to see that the Theorem for a
+polygon of any number of sides is an immediate consequence.
+
+Let :math:`ABC` be a :math:`\triangle` inscribed in a :math:`\odot` of
+the system, :math:`A'B'C'` another position of the :math:`\triangle`, and
+let the sides :math:`AB`, :math:`A'B'` be tangents to one :math:`\odot`
+of the system, :math:`BC, B'C'` tangents to another :math:`\odot`; then
+it is required to prove that :math:`CA, C'A'` will be tangents to a third
+:math:`\odot` of the system.
+
+**Dem.**—Let the perpendiculars from :math:`A, B, C` on the radical axis
+be denoted by :math:`p, p', p''`, and the perpendiculars from
+:math:`A', B', C'` by :math:`\pi, \pi', \pi''`; then, by Prop. 11, we
+have
+
+.. math::
+
+   AA' : BB' :: \sqrt{p} + \sqrt{\pi} : \sqrt{p'} + \sqrt{\pi'},
+
+and
+
+.. math::
+
+   BB' : CC' :: \sqrt{p'} + \sqrt{\pi'} : \sqrt{p''} + \sqrt{\pi''};
+
+.. math::
+
+   \therefore AA' : CC' :: \sqrt{p} + \sqrt{\pi} : \sqrt{p''} + \sqrt{\pi''}.
+
+Hence :math:`AC, A'C` are tangents to another circle of the system.
+
+The foregoing proof of this celebrated theorem was given by me in 1858 in
+a letter to the Rev. R. Townsend, F.T.C.D.
+It is virtually the same as Dr. Hart's proof, published in 1857 in the
+*Quarterly Journal of Mathematics*, of which I was not aware at the time.
+
+.. [*] The method of representing the amplitude of Elliptic Integrals by
+   coaxal circles was first given by Jacobi, Crelle's *Journal*, Band.
+   III. Theorem 11 affords a very simple proof of this application. See
+   *Educational Times*, Vol. III., Reprint, page 42.

@@ -1,0 +1,74 @@
+:folio: 0150
+:page: 124
+:unit: book_06/section_05
+:kind: body
+:language: en
+
+Folio 0150 (p. 124)
+===================
+
+.. rubric:: Observation.
+
+This method, though arrived at by the theory of coaxal circles, is
+virtually the same as Newton's 16th Lemma.
+It is, however, somewhat simpler, as it does not employ conic sections, as
+is done in the *Principia*.
+When I discovered it several years ago, I was not aware to what an extent
+I had been anticipated.
+
+.. rubric:: Prop. 11.
+
+.. enunciation::
+
+   *If* :math:`X, Y` *be two circles,* :math:`AB, A'B'` *two chords of*
+   :math:`X` *which are tangents to* :math:`Y`; *then if the
+   perpendiculars from* :math:`A, A'` *on the radical axis be denoted by*
+   :math:`p, \pi`, *and the perpendiculars from* :math:`B, B'` *by*
+   :math:`p', \pi'`,
+
+   .. math::
+
+      AA' : BB' :: \sqrt{p} + \sqrt{\pi} : \sqrt{p'} + \sqrt{\pi'}.
+
+**Dem.**—Let :math:`O, O'` be the centres of the circles; then, by (1),
+Prop. 1,
+
+.. math::
+
+   AD = \sqrt{2 \cdot OO' \cdot p}, \qquad A'D' = \sqrt{2 \cdot OO' \cdot \pi};
+
+.. math::
+
+   \therefore AD + A'D' = \sqrt{2 \cdot OO'}\,\{\sqrt{p} + \sqrt{\pi}\}.
+
+But :math:`AD + A'D'` is easily seen to be :math:`= AC + A'C`;
+
+.. math::
+
+   \therefore AC + A'C = \sqrt{2 \cdot OO'}\,\{\sqrt{p} + \sqrt{\pi}\}.
+
+In like manner,
+
+.. math::
+
+   BC + B'C = \sqrt{2 \cdot OO'}\,\{\sqrt{p'} + \sqrt{\pi'}\}.
+
+Hence,
+
+.. math::
+
+   AC + A'C : BC + B'C :: \sqrt{p} + \sqrt{\pi} : \sqrt{p'} + \sqrt{\pi'}.
+
+Now, since the triangles :math:`AA'C, BB'C` are equiangular, we have
+
+.. math::
+
+   AC + A'C : BC + B'C :: AA' : BB';
+
+.. math::
+
+   \therefore AA' : BB' :: \sqrt{p} + \sqrt{\pi} : \sqrt{p'} + \sqrt{\pi'}.
+
+This theorem is very important, besides leading to an immediate proof of
+*Poncelet's Theorem*.
+If we suppose
