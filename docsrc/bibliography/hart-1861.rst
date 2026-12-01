@@ -1,0 +1,19 @@
+:type: reference
+:author: Andrew Searle Hart
+:year: 1861
+:card_ref: feuerbach:feuerbach_1822/index
+:citation_key: hart_1861
+:description: Author / Editor: Andrew Searle Hart Publication / Locus: Quarterly Journal of Pure and Applied Mathematics 4 (1861), 260–261
+
+.. _cite-hart-1861:
+
+Extension of Terquem's [Feuerbach's] Theorem Respecting the Circle Which Bisects Three Sides of a Triangle
+==========================================================================================================
+
+**Author / Editor**: Andrew Searle Hart
+
+* **Publication / Locus**: Quarterly Journal of Pure and Applied Mathematics 4 (1861), 260–261
+
+.. citation-formats::
+
+.. backlinks::

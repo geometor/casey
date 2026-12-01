@@ -54,7 +54,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <sequel_to_euclid/people/index>` — Profiles of John Casey, Patrick Dowling, Karl Feuerbach, Émile Lemoine, Henri Brocard, and Jean-Victor Poncelet
-      * :doc:`Bibliography <sequel_to_euclid/bibliography>` — 1888 and 1892 Dublin/London editions and primary nineteenth-century sources
+      * :doc:`Bibliography </bibliography/index>` — 1888 and 1892 Dublin/London editions and primary nineteenth-century sources
       * :doc:`Concordance <sequel_to_euclid/concordance>` & :doc:`Glossary <sequel_to_euclid/glossary>` — Cross-corpus mapping to Euclid, Altshiller-Court, ETC, and Pappus
 
    .. container:: home-col
@@ -71,9 +71,10 @@ Reference & Project
 
    sequel_to_euclid/index
    sequel_to_euclid/people/index
-   sequel_to_euclid/bibliography
+   bibliography/index
    about/index
    usage/index
    demos/index
    log/index
    modules/index
+   concordance/index

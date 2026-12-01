@@ -1,0 +1,19 @@
+:type: reference
+:author: Giovanni Ceva
+:year: 1678
+:card_ref: ceva:de_lineis_rectis/index
+:citation_key: ceva_1678
+:description: Author / Editor: Giovanni Ceva Publication / Locus: Milan: Ludovico Montia, 1678
+
+.. _cite-ceva-1678:
+
+De lineis rectis se invicem secantibus statica constructio
+==========================================================
+
+**Author / Editor**: Giovanni Ceva
+
+* **Publication / Locus**: Milan: Ludovico Montia, 1678
+
+.. citation-formats::
+
+.. backlinks::
