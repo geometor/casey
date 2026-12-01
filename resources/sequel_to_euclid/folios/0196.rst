@@ -7,7 +7,7 @@
 Folio 0196 (p. 170)
 ===================
 
-For if :math:`LMN` be the triangle formed by the tangents, the angle :math:`MAC` is [*Euc.* III. XXXII.] equal to :math:`ABC`; therefore :math:`MAC = AC'B'`, and hence :math:`AM` is parallel to :math:`C'B'`.
+For if :math:`LMN` be the triangle formed by the tangents, the angle :math:`MAC` is :just:`[Euc. III. XXXII.] <euclid:iii.32>` equal to :math:`ABC`; therefore :math:`MAC = AC'B'`, and hence :math:`AM` is parallel to :math:`C'B'`.
 
 **Cor. 1**—*The points* :math:`B', C'`; :math:`B, C` *are concyclic.*
 

@@ -9,7 +9,7 @@ Folio 0176 (p. 150)
 
 **21.** If a variable :math:`\odot` touch two fixed :math:`\odot\text{s}`, its radius varies as the square of the tangent drawn to it from either limiting point.
 
-**22.** If two :math:`\odot\text{s}`, whose centres are :math:`O`, :math:`O'`, intersect, as in Euclid (I. 1), and :math:`OO'` be joined, and produced to :math:`A`, and a :math:`\odot` :math:`GDH` be described, touching the :math:`\odot\text{s}` whose centres are :math:`O`, :math:`O'`, and also touching the line :math:`AO`; then, if we draw the radical axis :math:`EE'` of the :math:`\odot\text{s}`, intersecting :math:`OO'` in :math:`C`, and the diameter :math:`DF` of the :math:`\odot` :math:`GHD`, and join :math:`EF`, the figure :math:`CDFE` is a square.
+**22.** If two :math:`\odot\text{s}`, whose centres are :math:`O`, :math:`O'`, intersect, as in :ref:`Euclid (I. 1) <euclid:i.1>`, and :math:`OO'` be joined, and produced to :math:`A`, and a :math:`\odot` :math:`GDH` be described, touching the :math:`\odot\text{s}` whose centres are :math:`O`, :math:`O'`, and also touching the line :math:`AO`; then, if we draw the radical axis :math:`EE'` of the :math:`\odot\text{s}`, intersecting :math:`OO'` in :math:`C`, and the diameter :math:`DF` of the :math:`\odot` :math:`GHD`, and join :math:`EF`, the figure :math:`CDFE` is a square.
 
 **Dem.**—The line joining the points of contact :math:`G` and :math:`H` will pass through :math:`C`, the internal centre of similitude of the :math:`\odot\text{s}` :math:`O`, :math:`O'`; therefore :math:`CG \cdot CH = CE^2`; but :math:`CD^2 = CG \cdot CH`; therefore :math:`CD = CE`.
 

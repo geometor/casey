@@ -1,5 +1,7 @@
 :title: Book VI, Section III: Theory of Harmonic Section (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Harmonic ranges and pencils, invariance under transversal projection, harmonic properties of the complete quadrilateral, and polar harmonic conjugation with respect to a circle.
+:card_image: sequel_to_euclid/book_06/0117.g1.svg
 :layout: book
 :canonical_id: Book VI, Section III
 :order: 3

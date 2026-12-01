@@ -9,7 +9,7 @@ Folio 0096 (p. 70)
 
 Let :math:`ABC` be the :math:`\triangle`, :math:`AD` the :math:`\perp`, :math:`AE` the diameter of the :math:`\odot`; then :math:`AB \cdot AC = AE \cdot AD`.
 
-**Dem.**—Since :math:`AE` is the diameter, the :math:`\angle ABE` is right, and :math:`ADC` is right; :math:`\therefore ABE = ADC`; and :math:`AEB = ACD` (III., xxi.); therefore the :math:`\triangle\text{s}` :math:`ABE` and :math:`ADC` are equiangular; and :math:`AB : AE :: AD : AC` (iv.). Hence :math:`AB \cdot AC = AE \cdot AD`.
+**Dem.**—Since :math:`AE` is the diameter, the :math:`\angle ABE` is right, and :math:`ADC` is right; :math:`\therefore ABE = ADC`; and :math:`AEB = ACD` :just:`(III., xxi.) <euclid:iii.21>`; therefore the :math:`\triangle\text{s}` :math:`ABE` and :math:`ADC` are equiangular; and :math:`AB : AE :: AD : AC` :just:`(iv.) <euclid:vi.4>`. Hence :math:`AB \cdot AC = AE \cdot AD`.
 
 .. rubric:: Cor.
 

@@ -23,7 +23,7 @@ This Proposition evidently includes the last.
 
 *Cor. 2.*—The sum of the squares for any system of multiples will be a minimum when the lines are drawn to the centre of mean position.
 
-**Prop. 12.**—*From the Propositions* vi. *and* ix. *it follows that, if a line is divided into any two parts, the rectangle of the parts is a maximum, and the sum of their squares is a minimum, when the parts are equal.*
+**Prop. 12.**—*From the Propositions* :ref:`vi. <euclid:ii.6>` *and* :ref:`ix. <euclid:ii.9>` *it follows that, if a line is divided into any two parts, the rectangle of the parts is a maximum, and the sum of their squares is a minimum, when the parts are equal.*
 
 *Cor.*—If a line be divided into any number of parts, the continued product of all the parts is a maximum, and the sum of their squares is a minimum when they are all equal. For if we make any two of the parts unequal, we diminish the continued product, and we increase the sum of the squares.
 
@@ -33,11 +33,11 @@ SECTION II.
 Exercises.
 ~~~~~~~~~~
 
-1. The second and third Propositions of the Second Book are special cases of the First.
+1. The :ref:`second <euclid:ii.2>` and :ref:`third <euclid:ii.3>` Propositions of the :ref:`Second Book <euclid:book-ii>` are special cases of the :ref:`First <euclid:ii.1>`.
 
-2. Prove the fourth Proposition by the second and third.
+2. Prove the :ref:`fourth Proposition <euclid:ii.4>` by the :ref:`second <euclid:ii.2>` and :ref:`third <euclid:ii.3>`.
 
-3. Prove the sixth by the fifth, and the tenth by the ninth.
+3. Prove the :ref:`sixth <euclid:ii.6>` by the :ref:`fifth <euclid:ii.5>`, and the :ref:`tenth <euclid:ii.10>` by the :ref:`ninth <euclid:ii.9>`.
 
 4. If the :math:`\angle C` of a :math:`\triangle ACB` be :math:`\frac{1}{3}` of two right :math:`\angle\text{s}`, prove
 

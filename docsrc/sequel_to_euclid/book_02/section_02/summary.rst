@@ -35,7 +35,7 @@ Outer Squares Flank Identity (Ex. 13)
 
 * **Given:** Arbitrary triangle :math:`\triangle ABC` with squares erected on sides :math:`BC, CA, AB`.
 * **Construct:** Join the adjacent outer corners to form the three flank segments :math:`d_a, d_b, d_c`.
-* **Demonstrate:** In flank triangle at vertex :math:`C`, the angle is :math:`180^\circ - C`. By the generalized Law of Cosines (Euclid II.12), :math:`d_c^2 = a^2 + b^2 + 2ab\cos C`. Since :math:`c^2 = a^2 + b^2 - 2ab\cos C` (Euclid II.13), we have :math:`d_c^2 + c^2 = 2(a^2 + b^2)`, or :math:`d_c^2 = 2a^2 + 2b^2 - c^2`. Summing cyclically over all three vertices:
+* **Demonstrate:** In flank triangle at vertex :math:`C`, the angle is :math:`180^\circ - C`. By the generalized Law of Cosines (:ref:`Euclid II.12 <euclid:ii.12>`), :math:`d_c^2 = a^2 + b^2 + 2ab\cos C`. Since :math:`c^2 = a^2 + b^2 - 2ab\cos C` (:ref:`Euclid II.13 <euclid:ii.13>`), we have :math:`d_c^2 + c^2 = 2(a^2 + b^2)`, or :math:`d_c^2 = 2a^2 + 2b^2 - c^2`. Summing cyclically over all three vertices:
 
   .. math::
 

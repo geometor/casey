@@ -24,7 +24,7 @@ SECTION II.
 
 2°. *The figure homothetic to a circle is a circle.*
 
-**Dem.**—1°. This follows at once from the definition and *Euc.*, VI. II.
+**Dem.**—1°. This follows at once from the definition and :ref:`Euc., VI. II. <euclid:vi.2>`
 
 2°. It is evident from Book VI., Section II., Prop. 1, *Cor.* 4.
 

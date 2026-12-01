@@ -7,11 +7,11 @@
 Folio 0057 (p. 31)
 ==================
 
-Now, :math:`EF \cdot FG = DF \cdot FH` (xxxv.), and :math:`PF^2 = DF^2`. Hence, by addition, making use of II. v., and II. iii., :math:`EP^2 = DF \cdot DH =` twice rectangle contained by the radii.
+Now, :math:`EF \cdot FG = DF \cdot FH` :just:`(xxxv.) <euclid:iii.35>`, and :math:`PF^2 = DF^2`. Hence, by addition, making use of :ref:`II. v. <euclid:ii.5>`, and :ref:`II. iii. <euclid:ii.3>`, :math:`EP^2 = DF \cdot DH =` twice rectangle contained by the radii.
 
 **Prop. 6.**—*If a circle PGD touch a circle ABC in D and a chord AB in P, and if EF be perpendicular to AB at its middle point, and at the side opposite to that of the circle PGD, the rectangle contained by EF and the diameter of the circle PGD is equal to the rectangle* :math:`AP \cdot PB`.
 
-**Dem.**—Let PG be at right :math:`\angle\text{s}` to AB, then PG is the diameter of the :math:`\odot` PGD. Join DG, DP, and produce them to meet the :math:`\odot` ABC in C and F; then CF is the diameter of the :math:`\odot` ABC, and is :math:`\parallel` to PG (2); :math:`\therefore` CF is :math:`\perp` to AB; hence it bisects AB in E (iii.). Through F draw :math:`FH \parallel` to AB, and produce GP to meet it in H.
+**Dem.**—Let PG be at right :math:`\angle\text{s}` to AB, then PG is the diameter of the :math:`\odot` PGD. Join DG, DP, and produce them to meet the :math:`\odot` ABC in C and F; then CF is the diameter of the :math:`\odot` ABC, and is :math:`\parallel` to PG (2); :math:`\therefore` CF is :math:`\perp` to AB; hence it bisects AB in E :just:`(iii.) <euclid:iii.3>`. Through F draw :math:`FH \parallel` to AB, and produce GP to meet it in H.
 
 Now, since the :math:`\angle\text{s}` H and D are right :math:`\angle\text{s}`, a semicircle described on GF will pass through the points D and H.
 

@@ -13,7 +13,7 @@ Folio 0204 (p. 178)
 
    The three angles :math:`\Omega AB, \Omega BC, \Omega CA` are equal to one another, and each is equal to the Brocard angle of the triangle.
 
-**Dem.**—The angles are equal [*Euc.* III. XXXII.]. Let their common value be :math:`\omega`. Then, since the lines :math:`A\Omega, B\Omega, C\Omega` are concurrent, we have, from Trigonometry,
+**Dem.**—The angles are equal :just:`[Euc. III. XXXII.] <euclid:iii.32>`. Let their common value be :math:`\omega`. Then, since the lines :math:`A\Omega, B\Omega, C\Omega` are concurrent, we have, from Trigonometry,
 
 .. math::
 

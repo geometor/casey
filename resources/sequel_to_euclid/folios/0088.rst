@@ -13,7 +13,7 @@ the :math:`\angle DAE` is right; :math:`\therefore` the :math:`\angle DAE = DAH`
 
    (2). If from :math:`D` a perpendicular be let fall on :math:`AC`, the segments :math:`AG`, :math:`GC` into which it divides :math:`AC` are respectively the half sum and the half difference of the sides :math:`AB`, :math:`AC`.
 
-**Dem.**—Join :math:`CD`, :math:`GF`. Draw :math:`FH \parallel` to :math:`AC`. Since the :math:`\angle\text{s}` :math:`CGD`, :math:`CFD` are right, the figure :math:`CGFD` is a quadrilateral in a :math:`\odot`. Hence the :math:`\angle AGF = CDE` (III., xxii.) :math:`= CAE` (III., xxi.); :math:`\therefore GF` is :math:`\parallel` to :math:`AE`. Hence :math:`AHFG` is a :math:`\Box`; and :math:`AG = FH = \frac{1}{2}` sum of :math:`AB`, :math:`AC` (I., 11, *Cor. 1*). Again, :math:`GC = AC - AG = AC - \frac{1}{2}(AB + AC) = \frac{1}{2}(AC - AB)`.
+**Dem.**—Join :math:`CD`, :math:`GF`. Draw :math:`FH \parallel` to :math:`AC`. Since the :math:`\angle\text{s}` :math:`CGD`, :math:`CFD` are right, the figure :math:`CGFD` is a quadrilateral in a :math:`\odot`. Hence the :math:`\angle AGF = CDE` :just:`(III., xxii.) <euclid:iii.22>` :math:`= CAE` :just:`(III., xxi.) <euclid:iii.21>`; :math:`\therefore GF` is :math:`\parallel` to :math:`AE`. Hence :math:`AHFG` is a :math:`\Box`; and :math:`AG = FH = \frac{1}{2}` sum of :math:`AB`, :math:`AC` (I., 11, *Cor. 1*). Again, :math:`GC = AC - AG = AC - \frac{1}{2}(AB + AC) = \frac{1}{2}(AC - AB)`.
 
 .. enunciation::
 

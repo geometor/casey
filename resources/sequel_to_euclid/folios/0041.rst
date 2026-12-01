@@ -7,7 +7,7 @@
 Folio 0041 (p. 15)
 ==================
 
-evident the Prop. will be proved by showing that the :math:`\triangle BAC` is greater than :math:`BAD`. Let fall the :math:`\perp DE`; then (xix.) :math:`AD` is greater than :math:`DE`; :math:`\therefore AC` is greater than :math:`DE`; and since the base :math:`AB` is common, the :math:`\triangle ABC` is greater than :math:`ABD`.
+evident the Prop. will be proved by showing that the :math:`\triangle BAC` is greater than :math:`BAD`. Let fall the :math:`\perp DE`; then :just:`(xix.) <euclid:i.19>` :math:`AD` is greater than :math:`DE`; :math:`\therefore AC` is greater than :math:`DE`; and since the base :math:`AB` is common, the :math:`\triangle ABC` is greater than :math:`ABD`.
 
 *Cor.*—If the diagonals of a quadrilateral be given in magnitude, the area is a maximum when they are at right angles to each other.
 

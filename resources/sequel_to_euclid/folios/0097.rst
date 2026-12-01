@@ -39,4 +39,4 @@ If perpendiculars be let fall from any point in the circumference of a circle on
 
    *Given, in magnitude and position, the base* :math:`BC` *of a triangle and the ratio* :math:`BA : AC` *of the sides, it is required to find the locus of its vertex* :math:`A`.
 
-Bisect the internal and the external vertical angles by the lines :math:`AD, AE`. Now, :math:`BA : AC :: BD : DC` (III.); but the ratio :math:`BA : AC` is given (Hyp.); therefore the
+Bisect the internal and the external vertical angles by the lines :math:`AD, AE`. Now, :math:`BA : AC :: BD : DC` :just:`(III.) <euclid:vi.3>`; but the ratio :math:`BA : AC` is given (Hyp.); therefore the

@@ -7,9 +7,9 @@
 Folio 0029 (p. 3)
 =================
 
-(xxxiv.), because the figures :math:`ADFE`, :math:`CEDF`, :math:`BFED`, are :math:`\square`\ s.
+:just:`(xxxiv.) <euclid:i.34>`, because the figures :math:`ADFE`, :math:`CEDF`, :math:`BFED`, are :math:`\square`\ s.
 
-*Cor.* 2.—If through the points :math:`D`, :math:`E`, any two :math:`\parallel`\ s be drawn meeting the base :math:`BC` in two points :math:`M`, :math:`N`, the :math:`\square DENM` is :math:`= \frac{1}{2} \triangle ABC`. For :math:`DENM = \square DEFB` (xxxv.).
+*Cor.* 2.—If through the points :math:`D`, :math:`E`, any two :math:`\parallel`\ s be drawn meeting the base :math:`BC` in two points :math:`M`, :math:`N`, the :math:`\square DENM` is :math:`= \frac{1}{2} \triangle ABC`. For :math:`DENM = \square DEFB` :just:`(xxxv.) <euclid:i.35>`.
 
 **Def.**—*When three or more lines pass through the same point they are said to be concurrent.*
 

@@ -1,5 +1,6 @@
 :title: Book III, Section II: Exercises (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Forty-nine Book III exercises on circle tangency, orthocentric reflections, golden-section chords, radical axes, coaxal loci, and elementary polar geometry.
 :layout: book
 :canonical_id: Book III, Section II
 :order: 2
@@ -42,7 +43,7 @@ Book III, Section II: Exercises
 
 14. Describe the maximum rectangle in a given segment of a circle.
 
-15. Through a given point inside a :math:`\odot` draw a chord which shall be divided as in Euclid, Prop. XI., Book II.
+15. Through a given point inside a :math:`\odot` draw a chord which shall be divided as in :ref:`Euclid, Prop. XI., Book II. <euclid:ii.11>`
 
 16. Given the base of a :math:`\triangle` and the vertical :math:`\angle`, what is the locus—(1) of the intersection of the :math:`\perp\text{s}`; (2) of the bisectors of the base angles?
 

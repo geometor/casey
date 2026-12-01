@@ -1,5 +1,6 @@
 :title: Book IV, Section II: Exercises (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Thirty-three Book IV exercises on inscribed pentagon-hexagon-decagon relations, inradius and exradius identities, barycentric weights of excentres, and the Nine-Points centre locus.
 :layout: book
 :canonical_id: Book IV, Section II
 :order: 2
@@ -20,7 +21,7 @@ Book IV, Section II: Exercises
 
 3. The inscribed hexagon equal twice the inscribed equilateral triangle.
 
-4. In the construction of IV., x., if :math:`F` be the second point in which the :math:`\odot ACD` intersects the :math:`\odot BDE`, and if we join :math:`AF`, :math:`DF`, the :math:`\triangle ADF` has each of its base :math:`\angle\text{s}` double the vertical :math:`\angle`. The same property holds for the :math:`\triangle\text{s}` :math:`ACF`, :math:`BCD`.
+4. In the construction of :ref:`IV., x. <euclid:iv.10>`, if :math:`F` be the second point in which the :math:`\odot ACD` intersects the :math:`\odot BDE`, and if we join :math:`AF`, :math:`DF`, the :math:`\triangle ADF` has each of its base :math:`\angle\text{s}` double the vertical :math:`\angle`. The same property holds for the :math:`\triangle\text{s}` :math:`ACF`, :math:`BCD`.
 
 5. The square of the side of a hexagon inscribed in a :math:`\odot`, together with the square of the side of a decagon, is equal to the square of the side of a pentagon.
 
@@ -78,7 +79,7 @@ Book IV, Section II: Exercises
 
 26. Given the base and vertical :math:`\angle` of a :math:`\triangle`, find the locus of the centre of the :math:`\odot` which passes through the centres of the three escribed circles.
 
-27. If a :math:`\odot` touch the arcs :math:`AC`, :math:`BC`, and the line :math:`AB` in the construction of Euclid (I. i.), prove its radius equal to :math:`\frac{3}{8}` of :math:`AB`.
+27. If a :math:`\odot` touch the arcs :math:`AC`, :math:`BC`, and the line :math:`AB` in the construction of :ref:`Euclid (I. i.) <euclid:i.1>`, prove its radius equal to :math:`\frac{3}{8}` of :math:`AB`.
 
 28. Given the base and the vertical :math:`\angle` of a :math:`\triangle`, find the locus of the centre of its "Nine-point Circle."
 

@@ -1,5 +1,7 @@
 :title: Supplementary Chapter, Section V: Special Applications (Brocard & Nine-Points Circles) (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: The seven-point Brocard Circle on diameter OK, Brocard's First and Second Triangles, M'Cay's circle, and Casey's similar-figures proof of Feuerbach's nine-points tangency theorem.
+:card_image: sequel_to_euclid/supplementary_chapter/0220.g1.svg
 :layout: book
 :canonical_id: Supplementary Chapter, Section V
 :order: 5
@@ -56,7 +58,7 @@ Supplementary Chapter, Section V: Special Applications (Brocard & Nine-Points Ci
 
 **Dem.**—Since :math:`OA'` is perpendicular to :math:`BC`, and :math:`OB'`
 to :math:`AC`, the angle :math:`A'OB'` is equal to :math:`ACB`; but
-[*Euc.* III. XXI.] :math:`A'OB'` is equal to :math:`A'C'B'`. Hence
+:just:`[Euc. III. XXI.] <euclid:iii.21>` :math:`A'OB'` is equal to :math:`A'C'B'`. Hence
 :math:`A'C'B'` is equal to :math:`ACB`. In like manner, the other angles of these triangles are equal;
 and since they have different aspects, they are inversely similar.
 
@@ -80,7 +82,7 @@ perpendiculars from :math:`K`, on the sides of :math:`ABC`, are proportional
 to the sides, and these perpendiculars are equal, respectively, to
 :math:`A'X, B'Y, C'Z`, the triangles :math:`BA'X, CB'Y, A'CZ` are equiangular;
 :math:`\therefore` the angle :math:`BA'X` is equal to :math:`CB'Y`, or
-[*Euc.* I. XV.] equal to :math:`\Omega B'O`. Hence the points
+:just:`[Euc. I. XV.] <euclid:i.15>` equal to :math:`\Omega B'O`. Hence the points
 :math:`A', \Omega, B', O` are concyclic, and :math:`\therefore BA', CB'` meet
 on the Brocard circle. In like manner, :math:`BA', AC'` meet on the Brocard
 circle. Hence the lines :math:`A'B, B'C, C'A` are concurrent, and evidently
@@ -118,7 +120,7 @@ triangle :math:`ABC`.
    :math:`A\Omega, B\Omega, C\Omega`, respectively.
 
 **Dem.**—Join :math:`DF`. Then since :math:`AF = KE'`; but :math:`KE' = DC'`;
-:math:`\therefore AF = DC'`. Hence [*Euc.* I. XXXIV.] :math:`DF` is parallel
+:math:`\therefore AF = DC'`. Hence :just:`[Euc. I. XXXIV.] <euclid:i.34>` :math:`DF` is parallel
 to :math:`AC'`—that is, to :math:`A\Omega`, &c.
 
 In the same manner it may be proved that the sides of :math:`D'E'F'` are

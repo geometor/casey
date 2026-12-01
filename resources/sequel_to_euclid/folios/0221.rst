@@ -28,5 +28,5 @@ Folio 0221 (p. 195)
 
 **Dem.**—Since :math:`OA'` is perpendicular to :math:`BC`, and :math:`OB'`
 to :math:`AC`, the angle :math:`A'OB'` is equal to :math:`ACB`; but
-[*Euc.* III. XXI.] :math:`A'OB'` is equal to :math:`A'C'B'`. Hence
+:just:`[Euc. III. XXI.] <euclid:iii.21>` :math:`A'OB'` is equal to :math:`A'C'B'`. Hence
 :math:`A'C'B'` is equal

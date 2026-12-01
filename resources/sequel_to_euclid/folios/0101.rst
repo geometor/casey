@@ -7,7 +7,7 @@
 Folio 0101 (p. 75)
 ==================
 
-Again, the :math:`\triangle\text{s}` :math:`DEB, PCF` are equiangular; because the angles :math:`DEB` and :math:`PCF` are equal, being in the same segment, and the angles :math:`DBE` and :math:`PFC` are right. Hence :math:`DE : DB :: CP : PF` (iv.); :math:`\therefore DE \cdot PF = DB \cdot PC = DP \cdot PC`.
+Again, the :math:`\triangle\text{s}` :math:`DEB, PCF` are equiangular; because the angles :math:`DEB` and :math:`PCF` are equal, being in the same segment, and the angles :math:`DBE` and :math:`PFC` are right. Hence :math:`DE : DB :: CP : PF` :just:`(iv.) <euclid:vi.4>`; :math:`\therefore DE \cdot PF = DB \cdot PC = DP \cdot PC`.
 
 Now, since the triangle :math:`OCD` is isosceles, :math:`DP \cdot PC = OC^2 - OP^2` (II., I.);
 

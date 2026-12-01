@@ -1,5 +1,7 @@
 :title: Supplementary Chapter, Section VI: Theory of Harmonic Polygons (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Casey's 1886 theory of cyclic harmonic n-gons obtained by projecting or inverting regular polygons, with generalized symmedian points, Brocard circles, and Lemoine–Tucker extensions.
+:card_image: sequel_to_euclid/supplementary_chapter/0236.g1.svg
 :layout: book
 :canonical_id: Supplementary Chapter, Section VI
 :order: 6

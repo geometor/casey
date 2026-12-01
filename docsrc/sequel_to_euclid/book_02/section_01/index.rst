@@ -1,5 +1,7 @@
 :title: Book II, Section I: Additional Propositions (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Quadratic segment identities extending Euclid's Book II: isosceles base-segment theorem, Apollonius's median theorem, Euler's quadrilateral identity, Stewart's theorem, and Leibniz's mean-centre moment theorem.
+:card_image: sequel_to_euclid/book_02/0050.g1.svg
 :layout: book
 :canonical_id: Book II, Section I
 :order: 1
@@ -47,7 +49,7 @@ Hence, by addition, since :math:`AD = DB`,
 
    AC^2 + BC^2 = 2AD^2 + 2DC^2.
 
-This is a simple case of a very general Prop., which we shall prove, on the properties of the centre of mean position for any system of points and any system of multiples. The Props. ix. and x. of the Second Book are particular cases of this Prop., viz., when the point C is in the line AB or the line AB produced.
+This is a simple case of a very general Prop., which we shall prove, on the properties of the centre of mean position for any system of points and any system of multiples. The :ref:`Props. ix. <euclid:ii.9>` and :ref:`x. <euclid:ii.10>` of the :ref:`Second Book <euclid:book-ii>` are particular cases of this Prop., viz., when the point C is in the line AB or the line AB produced.
 
 *Cor.*—If the base of a :math:`\triangle` be given, both in magnitude and position, and the sum of the squares of the sides in magnitude, the locus of the vertex is a :math:`\odot`.
 
@@ -55,7 +57,7 @@ This is a simple case of a very general Prop., which we shall prove, on the prop
 
 **Dem.**—Let ABCD be the :math:`\Box`. Draw :math:`CE \parallel` to BD; produce AD to meet CE.
 
-Now, :math:`AD = BC` (xxxiv.), and :math:`DE = BC`; :math:`\therefore AD = DE`; hence (2) :math:`AC^2 + CE^2 = 2AD^2 + 2DC^2`; but :math:`CE^2 = BD^2`; :math:`\therefore AC^2 + BD^2 = 2AD^2 + 2DC^2 =` sum of squares of the four sides of the parallelogram.
+Now, :math:`AD = BC` :just:`(xxxiv.) <euclid:i.34>`, and :math:`DE = BC`; :math:`\therefore AD = DE`; hence (2) :math:`AC^2 + CE^2 = 2AD^2 + 2DC^2`; but :math:`CE^2 = BD^2`; :math:`\therefore AC^2 + BD^2 = 2AD^2 + 2DC^2 =` sum of squares of the four sides of the parallelogram.
 
 **Prop. 4.**—*The sum of the squares of the four sides of a quadrilateral is equal to the sum of the squares of its diagonals plus four times the square of the line joining the middle points of the diagonals.*
 
@@ -233,7 +235,7 @@ The foregoing proof may evidently be applied to this Proposition. The following 
 
 From the points A, B, C, D, &c., let fall :math:`\perp\text{s}` :math:`AA'`, :math:`BB'`, :math:`CC'`, :math:`DD'`, &c., on the line OP; then it is easy to see that O is the centre of mean position for the points :math:`A'`, :math:`B'`, :math:`C'`, :math:`D'`, and the system of multiples :math:`a, b, c, d,` &c.
 
-Now we have by Props. xii., xiii., Book II.,
+Now we have by :ref:`Props. xii. <euclid:ii.12>`, :ref:`xiii., Book II. <euclid:ii.13>`,
 
 .. math::
 
@@ -266,6 +268,6 @@ This Proposition evidently includes the last.
 
 *Cor. 2.*—The sum of the squares for any system of multiples will be a minimum when the lines are drawn to the centre of mean position.
 
-**Prop. 12.**—*From the Propositions* vi. *and* ix. *it follows that, if a line is divided into any two parts, the rectangle of the parts is a maximum, and the sum of their squares is a minimum, when the parts are equal.*
+**Prop. 12.**—*From the Propositions* :ref:`vi. <euclid:ii.6>` *and* :ref:`ix. <euclid:ii.9>` *it follows that, if a line is divided into any two parts, the rectangle of the parts is a maximum, and the sum of their squares is a minimum, when the parts are equal.*
 
 *Cor.*—If a line be divided into any number of parts, the continued product of all the parts is a maximum, and the sum of their squares is a minimum when they are all equal. For if we make any two of the parts unequal, we diminish the continued product, and we increase the sum of the squares.

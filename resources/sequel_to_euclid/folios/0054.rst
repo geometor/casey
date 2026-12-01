@@ -17,7 +17,7 @@ Folio 0054 (p. 28)
 
 10. If a line AB be divided in C, so that :math:`AB \cdot BC = AC^2`, prove :math:`AB^2 + BC^2 = 3AC^2`, and :math:`(AB + BC)^2 = 5AC^2`.
 
-11. In the fig. of Prop. xi. prove that—
+11. In the fig. of :ref:`Prop. xi. <euclid:ii.11>` prove that—
 
     (1). The lines GB, DF, AK, are parallel.
 

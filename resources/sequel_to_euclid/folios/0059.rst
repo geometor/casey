@@ -15,7 +15,7 @@ nate of a semicircle, the semicircle itself and the semicircles on the segments 
 
    In equiangular triangles the rectangles under the non-corresponding sides about equal angles are equal to one another.
 
-**Dem.**—Let the equiangular :math:`\triangle\text{s}` be :math:`ABO`, :math:`DCO`, and let them be placed so that the equal :math:`\angle\text{s}` at :math:`O` may be vertically opposite, and that the non-corresponding sides :math:`AO`, :math:`CO` may be in one right line, then the non-corresponding sides :math:`BO`, :math:`OD` shall be in one right line. Now, since the :math:`\angle ABD = ACD`, the four points :math:`A`, :math:`B`, :math:`C`, :math:`D` are concyclic (in the circumference of the same :math:`\odot`). Hence the rectangle :math:`AO \cdot OC =` rectangle :math:`BO \cdot OD`. (xxxv.)
+**Dem.**—Let the equiangular :math:`\triangle\text{s}` be :math:`ABO`, :math:`DCO`, and let them be placed so that the equal :math:`\angle\text{s}` at :math:`O` may be vertically opposite, and that the non-corresponding sides :math:`AO`, :math:`CO` may be in one right line, then the non-corresponding sides :math:`BO`, :math:`OD` shall be in one right line. Now, since the :math:`\angle ABD = ACD`, the four points :math:`A`, :math:`B`, :math:`C`, :math:`D` are concyclic (in the circumference of the same :math:`\odot`). Hence the rectangle :math:`AO \cdot OC =` rectangle :math:`BO \cdot OD`. :just:`(xxxv.) <euclid:iii.35>`
 
 .. rubric:: Prop. 10.
 
@@ -23,7 +23,7 @@ nate of a semicircle, the semicircle itself and the semicircles on the segments 
 
    The rectangle contained by the perpendiculars from any point :math:`O` in the circumference of a circle on two tangents :math:`AC`, :math:`BC`, is equal to the square of the perpendicular from the same point on their chord of contact :math:`AB`.
 
-**Dem.**—Let the :math:`\perp\text{s}` be :math:`OD`, :math:`OE`, :math:`OF`. Join :math:`OA`, :math:`OB`, :math:`EF`, :math:`DF`. Now, since the :math:`\angle\text{s}` :math:`ODB`, :math:`OFB`, are right, the quadrilateral :math:`ODBF` is inscribed in a :math:`\odot`. In like manner, the quadrilateral :math:`OEAF` is inscribed in a :math:`\odot`. Again, since :math:`BC` is a tangent, the :math:`\angle DBO = BAO` (xxxii.); but :math:`DBO = DFO` (xxi.); and :math:`FAO = FEO`; :math:`\therefore \angle DFO = FEO`. In like manner, :math:`\angle ODF = EFO`; hence the :math:`\triangle\text{s}` :math:`ODF`, :math:`FEO` are equiangular, and :math:`\therefore` the rectangles contained by the non-corresponding sides about the equal :math:`\angle\text{s}` :math:`DOF`, :math:`FOE`, are equal (9). Hence :math:`OD \cdot OE = OF^2`.
+**Dem.**—Let the :math:`\perp\text{s}` be :math:`OD`, :math:`OE`, :math:`OF`. Join :math:`OA`, :math:`OB`, :math:`EF`, :math:`DF`. Now, since the :math:`\angle\text{s}` :math:`ODB`, :math:`OFB`, are right, the quadrilateral :math:`ODBF` is inscribed in a :math:`\odot`. In like manner, the quadrilateral :math:`OEAF` is inscribed in a :math:`\odot`. Again, since :math:`BC` is a tangent, the :math:`\angle DBO = BAO` :just:`(xxxii.) <euclid:iii.32>`; but :math:`DBO = DFO` :just:`(xxi.) <euclid:iii.21>`; and :math:`FAO = FEO`; :math:`\therefore \angle DFO = FEO`. In like manner, :math:`\angle ODF = EFO`; hence the :math:`\triangle\text{s}` :math:`ODF`, :math:`FEO` are equiangular, and :math:`\therefore` the rectangles contained by the non-corresponding sides about the equal :math:`\angle\text{s}` :math:`DOF`, :math:`FOE`, are equal (9). Hence :math:`OD \cdot OE = OF^2`.
 
 .. rubric:: Prop. 11.
 

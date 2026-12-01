@@ -54,7 +54,7 @@ La Hire's Reciprocity (Prop. 25)
 
 * **Given:** Circle :math:`C = (O, r)` and points :math:`A, B` such that :math:`B` lies on the polar of :math:`A`.
 * **Construct:** Polar of :math:`A` is :math:`PB \perp OA` where :math:`OP \cdot OA = r^2`. Drop :math:`AQ \perp OB`.
-* **Demonstrate:** Concyclic quadrilateral :math:`OPBQ` has right angles at :math:`P` and :math:`Q`. By Euclid III.36, :math:`OQ \cdot OB = OP \cdot OA = r^2`.
+* **Demonstrate:** Concyclic quadrilateral :math:`OPBQ` has right angles at :math:`P` and :math:`Q`. By :ref:`Euclid III.36 <euclid:iii.36>`, :math:`OQ \cdot OB = OP \cdot OA = r^2`.
   Since :math:`AQ \perp OB` and passes through the inverse point :math:`Q` of :math:`B`, the line :math:`AQ` is the polar of :math:`B`, which passes through :math:`A`.
 * **Invariants:**
   - Bilinear symmetry: :math:`(x_A - x_O)(x_B - x_O) + (y_A - y_O)(y_B - y_O) = r^2`.

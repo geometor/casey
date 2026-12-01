@@ -1,5 +1,7 @@
 :title: Book VI, Section I: Additional Propositions (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Proportional geometry and transversals: Ceva's concurrency and Menelaus's collinearity theorems, Desargues's perspective triangles, Apollonius's ratio circle, and Euler's OI² = R² − 2Rr theorem.
+:card_image: sequel_to_euclid/book_06/0093.g1.svg
 :layout: book
 :canonical_id: Book VI, Section I
 :order: 1
@@ -158,7 +160,7 @@ respectively; and, therefore, their produce is unity.
 
 Let :math:`ABC` be the :math:`\triangle`, :math:`AD` the :math:`\perp`, :math:`AE` the diameter of the :math:`\odot`; then :math:`AB \cdot AC = AE \cdot AD`.
 
-**Dem.**—Since :math:`AE` is the diameter, the :math:`\angle ABE` is right, and :math:`ADC` is right; :math:`\therefore ABE = ADC`; and :math:`AEB = ACD` (III., xxi.); therefore the :math:`\triangle\text{s}` :math:`ABE` and :math:`ADC` are equiangular; and :math:`AB : AE :: AD : AC` (iv.). Hence :math:`AB \cdot AC = AE \cdot AD`.
+**Dem.**—Since :math:`AE` is the diameter, the :math:`\angle ABE` is right, and :math:`ADC` is right; :math:`\therefore ABE = ADC`; and :math:`AEB = ACD` :just:`(III., xxi.) <euclid:iii.21>`; therefore the :math:`\triangle\text{s}` :math:`ABE` and :math:`ADC` are equiangular; and :math:`AB : AE :: AD : AC` :just:`(iv.) <euclid:vi.4>`. Hence :math:`AB \cdot AC = AE \cdot AD`.
 
 .. rubric:: Cor.
 
@@ -215,7 +217,7 @@ If perpendiculars be let fall from any point in the circumference of a circle on
 
    *Given, in magnitude and position, the base* :math:`BC` *of a triangle and the ratio* :math:`BA : AC` *of the sides, it is required to find the locus of its vertex* :math:`A`.
 
-Bisect the internal and the external vertical angles by the lines :math:`AD, AE`. Now, :math:`BA : AC :: BD : DC` (III.); but the ratio :math:`BA : AC` is given (Hyp.); therefore the ratio :math:`BD : DC` is given, and :math:`BC` is given (Hyp.); :math:`\therefore` the point :math:`D` is given. In like manner the point :math:`E` is given. Again, the angle :math:`DAE` is evidently equal half the sum of the angles :math:`BAC, CAF`. Hence :math:`DAE` is right, and the circle described on the line :math:`DE` as diameter will pass through :math:`A`, and will be the required locus.
+Bisect the internal and the external vertical angles by the lines :math:`AD, AE`. Now, :math:`BA : AC :: BD : DC` :just:`(III.) <euclid:vi.3>`; but the ratio :math:`BA : AC` is given (Hyp.); therefore the ratio :math:`BD : DC` is given, and :math:`BC` is given (Hyp.); :math:`\therefore` the point :math:`D` is given. In like manner the point :math:`E` is given. Again, the angle :math:`DAE` is evidently equal half the sum of the angles :math:`BAC, CAF`. Hence :math:`DAE` is right, and the circle described on the line :math:`DE` as diameter will pass through :math:`A`, and will be the required locus.
 
 .. rubric:: Cor. 1.
 
@@ -325,9 +327,9 @@ If :math:`O', O'', O'''` be the centres of the escribed circles,
 
       \frac{r}{R + \delta} + \frac{r}{R - \delta} = 1.
 
-**Dem.**—Let :math:`O, P` be the centres of the :math:`\odot\text{s}`. Join :math:`CP`, and let it meet the circumscribed :math:`\odot` in :math:`D`. Join :math:`DO`, and produce to meet the circumscribed :math:`\odot` in :math:`E`. Join :math:`EB, OP, PF, PB, BD`. Since :math:`P` is the centre of the inscribed :math:`\odot`, :math:`CP` bisects the :math:`\angle ACB`; :math:`\therefore` the arc :math:`AD =` the arc :math:`DB`. Hence the :math:`\angle ABD = DCB` (III., 21); and because :math:`PB` bisects the :math:`\angle ABC`, the :math:`\angle PBA = PBC`; :math:`\therefore` the :math:`\angle PBD = PCB + PBC = DPB`; :math:`\therefore DP = DB`.
+**Dem.**—Let :math:`O, P` be the centres of the :math:`\odot\text{s}`. Join :math:`CP`, and let it meet the circumscribed :math:`\odot` in :math:`D`. Join :math:`DO`, and produce to meet the circumscribed :math:`\odot` in :math:`E`. Join :math:`EB, OP, PF, PB, BD`. Since :math:`P` is the centre of the inscribed :math:`\odot`, :math:`CP` bisects the :math:`\angle ACB`; :math:`\therefore` the arc :math:`AD =` the arc :math:`DB`. Hence the :math:`\angle ABD = DCB` :just:`(III., 21) <euclid:iii.21>`; and because :math:`PB` bisects the :math:`\angle ABC`, the :math:`\angle PBA = PBC`; :math:`\therefore` the :math:`\angle PBD = PCB + PBC = DPB`; :math:`\therefore DP = DB`.
 
-Again, the :math:`\triangle\text{s}` :math:`DEB, PCF` are equiangular; because the angles :math:`DEB` and :math:`PCF` are equal, being in the same segment, and the angles :math:`DBE` and :math:`PFC` are right. Hence :math:`DE : DB :: CP : PF` (iv.); :math:`\therefore DE \cdot PF = DB \cdot PC = DP \cdot PC`.
+Again, the :math:`\triangle\text{s}` :math:`DEB, PCF` are equiangular; because the angles :math:`DEB` and :math:`PCF` are equal, being in the same segment, and the angles :math:`DBE` and :math:`PFC` are right. Hence :math:`DE : DB :: CP : PF` :just:`(iv.) <euclid:vi.4>`; :math:`\therefore DE \cdot PF = DB \cdot PC = DP \cdot PC`.
 
 Now, since the triangle :math:`OCD` is isosceles, :math:`DP \cdot PC = OC^2 - OP^2` (II., I.);
 

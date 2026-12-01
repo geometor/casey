@@ -15,4 +15,4 @@ Folio 0262 (p. 236)
 
 **Dem.**—Let the circle about the triangle :math:`DA'A` cut :math:`AB` in :math:`F`.
 
-Join :math:`DF`, :math:`CF`; then the angle :math:`DFB` is equal to :math:`DA'A` [*Euc.* III., XXII.]; therefore it is equal to :math:`BCD`. Hence the triangles :math:`BCA`, :math:`BCF`, :math:`BCD` are equiangular. Hence the circle which is the locus of the vertex when the base :math:`BC` is given, and the Brocard angle
+Join :math:`DF`, :math:`CF`; then the angle :math:`DFB` is equal to :math:`DA'A` :just:`[Euc. III., XXII.] <euclid:iii.22>`; therefore it is equal to :math:`BCD`. Hence the triangles :math:`BCA`, :math:`BCF`, :math:`BCD` are equiangular. Hence the circle which is the locus of the vertex when the base :math:`BC` is given, and the Brocard angle

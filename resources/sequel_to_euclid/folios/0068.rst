@@ -28,9 +28,9 @@ Folio 0068 (p. 42)
 
    To describe a circle having its centre at a given point, and cutting a given circle orthogonally (at right angles).
 
-Let :math:`A` be the given point, :math:`BED` the given :math:`\odot`. From :math:`A` draw :math:`AB`, touching the :math:`\odot BED` (xvii.) at :math:`B`; and from :math:`A` as centre, and :math:`AB` as radius, describe the :math:`\odot BFD`: this :math:`\odot` will cut :math:`BED` orthogonally.
+Let :math:`A` be the given point, :math:`BED` the given :math:`\odot`. From :math:`A` draw :math:`AB`, touching the :math:`\odot BED` :just:`(xvii.) <euclid:iii.17>` at :math:`B`; and from :math:`A` as centre, and :math:`AB` as radius, describe the :math:`\odot BFD`: this :math:`\odot` will cut :math:`BED` orthogonally.
 
-**Dem.**—Let :math:`C` be the centre of :math:`BED`. Join :math:`CB`; then, because :math:`AB` is a tangent to the circle :math:`BED`, :math:`CB` is at right :math:`\angle\text{s}` to :math:`AB` (xviii.); :math:`\therefore CB` touches the :math:`\odot BDF`. Now, since :math:`AB`, :math:`CB` are tangents to the :math:`\odot\text{s}` :math:`BDE`, :math:`BDF`, these lines coincide with the :math:`\odot\text{s}` for an indefinitely short distance (a tangent to a :math:`\odot` has two consecutive points common with the :math:`\odot`); and, since the lines intersect at right :math:`\angle\text{s}`, the :math:`\odot\text{s}` cut at right :math:`\angle\text{s}`; that is, orthogonally.
+**Dem.**—Let :math:`C` be the centre of :math:`BED`. Join :math:`CB`; then, because :math:`AB` is a tangent to the circle :math:`BED`, :math:`CB` is at right :math:`\angle\text{s}` to :math:`AB` :just:`(xviii.) <euclid:iii.18>`; :math:`\therefore CB` touches the :math:`\odot BDF`. Now, since :math:`AB`, :math:`CB` are tangents to the :math:`\odot\text{s}` :math:`BDE`, :math:`BDF`, these lines coincide with the :math:`\odot\text{s}` for an indefinitely short distance (a tangent to a :math:`\odot` has two consecutive points common with the :math:`\odot`); and, since the lines intersect at right :math:`\angle\text{s}`, the :math:`\odot\text{s}` cut at right :math:`\angle\text{s}`; that is, orthogonally.
 
 *Cor. 1.*—The :math:`\odot\text{s}` cut also orthogonally at :math:`D`.
 

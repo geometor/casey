@@ -35,7 +35,7 @@ Let :math:`CF` be the chord, :math:`K` the point of contact, :math:`E` one of th
 
    \therefore EC : EF :: KC : KF.
 
-Hence the angle :math:`CEF` is bisected (VI. iii).
+Hence the angle :math:`CEF` is bisected :just:`(VI. iii) <euclid:vi.3>`.
 
 In like manner, if :math:`G` be the other limiting point, the angle :math:`CGF` is bisected by :math:`GK`.
 

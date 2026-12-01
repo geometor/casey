@@ -1,5 +1,7 @@
 :title: Book VI, Section VIII: Miscellaneous Exercises (1888 English)
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: One hundred and forty-two capstone Book VI research exercises spanning Miquel's pentagram theorem, Malfatti's problem, coaxal envelopes, Simson-line orthogonality, and Weill's theorem.
+:card_image: sequel_to_euclid/book_06/0178.g1.svg
 :layout: book
 :canonical_id: Book VI, Section VIII
 :order: 8
@@ -72,7 +74,7 @@ and
 
 **21.** If a variable :math:`\odot` touch two fixed :math:`\odot\text{s}`, its radius varies as the square of the tangent drawn to it from either limiting point.
 
-**22.** If two :math:`\odot\text{s}`, whose centres are :math:`O`, :math:`O'`, intersect, as in Euclid (I. 1), and :math:`OO'` be joined, and produced to :math:`A`, and a :math:`\odot` :math:`GDH` be described, touching the :math:`\odot\text{s}` whose centres are :math:`O`, :math:`O'`, and also touching the line :math:`AO`; then, if we draw the radical axis :math:`EE'` of the :math:`\odot\text{s}`, intersecting :math:`OO'` in :math:`C`, and the diameter :math:`DF` of the :math:`\odot` :math:`GHD`, and join :math:`EF`, the figure :math:`CDFE` is a square.
+**22.** If two :math:`\odot\text{s}`, whose centres are :math:`O`, :math:`O'`, intersect, as in :ref:`Euclid (I. 1) <euclid:i.1>`, and :math:`OO'` be joined, and produced to :math:`A`, and a :math:`\odot` :math:`GDH` be described, touching the :math:`\odot\text{s}` whose centres are :math:`O`, :math:`O'`, and also touching the line :math:`AO`; then, if we draw the radical axis :math:`EE'` of the :math:`\odot\text{s}`, intersecting :math:`OO'` in :math:`C`, and the diameter :math:`DF` of the :math:`\odot` :math:`GHD`, and join :math:`EF`, the figure :math:`CDFE` is a square.
 
 **Dem.**—The line joining the points of contact :math:`G` and :math:`H` will pass through :math:`C`, the internal centre of similitude of the :math:`\odot\text{s}` :math:`O`, :math:`O'`; therefore :math:`CG \cdot CH = CE^2`; but :math:`CD^2 = CG \cdot CH`; therefore :math:`CD = CE`.
 
@@ -123,7 +125,7 @@ Again, let :math:`O''` be the centre of :math:`GDH`, and :math:`D'` the middle p
 
 **Dem.**—Join :math:`E''B'`, :math:`E''D''`, :math:`D''C''`, :math:`C''B''`, :math:`C''C`; join also :math:`D''D` and :math:`E'B''`, and let them produced meet in :math:`G`. Now, consider the :math:`\triangle` :math:`AB'E'`, it is evident the :math:`\odot` described about it (*Cor.* 3, Prop. 12, Book III.) will pass through the points :math:`E''`, :math:`B''`; hence the four points :math:`E''`, :math:`B'`, :math:`E'`, :math:`B''` are concyclic; :math:`\therefore` the :math:`\angle GB''E'' = E'B'E''`; but :math:`E'B'E'' = GD''E''`; :math:`\therefore \angle GB''E'' = GD''E''`. Hence the :math:`\odot` through the points :math:`B''`, :math:`D''`, :math:`E''` passes through :math:`G`.
 
-Again, since the figure :math:`CDD''C''` is a quadrilateral in a :math:`\odot`, the :math:`\angle GDE' = D''C''C`, and the :math:`\angle GE'D = B''C''C` (III. 21); :math:`\therefore \angle B''C''D'' = GDE' + GE'D`. To each add :math:`\angle E'GD`, and we see that the figure :math:`GD''C''B''` is a quadrilateral in a :math:`\odot`; hence the :math:`\odot` through the points :math:`B''`, :math:`D''`, :math:`E''` passes through :math:`C''`. In like manner it passes through :math:`A''`. Hence the five points :math:`A''`, :math:`B''`, :math:`C''`, :math:`D''`, :math:`E''` are concyclic.
+Again, since the figure :math:`CDD''C''` is a quadrilateral in a :math:`\odot`, the :math:`\angle GDE' = D''C''C`, and the :math:`\angle GE'D = B''C''C` :just:`(III. 21) <euclid:iii.21>`; :math:`\therefore \angle B''C''D'' = GDE' + GE'D`. To each add :math:`\angle E'GD`, and we see that the figure :math:`GD''C''B''` is a quadrilateral in a :math:`\odot`; hence the :math:`\odot` through the points :math:`B''`, :math:`D''`, :math:`E''` passes through :math:`C''`. In like manner it passes through :math:`A''`. Hence the five points :math:`A''`, :math:`B''`, :math:`C''`, :math:`D''`, :math:`E''` are concyclic.
 
 **43.** If the product of the tangents, from a variable point :math:`P` to two given :math:`\odot\text{s}`, has a given ratio to the square of the tangent from :math:`P` to a third given :math:`\odot` coaxal with the former, the locus of :math:`P` is a circle of the same system.
 
@@ -411,7 +413,7 @@ therefore :math:`AE : HE :: OL : O'L`.
 
 In like manner :math:`GE : BE :: OL : O'L`.
 
-Hence :math:`AG : BH :: OL : O'L`, that is, in a given ratio. Therefore the tangents :math:`AK`, :math:`BK` are in a given ratio [EUCLID, VI. IV. Ex. 2]; and the locus of :math:`K` is a circle coaxal with :math:`O`, :math:`O'`.
+Hence :math:`AG : BH :: OL : O'L`, that is, in a given ratio. Therefore the tangents :math:`AK`, :math:`BK` are in a given ratio :just:`[EUCLID, VI. IV. Ex. 2] <euclid:vi.4>`; and the locus of :math:`K` is a circle coaxal with :math:`O`, :math:`O'`.
 
 This theorem is the reciprocal of a remarkable one in Confocal Conics (see *Conics*, page 184). The demonstration of it here given, as well as that of the Proposition Ex. 116, have been communicated to me by W. S. M'CAY, F.T.C.D.
 
@@ -487,7 +489,7 @@ If :math:`A_1`, :math:`B_1`, :math:`C_1`, :math:`D_1` be the orthocentres of the
 
 .. rubric:: Exercise 138
 
-The Simson's lines (Book III. Prop. 12) of the extremities of any diameter of the circumcircle of a triangle intersect at right angles on the nine-points circle of the triangle.
+The Simson's lines (:ref:`Book III. Prop. 12 <unit-2-simson-line>`) of the extremities of any diameter of the circumcircle of a triangle intersect at right angles on the nine-points circle of the triangle.
 
 .. rubric:: Exercise 139 [#f0190_1]_
 

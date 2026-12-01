@@ -19,7 +19,7 @@ Exercises.
 
 3. The inscribed hexagon equal twice the inscribed equilateral triangle.
 
-4. In the construction of IV., x., if :math:`F` be the second point in which the :math:`\odot ACD` intersects the :math:`\odot BDE`, and if we join :math:`AF`, :math:`DF`, the :math:`\triangle ADF` has each of its base :math:`\angle\text{s}` double the vertical :math:`\angle`. The same property holds for the :math:`\triangle\text{s}` :math:`ACF`, :math:`BCD`.
+4. In the construction of :ref:`IV., x. <euclid:iv.10>`, if :math:`F` be the second point in which the :math:`\odot ACD` intersects the :math:`\odot BDE`, and if we join :math:`AF`, :math:`DF`, the :math:`\triangle ADF` has each of its base :math:`\angle\text{s}` double the vertical :math:`\angle`. The same property holds for the :math:`\triangle\text{s}` :math:`ACF`, :math:`BCD`.
 
 5. The square of the side of a hexagon inscribed in a :math:`\odot`, together with the square of the side of a decagon, is equal to the square of the side of a pentagon.
 

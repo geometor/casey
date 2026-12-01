@@ -40,7 +40,7 @@ The foregoing proof may evidently be applied to this Proposition. The following 
 
 From the points A, B, C, D, &c., let fall :math:`\perp\text{s}` :math:`AA'`, :math:`BB'`, :math:`CC'`, :math:`DD'`, &c., on the line OP; then it is easy to see that O is the centre of mean position for the points :math:`A'`, :math:`B'`, :math:`C'`, :math:`D'`, and the system of multiples :math:`a, b, c, d,` &c.
 
-Now we have by Props. xii., xiii., Book II.,
+Now we have by :ref:`Props. xii. <euclid:ii.12>`, :ref:`xiii., Book II. <euclid:ii.13>`,
 
 .. math::
 

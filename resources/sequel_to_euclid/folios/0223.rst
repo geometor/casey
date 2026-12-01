@@ -8,7 +8,7 @@ Folio 0223 (p. 197)
 ===================
 
 **Dem.**—Join :math:`DF`. Then since :math:`AF = KE'`; but :math:`KE' = DC'`;
-:math:`\therefore AF = DC'`. Hence [*Euc.* I. XXXIV.] :math:`DF` is parallel
+:math:`\therefore AF = DC'`. Hence :just:`[Euc. I. XXXIV.] <euclid:i.34>` :math:`DF` is parallel
 to :math:`AC'`—that is, to :math:`A\Omega`, &c.
 
 In the same manner it may be proved that the sides of :math:`D'E'F'` are

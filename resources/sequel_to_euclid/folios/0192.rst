@@ -7,7 +7,7 @@
 Folio 0192 (p. 166)
 ===================
 
-:math:`: YN`. Hence [*Euc.* V. XXII.] :math:`XM : XP :: YQ : YN`; therefore :math:`XM \cdot YN = XP \cdot YQ`.
+:math:`: YN`. Hence :just:`[Euc. V. XXII.] <euclid:v.22>` :math:`XM : XP :: YQ : YN`; therefore :math:`XM \cdot YN = XP \cdot YQ`.
 
 2°. In the same manner :math:`AM : AX :: AQ : AY`, and :math:`AX : AP :: AY : AN`. Hence :math:`AM : AP :: AQ : AN`; therefore :math:`AM \cdot AN = AP \cdot AQ`. Hence the points :math:`M, N, P, Q` are concyclic.
 

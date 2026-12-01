@@ -17,7 +17,7 @@ Book I, Section II Notes: Exercises Commentary
 1. The Incentre and Excentres in Euclidean Pedagogy
 ---------------------------------------------------
 
-In Euclid's *Elements*, the incircle construction appears only in Book IV (``IV.4``). By placing the concurrence of internal and external angle bisectors among the exercises to Book I (Ex. 8–9, p. 17), Casey demonstrates that the concurrency of the angle bisectors is a purely linear consequence of angle congruence (Euclid ``I.26``) that requires neither circles nor proportions.
+In Euclid's *Elements*, the incircle construction appears only in Book IV (:ref:`IV.4 <euclid:iv.4>`). By placing the concurrence of internal and external angle bisectors among the exercises to Book I (Ex. 8–9, p. 17), Casey demonstrates that the concurrency of the angle bisectors is a purely linear consequence of angle congruence (:ref:`Euclid I.26 <euclid:i.26>`) that requires neither circles nor proportions.
 
 2. Fagnano's Orthic Perimeter Problem (1775)
 --------------------------------------------

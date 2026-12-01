@@ -40,18 +40,6 @@ A Sequel to the First Six Books of the Elements of Euclid
 
 ----
 
-Table of Contents
------------------
-
-* :doc:`Book I: Triangles, Inscribed & Circumscribed Figures (pp. 1–20) <book_01/index>`
-* :doc:`Book II: Rectangles and Squares (pp. 21–28) <book_02/index>`
-* :doc:`Book III: The Circle, Radical Axis & Coaxal Circles (pp. 29–52) <book_03/index>`
-* :doc:`Book IV: Inscribed and Circumscribed Regular Polygons (pp. 53–66) <book_04/index>`
-* :doc:`Book VI: Additional Propositions & Exercises (pp. 67–164) <book_06/index>`
-* :doc:`Supplementary Chapter: Recent Elementary Geometry of the Triangle (pp. 165–248) <supplementary_chapter/index>`
-
-----
-
 Books & Supplementary Chapter
 -----------------------------
 
