@@ -1,7 +1,7 @@
-:title: Book VI: Additional Propositions & Exercises
-:tracks: Overview: index | Summary: summary
 :layout: book
 :order: 6
+:title: Book VI: Additional Propositions & Exercises
+:tracks: Overview: index | Summary: summary
 :excerpt: Eight monumental sections transforming Euclidean proportion into projective and inversive geometry: Ceva and Menelaus, similitude, harmonic section, circular inversion, Casey's theorem, coaxal pencils, anharmonic ratio, poles and polars, and 142 exercises.
 :card_image: sequel_to_euclid/book_06/0130.g1.svg
 
@@ -9,7 +9,7 @@
 .. _casey-book-06-index:
 
 Book VI: Additional Propositions & Exercises
-=============================================
+============================================
 
 .. rubric:: Additional Propositions & Exercises Extending :ref:`Euclid's Book VI <euclid:book-vi>` (pp. 67–164, Folios 0093–0190)
 

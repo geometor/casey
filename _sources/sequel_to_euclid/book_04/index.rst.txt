@@ -1,7 +1,7 @@
-:title: Book IV: Additional Propositions & Exercises
-:tracks: Overview: index | Summary: summary
 :layout: book
 :order: 4
+:title: Book IV: Additional Propositions & Exercises
+:tracks: Overview: index | Summary: summary
 :excerpt: Inscribed, circumscribed, and escribed triangle circles, Heron's area formula, metric sums for regular polygons, the Nine-Points Circle, and Casey's inversion proof of Feuerbach's theorem.
 :card_image: sequel_to_euclid/book_04/0083.g1.svg
 
@@ -9,7 +9,7 @@
 .. _casey-book-04-index:
 
 Book IV: Additional Propositions & Exercises
-=============================================
+============================================
 
 .. rubric:: Additional Propositions & Exercises Extending :ref:`Euclid's Book IV <euclid:book-iv>` (pp. 53–66, Folios 0079–0092)
 

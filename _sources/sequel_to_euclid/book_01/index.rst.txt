@@ -1,7 +1,7 @@
-:title: Book I: Additional Propositions & Exercises
-:tracks: Overview: index | Summary: summary
 :layout: book
 :order: 1
+:title: Book I: Additional Propositions & Exercises
+:tracks: Overview: index | Summary: summary
 :excerpt: Elementary extensions of Euclid's Book I covering parallelogram diagonals, triangle midlines, concurrency of altitudes and medians, centres of mean position, and 46 graded exercises.
 :card_image: sequel_to_euclid/book_01/0035.g1.svg
 

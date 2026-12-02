@@ -1,9 +1,10 @@
+:layout: book
+:type: book
 :navigation: header
 :order: 1
-:type: book
 :nav_title: Sequel to Euclid
 :breadcrumb_title: Sequel to Euclid
-:layout: book
+:title: A Sequel to the First Six Books of the Elements of Euclid
 :book_title: A Sequel to the First Six Books of the Elements of Euclid
 :book_subtitle: Containing an Easy Introduction to Modern Geometry, with Numerous Examples
 :author: John Casey, LL.D., F.R.S.
@@ -12,9 +13,9 @@
 :location: Dublin / London
 :year: 1888
 :tracks: Overview: index | Summary: summary
-:excerpt: John Casey's foundational 1888/1892 treatise extending Euclid's Elements into modern synthetic circle, projective, and triangle geometry.
 :kicker: Dublin University Press Series · 1888 / 1892 · 5 Books + Supplementary Chapter
 :description: The complete fifth edition (1888) and sixth-edition apparatus (1892), transcribed across 276 archival folios.
+:excerpt: John Casey's foundational 1888/1892 treatise extending Euclid's Elements into modern synthetic circle, projective, and triangle geometry.
 :card_image: sequel_to_euclid/supplementary_chapter/0205.g1.svg
 
 .. _casey-index:

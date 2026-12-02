@@ -1,7 +1,7 @@
-:title: Supplementary Chapter: Recent Elementary Geometry of the Triangle
-:tracks: Overview: index | Summary: summary
 :layout: book
 :order: 7
+:title: Supplementary Chapter: Recent Elementary Geometry of the Triangle
+:tracks: Overview: index | Summary: summary
 :excerpt: The first English textbook synthesis of modern triangle geometry: isogonal conjugates, symmedians, Brocard points and circle, Lemoine–Tucker–Taylor circles, harmonic polygons, Steiner and Tarry points, and 158 exercises.
 :card_image: sequel_to_euclid/supplementary_chapter/0220.g1.svg
 
