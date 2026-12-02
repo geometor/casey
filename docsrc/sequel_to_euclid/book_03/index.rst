@@ -1,7 +1,7 @@
-:title: Book III: Additional Propositions & Exercises
-:tracks: Overview: index | Summary: summary
 :layout: book
 :order: 3
+:title: Book III: Additional Propositions & Exercises
+:tracks: Overview: index | Summary: summary
 :excerpt: Modern synthetic circle geometry extending Euclid's Book III with Simson's pedal line, inverse points, orthogonal circles, the radical axis, Poncelet's limiting points, and La Hire's poles and polars.
 :card_image: sequel_to_euclid/book_03/0069.g1.svg
 

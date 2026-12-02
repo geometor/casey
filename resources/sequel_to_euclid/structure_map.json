@@ -1846,5 +1846,184 @@
       "unit": "blank",
       "language": "en"
     }
-  }
+  },
+  "collections": [
+    {
+      "path": "book_01",
+      "meta": {
+        "layout": "book",
+        "order": "1",
+        "title": "Book I: Additional Propositions & Exercises",
+        "tracks": "Overview: index | Summary: summary",
+        "excerpt": "Elementary extensions of Euclid's Book I covering parallelogram diagonals, triangle midlines, concurrency of altitudes and medians, centres of mean position, and 46 graded exercises.",
+        "card_image": "sequel_to_euclid/book_01/0035.g1.svg"
+      },
+      "anchors": [
+        "casey-book-01",
+        "casey-book-01-index"
+      ],
+      "title": "Book I: Additional Propositions & Exercises",
+      "rubric": "Additional Propositions & Exercises Extending :ref:`Euclid's Book I <euclid:book-i>` (pp. 1–20, Folios 0027–0046)",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "Book I of John Casey's *Sequel to Euclid* (5th ed., 1888) provides fundamental additions to Euclidean triangle and quadrilateral geometry, introducing modern synthetic treatments of concurrency, medians, the orthocentre, and centres of mean position directly from congruence and parallelogram principles.\n\n----\n\nOutline of Sections\n-------------------\n\n.. _book-01-sec-1:\n\nI. Additional Propositions (Props. 1–22)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_01/index\n   :doc: section_01/summary\n   :doc: section_01/notes\n\n.. _book-01-sec-2:\n\nII. Exercises (Ex. 1–46)\n~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_02/index\n   :doc: section_02/summary\n   :doc: section_02/notes\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "book_02",
+      "meta": {
+        "layout": "book",
+        "order": "2",
+        "title": "Book II: Additional Propositions & Exercises",
+        "tracks": "Overview: index | Summary: summary",
+        "excerpt": "Geometric algebra of squares and rectangles extending Euclid's Book II through Apollonius's median theorem, Euler's quadrilateral identity, Stewart's theorem, and Leibniz's moment theorem.",
+        "card_image": "sequel_to_euclid/book_02/0050.g1.svg"
+      },
+      "anchors": [
+        "casey-book-02",
+        "casey-book-02-index"
+      ],
+      "title": "Book II: Additional Propositions & Exercises",
+      "rubric": "Additional Propositions & Exercises Extending :ref:`Euclid's Book II <euclid:book-ii>` (pp. 21–28, Folios 0047–0054)",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "Book II of John Casey's *Sequel to Euclid* (5th ed., 1888) extends geometric algebra to quadratic segment identities, median theorems (:person:`Apollonius <apollonius>`, :person:`Stewart <stewart>`), quadrilateral midpoint theorems (:person:`Euler <euler>`), and the general quadratic moment theorem for centres of mean position (:person:`Leibniz <leibniz>`).\n\n----\n\nOutline of Sections\n-------------------\n\n.. _book-02-sec-1:\n\nI. Additional Propositions (Props. 1–10)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_01/index\n   :doc: section_01/summary\n   :doc: section_01/notes\n\n.. _book-02-sec-2:\n\nII. Exercises (Ex. 1–25)\n~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_02/index\n   :doc: section_02/summary\n   :doc: section_02/notes\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "book_03",
+      "meta": {
+        "layout": "book",
+        "order": "3",
+        "title": "Book III: Additional Propositions & Exercises",
+        "tracks": "Overview: index | Summary: summary",
+        "excerpt": "Modern synthetic circle geometry extending Euclid's Book III with Simson's pedal line, inverse points, orthogonal circles, the radical axis, Poncelet's limiting points, and La Hire's poles and polars.",
+        "card_image": "sequel_to_euclid/book_03/0069.g1.svg"
+      },
+      "anchors": [
+        "casey-book-03",
+        "casey-book-03-index"
+      ],
+      "title": "Book III: Additional Propositions & Exercises",
+      "rubric": "Additional Propositions & Exercises Extending :ref:`Euclid's Book III <euclid:book-iii>` (pp. 29–52, Folios 0055–0078)",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "Book III of John Casey's *Sequel to Euclid* (5th ed., 1888) establishes the modern theory of the circle: inverse points, circle power, orthogonal circles, the radical axis, the radical centre, Poncelet's limiting points, and the foundational projective theory of poles and polars (:person:`La Hire <la-hire>`).\n\n----\n\nOutline of Sections\n-------------------\n\n.. _book-03-sec-1:\n\nI. Additional Propositions (Props. 1–29)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_01/index\n   :doc: section_01/summary\n   :doc: section_01/notes\n\n.. _book-03-sec-2:\n\nII. Exercises (Ex. 1–49)\n~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_02/index\n   :doc: section_02/summary\n   :doc: section_02/notes\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "book_04",
+      "meta": {
+        "layout": "book",
+        "order": "4",
+        "title": "Book IV: Additional Propositions & Exercises",
+        "tracks": "Overview: index | Summary: summary",
+        "excerpt": "Inscribed, circumscribed, and escribed triangle circles, Heron's area formula, metric sums for regular polygons, the Nine-Points Circle, and Casey's inversion proof of Feuerbach's theorem.",
+        "card_image": "sequel_to_euclid/book_04/0083.g1.svg"
+      },
+      "anchors": [
+        "casey-book-04",
+        "casey-book-04-index"
+      ],
+      "title": "Book IV: Additional Propositions & Exercises",
+      "rubric": "Additional Propositions & Exercises Extending :ref:`Euclid's Book IV <euclid:book-iv>` (pp. 53–66, Folios 0079–0092)",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "Book IV of John Casey's *Sequel to Euclid* (5th ed., 1888) treats inscribed, circumscribed, and escribed circles of triangles and regular polygons. It establishes fundamental relations between inradii and exradii, Heron's formula for triangle area, metric properties of regular polygons, the Nine-Points Circle (:person:`Euler <euler>`, :person:`Feuerbach <feuerbach>`), the tangency of the Nine-Points Circle to the incircle and excircles (Feuerbach's Theorem), circumcircle bisector projections, and mean centres of vertices.\n\n----\n\nOutline of Sections\n-------------------\n\n.. _book-04-sec-1:\n\nI. Additional Propositions (Props. 1–9)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_01/index\n   :doc: section_01/summary\n   :doc: section_01/notes\n\n.. _book-04-sec-2:\n\nII. Exercises (Ex. 1–34)\n~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_02/index\n   :doc: section_02/summary\n   :doc: section_02/notes\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "book_06",
+      "meta": {
+        "layout": "book",
+        "order": "6",
+        "title": "Book VI: Additional Propositions & Exercises",
+        "tracks": "Overview: index | Summary: summary",
+        "excerpt": "Eight monumental sections transforming Euclidean proportion into projective and inversive geometry: Ceva and Menelaus, similitude, harmonic section, circular inversion, Casey's theorem, coaxal pencils, anharmonic ratio, poles and polars, and 142 exercises.",
+        "card_image": "sequel_to_euclid/book_06/0130.g1.svg"
+      },
+      "anchors": [
+        "casey-book-06",
+        "casey-book-06-index"
+      ],
+      "title": "Book VI: Additional Propositions & Exercises",
+      "rubric": "Additional Propositions & Exercises Extending :ref:`Euclid's Book VI <euclid:book-vi>` (pp. 67–164, Folios 0093–0190)",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "Book VI of John Casey's *Sequel to Euclid* (5th ed., 1888) is the foundational modern extension of Euclidean proportion and projective geometry in the nineteenth century. Across eight monumental sections, Casey introduces Ceva's and Menelaus's transversal theorems, centres and axes of similitude (Monge's theorem), the theory of harmonic section and the complete quadrilateral, circular inversion and Casey's generalized Ptolemy theorem (with his celebrated proofs of Feuerbach's and Hart's theorems), coaxal circles and Poncelet's theorem, anharmonic (cross) ratio, Desargues's homology and Pascal's hexagrammum mysticum, the theory of poles and polars with Brianchon's theorem by reciprocation, and an extensive treasury of 142 miscellaneous exercises.\n\n----\n\nOutline of Sections\n-------------------\n\n.. _book-06-sec-1:\n\nI. Theory of Concurrent Lines & Transversals (pp. 67–81)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_01/index\n   :doc: section_01/summary\n   :doc: section_01/notes\n\n.. _book-06-sec-2:\n\nII. Centres and Axes of Similitude (pp. 82–86)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_02/index\n   :doc: section_02/summary\n   :doc: section_02/notes\n\n.. _book-06-sec-3:\n\nIII. Theory of Harmonic Section (pp. 87–94)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_03/index\n   :doc: section_03/summary\n   :doc: section_03/notes\n\n.. _book-06-sec-4:\n\nIV. Theory of Inversion (pp. 95–112)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_04/index\n   :doc: section_04/summary\n   :doc: section_04/notes\n\n.. _book-06-sec-5:\n\nV. Coaxal Circles (pp. 113–126)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_05/index\n   :doc: section_05/summary\n   :doc: section_05/notes\n\n.. _book-06-sec-6:\n\nVI. Theory of Anharmonic Section (pp. 126–140)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_06/index\n   :doc: section_06/summary\n   :doc: section_06/notes\n\n.. _book-06-sec-7:\n\nVII. Theory of Poles and Polars, and Reciprocation (pp. 141–147)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_07/index\n   :doc: section_07/summary\n   :doc: section_07/notes\n\n.. _book-06-sec-8:\n\nVIII. Miscellaneous Exercises (pp. 148–164)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_08/index\n   :doc: section_08/summary\n   :doc: section_08/notes\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "navigation": "header",
+        "order": "1",
+        "nav_title": "Sequel to Euclid",
+        "breadcrumb_title": "Sequel to Euclid",
+        "title": "A Sequel to the First Six Books of the Elements of Euclid",
+        "book_title": "A Sequel to the First Six Books of the Elements of Euclid",
+        "book_subtitle": "Containing an Easy Introduction to Modern Geometry, with Numerous Examples",
+        "author": "John Casey, LL.D., F.R.S.",
+        "series": "Dublin University Press Series · 5th Edition (1888) & 6th Edition ed. P. A. E. Dowling (1892)",
+        "publisher": "Hodges, Figgis, & Co., Dublin · Longmans, Green, & Co., London",
+        "location": "Dublin / London",
+        "year": "1888",
+        "tracks": "Overview: index | Summary: summary",
+        "kicker": "Dublin University Press Series · 1888 / 1892 · 5 Books + Supplementary Chapter",
+        "description": "The complete fifth edition (1888) and sixth-edition apparatus (1892), transcribed across 276 archival folios.",
+        "excerpt": "John Casey's foundational 1888/1892 treatise extending Euclid's Elements into modern synthetic circle, projective, and triangle geometry.",
+        "card_image": "sequel_to_euclid/supplementary_chapter/0205.g1.svg"
+      },
+      "anchors": [
+        "casey-index",
+        "sequel-to-euclid-index"
+      ],
+      "title": "A Sequel to the First Six Books of the Elements of Euclid",
+      "rubric": "Containing an Easy Introduction to Modern Geometry, with Numerous Examples (1888 / 1892)",
+      "title_page_lines": [
+        "| **Author:** :person:`John Casey, LL.D., F.R.S. <casey>` (1820–1891)",
+        "| *Fellow of the Royal University of Ireland; Member of the Council of the Royal Irish Academy*",
+        "| **Fifth Edition (Dublin / London, 1888):** Revised and Enlarged — Hodges, Figgis, & Co., Dublin; Longmans, Green, & Co., London, 1888 (pp. i–xviii, 1–251; 276 folios)",
+        "| **Sixth Edition (Dublin / London, 1892):** Edited by :person:`Patrick A. E. Dowling, B.A. <dowling>` (``[casey:sequel:1892]``)"
+      ],
+      "intro": ".. epigraph::\n\n   “I have endeavoured to collect and arrange in a systematic form all those elementary geometrical propositions not given in Euclid which a student will require in reading Mixed Mathematics, or before entering on the study of the Higher Pure Mathematics.”\n\n   — :person:`John Casey <casey>`, *Preface* to :cite:`*A Sequel to Euclid* <casey:sequel:1888>`, p. v (f. ``0007``)",
+      "separator_before_collection": true,
+      "collection_heading": "Books & Supplementary Chapter",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nScholarly Apparatus\n-------------------\n\n* :ref:`Euclid–Casey–Altshiller-Court–ETC–Pappus Master Concordance & SymPy Circle Audit <concordance>`\n* :ref:`Systematic Bibliography & Editions <bibliography>`\n* :ref:`Prosopographical Index of Geometers <persons>`\n* :ref:`Technical Glossary of Circle, Projective & Triangle Geometry <glossary>`\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Scholarly Apparatus\n\n   summary\n   concordance\n   people/index\n   glossary"
+      ]
+    },
+    {
+      "path": "supplementary_chapter",
+      "meta": {
+        "layout": "book",
+        "order": "7",
+        "title": "Supplementary Chapter: Recent Elementary Geometry of the Triangle",
+        "tracks": "Overview: index | Summary: summary",
+        "excerpt": "The first English textbook synthesis of modern triangle geometry: isogonal conjugates, symmedians, Brocard points and circle, Lemoine–Tucker–Taylor circles, harmonic polygons, Steiner and Tarry points, and 158 exercises.",
+        "card_image": "sequel_to_euclid/supplementary_chapter/0220.g1.svg"
+      },
+      "anchors": [
+        "casey-supplementary-chapter",
+        "casey-supplementary-chapter-index"
+      ],
+      "title": "Supplementary Chapter: Recent Elementary Geometry of the Triangle",
+      "rubric": "Recent Elementary Geometry of the Triangle (pp. 165–248, Folios 0191–0274)",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "The *Supplementary Chapter on the Recent Elementary Geometry of the Triangle* was added by :person:`John Casey <casey>` in the fourth edition (1886) of his *Sequel* and substantially expanded in the fifth (1888) and sixth (1892) editions. It marks the first comprehensive textbook synthesis in the English-speaking world of the vibrant French, Belgian, and British geometric revival inaugurated by Émile Lemoine at the 1873 Lyon Congress.\n\nAcross eight canonical sections, Casey develops the complete modern triangle and polygon canon: **isogonal and isotomic conjugates, antiparallels, and symmedians** (Section I); **two figures directly similar, Brocard's points** :math:`\\Omega, \\Omega'`, **and Brocard angle** :math:`\\omega` (Section II); **Lemoine's First Circle, the Cosine Circle, Tucker's family, and Taylor's Circle** (Section III); **the general theory of three directly similar figures and their Circle of Similitude** (Section IV); **the seven-point Brocard Circle, Brocard's First Triangle, and Casey's similar-figures proof of Feuerbach's theorem** (Section V); **Casey's theory of cyclic harmonic polygons** (Section VI); **associated figures, Steiner's point** :math:`X(99)`, **and Tarry's point** :math:`X(98)` (Section VII); and **158 Miscellaneous Exercises** crowning the treatise with **Neuberg's circles** and **de Longchamps' point and circle** :math:`X(20)` (Section VIII).\n\n----\n\nOutline of Sections\n-------------------\n\n.. _supp-sec-1:\n\nSection I — Isogonal & Isotomic Conjugates, Antiparallels & Symmedians (pp. 165–173)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_01/index\n   :doc: section_01/summary\n   :doc: section_01/notes\n\n.. _supp-sec-2:\n\nSection II — Two Figures Directly Similar, Brocard Points & Brocard Angle (pp. 173–178)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_02/index\n   :doc: section_02/summary\n   :doc: section_02/notes\n\n.. _supp-sec-3:\n\nSection III — Three Similar Figures: Lemoine, Cosine, Tucker & Taylor Circles (pp. 179–188)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_03/index\n   :doc: section_03/summary\n   :doc: section_03/notes\n\n.. _supp-sec-4:\n\nSection IV — General Theory of a System of Three Similar Figures (pp. 189–194)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_04/index\n   :doc: section_04/summary\n   :doc: section_04/notes\n\n.. _supp-sec-5:\n\nSection V — Brocard's Circle, First Triangle & Feuerbach's Theorem (pp. 194–204)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_05/index\n   :doc: section_05/summary\n   :doc: section_05/notes\n\n.. _supp-sec-6:\n\nSection VI — Theory of Harmonic Polygons (pp. 205–222)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_06/index\n   :doc: section_06/summary\n   :doc: section_06/notes\n\n.. _supp-sec-7:\n\nSection VII — General Theory of Associated Figures (pp. 223–230)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_07/index\n   :doc: section_07/summary\n   :doc: section_07/notes\n\n.. _supp-sec-8:\n\nSection VIII — Miscellaneous Exercises: Neuberg, Steiner, Tarry & de Longchamps (pp. 231–248)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n   :sort: order\n\n   :doc: section_08/index\n   :doc: section_08/summary\n   :doc: section_08/notes\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n\n   summary"
+      ]
+    }
+  ]
 }

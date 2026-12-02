@@ -1,7 +1,7 @@
-:title: Book II: Additional Propositions & Exercises
-:tracks: Overview: index | Summary: summary
 :layout: book
 :order: 2
+:title: Book II: Additional Propositions & Exercises
+:tracks: Overview: index | Summary: summary
 :excerpt: Geometric algebra of squares and rectangles extending Euclid's Book II through Apollonius's median theorem, Euler's quadrilateral identity, Stewart's theorem, and Leibniz's moment theorem.
 :card_image: sequel_to_euclid/book_02/0050.g1.svg
 
