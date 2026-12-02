@@ -3470,7 +3470,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/casey/sources/",
       "kicker": "GEOMETOR • casey",
-      "description_source": "empty",
+      "description": "A Sequel to the First Six Books of the Elements of Euclid is transcribed directly from Public Domain archival scans indexed in resources/sequel_to_euclid/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
