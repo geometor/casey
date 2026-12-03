@@ -1,20 +1,24 @@
-"""Deterministic folio-to-codex assembler for John Casey's *A Sequel to Euclid* (5th ed., 1888).
+"""Deterministic source-first folio-to-codex assembler for John Casey's *A Sequel to Euclid* (5th ed., 1888).
 
-Compiles the 270 visually verified folio transcriptions under
-``resources/sequel_to_euclid/folios/`` into the 24 Book Codex sections under
-``docsrc/sequel_to_euclid/``:
+Deterministically compiles 100% of ``docsrc/sequel_to_euclid/`` from canonical
+source layers under ``resources/sequel_to_euclid/``:
 
-- Audits ``resources/sequel_to_euclid/structure_map.json`` against all 276 scans.
-- Compiles each section's ``index.rst`` directly from its per-folio ``<NNNN>.rst``
-  witnesses via ``assemble_unit_folios(..., emit_inline_folios=False)``—healing cross-page
-  hyphenations and split paragraphs while recording ordered source folios in ``:folios:``
-  frontmatter for the bottom navigation bar (``nav.book-footer-folios``).
-- Syncs all 42 calibrated 5-layer ``.euclid-graphic`` SVGs from ``folios/`` into book
-  directories and prunes superseded routine geometric diagram PNGs from ``docsrc/`` while
-  preserving 100% of archival crops untouched in ``resources/sequel_to_euclid/folios/``.
-- Migrates companion ``summary.rst`` and ``notes.rst`` tracks to footer-only ``:folios:``
-  and injects GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables into every
-  section's ``notes.rst``.
+- ``structure_map.json``: Audits all 276 archival scans (270 content + 6 non-content
+  leaves) and compiles all 7 ``.. collection::`` container ``index.rst`` pages
+  (Book Title Page + Books I–IV, Book VI, and Supplementary Chapter).
+- ``folios/``: Compiles all 24 section ``index.rst`` primary tracks directly from
+  visually vetted ``<NNNN>.rst`` witnesses via ``assemble_unit_folios(...,
+  emit_inline_folios=False)``—healing cross-page hyphenations and split paragraphs
+  while recording ordered source folios in ``:folios:`` frontmatter—and syncs all
+  42 calibrated 5-layer ``.euclid-graphic`` SVGs while pruning superseded routine
+  diagram PNGs from ``docsrc/``.
+- ``summaries/``: Compiles all 7 container ``summary.rst`` tracks and all 24 unit
+  ``summary.rst`` tracks with authoritative ``:folios:`` and ``:tracks:`` metadata.
+- ``notes/``: Compiles all 24 unit ``notes.rst`` commentary tracks from prose-only
+  sources, injecting live ``:folios:`` metadata and GitHub PR ``Folio Audit Trail
+  & Scholarly Provenance`` tables.
+- ``apparatus/``: Syncs all 36 book-embedded scholarly apparatus pages
+  (``concordance.rst``, ``glossary.rst``, ``people/*.rst``).
 """
 
 from __future__ import annotations
@@ -32,6 +36,7 @@ from typing import Any
 try:
     from photon_platform.publish.folio_assemble import (
         FolioRecord,
+        assemble_collection_containers,
         assemble_unit_folios,
         audit_edition_structure,
         load_structure_map,
@@ -45,6 +50,7 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         sys.path.insert(0, str(_publish_src))
     from photon_platform.publish.folio_assemble import (
         FolioRecord,
+        assemble_collection_containers,
         assemble_unit_folios,
         audit_edition_structure,
         load_structure_map,
@@ -371,13 +377,22 @@ def assemble_edition(
     *,
     check: bool = False,
     notes_only: bool = False,
+    output_dir: Path | str | None = None,
 ) -> dict[str, Any]:
     """Assemble and verify John Casey's *Sequel to Euclid* Book Codex deterministically.
+
+    Compiles 100% of ``docsrc/sequel_to_euclid/`` strictly from canonical source
+    layers under ``resources/sequel_to_euclid/`` (``structure_map.json``, ``folios/``,
+    ``summaries/``, ``notes/``, and ``apparatus/``), never reading generated pages
+    back from ``docsrc/`` as inputs.
 
     Args:
         repo_root: Repository root directory (defaults to package ancestor).
         check: If ``True``, report drift without writing any files.
-        notes_only: If ``True``, update/verify only ``notes.rst`` provenance tables.
+        notes_only: If ``True``, update/verify only unit ``notes.rst`` tracks and
+            provenance tables.
+        output_dir: Optional override for the compiled book output directory
+            (defaults to ``<repo_root>/docsrc/sequel_to_euclid``).
 
     Returns:
         Structured summary dictionary consumed by ``publish assemble``.
@@ -389,7 +404,15 @@ def assemble_edition(
     )
     res_dir = root / "resources" / EDITION_SLUG
     folios_dir = res_dir / "folios"
-    book_dir = root / "docsrc" / EDITION_SLUG
+    summaries_dir = res_dir / "summaries"
+    notes_dir = res_dir / "notes"
+    apparatus_dir = res_dir / "apparatus"
+    book_dir = (
+        Path(output_dir).expanduser().resolve()
+        if output_dir is not None
+        else root / "docsrc" / EDITION_SLUG
+    )
+    rel_root = root if output_dir is None else book_dir
 
     audit = audit_edition_structure(res_dir)
     smap = load_structure_map(res_dir)
@@ -401,7 +424,12 @@ def assemble_edition(
 
     diffs: list[str] = []
     units_summary: list[dict[str, Any]] = []
+    collections_res: list[dict[str, Any]] = []
+    expected_files: set[Path] = set()
+    synced_svg_targets: set[Path] = set()
     synced_svgs = 0
+    synced_container_summaries = 0
+    synced_apparatus = 0
     pruned_pngs = 0
 
     record_cache: dict[str, FolioRecord] = {}
@@ -442,16 +470,57 @@ def assemble_edition(
             record_cache[fid] = dataclasses.replace(rec, body_blocks=cleaned_body, footnote_blocks=fns)
         return record_cache[fid]
 
-    # 1. Prune all superseded routine geometric diagram PNGs from docsrc/sequel_to_euclid/
+    # 1. Prune superseded diagram PNGs, compile collection containers, container summaries & apparatus
     if not notes_only:
-        for png_path in sorted(book_dir.rglob("*.g*.png")):
-            pruned_pngs += 1
-            if check:
-                diffs.append(f"pruned_png:{png_path.relative_to(root).as_posix()}")
-            else:
-                png_path.unlink()
+        if book_dir.is_dir():
+            for png_path in sorted(book_dir.rglob("*.g*.png")):
+                pruned_pngs += 1
+                if check:
+                    diffs.append(f"pruned_png:{png_path.relative_to(rel_root).as_posix()}")
+                else:
+                    png_path.unlink()
 
-    # 2. Compile all 24 sections from visually vetted per-folio RST witnesses
+        collections_res = assemble_collection_containers(res_dir, book_dir, write=not check)
+        for col_res in collections_res:
+            expected_files.add(Path(col_res["target"]).resolve())
+            if check and col_res.get("changed"):
+                diffs.append(f"collection_drift:{col_res['path']}")
+
+        raw_collections = smap.get("collections") or smap.get("containers") or []
+        for col_spec in raw_collections:
+            rel = str(col_spec.get("path") or "").strip().strip("/")
+            src_sum = summaries_dir / ("index.rst" if not rel else f"{rel}.rst")
+            dst_sum = book_dir / ("summary.rst" if not rel else f"{rel}/summary.rst")
+            expected_files.add(dst_sum.resolve())
+            if not src_sum.is_file():
+                diffs.append(f"missing_source:{src_sum.relative_to(root).as_posix()}")
+            else:
+                _sync_text(
+                    dst_sum,
+                    src_sum.read_text(encoding="utf-8"),
+                    check=check,
+                    diffs=diffs,
+                    rel_root=rel_root,
+                )
+                synced_container_summaries += 1
+
+        app_sources = sorted(apparatus_dir.rglob("*.rst")) if apparatus_dir.is_dir() else []
+        if not app_sources:
+            diffs.append(f"missing_source:{apparatus_dir.relative_to(root).as_posix()}")
+        for src_app in app_sources:
+            rel_app = src_app.relative_to(apparatus_dir)
+            dst_app = book_dir / rel_app
+            expected_files.add(dst_app.resolve())
+            _sync_text(
+                dst_app,
+                src_app.read_text(encoding="utf-8"),
+                check=check,
+                diffs=diffs,
+                rel_root=rel_root,
+            )
+            synced_apparatus += 1
+
+    # 2. Compile all 24 sections from folios/, summaries/, and notes/
     for spec in SECTION_SPECS:
         unit = str(spec["unit"])
         book_slug = unit.split("/", 1)[0]
@@ -466,14 +535,18 @@ def assemble_edition(
         if not records:
             continue
 
-        # Collect all calibrated SVGs belonging to this section's folios
+        # Collect and sync all calibrated SVGs belonging to this section's folios
         sec_svgs: list[str] = []
         for fid in folio_ids:
             for svg_p in sorted(folios_dir.glob(f"{fid}.g*.svg")):
                 sec_svgs.append(svg_p.name)
                 if not notes_only:
-                    _sync_asset(svg_p, book_dir / book_slug / svg_p.name, check=check, diffs=diffs, rel_root=root)
-                    synced_svgs += 1
+                    dst_svg = (book_dir / book_slug / svg_p.name).resolve()
+                    expected_files.add(dst_svg)
+                    if dst_svg not in synced_svg_targets:
+                        synced_svg_targets.add(dst_svg)
+                        _sync_asset(svg_p, dst_svg, check=check, diffs=diffs, rel_root=rel_root)
+                        synced_svgs += 1
 
         if not notes_only:
             compiled = assemble_unit_folios(
@@ -533,23 +606,33 @@ def assemble_edition(
                 + content_blk.strip()
                 + "\n"
             )
-            _sync_text(unit_dir / "index.rst", final_en, check=check, diffs=diffs, rel_root=root)
+            idx_dst = unit_dir / "index.rst"
+            expected_files.add(idx_dst.resolve())
+            _sync_text(idx_dst, final_en, check=check, diffs=diffs, rel_root=rel_root)
 
-            # Migrate summary.rst to footer-only :folios: & standard :tracks:
-            sum_path = unit_dir / "summary.rst"
-            if sum_path.is_file():
+            # Compile unit summary.rst from resources/sequel_to_euclid/summaries/<unit>.rst
+            sum_src = summaries_dir / f"{unit}.rst"
+            sum_dst = unit_dir / "summary.rst"
+            expected_files.add(sum_dst.resolve())
+            if not sum_src.is_file():
+                diffs.append(f"missing_source:{sum_src.relative_to(root).as_posix()}")
+            else:
                 sum_mig = migrate_inline_folios_to_frontmatter(
-                    sum_path.read_text(encoding="utf-8"),
+                    sum_src.read_text(encoding="utf-8"),
                     explicit_folios=folio_ids,
                 )
                 sum_mig = _ensure_tracks_line(sum_mig)
-                _sync_text(sum_path, sum_mig, check=check, diffs=diffs, rel_root=root)
+                _sync_text(sum_dst, sum_mig, check=check, diffs=diffs, rel_root=rel_root)
 
-        # Migrate notes.rst to footer-only :folios: + GitHub PR provenance table
-        notes_path = unit_dir / "notes.rst"
-        if notes_path.is_file():
+        # Compile unit notes.rst from resources/sequel_to_euclid/notes/<unit>.rst + provenance table
+        notes_src = notes_dir / f"{unit}.rst"
+        notes_dst = unit_dir / "notes.rst"
+        expected_files.add(notes_dst.resolve())
+        if not notes_src.is_file():
+            diffs.append(f"missing_source:{notes_src.relative_to(root).as_posix()}")
+        else:
             notes_mig = migrate_inline_folios_to_frontmatter(
-                notes_path.read_text(encoding="utf-8"),
+                notes_src.read_text(encoding="utf-8"),
                 explicit_folios=folio_ids,
             )
             notes_mig = _ensure_tracks_line(notes_mig)
@@ -562,9 +645,19 @@ def assemble_edition(
                 unit_rel_docsrc=f"{EDITION_SLUG}/{unit}",
             )
             notes_final = _update_notes_provenance(notes_mig, prov)
-            _sync_text(notes_path, notes_final, check=check, diffs=diffs, rel_root=root)
+            _sync_text(notes_dst, notes_final, check=check, diffs=diffs, rel_root=rel_root)
 
         units_summary.append({"unit": unit, "folios": len(records), "svgs": len(sec_svgs)})
+
+    # 3. Verify 100% source-first coverage: zero untracked/orphan files in compiled book_dir
+    if not notes_only and book_dir.is_dir():
+        for existing in sorted(book_dir.rglob("*")):
+            if not existing.is_file():
+                continue
+            if existing.name.endswith(".png") and ".g" in existing.name:
+                continue
+            if existing.resolve() not in expected_files:
+                diffs.append(f"untracked_docsrc:{existing.relative_to(rel_root).as_posix()}")
 
     return {
         "edition": EDITION_SLUG,
@@ -572,8 +665,13 @@ def assemble_edition(
         "mode": "check" if check else "assembled",
         "audit": audit,
         "units": units_summary,
+        "collections": collections_res,
+        "collections_count": len(collections_res),
+        "synced_container_summaries": synced_container_summaries,
+        "synced_apparatus": synced_apparatus,
         "synced_svgs": synced_svgs,
         "pruned_pngs": pruned_pngs,
+        "expected_files_count": len(expected_files),
         "diffs": diffs,
     }
 
