@@ -5,23 +5,27 @@ geometor.casey.assemble
 
 .. autoapi-nested-parse::
 
-   Deterministic folio-to-codex assembler for John Casey's *A Sequel to Euclid* (5th ed., 1888).
+   Deterministic source-first folio-to-codex assembler for John Casey's *A Sequel to Euclid* (5th ed., 1888).
 
-   Compiles the 270 visually verified folio transcriptions under
-   ``resources/sequel_to_euclid/folios/`` into the 24 Book Codex sections under
-   ``docsrc/sequel_to_euclid/``:
+   Deterministically compiles 100% of ``docsrc/sequel_to_euclid/`` from canonical
+   source layers under ``resources/sequel_to_euclid/``:
 
-   - Audits ``resources/sequel_to_euclid/structure_map.json`` against all 276 scans.
-   - Compiles each section's ``index.rst`` directly from its per-folio ``<NNNN>.rst``
-     witnesses via ``assemble_unit_folios(..., emit_inline_folios=False)``—healing cross-page
-     hyphenations and split paragraphs while recording ordered source folios in ``:folios:``
-     frontmatter for the bottom navigation bar (``nav.book-footer-folios``).
-   - Syncs all 42 calibrated 5-layer ``.euclid-graphic`` SVGs from ``folios/`` into book
-     directories and prunes superseded routine geometric diagram PNGs from ``docsrc/`` while
-     preserving 100% of archival crops untouched in ``resources/sequel_to_euclid/folios/``.
-   - Migrates companion ``summary.rst`` and ``notes.rst`` tracks to footer-only ``:folios:``
-     and injects GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables into every
-     section's ``notes.rst``.
+   - ``structure_map.json``: Audits all 276 archival scans (270 content + 6 non-content
+     leaves) and compiles all 7 ``.. collection::`` container ``index.rst`` pages
+     (Book Title Page + Books I–IV, Book VI, and Supplementary Chapter).
+   - ``folios/``: Compiles all 24 section ``index.rst`` primary tracks directly from
+     visually vetted ``<NNNN>.rst`` witnesses via ``assemble_unit_folios(...,
+     emit_inline_folios=False)``—healing cross-page hyphenations and split paragraphs
+     while recording ordered source folios in ``:folios:`` frontmatter—and syncs all
+     42 calibrated 5-layer ``.euclid-graphic`` SVGs while pruning superseded routine
+     diagram PNGs from ``docsrc/``.
+   - ``summaries/``: Compiles all 7 container ``summary.rst`` tracks and all 24 unit
+     ``summary.rst`` tracks with authoritative ``:folios:`` and ``:tracks:`` metadata.
+   - ``notes/``: Compiles all 24 unit ``notes.rst`` commentary tracks from prose-only
+     sources, injecting live ``:folios:`` metadata and GitHub PR ``Folio Audit Trail
+     & Scholarly Provenance`` tables.
+   - ``apparatus/``: Syncs all 36 book-embedded scholarly apparatus pages
+     (``concordance.rst``, ``glossary.rst``, ``people/*.rst``).
 
 
 
@@ -68,13 +72,21 @@ Module Contents
 .. py:data:: SECTION_SPECS
    :type:  list[dict[str, Any]]
 
-.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, check: bool = False, notes_only: bool = False) -> dict[str, Any]
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, check: bool = False, notes_only: bool = False, output_dir: pathlib.Path | str | None = None) -> dict[str, Any]
 
    Assemble and verify John Casey's *Sequel to Euclid* Book Codex deterministically.
 
+   Compiles 100% of ``docsrc/sequel_to_euclid/`` strictly from canonical source
+   layers under ``resources/sequel_to_euclid/`` (``structure_map.json``, ``folios/``,
+   ``summaries/``, ``notes/``, and ``apparatus/``), never reading generated pages
+   back from ``docsrc/`` as inputs.
+
    :param repo_root: Repository root directory (defaults to package ancestor).
    :param check: If ``True``, report drift without writing any files.
-   :param notes_only: If ``True``, update/verify only ``notes.rst`` provenance tables.
+   :param notes_only: If ``True``, update/verify only unit ``notes.rst`` tracks and
+                      provenance tables.
+   :param output_dir: Optional override for the compiled book output directory
+                      (defaults to ``<repo_root>/docsrc/sequel_to_euclid``).
 
    :returns: Structured summary dictionary consumed by ``publish assemble``.
 

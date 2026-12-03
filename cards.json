@@ -697,7 +697,7 @@
       "title": "geometor.casey.assemble",
       "url": "https://geometor.github.io/casey/modules/api/geometor/casey/assemble/",
       "kicker": "GEOMETOR • casey",
-      "description": "Deterministic folio-to-codex assembler for John Casey’s A Sequel to Euclid (5th ed., 1888).",
+      "description": "Deterministic source-first folio-to-codex assembler for John Casey’s A Sequel to Euclid (5th ed., 1888).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
       "image_alt": "geometor.casey.assemble"

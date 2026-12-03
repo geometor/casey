@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/casey/modules/api/geometor/casey/assemble/" />
-  <meta name="description" content="Deterministic folio-to-codex assembler for John Casey’s A Sequel to Euclid (5th ed., 1888)." />
+  <meta name="description" content="Deterministic source-first folio-to-codex assembler for John Casey’s A Sequel to Euclid (5th ed., 1888)." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="geometor.casey.assemble — John Casey • GEOMETOR" />
-  <meta property="og:description" content="Deterministic folio-to-codex assembler for John Casey’s A Sequel to Euclid (5th ed., 1888)." />
+  <meta property="og:description" content="Deterministic source-first folio-to-codex assembler for John Casey’s A Sequel to Euclid (5th ed., 1888)." />
   <meta property="og:url" content="https://geometor.github.io/casey/modules/api/geometor/casey/assemble/" />
   <meta property="og:image" content="https://geometor.github.io/casey/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="John Casey — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="geometor.casey.assemble — John Casey • GEOMETOR" />
-  <meta name="twitter:description" content="Deterministic folio-to-codex assembler for John Casey’s A Sequel to Euclid (5th ed., 1888)." />
+  <meta name="twitter:description" content="Deterministic source-first folio-to-codex assembler for John Casey’s A Sequel to Euclid (5th ed., 1888)." />
   <meta name="twitter:image" content="https://geometor.github.io/casey/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="John Casey — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -109,22 +109,26 @@
       <div class="content body book-content" role="main">
         <section class="level-1" id="module-geometor.casey.assemble">
         <span id="geometor-casey-assemble"></span><h1>geometor.casey.assemble<a class="headerlink" href="#module-geometor.casey.assemble" title="Link to this heading">¶</a></h1>
-        <p>Deterministic folio-to-codex assembler for John Casey’s <em>A Sequel to Euclid</em> (5th ed., 1888).</p>
-        <p>Compiles the 270 visually verified folio transcriptions under
-        <code class="docutils literal notranslate"><span class="pre">resources/sequel_to_euclid/folios/</span></code> into the 24 Book Codex sections under
-        <code class="docutils literal notranslate"><span class="pre">docsrc/sequel_to_euclid/</span></code>:</p>
+        <p>Deterministic source-first folio-to-codex assembler for John Casey’s <em>A Sequel to Euclid</em> (5th ed., 1888).</p>
+        <p>Deterministically compiles 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/sequel_to_euclid/</span></code> from canonical
+        source layers under <code class="docutils literal notranslate"><span class="pre">resources/sequel_to_euclid/</span></code>:</p>
         <ul class="simple">
-        <li><p>Audits <code class="docutils literal notranslate"><span class="pre">resources/sequel_to_euclid/structure_map.json</span></code> against all 276 scans.</p></li>
-        <li><p>Compiles each section’s <code class="docutils literal notranslate"><span class="pre">index.rst</span></code> directly from its per-folio <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.rst</span></code>
-        witnesses via <code class="docutils literal notranslate"><span class="pre">assemble_unit_folios(...,</span> <span class="pre">emit_inline_folios=False)</span></code>—healing cross-page
-        hyphenations and split paragraphs while recording ordered source folios in <code class="docutils literal notranslate"><span class="pre">:folios:</span></code>
-        frontmatter for the bottom navigation bar (<code class="docutils literal notranslate"><span class="pre">nav.book-footer-folios</span></code>).</p></li>
-        <li><p>Syncs all 42 calibrated 5-layer <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVGs from <code class="docutils literal notranslate"><span class="pre">folios/</span></code> into book
-        directories and prunes superseded routine geometric diagram PNGs from <code class="docutils literal notranslate"><span class="pre">docsrc/</span></code> while
-        preserving 100% of archival crops untouched in <code class="docutils literal notranslate"><span class="pre">resources/sequel_to_euclid/folios/</span></code>.</p></li>
-        <li><p>Migrates companion <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code> and <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> tracks to footer-only <code class="docutils literal notranslate"><span class="pre">:folios:</span></code>
-        and injects GitHub PR <code class="docutils literal notranslate"><span class="pre">Folio</span> <span class="pre">Audit</span> <span class="pre">Trail</span> <span class="pre">&amp;</span> <span class="pre">Scholarly</span> <span class="pre">Provenance</span></code> tables into every
-        section’s <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code>.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code>: Audits all 276 archival scans (270 content + 6 non-content
+        leaves) and compiles all 7 <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> container <code class="docutils literal notranslate"><span class="pre">index.rst</span></code> pages
+        (Book Title Page + Books I–IV, Book VI, and Supplementary Chapter).</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">folios/</span></code>: Compiles all 24 section <code class="docutils literal notranslate"><span class="pre">index.rst</span></code> primary tracks directly from
+        visually vetted <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.rst</span></code> witnesses via <code class="docutils literal notranslate"><span class="pre">assemble_unit_folios(...,</span>
+        <span class="pre">emit_inline_folios=False)</span></code>—healing cross-page hyphenations and split paragraphs
+        while recording ordered source folios in <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> frontmatter—and syncs all
+        42 calibrated 5-layer <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVGs while pruning superseded routine
+        diagram PNGs from <code class="docutils literal notranslate"><span class="pre">docsrc/</span></code>.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">summaries/</span></code>: Compiles all 7 container <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code> tracks and all 24 unit
+        <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code> tracks with authoritative <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> and <code class="docutils literal notranslate"><span class="pre">:tracks:</span></code> metadata.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">notes/</span></code>: Compiles all 24 unit <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> commentary tracks from prose-only
+        sources, injecting live <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> metadata and GitHub PR <code class="docutils literal notranslate"><span class="pre">Folio</span> <span class="pre">Audit</span> <span class="pre">Trail</span>
+        <span class="pre">&amp;</span> <span class="pre">Scholarly</span> <span class="pre">Provenance</span></code> tables.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">apparatus/</span></code>: Syncs all 36 book-embedded scholarly apparatus pages
+        (<code class="docutils literal notranslate"><span class="pre">concordance.rst</span></code>, <code class="docutils literal notranslate"><span class="pre">glossary.rst</span></code>, <code class="docutils literal notranslate"><span class="pre">people/*.rst</span></code>).</p></li>
         </ul>
         <section class="level-2" id="attributes">
         <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
@@ -152,7 +156,7 @@
         <h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
         <table class="autosummary longtable docutils align-default">
         <tbody>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.casey.assemble.assemble_edition" title="geometor.casey.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, check, notes_only]) → dict[str, Any]</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.casey.assemble.assemble_edition" title="geometor.casey.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, check, notes_only, ...]) → dict[str, Any]</p></td>
         <td><p>Assemble and verify John Casey's <em>Sequel to Euclid</em> Book Codex deterministically.</p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.casey.assemble.main" title="geometor.casey.assemble.main"><code class="xref py py-obj docutils literal notranslate"><span class="pre">main</span></code></a>([argv]) → int</p></td>
@@ -190,14 +194,21 @@
 
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.casey.assemble.assemble_edition">
-        <span class="sig-prename descclassname"><span class="pre">geometor.casey.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">notes_only</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.casey.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
+        <span class="sig-prename descclassname"><span class="pre">geometor.casey.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">notes_only</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">output_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.casey.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
         <dd><p>Assemble and verify John Casey’s <em>Sequel to Euclid</em> Book Codex deterministically.</p>
+        <p>Compiles 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/sequel_to_euclid/</span></code> strictly from canonical source
+        layers under <code class="docutils literal notranslate"><span class="pre">resources/sequel_to_euclid/</span></code> (<code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code>, <code class="docutils literal notranslate"><span class="pre">folios/</span></code>,
+        <code class="docutils literal notranslate"><span class="pre">summaries/</span></code>, <code class="docutils literal notranslate"><span class="pre">notes/</span></code>, and <code class="docutils literal notranslate"><span class="pre">apparatus/</span></code>), never reading generated pages
+        back from <code class="docutils literal notranslate"><span class="pre">docsrc/</span></code> as inputs.</p>
         <dl class="field-list simple">
         <dt class="field-odd">Parameters<span class="colon">:</span></dt>
         <dd class="field-odd"><ul class="simple">
         <li><p><strong>repo_root</strong> – Repository root directory (defaults to package ancestor).</p></li>
         <li><p><strong>check</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, report drift without writing any files.</p></li>
-        <li><p><strong>notes_only</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, update/verify only <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> provenance tables.</p></li>
+        <li><p><strong>notes_only</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, update/verify only unit <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> tracks and
+        provenance tables.</p></li>
+        <li><p><strong>output_dir</strong> – Optional override for the compiled book output directory
+        (defaults to <code class="docutils literal notranslate"><span class="pre">&lt;repo_root&gt;/docsrc/sequel_to_euclid</span></code>).</p></li>
         </ul>
         </dd>
         <dt class="field-even">Returns<span class="colon">:</span></dt>
@@ -301,7 +312,7 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=000c92bf"></script>
+  <script src="../../../../../_static/documentation_options.js?v=a47416a6"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>
