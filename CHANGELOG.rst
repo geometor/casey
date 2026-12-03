@@ -2,6 +2,12 @@
 Changelog
 =========
 
+0.2.3 (2026-12-03)
+------------------
+
+- **100% Canonical Source-First Digital Scriptorium Architecture**: Migrated every non-folio track and book-embedded apparatus source into canonical sibling directories under ``resources/sequel_to_euclid/`` — ``summaries/`` (7 container + 24 unit summaries), ``notes/`` (24 prose-only unit notes without generated provenance tables), and ``apparatus/`` (``concordance.rst``, ``glossary.rst``, and 34 ``people/*.rst`` records) — alongside untouched ``folios/`` (276 scans, 270 diplomatic transcriptions, 42 calibrated SVGs) and ``structure_map.json["collections"]`` (7 ``.. collection::`` container pages).
+- **Full Deterministic Assembly & Idempotence Tests**: Upgraded ``geometor.casey.assemble`` to compile 100% of ``docsrc/sequel_to_euclid/`` (all 164 files) strictly from ``resources/sequel_to_euclid/`` with untracked-file detection, and extended ``tests/test_assemble.py`` with byte-for-byte clean rebuild and completeness assertions.
+
 0.2.2 (2026-12-01)
 ------------------
 
