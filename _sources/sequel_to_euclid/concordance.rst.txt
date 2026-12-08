@@ -1,6 +1,3 @@
-:navigation: header
-:order: 14
-:nav_title: Concordance
 :title: Master Concordance & SymPy Circle Audit
 
 .. _concordance:

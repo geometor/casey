@@ -29,50 +29,6 @@ Book VI, Section VII Notes: Poles, Polars & Reciprocation
 * **Projective Duality:** Casey's Section VII supplies the metric-to-projective bridge whereby inscribed Pascal configurations dualize via :math:`(x_0 - h)(x - h) + (y_0 - k)(y - k) = r^2` into circumscribed Brianchon hexagons.
 * **Self-Conjugate Systems:** The self-conjugate triangle with respect to a circle provides the fundamental projective frame for polar coordinates and orthogonal involution pencils.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0167``
-     - 141
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/casey/main/resources/sequel_to_euclid/folios/0167.png>`_ · `Transcription (.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0167.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0167.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0167.json>`_
-   * - ``0168``
-     - 142
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/casey/main/resources/sequel_to_euclid/folios/0168.png>`_ · `Transcription (.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0168.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0168.notes.rst>`_
-   * - ``0169``
-     - 143
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/casey/main/resources/sequel_to_euclid/folios/0169.png>`_ · `Transcription (.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0169.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0169.notes.rst>`_
-   * - ``0170``
-     - 144
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/casey/main/resources/sequel_to_euclid/folios/0170.png>`_ · `Transcription (.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0170.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0170.notes.rst>`_
-   * - ``0171``
-     - 145
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/casey/main/resources/sequel_to_euclid/folios/0171.png>`_ · `Transcription (.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0171.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0171.notes.rst>`_
-   * - ``0172``
-     - 146
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/casey/main/resources/sequel_to_euclid/folios/0172.png>`_ · `Transcription (.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0172.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0172.notes.rst>`_
-   * - ``0173``
-     - 147
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/casey/main/resources/sequel_to_euclid/folios/0173.png>`_ · `Transcription (.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0173.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0173.notes.rst>`_
-   * - ``0174``
-     - 148
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/casey/main/resources/sequel_to_euclid/folios/0174.png>`_ · `Transcription (.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0174.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0174.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `sequel_to_euclid/book_06/section_07 <https://github.com/geometor/casey/blob/main/docsrc/sequel_to_euclid/book_06/section_07>`_.
+   **Archival Provenance:** Folios ``0167``–``0174`` (pp. 141–148) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/casey/tree/main/resources/sequel_to_euclid/folios>`_ · `Edit this unit <https://github.com/geometor/casey/tree/main/docsrc/sequel_to_euclid/book_06/section_07>`_.
