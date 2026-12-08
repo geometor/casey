@@ -41,38 +41,6 @@ This section corresponds to Nathan Altshiller-Court's *College Geometry* (1952),
 * § 49: Monge's Theorem on collinearity of similitude centres;
 * § 53: Circle of similitude as the locus of equal angular subtense.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0108``
-     - 82
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/casey/main/resources/sequel_to_euclid/folios/0108.png>`_ · `Transcription (.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0108.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0108.notes.rst>`_
-   * - ``0109``
-     - 83
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/casey/main/resources/sequel_to_euclid/folios/0109.png>`_ · `Transcription (.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0109.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0109.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0109.json>`_
-   * - ``0110``
-     - 84
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/casey/main/resources/sequel_to_euclid/folios/0110.png>`_ · `Transcription (.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0110.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0110.notes.rst>`_
-   * - ``0111``
-     - 85
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/casey/main/resources/sequel_to_euclid/folios/0111.png>`_ · `Transcription (.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0111.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0111.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0111.json>`_
-   * - ``0112``
-     - 86
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/casey/main/resources/sequel_to_euclid/folios/0112.png>`_ · `Transcription (.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0112.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/casey/blob/main/resources/sequel_to_euclid/folios/0112.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `sequel_to_euclid/book_06/section_02 <https://github.com/geometor/casey/blob/main/docsrc/sequel_to_euclid/book_06/section_02>`_.
+   **Archival Provenance:** Folios ``0108``–``0112`` (pp. 82–86) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/casey/tree/main/resources/sequel_to_euclid/folios>`_ · `Edit this unit <https://github.com/geometor/casey/tree/main/docsrc/sequel_to_euclid/book_06/section_02>`_.
