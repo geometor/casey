@@ -2037,7 +2037,9 @@
       "description": "Every proposition cluster in John Casey’s Sequel to Euclid bridges classical Euclidean propositions (geometor/euclid, geometor/elements) forward to Nathan Altshiller-Court’s College Geometry (geometor/altshiller-court), Clark Kimberling’s…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image_alt": "Master Concordance & SymPy Circle Audit",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0205.g1.svg",
+      "image_alt": "A Sequel to the First Six Books of the Elements of Euclid",
+      "media_style": "vector",
       "labels": [
         "concordance"
       ]
@@ -2052,7 +2054,9 @@
       "description": "Every :term: reference across the 3-Track Book Codex resolves to its technical definition below.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/casey/_static/medallion.svg",
-      "image_alt": "Technical Glossary",
+      "image": "https://geometor.github.io/casey/sequel_to_euclid/supplementary_chapter/0205.g1.svg",
+      "image_alt": "A Sequel to the First Six Books of the Elements of Euclid",
+      "media_style": "vector",
       "labels": [
         "glossary",
         "term-anharmonic-ratio",

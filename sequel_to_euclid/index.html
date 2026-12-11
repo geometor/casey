@@ -31,9 +31,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=7a4e6df1" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../_static/favicon.ico" />
 </head>
@@ -84,44 +84,168 @@
   </header>
   <main class="book-main">
     <article class="book-layout book-reading-pane" data-pagename="sequel_to_euclid/index" data-outline-src="outline-data.js" data-outline-url="outline.html">
-      <header class="book-header">
+      <header class="book-header is-book-root">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
             <span class="book-crumb-current is-section-root" aria-current="page">A Sequel to the First Six Books of the Elements of Euclid</span>
           </nav>
         </div>
-        <div class="book-header-nav">
-          <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../index.html" title="John Casey">&larr; <span class="nav-label">Prev</span></a>
-          </div>
-          <div class="book-nav-center">
-            <div class="book-nav-center-row">
-              <nav class="book-tracks-nav" aria-label="Document Tracks">
-                <strong class="book-track-item is-active" aria-current="page">Overview</strong>
-                <span class="book-track-sep">&middot;</span>
-                <a class="book-track-item" href="summary.html">Summary</a>
-              </nav>
-              <span class="book-track-divider" aria-hidden="true">|</span>
-              <a class="book-outline-trigger" href="outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
-            </div>
-          </div>
-          <div class="book-nav-next">
-            <a class="book-nav-btn" href="book_01/index.html" title="Book I: Additional Propositions &amp; Exercises"><span class="nav-label">Next</span> &rarr;</a>
-          </div>
-        </div>
       </header>
-      <div class="content body book-content folio-book-page" role="main">
+      <div class="content body book-content folio-book-page is-book-root-page" role="main">
+<section class="book-cover-masthead" aria-label="Edition Overview">
+  <figure class="book-cover-visual plate-vector">
+    <div class="book-cover-svg"><svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 480" width="680" height="480" data-graphic-id="0205.g1" role="img" aria-label="Casey Supp. Ch. Secs. I &amp; III — Symmedian Point K, First Lemoine Circle &amp; Cosine Circle" data-svg-scope="s-a77d7bb9">
+  <style>
+    svg[data-svg-scope="s-a77d7bb9"] { --svg-bg: var(--geom-bg); --ink: var(--geom-fg); --label-halo: rgba(250, 250, 249, 0.92); --carrier: #475569; --circle-base: #0369a1; --circle-featured: #b45309; --circle-secondary: #0f766e; --circle-orth: #7c3aed; --circle-aux: #64748b; --highlight-line: var(--geom-accent); --polar-line: var(--geom-assert); --symmedian-line: #db2777; --tri-fill: var(--geom-poly-fill); --brocard-fill: #7c3aed; --pt-given: var(--geom-fg); --pt-center: #0369a1; --pt-highlight: var(--geom-accent); --pt-brocard: #7c3aed; --pt-harmonic: var(--geom-assert); font-family: "Inter", "Fira Sans", "Segoe UI", system-ui, sans-serif }
+    body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-a77d7bb9"] { --label-halo: rgba(20, 20, 23, 0.92); --carrier: #94a3b8; --circle-base: #38bdf8; --circle-featured: #fbbf24; --circle-secondary: #2dd4bf; --circle-orth: #c084fc; --circle-aux: #94a3b8; --symmedian-line: #f472b6; --brocard-fill: #c084fc; --pt-center: #38bdf8; --pt-brocard: #c084fc }
+    svg[data-svg-scope="s-a77d7bb9"] .geom-circle { fill: none; stroke: #0369a1; stroke: var(--circle-base); stroke-width: 1.95; opacity: 0.9; transition: stroke 0.15s, stroke-width 0.15s }
+    svg[data-svg-scope="s-a77d7bb9"] .geom-circle.featured-circle { stroke: #b45309; stroke: var(--circle-featured); stroke-width: 2.55; opacity: 0.96 }
+    svg[data-svg-scope="s-a77d7bb9"] .geom-circle.secondary-circle { stroke: #0f766e; stroke: var(--circle-secondary); stroke-width: 1.9; stroke-dasharray: 6 3.5 }
+    svg[data-svg-scope="s-a77d7bb9"] .geom-circle.orth-circle { stroke: #7c3aed; stroke: var(--circle-orth); stroke-width: 2.15; stroke-dasharray: 7 3.5 }
+    svg[data-svg-scope="s-a77d7bb9"] .geom-circle.aux-circle { stroke: #64748b; stroke: var(--circle-aux); stroke-width: 1.35; stroke-dasharray: 4 3; opacity: 0.72 }
+    svg[data-svg-scope="s-a77d7bb9"] .geom-line { fill: none; stroke: #475569; stroke: var(--carrier); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; transition: stroke 0.15s, stroke-width 0.15s }
+    svg[data-svg-scope="s-a77d7bb9"] .carrier-line { stroke: #475569; stroke: var(--carrier); stroke-width: 2.0; opacity: 0.92 }
+    svg[data-svg-scope="s-a77d7bb9"] .cross-line { stroke: #475569; stroke: var(--carrier); stroke-width: 1.25; stroke-opacity: 0.62; stroke-dasharray: 4 3 }
+    svg[data-svg-scope="s-a77d7bb9"] .highlight-line { stroke: #d97706; stroke: var(--geom-accent); stroke-width: 2.5 }
+    svg[data-svg-scope="s-a77d7bb9"] .polar-line { stroke: #059669; stroke: var(--geom-assert); stroke-width: 2.4 }
+    svg[data-svg-scope="s-a77d7bb9"] .symmedian-line { stroke: #db2777; stroke: var(--symmedian-line); stroke-width: 1.85; stroke-opacity: 0.86 }
+    svg[data-svg-scope="s-a77d7bb9"] .brocard-ray { stroke: #7c3aed; stroke: var(--circle-orth); stroke-width: 1.45; stroke-opacity: 0.72 }
+    svg[data-svg-scope="s-a77d7bb9"] .geom-polygon.primary-poly { fill: #0284c7; fill: var(--geom-poly-fill); fill-opacity: 0.06; stroke: #475569; stroke: var(--carrier); stroke-width: 2.0; stroke-linejoin: round; transition: fill-opacity 0.15s, stroke 0.15s }
+    svg[data-svg-scope="s-a77d7bb9"] .geom-polygon.brocard-poly { fill: #7c3aed; fill: var(--brocard-fill); fill-opacity: 0.09; stroke: #7c3aed; stroke: var(--circle-orth); stroke-width: 1.85; stroke-linejoin: round; transition: fill-opacity 0.15s, stroke 0.15s }
+    svg[data-svg-scope="s-a77d7bb9"] .geom-point { fill: #1c1917; fill: var(--pt-given); stroke: #fafaf9; stroke: var(--geom-point-stroke); stroke-width: 1.5; transition: fill 0.15s, r 0.15s }
+    svg[data-svg-scope="s-a77d7bb9"] .center-point { fill: #0369a1; fill: var(--pt-center) }
+    svg[data-svg-scope="s-a77d7bb9"] .highlight-point { fill: #d97706; fill: var(--geom-accent); stroke-width: 1.9 }
+    svg[data-svg-scope="s-a77d7bb9"] .brocard-point { fill: #7c3aed; fill: var(--pt-brocard); stroke-width: 1.9 }
+    svg[data-svg-scope="s-a77d7bb9"] .harmonic-point { fill: #059669; fill: var(--geom-assert); stroke-width: 1.8 }
+    svg[data-svg-scope="s-a77d7bb9"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
+    svg[data-svg-scope="s-a77d7bb9"] .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease }
+    svg[data-svg-scope="s-a77d7bb9"] .geom-label { fill: #1c1917; fill: var(--geom-fg); font-size: 13px; font-weight: 650; paint-order: stroke fill; stroke: #fafaf9; stroke: var(--label-halo); stroke-width: 3.5px; stroke-linejoin: round; user-select: none }
+    svg[data-svg-scope="s-a77d7bb9"] .geom-label-sub { font-size: 9.8px; font-weight: 650 }
+    svg[data-svg-scope="s-a77d7bb9"] [data-ref]:hover, svg[data-svg-scope="s-a77d7bb9"] .highlight, svg[data-svg-scope="s-a77d7bb9"] .geom-highlight-active { opacity: 1 !important; stroke: var(--geom-accent) !important; cursor: pointer }
+    svg[data-svg-scope="s-a77d7bb9"] text[data-ref]:hover, svg[data-svg-scope="s-a77d7bb9"] text.highlight, svg[data-svg-scope="s-a77d7bb9"] text.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: var(--label-halo) !important }
+    svg[data-svg-scope="s-a77d7bb9"] .geom-point:hover, svg[data-svg-scope="s-a77d7bb9"] .geom-point.highlight, svg[data-svg-scope="s-a77d7bb9"] circle.geom-point.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important }
+    svg[data-svg-scope="s-a77d7bb9"] .geom-assert-active { opacity: 1 !important; stroke: var(--geom-assert) !important }
+    svg[data-svg-scope="s-a77d7bb9"] text.geom-assert-active { opacity: 1 !important; fill: var(--geom-assert) !important }
+    svg[data-svg-scope="s-a77d7bb9"] circle.geom-point.geom-assert-active { opacity: 1 !important; fill: var(--geom-assert) !important }
+    svg[data-svg-scope="s-a77d7bb9"] path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1) }
+    svg[data-svg-scope="s-a77d7bb9"] path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2) }
+    svg[data-svg-scope="s-a77d7bb9"] path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3) }
+  </style>
+  <title>Casey Supp. Ch. Secs. I &amp; III — Symmedian Point K, First Lemoine Circle &amp; Cosine Circle</title>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+      <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+    </marker>
+  </defs>
+  <g id="elements">
+      <circle class="geom-circle" cx="340" cy="246.19" r="182.81" data-ref="( O A )" data-aliases="( O ) | ( O B ) | ( O C ) | ( A B C )" fill="none"><title>( O A ): (x - 7)**2 + (y - 33/8)**2 - 4225/64 = 0</title></circle>
+      <circle class="geom-circle featured-circle" cx="325.05" cy="247.75" r="105.19" data-ref="( Ml D1 )" data-aliases="( Ml ) | ( Ml D2 ) | ( Ml E1 ) | ( Ml E2 ) | ( Ml F1 ) | ( Ml F2 ) | ( D1 D2 E1 )" fill="none"><title>( Ml D1 ): (x - 1869/295)**2 + (y - 19143/4720)**2 - 19477081/891136 = 0</title></circle>
+      <circle class="geom-circle secondary-circle" cx="310.1" cy="249.31" r="104.11" data-ref="( K Cb2 )" data-aliases="( K )" fill="none"><title>( K Cb2 ): (x - 1673/295)**2 + (y - 1176/295)**2 - 74529/3481 = 0</title></circle>
+      <path class="geom-line carrier-line" d="M 592.75 466 L 423.25 240 L 253.75 14" data-ref="[ B C ]" data-aliases="/ B C / | [ B D1 ] | / B D1 / | [ B D2 ] | / B D2 / | [ C D1 ] | / C D1 / | [ C D2 ] | / C D2 / | [ D1 D2 ] | / D1 D2 /" fill="none"><title>[ B C ]: -12*x - 9*y + 168 = 0</title></path>
+      <path class="geom-line carrier-line" d="M 129.58 466 L 223.75 240 L 317.92 14" data-ref="[ C A ]" data-aliases="[ A C ] | / A C / | [ A E1 ] | / A E1 / | [ A E2 ] | / A E2 / | [ C E1 ] | / C E1 / | [ C E2 ] | / C E2 / | [ E1 E2 ] | / E1 E2 /" fill="none"><title>[ C A ]: 12*x - 5*y = 0</title></path>
+      <path class="geom-line carrier-line" d="M 14 339 L 340 339 L 666 339" data-ref="[ A B ]" data-aliases="/ A B / | [ A F1 ] | / A F1 / | [ A F2 ] | / A F2 / | [ B F1 ] | / B F1 / | [ B F2 ] | / B F2 / | [ F1 F2 ] | / F1 F2 /" fill="none"><title>[ A B ]: y = 0</title></path>
+      <path class="geom-line symmedian-line" d="M 14 457.44 L 329.43 235.72 L 644.85 14" data-ref="[ A K ]" data-aliases="/ A K /" fill="none"><title>[ A K ]: -84*x/5 + 239*y/10 = 0</title></path>
+      <path class="geom-line symmedian-line" d="M 14 107.58 L 340 263.62 L 666 419.65" data-ref="[ B K ]" data-aliases="/ B K /" fill="none"><title>[ B K ]: -28*x/3 - 39*y/2 + 392/3 = 0</title></path>
+      <path class="geom-line symmedian-line" d="M 328.25 466 L 309.32 240 L 290.39 14" data-ref="[ C K ]" data-aliases="/ C K /" fill="none"><title>[ C K ]: 788*x/33 + 2*y - 4732/33 = 0</title></path>
+      <path class="geom-line cross-line" d="M 472.62 466 L 303.12 240 L 133.62 14" data-ref="[ parBC ]" data-aliases="[ K E2 ] | / K E2 / | [ K F1 ] | / K F1 / | [ E2 F1 ] | / E2 F1 /" fill="none"><title>[ parBC ]: -12*x - 9*y + 6132/59 = 0</title></path>
+      <path class="geom-line cross-line" d="M 219.81 466 L 313.98 240 L 408.15 14" data-ref="[ parCA ]" data-aliases="[ K D1 ] | / K D1 / | [ K F2 ] | / K F2 / | [ D1 F2 ] | / D1 F2 /" fill="none"><title>[ parCA ]: 12*x - 5*y - 14196/295 = 0</title></path>
+      <path class="geom-line cross-line" d="M 14 249.31 L 340 249.31 L 666 249.31" data-ref="[ parAB ]" data-aliases="[ K D2 ] | / K D2 / | [ K E1 ] | / K E1 / | [ D2 E1 ] | / D2 E1 /" fill="none"><title>[ parAB ]: y - 1176/295 = 0</title></path>
+  </g>
+  <g id="graphics">
+      <polygon class="geom-polygon primary-poly" points="182.5,339 497.5,339 295,69" data-ref="&lt; A B C &gt;" />
+  </g>
+  <g id="highlights" style="pointer-events: none;"></g>
+  <g id="points">
+      <circle class="geom-point" cx="182.5" cy="339" r="4.4" data-ref="A" data-latex-x="0" data-latex-y="0"><title>A = (0, 0)</title></circle>
+      <circle class="geom-point" cx="497.5" cy="339" r="4.4" data-ref="B" data-latex-x="14" data-latex-y="0"><title>B = (14, 0)</title></circle>
+      <circle class="geom-point" cx="295" cy="69" r="4.4" data-ref="C" data-latex-x="5" data-latex-y="12"><title>C = (5, 12)</title></circle>
+      <circle class="geom-point-halo" cx="340" cy="246.19" r="8.3" fill="none" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.6" />
+      <circle class="geom-point center-point" cx="340" cy="246.19" r="4.3" data-ref="O" data-latex-x="7" data-latex-y="\frac{33}{8}"><title>O = (7, 33/8)</title></circle>
+      <circle class="geom-point-halo" cx="310.1" cy="249.31" r="9.5" fill="none" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.6" />
+      <circle class="geom-point highlight-point" cx="310.1" cy="249.31" r="5.5" data-ref="K" data-latex-x="\frac{1673}{295}" data-latex-y="\frac{1176}{295}"><title>K = (1673/295, 1176/295)</title></circle>
+      <circle class="geom-point" cx="353" cy="146.34" r="3.9" data-ref="D1" data-latex-x="\frac{4471}{590}" data-latex-y="\frac{2526}{295}"><title>D1 = (4471/590, 2526/295)</title></circle>
+      <circle class="geom-point" cx="430.23" cy="249.31" r="3.9" data-ref="D2" data-latex-x="\frac{3248}{295}" data-latex-y="\frac{1176}{295}"><title>D2 = (3248/295, 1176/295)</title></circle>
+      <circle class="geom-point" cx="219.87" cy="249.31" r="3.9" data-ref="E1" data-latex-x="\frac{98}{59}" data-latex-y="\frac{1176}{295}"><title>E1 = (98/59, 1176/295)</title></circle>
+      <circle class="geom-point" cx="252.1" cy="171.97" r="3.9" data-ref="E2" data-latex-x="\frac{365}{118}" data-latex-y="\frac{438}{59}"><title>E2 = (365/118, 438/59)</title></circle>
+      <circle class="geom-point" cx="377.37" cy="339" r="3.9" data-ref="F1" data-latex-x="\frac{511}{59}" data-latex-y="0"><title>F1 = (511/59, 0)</title></circle>
+      <circle class="geom-point" cx="272.73" cy="339" r="3.9" data-ref="F2" data-latex-x="\frac{1183}{295}" data-latex-y="0"><title>F2 = (1183/295, 0)</title></circle>
+      <circle class="geom-point-halo" cx="325.05" cy="247.75" r="8.3" fill="none" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.6" />
+      <circle class="geom-point center-point" cx="325.05" cy="247.75" r="4.3" data-ref="Ml" data-latex-x="\frac{1869}{295}" data-latex-y="\frac{19143}{4720}"><title>Ml = (1869/295, 19143/4720)</title></circle>
+  </g>
+  <g id="labels">
+      <text class="geom-label" x="158.3" y="335.38" data-ref="A">A</text>
+      <text class="geom-label" x="491.74" y="362.86" data-ref="B">B</text>
+      <text class="geom-label" x="307.68" y="81.8" data-ref="C">C</text>
+      <text class="geom-label" x="352.59" y="242.61" data-ref="O">O</text>
+      <text class="geom-label" x="284.91" y="262.57" data-ref="K">K</text>
+      <text class="geom-label" x="364.43" y="142.93" data-ref="D1">D<tspan class="geom-label-sub" dy="3">1</tspan></text>
+      <text class="geom-label" x="435.78" y="239.43" data-ref="D2">D<tspan class="geom-label-sub" dy="3">2</tspan></text>
+      <text class="geom-label" x="225.42" y="268.36" data-ref="E1">E<tspan class="geom-label-sub" dy="3">1</tspan></text>
+      <text class="geom-label" x="265.62" y="176.56" data-ref="E2">E<tspan class="geom-label-sub" dy="3">2</tspan></text>
+      <text class="geom-label" x="368.91" y="362.36" data-ref="F1">F<tspan class="geom-label-sub" dy="3">1</tspan></text>
+      <text class="geom-label" x="284.16" y="335.6" data-ref="F2">F<tspan class="geom-label-sub" dy="3">2</tspan></text>
+      <text class="geom-label" x="316.59" y="233.16" data-ref="Ml">M<tspan class="geom-label-sub" dy="3">L</tspan></text>
+  </g>
+</svg></div>
+  </figure>
+  <div class="book-cover-meta">
+    <p class="book-cover-kicker">
+      Dublin University Press Series · 1888 / 1892 · 5 Books + Supplementary Chapter
+    </p>
+    <h1 class="book-cover-title">A Sequel to the First Six Books of the Elements of Euclid</h1>
+    <p class="book-cover-subtitle">Containing an Easy Introduction to Modern Geometry, with Numerous Examples</p>
+    <p class="book-cover-byline">
+      <strong>John Casey, LL.D., F.R.S.</strong>
+      <span class="book-cover-sep">&middot;</span>
+      <span>Hodges, Figgis, & Co., Dublin · Longmans, Green, & Co., London</span>
+      <span class="book-cover-sep">&middot;</span>
+      <span>1888</span>
+    </p>
+    <p class="book-cover-synopsis">John Casey’s foundational 1888/1892 treatise extending Euclid’s Elements into modern synthetic circle, projective, and triangle geometry.</p>
+    <div class="book-cover-actions">
+      <a class="book-cover-btn is-primary" href="book_01/index.html" title="Book I: Additional Propositions &amp; Exercises">Start Reading &rarr;</a>
+      <a class="book-cover-btn is-secondary" href="outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer">Full Outline (30 units)</a>
+    </div>
+    <div class="book-cover-guide">
+      <div class="book-cover-guide-group">
+        <span class="book-cover-guide-label">Tracks</span>
+        <nav class="book-cover-pills" aria-label="Reading Tracks">
+          <strong class="book-cover-pill is-active" aria-current="page">Overview</strong>
+          <a class="book-cover-pill" href="summary.html">Summary</a>
+        </nav>
+      </div>
+      <div class="book-cover-guide-group">
+        <span class="book-cover-guide-label">Apparatus</span>
+        <nav class="book-cover-pills" aria-label="Scholarly Apparatus">
+          <a class="book-cover-pill" href="glossary.html">Glossary</a>
+          <a class="book-cover-pill" href="../bibliography/index.html">Bibliography</a>
+          <a class="book-cover-pill" href="people/index.html">People</a>
+          <a class="book-cover-pill" href="../sources/index.html">Sources</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
         <section class="level-1" id="a-sequel-to-the-first-six-books-of-the-elements-of-euclid">
-        <span id="sequel-to-euclid-index"></span><span id="casey-index"></span><h1>A Sequel to the First Six Books of the Elements of Euclid<a class="headerlink" href="#a-sequel-to-the-first-six-books-of-the-elements-of-euclid" title="Link to this heading">¶</a></h1>
-        <p class="rubric">Containing an Easy Introduction to Modern Geometry, with Numerous Examples (1888 / 1892)</p>
-        <div class="title-page docutils container">
+        <span id="sequel-to-euclid-index"></span><span id="casey-index"></span>
+
+        <details class="book-witness-dossier"><summary>Archival Witness &amp; Edition Details</summary><div class="book-witness-body">
         <div class="line-block">
         <div class="line"><strong>Author:</strong> <a class="person-ref" id="occ-person-casey-1" href="people/casey.html" data-person="casey" title="John Casey (1820–1891): Born May 12, 1820, in Kilbehenny, County Limerick; died January 3, 1891, in Dublin. Casey stands alongside George Salmon, Richard…">John Casey, LL.D., F.R.S.</a> (1820–1891)</div>
         <div class="line"><em>Fellow of the Royal University of Ireland; Member of the Council of the Royal Irish Academy</em></div>
         <div class="line"><strong>Fifth Edition (Dublin / London, 1888):</strong> Revised and Enlarged — Hodges, Figgis, &amp; Co., Dublin; Longmans, Green, &amp; Co., London, 1888 (pp. i–xviii, 1–251; 276 folios)</div>
         <div class="line"><strong>Sixth Edition (Dublin / London, 1892):</strong> Edited by <a class="person-ref" id="occ-person-dowling-1" href="people/dowling.html" data-person="dowling" title="Patrick A. E. Dowling (fl. 1888–1892): Mathematical collaborator and son-in-law of John Casey who posthumously saw through the press and revised the Sixth Edition of A Sequel to…">Patrick A. E. Dowling, B.A.</a> (<code class="docutils literal notranslate"><span class="pre">[casey:sequel:1892]</span></code>)</div>
         </div>
-        </div>
+        </div></details>
         <blockquote class="epigraph">
         <div><p>“I have endeavoured to collect and arrange in a systematic form all those elementary geometrical propositions not given in Euclid which a student will require in reading Mixed Mathematics, or before entering on the study of the Higher Pure Mathematics.”</p>
         <p class="attribution">—<a class="person-ref" id="occ-person-casey-2" href="people/casey.html" data-person="casey" title="John Casey (1820–1891): Born May 12, 1820, in Kilbehenny, County Limerick; died January 3, 1891, in Dublin. Casey stands alongside George Salmon, Richard…">John Casey</a>, <em>Preface</em> to <a class="citation-ref" id="occ-cite-casey-sequel-1888-1" href="../bibliography/casey-sequel-1888.html" data-cite="casey:sequel:1888" title="John Casey — A Sequel to the First Six Books of the Elements of Euclid, Containing an Easy Introduction to Modern Geometry, with Numerous (ca. 300 BCE): Author / Editor: John Casey Publication / Locus: Dublin: Hodges, Figgis, &amp; Co. / London: Longmans, Green, &amp; Co., 1888"><em>A Sequel to Euclid</em></a>, p. v (f. <code class="docutils literal notranslate"><span class="pre">0007</span></code>)</p>
@@ -244,17 +368,142 @@
             <section class="card-main">
               <header class="card-header">
                 <div class="card-header-text">
-                  <h2 class="card-title"><a href="book_01/index.html">Book I: Additional Propositions & Exercises</a></h2>
+                  <h2 class="card-title"><a href="book_01/index.html">Book I: Additional Propositions &amp; Exercises</a></h2>
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Elementary extensions of Euclid’s Book I covering parallelogram diagonals, triangle midlines, concurrency of altitudes and medians, centres of mean position, and 46 graded exercises.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="book_01/index.html">Overview</a>
-                <span class="excerpt-track-sep">&middot;</span>
-                <a class="excerpt-track-link" href="book_01/summary.html">Summary</a>
-              </nav>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="sequel_to_euclid/concordance"
+                 data-card-type="article"
+                 data-title="Master Concordance &amp; SymPy Circle Audit"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Master Concordance &amp; SymPy Circle Audit Every proposition cluster in John Casey’s Sequel to Euclid bridges classical Euclidean propositions (geometor/euclid, geometor/elements) forward to Nathan Altshiller-Court’s College Geometry (geometor/altshiller-court), Clark Kimberling’s…">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="concordance.html" aria-label="A Sequel to the First Six Books of the Elements of Euclid">
+                <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 480" width="680" height="480" data-graphic-id="0205.g1" role="img" aria-label="Casey Supp. Ch. Secs. I &amp; III — Symmedian Point K, First Lemoine Circle &amp; Cosine Circle" data-svg-scope="s-a77d7bb9">
+          <style>
+            svg[data-svg-scope="s-a77d7bb9"] { --svg-bg: var(--geom-bg); --ink: var(--geom-fg); --label-halo: rgba(250, 250, 249, 0.92); --carrier: #475569; --circle-base: #0369a1; --circle-featured: #b45309; --circle-secondary: #0f766e; --circle-orth: #7c3aed; --circle-aux: #64748b; --highlight-line: var(--geom-accent); --polar-line: var(--geom-assert); --symmedian-line: #db2777; --tri-fill: var(--geom-poly-fill); --brocard-fill: #7c3aed; --pt-given: var(--geom-fg); --pt-center: #0369a1; --pt-highlight: var(--geom-accent); --pt-brocard: #7c3aed; --pt-harmonic: var(--geom-assert); font-family: "Inter", "Fira Sans", "Segoe UI", system-ui, sans-serif }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-a77d7bb9"] { --label-halo: rgba(20, 20, 23, 0.92); --carrier: #94a3b8; --circle-base: #38bdf8; --circle-featured: #fbbf24; --circle-secondary: #2dd4bf; --circle-orth: #c084fc; --circle-aux: #94a3b8; --symmedian-line: #f472b6; --brocard-fill: #c084fc; --pt-center: #38bdf8; --pt-brocard: #c084fc }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-circle { fill: none; stroke: #0369a1; stroke: var(--circle-base); stroke-width: 1.95; opacity: 0.9; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-circle.featured-circle { stroke: #b45309; stroke: var(--circle-featured); stroke-width: 2.55; opacity: 0.96 }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-circle.secondary-circle { stroke: #0f766e; stroke: var(--circle-secondary); stroke-width: 1.9; stroke-dasharray: 6 3.5 }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-circle.orth-circle { stroke: #7c3aed; stroke: var(--circle-orth); stroke-width: 2.15; stroke-dasharray: 7 3.5 }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-circle.aux-circle { stroke: #64748b; stroke: var(--circle-aux); stroke-width: 1.35; stroke-dasharray: 4 3; opacity: 0.72 }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-line { fill: none; stroke: #475569; stroke: var(--carrier); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-a77d7bb9"] .carrier-line { stroke: #475569; stroke: var(--carrier); stroke-width: 2.0; opacity: 0.92 }
+            svg[data-svg-scope="s-a77d7bb9"] .cross-line { stroke: #475569; stroke: var(--carrier); stroke-width: 1.25; stroke-opacity: 0.62; stroke-dasharray: 4 3 }
+            svg[data-svg-scope="s-a77d7bb9"] .highlight-line { stroke: #d97706; stroke: var(--geom-accent); stroke-width: 2.5 }
+            svg[data-svg-scope="s-a77d7bb9"] .polar-line { stroke: #059669; stroke: var(--geom-assert); stroke-width: 2.4 }
+            svg[data-svg-scope="s-a77d7bb9"] .symmedian-line { stroke: #db2777; stroke: var(--symmedian-line); stroke-width: 1.85; stroke-opacity: 0.86 }
+            svg[data-svg-scope="s-a77d7bb9"] .brocard-ray { stroke: #7c3aed; stroke: var(--circle-orth); stroke-width: 1.45; stroke-opacity: 0.72 }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-polygon.primary-poly { fill: #0284c7; fill: var(--geom-poly-fill); fill-opacity: 0.06; stroke: #475569; stroke: var(--carrier); stroke-width: 2.0; stroke-linejoin: round; transition: fill-opacity 0.15s, stroke 0.15s }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-polygon.brocard-poly { fill: #7c3aed; fill: var(--brocard-fill); fill-opacity: 0.09; stroke: #7c3aed; stroke: var(--circle-orth); stroke-width: 1.85; stroke-linejoin: round; transition: fill-opacity 0.15s, stroke 0.15s }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-point { fill: #1c1917; fill: var(--pt-given); stroke: #fafaf9; stroke: var(--geom-point-stroke); stroke-width: 1.5; transition: fill 0.15s, r 0.15s }
+            svg[data-svg-scope="s-a77d7bb9"] .center-point { fill: #0369a1; fill: var(--pt-center) }
+            svg[data-svg-scope="s-a77d7bb9"] .highlight-point { fill: #d97706; fill: var(--geom-accent); stroke-width: 1.9 }
+            svg[data-svg-scope="s-a77d7bb9"] .brocard-point { fill: #7c3aed; fill: var(--pt-brocard); stroke-width: 1.9 }
+            svg[data-svg-scope="s-a77d7bb9"] .harmonic-point { fill: #059669; fill: var(--geom-assert); stroke-width: 1.8 }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-label { fill: #1c1917; fill: var(--geom-fg); font-size: 13px; font-weight: 650; paint-order: stroke fill; stroke: #fafaf9; stroke: var(--label-halo); stroke-width: 3.5px; stroke-linejoin: round; user-select: none }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-label-sub { font-size: 9.8px; font-weight: 650 }
+            svg[data-svg-scope="s-a77d7bb9"] [data-ref]:hover, svg[data-svg-scope="s-a77d7bb9"] .highlight, svg[data-svg-scope="s-a77d7bb9"] .geom-highlight-active { opacity: 1 !important; stroke: var(--geom-accent) !important; cursor: pointer }
+            svg[data-svg-scope="s-a77d7bb9"] text[data-ref]:hover, svg[data-svg-scope="s-a77d7bb9"] text.highlight, svg[data-svg-scope="s-a77d7bb9"] text.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: var(--label-halo) !important }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-point:hover, svg[data-svg-scope="s-a77d7bb9"] .geom-point.highlight, svg[data-svg-scope="s-a77d7bb9"] circle.geom-point.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-assert-active { opacity: 1 !important; stroke: var(--geom-assert) !important }
+            svg[data-svg-scope="s-a77d7bb9"] text.geom-assert-active { opacity: 1 !important; fill: var(--geom-assert) !important }
+            svg[data-svg-scope="s-a77d7bb9"] circle.geom-point.geom-assert-active { opacity: 1 !important; fill: var(--geom-assert) !important }
+            svg[data-svg-scope="s-a77d7bb9"] path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1) }
+            svg[data-svg-scope="s-a77d7bb9"] path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2) }
+            svg[data-svg-scope="s-a77d7bb9"] path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3) }
+          </style>
+          <title>Casey Supp. Ch. Secs. I &amp; III — Symmedian Point K, First Lemoine Circle &amp; Cosine Circle</title>
+          <defs>
+            <marker viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+              <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+              <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+            </marker>
+          </defs>
+          <g>
+              <circle class="geom-circle" cx="340" cy="246.19" r="182.81" fill="none"><title>( O A ): (x - 7)**2 + (y - 33/8)**2 - 4225/64 = 0</title></circle>
+              <circle class="geom-circle featured-circle" cx="325.05" cy="247.75" r="105.19" fill="none"><title>( Ml D1 ): (x - 1869/295)**2 + (y - 19143/4720)**2 - 19477081/891136 = 0</title></circle>
+              <circle class="geom-circle secondary-circle" cx="310.1" cy="249.31" r="104.11" fill="none"><title>( K Cb2 ): (x - 1673/295)**2 + (y - 1176/295)**2 - 74529/3481 = 0</title></circle>
+              <path class="geom-line carrier-line" d="M 592.75 466 L 423.25 240 L 253.75 14" fill="none"><title>[ B C ]: -12*x - 9*y + 168 = 0</title></path>
+              <path class="geom-line carrier-line" d="M 129.58 466 L 223.75 240 L 317.92 14" fill="none"><title>[ C A ]: 12*x - 5*y = 0</title></path>
+              <path class="geom-line carrier-line" d="M 14 339 L 340 339 L 666 339" fill="none"><title>[ A B ]: y = 0</title></path>
+              <path class="geom-line symmedian-line" d="M 14 457.44 L 329.43 235.72 L 644.85 14" fill="none"><title>[ A K ]: -84*x/5 + 239*y/10 = 0</title></path>
+              <path class="geom-line symmedian-line" d="M 14 107.58 L 340 263.62 L 666 419.65" fill="none"><title>[ B K ]: -28*x/3 - 39*y/2 + 392/3 = 0</title></path>
+              <path class="geom-line symmedian-line" d="M 328.25 466 L 309.32 240 L 290.39 14" fill="none"><title>[ C K ]: 788*x/33 + 2*y - 4732/33 = 0</title></path>
+              <path class="geom-line cross-line" d="M 472.62 466 L 303.12 240 L 133.62 14" fill="none"><title>[ parBC ]: -12*x - 9*y + 6132/59 = 0</title></path>
+              <path class="geom-line cross-line" d="M 219.81 466 L 313.98 240 L 408.15 14" fill="none"><title>[ parCA ]: 12*x - 5*y - 14196/295 = 0</title></path>
+              <path class="geom-line cross-line" d="M 14 249.31 L 340 249.31 L 666 249.31" fill="none"><title>[ parAB ]: y - 1176/295 = 0</title></path>
+          </g>
+          <g>
+              <polygon class="geom-polygon primary-poly" points="182.5,339 497.5,339 295,69" />
+          </g>
+          <g>
+              <circle class="geom-point" cx="182.5" cy="339" r="4.4" data-latex-x="0" data-latex-y="0"><title>A = (0, 0)</title></circle>
+              <circle class="geom-point" cx="497.5" cy="339" r="4.4" data-latex-x="14" data-latex-y="0"><title>B = (14, 0)</title></circle>
+              <circle class="geom-point" cx="295" cy="69" r="4.4" data-latex-x="5" data-latex-y="12"><title>C = (5, 12)</title></circle>
+              <circle class="geom-point-halo" cx="340" cy="246.19" r="8.3" fill="none" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.6" />
+              <circle class="geom-point center-point" cx="340" cy="246.19" r="4.3" data-latex-x="7" data-latex-y="\frac{33}{8}"><title>O = (7, 33/8)</title></circle>
+              <circle class="geom-point-halo" cx="310.1" cy="249.31" r="9.5" fill="none" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.6" />
+              <circle class="geom-point highlight-point" cx="310.1" cy="249.31" r="5.5" data-latex-x="\frac{1673}{295}" data-latex-y="\frac{1176}{295}"><title>K = (1673/295, 1176/295)</title></circle>
+              <circle class="geom-point" cx="353" cy="146.34" r="3.9" data-latex-x="\frac{4471}{590}" data-latex-y="\frac{2526}{295}"><title>D1 = (4471/590, 2526/295)</title></circle>
+              <circle class="geom-point" cx="430.23" cy="249.31" r="3.9" data-latex-x="\frac{3248}{295}" data-latex-y="\frac{1176}{295}"><title>D2 = (3248/295, 1176/295)</title></circle>
+              <circle class="geom-point" cx="219.87" cy="249.31" r="3.9" data-latex-x="\frac{98}{59}" data-latex-y="\frac{1176}{295}"><title>E1 = (98/59, 1176/295)</title></circle>
+              <circle class="geom-point" cx="252.1" cy="171.97" r="3.9" data-latex-x="\frac{365}{118}" data-latex-y="\frac{438}{59}"><title>E2 = (365/118, 438/59)</title></circle>
+              <circle class="geom-point" cx="377.37" cy="339" r="3.9" data-latex-x="\frac{511}{59}" data-latex-y="0"><title>F1 = (511/59, 0)</title></circle>
+              <circle class="geom-point" cx="272.73" cy="339" r="3.9" data-latex-x="\frac{1183}{295}" data-latex-y="0"><title>F2 = (1183/295, 0)</title></circle>
+              <circle class="geom-point-halo" cx="325.05" cy="247.75" r="8.3" fill="none" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.6" />
+              <circle class="geom-point center-point" cx="325.05" cy="247.75" r="4.3" data-latex-x="\frac{1869}{295}" data-latex-y="\frac{19143}{4720}"><title>Ml = (1869/295, 19143/4720)</title></circle>
+          </g>
+          <g>
+              <text class="geom-label" x="158.3" y="335.38">A</text>
+              <text class="geom-label" x="491.74" y="362.86">B</text>
+              <text class="geom-label" x="307.68" y="81.8">C</text>
+              <text class="geom-label" x="352.59" y="242.61">O</text>
+              <text class="geom-label" x="284.91" y="262.57">K</text>
+              <text class="geom-label" x="364.43" y="142.93">D<tspan class="geom-label-sub" dy="3">1</tspan></text>
+              <text class="geom-label" x="435.78" y="239.43">D<tspan class="geom-label-sub" dy="3">2</tspan></text>
+              <text class="geom-label" x="225.42" y="268.36">E<tspan class="geom-label-sub" dy="3">1</tspan></text>
+              <text class="geom-label" x="265.62" y="176.56">E<tspan class="geom-label-sub" dy="3">2</tspan></text>
+              <text class="geom-label" x="368.91" y="362.36">F<tspan class="geom-label-sub" dy="3">1</tspan></text>
+              <text class="geom-label" x="284.16" y="335.6">F<tspan class="geom-label-sub" dy="3">2</tspan></text>
+              <text class="geom-label" x="316.59" y="233.16">M<tspan class="geom-label-sub" dy="3">L</tspan></text>
+          </g>
+        </svg>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="concordance.html">Master Concordance &amp; SymPy Circle Audit</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Every proposition cluster in <span class="person-ref" data-person="casey" title="Person: casey">John Casey's</span> <span class="citation-ref"><em>Sequel to Euclid</em></span> bridges classical Euclidean propositions (<code class="docutils literal notranslate"><span class="pre">geometor/euclid</span></code>, <code class="docutils literal notranslate"><span class="pre">geometor/elements</span></code>) forward to <span class="person-ref" data-person="altshiller-court" title="Person: altshiller-court">Nathan Altshiller-Court's</span> <span class="citation-ref"><em>College Geometry</em></span> (<code class="docutils literal notranslate"><span class="pre">geometor/altshiller-court</span></code>), <span class="person-ref" data-person="casey" title="Person: casey">Clark Kimberling's</span> <span class="citation-ref"><em>Encyclopedia of Triangle Centers</em></span> (<code class="docutils literal notranslate"><span class="pre">geometor/etc</span></code>), and projective configurations in <code class="docutils literal notranslate"><span class="pre">geometor/pappus</span></code>:</p>
+              </div>
             </section>
           </div>
         </article>
@@ -358,17 +607,12 @@
             <section class="card-main">
               <header class="card-header">
                 <div class="card-header-text">
-                  <h2 class="card-title"><a href="book_02/index.html">Book II: Additional Propositions & Exercises</a></h2>
+                  <h2 class="card-title"><a href="book_02/index.html">Book II: Additional Propositions &amp; Exercises</a></h2>
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Geometric algebra of squares and rectangles extending Euclid’s Book II through Apollonius’s median theorem, Euler’s quadrilateral identity, Stewart’s theorem, and Leibniz’s moment theorem.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="book_02/index.html">Overview</a>
-                <span class="excerpt-track-sep">&middot;</span>
-                <a class="excerpt-track-link" href="book_02/summary.html">Summary</a>
-              </nav>
             </section>
           </div>
         </article>
@@ -484,17 +728,12 @@
             <section class="card-main">
               <header class="card-header">
                 <div class="card-header-text">
-                  <h2 class="card-title"><a href="book_03/index.html">Book III: Additional Propositions & Exercises</a></h2>
+                  <h2 class="card-title"><a href="book_03/index.html">Book III: Additional Propositions &amp; Exercises</a></h2>
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Modern synthetic circle geometry extending Euclid’s Book III with Simson’s pedal line, inverse points, orthogonal circles, the radical axis, Poncelet’s limiting points, and La Hire’s poles and polars.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="book_03/index.html">Overview</a>
-                <span class="excerpt-track-sep">&middot;</span>
-                <a class="excerpt-track-link" href="book_03/summary.html">Summary</a>
-              </nav>
             </section>
           </div>
         </article>
@@ -625,17 +864,12 @@
             <section class="card-main">
               <header class="card-header">
                 <div class="card-header-text">
-                  <h2 class="card-title"><a href="book_04/index.html">Book IV: Additional Propositions & Exercises</a></h2>
+                  <h2 class="card-title"><a href="book_04/index.html">Book IV: Additional Propositions &amp; Exercises</a></h2>
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Inscribed, circumscribed, and escribed triangle circles, Heron’s area formula, metric sums for regular polygons, the Nine-Points Circle, and Casey’s inversion proof of Feuerbach’s theorem.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="book_04/index.html">Overview</a>
-                <span class="excerpt-track-sep">&middot;</span>
-                <a class="excerpt-track-link" href="book_04/summary.html">Summary</a>
-              </nav>
             </section>
           </div>
         </article>
@@ -781,17 +1015,12 @@
             <section class="card-main">
               <header class="card-header">
                 <div class="card-header-text">
-                  <h2 class="card-title"><a href="book_06/index.html">Book VI: Additional Propositions & Exercises</a></h2>
+                  <h2 class="card-title"><a href="book_06/index.html">Book VI: Additional Propositions &amp; Exercises</a></h2>
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Eight monumental sections transforming Euclidean proportion into projective and inversive geometry: Ceva and Menelaus, similitude, harmonic section, circular inversion, Casey’s theorem, coaxal pencils, anharmonic ratio, poles and polars…</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="book_06/index.html">Overview</a>
-                <span class="excerpt-track-sep">&middot;</span>
-                <a class="excerpt-track-link" href="book_06/summary.html">Summary</a>
-              </nav>
             </section>
           </div>
         </article>
@@ -928,11 +1157,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>The first English textbook synthesis of modern triangle geometry: isogonal conjugates, symmedians, Brocard points and circle, Lemoine–Tucker–Taylor circles, harmonic polygons, Steiner and Tarry points, and 158 exercises.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="supplementary_chapter/index.html">Overview</a>
-                <span class="excerpt-track-sep">&middot;</span>
-                <a class="excerpt-track-link" href="supplementary_chapter/summary.html">Summary</a>
-              </nav>
             </section>
           </div>
         </article>
@@ -971,6 +1195,111 @@
                  data-era=""
                  data-search="Technical Glossary Every :term: reference across the 3-Track Book Codex resolves to its technical definition below.">
           <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="glossary.html" aria-label="A Sequel to the First Six Books of the Elements of Euclid">
+                <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 480" width="680" height="480" data-graphic-id="0205.g1" role="img" aria-label="Casey Supp. Ch. Secs. I &amp; III — Symmedian Point K, First Lemoine Circle &amp; Cosine Circle" data-svg-scope="s-a77d7bb9">
+          <style>
+            svg[data-svg-scope="s-a77d7bb9"] { --svg-bg: var(--geom-bg); --ink: var(--geom-fg); --label-halo: rgba(250, 250, 249, 0.92); --carrier: #475569; --circle-base: #0369a1; --circle-featured: #b45309; --circle-secondary: #0f766e; --circle-orth: #7c3aed; --circle-aux: #64748b; --highlight-line: var(--geom-accent); --polar-line: var(--geom-assert); --symmedian-line: #db2777; --tri-fill: var(--geom-poly-fill); --brocard-fill: #7c3aed; --pt-given: var(--geom-fg); --pt-center: #0369a1; --pt-highlight: var(--geom-accent); --pt-brocard: #7c3aed; --pt-harmonic: var(--geom-assert); font-family: "Inter", "Fira Sans", "Segoe UI", system-ui, sans-serif }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-a77d7bb9"] { --label-halo: rgba(20, 20, 23, 0.92); --carrier: #94a3b8; --circle-base: #38bdf8; --circle-featured: #fbbf24; --circle-secondary: #2dd4bf; --circle-orth: #c084fc; --circle-aux: #94a3b8; --symmedian-line: #f472b6; --brocard-fill: #c084fc; --pt-center: #38bdf8; --pt-brocard: #c084fc }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-circle { fill: none; stroke: #0369a1; stroke: var(--circle-base); stroke-width: 1.95; opacity: 0.9; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-circle.featured-circle { stroke: #b45309; stroke: var(--circle-featured); stroke-width: 2.55; opacity: 0.96 }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-circle.secondary-circle { stroke: #0f766e; stroke: var(--circle-secondary); stroke-width: 1.9; stroke-dasharray: 6 3.5 }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-circle.orth-circle { stroke: #7c3aed; stroke: var(--circle-orth); stroke-width: 2.15; stroke-dasharray: 7 3.5 }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-circle.aux-circle { stroke: #64748b; stroke: var(--circle-aux); stroke-width: 1.35; stroke-dasharray: 4 3; opacity: 0.72 }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-line { fill: none; stroke: #475569; stroke: var(--carrier); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-a77d7bb9"] .carrier-line { stroke: #475569; stroke: var(--carrier); stroke-width: 2.0; opacity: 0.92 }
+            svg[data-svg-scope="s-a77d7bb9"] .cross-line { stroke: #475569; stroke: var(--carrier); stroke-width: 1.25; stroke-opacity: 0.62; stroke-dasharray: 4 3 }
+            svg[data-svg-scope="s-a77d7bb9"] .highlight-line { stroke: #d97706; stroke: var(--geom-accent); stroke-width: 2.5 }
+            svg[data-svg-scope="s-a77d7bb9"] .polar-line { stroke: #059669; stroke: var(--geom-assert); stroke-width: 2.4 }
+            svg[data-svg-scope="s-a77d7bb9"] .symmedian-line { stroke: #db2777; stroke: var(--symmedian-line); stroke-width: 1.85; stroke-opacity: 0.86 }
+            svg[data-svg-scope="s-a77d7bb9"] .brocard-ray { stroke: #7c3aed; stroke: var(--circle-orth); stroke-width: 1.45; stroke-opacity: 0.72 }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-polygon.primary-poly { fill: #0284c7; fill: var(--geom-poly-fill); fill-opacity: 0.06; stroke: #475569; stroke: var(--carrier); stroke-width: 2.0; stroke-linejoin: round; transition: fill-opacity 0.15s, stroke 0.15s }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-polygon.brocard-poly { fill: #7c3aed; fill: var(--brocard-fill); fill-opacity: 0.09; stroke: #7c3aed; stroke: var(--circle-orth); stroke-width: 1.85; stroke-linejoin: round; transition: fill-opacity 0.15s, stroke 0.15s }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-point { fill: #1c1917; fill: var(--pt-given); stroke: #fafaf9; stroke: var(--geom-point-stroke); stroke-width: 1.5; transition: fill 0.15s, r 0.15s }
+            svg[data-svg-scope="s-a77d7bb9"] .center-point { fill: #0369a1; fill: var(--pt-center) }
+            svg[data-svg-scope="s-a77d7bb9"] .highlight-point { fill: #d97706; fill: var(--geom-accent); stroke-width: 1.9 }
+            svg[data-svg-scope="s-a77d7bb9"] .brocard-point { fill: #7c3aed; fill: var(--pt-brocard); stroke-width: 1.9 }
+            svg[data-svg-scope="s-a77d7bb9"] .harmonic-point { fill: #059669; fill: var(--geom-assert); stroke-width: 1.8 }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-label { fill: #1c1917; fill: var(--geom-fg); font-size: 13px; font-weight: 650; paint-order: stroke fill; stroke: #fafaf9; stroke: var(--label-halo); stroke-width: 3.5px; stroke-linejoin: round; user-select: none }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-label-sub { font-size: 9.8px; font-weight: 650 }
+            svg[data-svg-scope="s-a77d7bb9"] [data-ref]:hover, svg[data-svg-scope="s-a77d7bb9"] .highlight, svg[data-svg-scope="s-a77d7bb9"] .geom-highlight-active { opacity: 1 !important; stroke: var(--geom-accent) !important; cursor: pointer }
+            svg[data-svg-scope="s-a77d7bb9"] text[data-ref]:hover, svg[data-svg-scope="s-a77d7bb9"] text.highlight, svg[data-svg-scope="s-a77d7bb9"] text.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: var(--label-halo) !important }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-point:hover, svg[data-svg-scope="s-a77d7bb9"] .geom-point.highlight, svg[data-svg-scope="s-a77d7bb9"] circle.geom-point.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important }
+            svg[data-svg-scope="s-a77d7bb9"] .geom-assert-active { opacity: 1 !important; stroke: var(--geom-assert) !important }
+            svg[data-svg-scope="s-a77d7bb9"] text.geom-assert-active { opacity: 1 !important; fill: var(--geom-assert) !important }
+            svg[data-svg-scope="s-a77d7bb9"] circle.geom-point.geom-assert-active { opacity: 1 !important; fill: var(--geom-assert) !important }
+            svg[data-svg-scope="s-a77d7bb9"] path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1) }
+            svg[data-svg-scope="s-a77d7bb9"] path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2) }
+            svg[data-svg-scope="s-a77d7bb9"] path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3) }
+          </style>
+          <title>Casey Supp. Ch. Secs. I &amp; III — Symmedian Point K, First Lemoine Circle &amp; Cosine Circle</title>
+          <defs>
+            <marker viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+              <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+              <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+            </marker>
+          </defs>
+          <g>
+              <circle class="geom-circle" cx="340" cy="246.19" r="182.81" fill="none"><title>( O A ): (x - 7)**2 + (y - 33/8)**2 - 4225/64 = 0</title></circle>
+              <circle class="geom-circle featured-circle" cx="325.05" cy="247.75" r="105.19" fill="none"><title>( Ml D1 ): (x - 1869/295)**2 + (y - 19143/4720)**2 - 19477081/891136 = 0</title></circle>
+              <circle class="geom-circle secondary-circle" cx="310.1" cy="249.31" r="104.11" fill="none"><title>( K Cb2 ): (x - 1673/295)**2 + (y - 1176/295)**2 - 74529/3481 = 0</title></circle>
+              <path class="geom-line carrier-line" d="M 592.75 466 L 423.25 240 L 253.75 14" fill="none"><title>[ B C ]: -12*x - 9*y + 168 = 0</title></path>
+              <path class="geom-line carrier-line" d="M 129.58 466 L 223.75 240 L 317.92 14" fill="none"><title>[ C A ]: 12*x - 5*y = 0</title></path>
+              <path class="geom-line carrier-line" d="M 14 339 L 340 339 L 666 339" fill="none"><title>[ A B ]: y = 0</title></path>
+              <path class="geom-line symmedian-line" d="M 14 457.44 L 329.43 235.72 L 644.85 14" fill="none"><title>[ A K ]: -84*x/5 + 239*y/10 = 0</title></path>
+              <path class="geom-line symmedian-line" d="M 14 107.58 L 340 263.62 L 666 419.65" fill="none"><title>[ B K ]: -28*x/3 - 39*y/2 + 392/3 = 0</title></path>
+              <path class="geom-line symmedian-line" d="M 328.25 466 L 309.32 240 L 290.39 14" fill="none"><title>[ C K ]: 788*x/33 + 2*y - 4732/33 = 0</title></path>
+              <path class="geom-line cross-line" d="M 472.62 466 L 303.12 240 L 133.62 14" fill="none"><title>[ parBC ]: -12*x - 9*y + 6132/59 = 0</title></path>
+              <path class="geom-line cross-line" d="M 219.81 466 L 313.98 240 L 408.15 14" fill="none"><title>[ parCA ]: 12*x - 5*y - 14196/295 = 0</title></path>
+              <path class="geom-line cross-line" d="M 14 249.31 L 340 249.31 L 666 249.31" fill="none"><title>[ parAB ]: y - 1176/295 = 0</title></path>
+          </g>
+          <g>
+              <polygon class="geom-polygon primary-poly" points="182.5,339 497.5,339 295,69" />
+          </g>
+          <g>
+              <circle class="geom-point" cx="182.5" cy="339" r="4.4" data-latex-x="0" data-latex-y="0"><title>A = (0, 0)</title></circle>
+              <circle class="geom-point" cx="497.5" cy="339" r="4.4" data-latex-x="14" data-latex-y="0"><title>B = (14, 0)</title></circle>
+              <circle class="geom-point" cx="295" cy="69" r="4.4" data-latex-x="5" data-latex-y="12"><title>C = (5, 12)</title></circle>
+              <circle class="geom-point-halo" cx="340" cy="246.19" r="8.3" fill="none" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.6" />
+              <circle class="geom-point center-point" cx="340" cy="246.19" r="4.3" data-latex-x="7" data-latex-y="\frac{33}{8}"><title>O = (7, 33/8)</title></circle>
+              <circle class="geom-point-halo" cx="310.1" cy="249.31" r="9.5" fill="none" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.6" />
+              <circle class="geom-point highlight-point" cx="310.1" cy="249.31" r="5.5" data-latex-x="\frac{1673}{295}" data-latex-y="\frac{1176}{295}"><title>K = (1673/295, 1176/295)</title></circle>
+              <circle class="geom-point" cx="353" cy="146.34" r="3.9" data-latex-x="\frac{4471}{590}" data-latex-y="\frac{2526}{295}"><title>D1 = (4471/590, 2526/295)</title></circle>
+              <circle class="geom-point" cx="430.23" cy="249.31" r="3.9" data-latex-x="\frac{3248}{295}" data-latex-y="\frac{1176}{295}"><title>D2 = (3248/295, 1176/295)</title></circle>
+              <circle class="geom-point" cx="219.87" cy="249.31" r="3.9" data-latex-x="\frac{98}{59}" data-latex-y="\frac{1176}{295}"><title>E1 = (98/59, 1176/295)</title></circle>
+              <circle class="geom-point" cx="252.1" cy="171.97" r="3.9" data-latex-x="\frac{365}{118}" data-latex-y="\frac{438}{59}"><title>E2 = (365/118, 438/59)</title></circle>
+              <circle class="geom-point" cx="377.37" cy="339" r="3.9" data-latex-x="\frac{511}{59}" data-latex-y="0"><title>F1 = (511/59, 0)</title></circle>
+              <circle class="geom-point" cx="272.73" cy="339" r="3.9" data-latex-x="\frac{1183}{295}" data-latex-y="0"><title>F2 = (1183/295, 0)</title></circle>
+              <circle class="geom-point-halo" cx="325.05" cy="247.75" r="8.3" fill="none" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.6" />
+              <circle class="geom-point center-point" cx="325.05" cy="247.75" r="4.3" data-latex-x="\frac{1869}{295}" data-latex-y="\frac{19143}{4720}"><title>Ml = (1869/295, 19143/4720)</title></circle>
+          </g>
+          <g>
+              <text class="geom-label" x="158.3" y="335.38">A</text>
+              <text class="geom-label" x="491.74" y="362.86">B</text>
+              <text class="geom-label" x="307.68" y="81.8">C</text>
+              <text class="geom-label" x="352.59" y="242.61">O</text>
+              <text class="geom-label" x="284.91" y="262.57">K</text>
+              <text class="geom-label" x="364.43" y="142.93">D<tspan class="geom-label-sub" dy="3">1</tspan></text>
+              <text class="geom-label" x="435.78" y="239.43">D<tspan class="geom-label-sub" dy="3">2</tspan></text>
+              <text class="geom-label" x="225.42" y="268.36">E<tspan class="geom-label-sub" dy="3">1</tspan></text>
+              <text class="geom-label" x="265.62" y="176.56">E<tspan class="geom-label-sub" dy="3">2</tspan></text>
+              <text class="geom-label" x="368.91" y="362.36">F<tspan class="geom-label-sub" dy="3">1</tspan></text>
+              <text class="geom-label" x="284.16" y="335.6">F<tspan class="geom-label-sub" dy="3">2</tspan></text>
+              <text class="geom-label" x="316.59" y="233.16">M<tspan class="geom-label-sub" dy="3">L</tspan></text>
+          </g>
+        </svg>
+              </a>
+            </figure>
             <section class="card-main">
               <header class="card-header">
                 <div class="card-header-text">
@@ -979,31 +1308,6 @@
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Every <code class="docutils literal notranslate"><span class="pre">:term:</span></code> reference across the 3-Track Book Codex resolves to its technical definition below.</p>
-              </div>
-            </section>
-          </div>
-        </article>
-        <article class="card excerpt"
-                 data-card-id="sequel_to_euclid/concordance"
-                 data-card-type="article"
-                 data-title="Master Concordance &amp; SymPy Circle Audit"
-                 data-death-year=""
-                 data-year=""
-                 data-published-at=""
-                 data-kinds=""
-                 data-topics=""
-                 data-languages=""
-                 data-era=""
-                 data-search="Master Concordance &amp; SymPy Circle Audit Every proposition cluster in John Casey’s Sequel to Euclid bridges classical Euclidean propositions (geometor/euclid, geometor/elements) forward to Nathan Altshiller-Court’s College Geometry (geometor/altshiller-court), Clark Kimberling’s…">
-          <div class="content card-inner">
-            <section class="card-main">
-              <header class="card-header">
-                <div class="card-header-text">
-                  <h2 class="card-title"><a href="concordance.html">Master Concordance & SymPy Circle Audit</a></h2>
-                </div>
-              </header>
-              <div class="card-body collection-directory-excerpt">
-                <p>Every proposition cluster in <span class="person-ref" data-person="casey" title="Person: casey">John Casey's</span> <span class="citation-ref"><em>Sequel to Euclid</em></span> bridges classical Euclidean propositions (<code class="docutils literal notranslate"><span class="pre">geometor/euclid</span></code>, <code class="docutils literal notranslate"><span class="pre">geometor/elements</span></code>) forward to <span class="person-ref" data-person="altshiller-court" title="Person: altshiller-court">Nathan Altshiller-Court's</span> <span class="citation-ref"><em>College Geometry</em></span> (<code class="docutils literal notranslate"><span class="pre">geometor/altshiller-court</span></code>), <span class="person-ref" data-person="casey" title="Person: casey">Clark Kimberling's</span> <span class="citation-ref"><em>Encyclopedia of Triangle Centers</em></span> (<code class="docutils literal notranslate"><span class="pre">geometor/etc</span></code>), and projective configurations in <code class="docutils literal notranslate"><span class="pre">geometor/pappus</span></code>:</p>
               </div>
             </section>
           </div>
@@ -1028,7 +1332,6 @@
         <div class="book-footer-ornament">&#10086;</div>
         <div class="book-footer-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../index.html" title="John Casey">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -1142,7 +1445,7 @@
   <script src="../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../_static/js/book_outline.js?v=d1e92592"></script>
   <script src="../_static/js/search_highlight.js"></script>
 
 </body>
